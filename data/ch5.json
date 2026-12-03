@@ -1,0 +1,2768 @@
+{
+  "chapter": 5,
+  "key": "ch5",
+  "title_ar": "الشابتر الخامس: الغازات وقوانينها",
+  "title_en": "Ch 5: Gases",
+  "count": 196,
+  "questions": [
+    {
+      "id": "ch5_q001",
+      "chapter": 5,
+      "qnum": 1,
+      "question": "A gas sample occupies 200 mL at STP. What is the final temperature (in K) if the volume is doubled at constant pressure?",
+      "options": [
+        "546",
+        "149",
+        "1192",
+        "397"
+      ],
+      "answer": 0,
+      "explanation_ar": "نطبق القانون العام للغازات (P₁V₁/T₁ = P₂V₂/T₂) أو قانون الغاز المثالي (PV = nRT) مع تحويل جميع درجات الحرارة إلى كلفن (K = °C + 273.15) وتوحيد وحدات الضغط والحجم، فتنتج القيمة (546)."
+    },
+    {
+      "id": "ch5_q002",
+      "chapter": 5,
+      "qnum": 2,
+      "question": "If 0.125 g of a gas occupies 93.3 mL at STP. The gas molar mass (g/mol) is:",
+      "options": [
+        "30.03",
+        "33.90",
+        "32.45",
+        "34.67"
+      ],
+      "answer": 0,
+      "explanation_ar": "نطبق قانون الغاز المثالي بصيغة الكثافة والكتلة المولية: d = (P·M) / (R·T) أو M = (d·R·T) / P = (m·R·T) / (P·V)، مع استخدام R = 0.08206 L·atm/(mol·K) وتحويل T للكلفن و P لـ atm، فنحصل على (30.03)."
+    },
+    {
+      "id": "ch5_q003",
+      "chapter": 5,
+      "qnum": 3,
+      "question": "A gas sample has a pressure of 1.2 atm at -23 °C. If the temperature changes to 25°C, the final pressure (in atm) of gas is:",
+      "options": [
+        "0.75",
+        "1.43",
+        "1.50",
+        "1.33",
+        "1.63"
+      ],
+      "answer": 1,
+      "explanation_ar": "نطبق القانون العام للغازات (P₁V₁/T₁ = P₂V₂/T₂) أو قانون الغاز المثالي (PV = nRT) مع تحويل جميع درجات الحرارة إلى كلفن (K = °C + 273.15) وتوحيد وحدات الضغط والحجم، فتنتج القيمة (1.43)."
+    },
+    {
+      "id": "ch5_q004",
+      "chapter": 5,
+      "qnum": 4,
+      "question": "A tank contains 0.29 kg of O, compressed into a volume of 2.3 L. Calculate the gas pressure in (atm) inside the tank at 9°C. [Mwt(O2) = 32 g/mol]",
+      "options": [
+        "9.12",
+        "91.2",
+        "0.91",
+        "2.30"
+      ],
+      "answer": 1,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (91.2)."
+    },
+    {
+      "id": "ch5_q005",
+      "chapter": 5,
+      "qnum": 5,
+      "question": "The density (in g/L) of CO, gas at 27°C and 0.5 atm, is:",
+      "options": [
+        "1.70",
+        "0.89",
+        "1.25",
+        "2.38",
+        "2.11"
+      ],
+      "answer": 1,
+      "explanation_ar": "نطبق قانون الغاز المثالي بصيغة الكثافة والكتلة المولية: d = (P·M) / (R·T) أو M = (d·R·T) / P = (m·R·T) / (P·V)، مع استخدام R = 0.08206 L·atm/(mol·K) وتحويل T للكلفن و P لـ atm، فنحصل على (0.89)."
+    },
+    {
+      "id": "ch5_q006",
+      "chapter": 5,
+      "qnum": 6,
+      "question": "A sample of 1.3 mol of gas was kept in a container of volume 13.0 L and at 22°C. What is the pressure (in kPa)?",
+      "options": [
+        "18.28",
+        "2.40",
+        "245.1",
+        "560.22"
+      ],
+      "answer": 2,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (245.1)."
+    },
+    {
+      "id": "ch5_q007",
+      "chapter": 5,
+      "qnum": 7,
+      "question": "The molar mass of a certain gas whose density is 9.2 g/L at 36°C and 2.88 atm in “g/mol” is:",
+      "options": [
+        "92",
+        "72",
+        "44",
+        "81"
+      ],
+      "answer": 3,
+      "explanation_ar": "نطبق قانون الغاز المثالي بصيغة الكثافة والكتلة المولية: d = (P·M) / (R·T) أو M = (d·R·T) / P = (m·R·T) / (P·V)، مع استخدام R = 0.08206 L·atm/(mol·K) وتحويل T للكلفن و P لـ atm، فنحصل على (81)."
+    },
+    {
+      "id": "ch5_q008",
+      "chapter": 5,
+      "qnum": 8,
+      "question": "A sample of hydrogen gas was collected over water at 21°C and 685 mmHg. The volume of the container was 7.80 L. Calculate the mass (in grams) of H2 gas collected. The vapor pressure of water at 21°C is 18.6 mmHg.",
+      "options": [
+        "434",
+        "217",
+        "0.571",
+        "0.286"
+      ],
+      "answer": 2,
+      "explanation_ar": "نطبق قانون دالتون للضغوط الجزئية: P_total = ΣP_i و P_i = X_i · P_total (وعند الجمع فوق الماء نطرح ضغط بخار الماء). بحساب المولات أو الكسور المولية والتعويض نجد (0.571)."
+    },
+    {
+      "id": "ch5_q009",
+      "chapter": 5,
+      "qnum": 9,
+      "question": "What volume (in liters) does 0.665 mol of gas occupy at a pressure of 725 mmHg and a temperature of 58°C?",
+      "options": [
+        "18.944",
+        "3.321",
+        "0.025",
+        "0.004"
+      ],
+      "answer": 0,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (18.944)."
+    },
+    {
+      "id": "ch5_q010",
+      "chapter": 5,
+      "qnum": 10,
+      "question": "A gas occupies 175 mL at a pressure of 745 torr and a temperature of 288 K. What volume (in mL) will it occupy at STP?",
+      "options": [
+        "163",
+        "316",
+        "245",
+        "480"
+      ],
+      "answer": 0,
+      "explanation_ar": "نطبق القانون العام للغازات (P₁V₁/T₁ = P₂V₂/T₂) أو قانون الغاز المثالي (PV = nRT) مع تحويل جميع درجات الحرارة إلى كلفن (K = °C + 273.15) وتوحيد وحدات الضغط والحجم، فتنتج القيمة (163)."
+    },
+    {
+      "id": "ch5_q011",
+      "chapter": 5,
+      "qnum": 11,
+      "question": "Calculate the root-mean-square speed (in m/s) of CO, molecules at 25°C. [Mwt(C02) = 44.01 g/mol]",
+      "options": [
+        "119",
+        "13",
+        "411",
+        "41"
+      ],
+      "answer": 2,
+      "explanation_ar": "نطبق قانون السرعة الجذرية التربيعية المتوسطة: u_rms = √(3RT / M)، حيث R = 8.314 J/(mol·K)، و T بالكلفن (°C + 273.15)، والكتلة المولية M بوحدة kg/mol (نقسم g/mol على 1000). بالتعويض نحصل على (411)."
+    },
+    {
+      "id": "ch5_q012",
+      "chapter": 5,
+      "qnum": 12,
+      "question": "What volume in (L) does 0.136 g of oxygen gas (Oz) occupy at 20°C and 748 torr? [Mwt(O2) = 32 g/mol]",
+      "options": [
+        "0.104",
+        "0.004",
+        "10.55",
+        "0.412"
+      ],
+      "answer": 0,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (0.104)."
+    },
+    {
+      "id": "ch5_q013",
+      "chapter": 5,
+      "qnum": 13,
+      "question": "A gaseous mixture contains 2.83 moles of oxygen gas (O2) and 8.41 moles of nitrous oxide (N₂O). If the total pressure of the gases is 1.89 atm, what is the partial pressure (in atm) of 0,7 [Mwt(02)= 22 glmol - Mwt(N20) = 44.01 g/mol]",
+      "options": [
+        "0.534",
+        "0.167",
+        "0.334",
+        "0.476"
+      ],
+      "answer": 3,
+      "explanation_ar": "نطبق قانون دالتون للضغوط الجزئية: P_total = ΣP_i و P_i = X_i · P_total (وعند الجمع فوق الماء نطرح ضغط بخار الماء). بحساب المولات أو الكسور المولية والتعويض نجد (0.476)."
+    },
+    {
+      "id": "ch5_q014",
+      "chapter": 5,
+      "qnum": 14,
+      "question": "The density of a gas at 1.50 atm and 300 K is 1.95 g/L. What is the molar mass (in g/mol) of the gas?",
+      "options": [
+        "18.95",
+        "292.01",
+        "32.01",
+        "3242.46"
+      ],
+      "answer": 2,
+      "explanation_ar": "نطبق قانون الغاز المثالي بصيغة الكثافة والكتلة المولية: d = (P·M) / (R·T) أو M = (d·R·T) / P = (m·R·T) / (P·V)، مع استخدام R = 0.08206 L·atm/(mol·K) وتحويل T للكلفن و P لـ atm، فنحصل على (32.01)."
+    },
+    {
+      "id": "ch5_q015",
+      "chapter": 5,
+      "qnum": 15,
+      "question": "a sample of oxygen gas has a volume of 545 ml at 35°C. The gas is heated to 151°c at constant pressure in a container that can contract or expand. What is the final volume of the oxygen gas?",
+      "options": [
+        "396 mL",
+        "750 mL",
+        "417 mL",
+        "267 mL"
+      ],
+      "answer": 1,
+      "explanation_ar": "نطبق القانون العام للغازات (P₁V₁/T₁ = P₂V₂/T₂) أو قانون الغاز المثالي (PV = nRT) مع تحويل جميع درجات الحرارة إلى كلفن (K = °C + 273.15) وتوحيد وحدات الضغط والحجم، فتنتج القيمة (750 mL)."
+    },
+    {
+      "id": "ch5_q016",
+      "chapter": 5,
+      "qnum": 16,
+      "question": "A 250 mL flask contains 3.4 g of neon gas (Ne) at 45°C. Calculate the pressure (in atm) of the neon gas inside the flask.",
+      "options": [
+        "0.050",
+        "0.46",
+        "38",
+        "18"
+      ],
+      "answer": 3,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (18)."
+    },
+    {
+      "id": "ch5_q017",
+      "chapter": 5,
+      "qnum": 17,
+      "question": "A gas sample occupies 0.40 L at 301 K and 1.0 atm. At what temperature (in K) will the gas sample occupy 0.85 L at the same pressure?",
+      "options": [
+        "367",
+        "415",
+        "142",
+        "640"
+      ],
+      "answer": 3,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (640)."
+    },
+    {
+      "id": "ch5_q018",
+      "chapter": 5,
+      "qnum": 18,
+      "question": "Calculate, in liter, the volume occupied by 48 g of O; and 32 g of O, at 0°C, if the pressure is 2 atm.",
+      "options": [
+        "7.03",
+        "11.21",
+        "44.81",
+        "22.4"
+      ],
+      "answer": 3,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (22.4)."
+    },
+    {
+      "id": "ch5_q019",
+      "chapter": 5,
+      "qnum": 19,
+      "question": "A gaseous mixture of Ne and Ar has a pressure of 4.00 atm and contains 16.0 mol of gas. If the partial pressure of Ne is 2.75 atm, how many moles of Ar in the mixture?",
+      "options": [
+        "11.0",
+        "6.75",
+        "5.00",
+        "9.25"
+      ],
+      "answer": 2,
+      "explanation_ar": "نطبق قانون دالتون للضغوط الجزئية: P_total = ΣP_i و P_i = X_i · P_total (وعند الجمع فوق الماء نطرح ضغط بخار الماء). بحساب المولات أو الكسور المولية والتعويض نجد (5.00)."
+    },
+    {
+      "id": "ch5_q020",
+      "chapter": 5,
+      "qnum": 20,
+      "question": "A 2.15 g sample of a gas occupies 750 mL at STP, what is the molecular weight of the gas?",
+      "options": [
+        "70.1",
+        "48.2",
+        "75.0",
+        "64.2"
+      ],
+      "answer": 3,
+      "explanation_ar": "نطبق قانون الغاز المثالي بصيغة الكثافة والكتلة المولية: d = (P·M) / (R·T) أو M = (d·R·T) / P = (m·R·T) / (P·V)، مع استخدام R = 0.08206 L·atm/(mol·K) وتحويل T للكلفن و P لـ atm، فنحصل على (64.2)."
+    },
+    {
+      "id": "ch5_q021",
+      "chapter": 5,
+      "qnum": 21,
+      "question": "A gaseous compound composed of nitrogen and oxygen has a density of 2.05 g/L at STP conditions. What is its molecular formula?",
+      "options": [
+        "NO",
+        "N₂O;",
+        "NO,",
+        "N₂O;"
+      ],
+      "answer": 2,
+      "explanation_ar": "نطبق قانون الغاز المثالي بصيغة الكثافة والكتلة المولية: d = (P·M) / (R·T) أو M = (d·R·T) / P = (m·R·T) / (P·V)، مع استخدام R = 0.08206 L·atm/(mol·K) وتحويل T للكلفن و P لـ atm، فنحصل على (NO,)."
+    },
+    {
+      "id": "ch5_q022",
+      "chapter": 5,
+      "qnum": 22,
+      "question": "Calculate the volume (in mL) of 150 g of Cl, gas at STP.",
+      "options": [
+        "22300",
+        "3400",
+        "47419",
+        "52000"
+      ],
+      "answer": 2,
+      "explanation_ar": "نطبق القانون العام للغازات (P₁V₁/T₁ = P₂V₂/T₂) أو قانون الغاز المثالي (PV = nRT) مع تحويل جميع درجات الحرارة إلى كلفن (K = °C + 273.15) وتوحيد وحدات الضغط والحجم، فتنتج القيمة (47419)."
+    },
+    {
+      "id": "ch5_q023",
+      "chapter": 5,
+      "qnum": 23,
+      "question": "A sample of gas mixture contains 50 g of \"CO\" and 50 g of \"CO,\" . If the partial pressure of \"CO\" is 472 mmhg, the total pressure of this sample (in mmHg) is:",
+      "options": [
+        "772",
+        "687",
+        "929",
+        "838"
+      ],
+      "answer": 0,
+      "explanation_ar": "نطبق قانون دالتون للضغوط الجزئية: P_total = ΣP_i و P_i = X_i · P_total (وعند الجمع فوق الماء نطرح ضغط بخار الماء). بحساب المولات أو الكسور المولية والتعويض نجد (772)."
+    },
+    {
+      "id": "ch5_q024",
+      "chapter": 5,
+      "qnum": 24,
+      "question": "A sample of gas occupies 3.8 L when the pressure is 1.2 atm. If the temperature is kept constant, what volume (in liters) does it occupy at 6.6 atm?",
+      "options": [
+        "0.05",
+        "21.00",
+        "4.60",
+        "0.69"
+      ],
+      "answer": 3,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (0.69)."
+    },
+    {
+      "id": "ch5_q025",
+      "chapter": 5,
+      "qnum": 25,
+      "question": "A sealed vessel contains 0.5 moles of oxygen, 0.1 moles of carbon dioxide, and 0.4 moles of nitrogen gas. The total pressure of the gas mixture is 5 atm. What is the partial pressure of the carbon dioxide?",
+      "options": [
+        "2.0 atm",
+        "0.5 atm",
+        "2.5 atm",
+        "0.1 atm"
+      ],
+      "answer": 1,
+      "explanation_ar": "نطبق قانون دالتون للضغوط الجزئية: P_total = ΣP_i و P_i = X_i · P_total (وعند الجمع فوق الماء نطرح ضغط بخار الماء). بحساب المولات أو الكسور المولية والتعويض نجد (0.5 atm)."
+    },
+    {
+      "id": "ch5_q026",
+      "chapter": 5,
+      "qnum": 26,
+      "question": "The unit of mole fraction is:",
+      "options": [
+        "mole",
+        "g mol\"",
+        "molt",
+        "mol g*",
+        "no unit"
+      ],
+      "answer": 4,
+      "explanation_ar": "نطبق قانون دالتون للضغوط الجزئية: P_total = ΣP_i و P_i = X_i · P_total (وعند الجمع فوق الماء نطرح ضغط بخار الماء). بحساب المولات أو الكسور المولية والتعويض نجد (no unit)."
+    },
+    {
+      "id": "ch5_q027",
+      "chapter": 5,
+      "qnum": 27,
+      "question": "What is the density of carbon dioxide (CO,) in grams per liter at 790 mmHg and 120°C?",
+      "options": [
+        "0.032",
+        "1.8",
+        "14",
+        "3.4"
+      ],
+      "answer": 2,
+      "explanation_ar": "نطبق قانون الغاز المثالي بصيغة الكثافة والكتلة المولية: d = (P·M) / (R·T) أو M = (d·R·T) / P = (m·R·T) / (P·V)، مع استخدام R = 0.08206 L·atm/(mol·K) وتحويل T للكلفن و P لـ atm، فنحصل على (14)."
+    },
+    {
+      "id": "ch5_q028",
+      "chapter": 5,
+      "qnum": 28,
+      "question": "At constant temperature, a sample of gas occupies 5.0 L at 0.98 atm. If the pressure becomes 2470 torr, the gas volume (in L) will be:",
+      "options": [
+        "1.252",
+        "1.508",
+        "2.186",
+        "2.889",
+        "3.896"
+      ],
+      "answer": 1,
+      "explanation_ar": "نطبق القانون العام للغازات (P₁V₁/T₁ = P₂V₂/T₂) أو قانون الغاز المثالي (PV = nRT) مع تحويل جميع درجات الحرارة إلى كلفن (K = °C + 273.15) وتوحيد وحدات الضغط والحجم، فتنتج القيمة (1.508)."
+    },
+    {
+      "id": "ch5_q029",
+      "chapter": 5,
+      "qnum": 29,
+      "question": "The density (in g/L) of \"CCI,F,\" gas at STP, is:",
+      "options": [
+        "2.7",
+        "0.2",
+        "5.4",
+        "1.3"
+      ],
+      "answer": 2,
+      "explanation_ar": "نطبق قانون الغاز المثالي بصيغة الكثافة والكتلة المولية: d = (P·M) / (R·T) أو M = (d·R·T) / P = (m·R·T) / (P·V)، مع استخدام R = 0.08206 L·atm/(mol·K) وتحويل T للكلفن و P لـ atm، فنحصل على (5.4)."
+    },
+    {
+      "id": "ch5_q030",
+      "chapter": 5,
+      "qnum": 30,
+      "question": "The mass (in g) of NO, contained in a 4.32 L vessel at 48 °C and 1.397 atm is: [Mwt(NO2) = 46.01 g/mol]",
+      "options": [
+        "70.5",
+        "10.5",
+        "27.5",
+        "53.5"
+      ],
+      "answer": 1,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (10.5)."
+    },
+    {
+      "id": "ch5_q031",
+      "chapter": 5,
+      "qnum": 31,
+      "question": "The density (in g/L) of \"CO,(g)\" at 120 °C and 790 torr pressure is:",
+      "options": [
+        "1.42",
+        "8.0",
+        "0.95",
+        "1.8"
+      ],
+      "answer": 0,
+      "explanation_ar": "نطبق قانون الغاز المثالي بصيغة الكثافة والكتلة المولية: d = (P·M) / (R·T) أو M = (d·R·T) / P = (m·R·T) / (P·V)، مع استخدام R = 0.08206 L·atm/(mol·K) وتحويل T للكلفن و P لـ atm، فنحصل على (1.42)."
+    },
+    {
+      "id": "ch5_q032",
+      "chapter": 5,
+      "qnum": 32,
+      "question": "A mixture of 90 g of CH, and 10.0 g of Ar has a pressure of 250 torr at constant temperature and volume. the partial pressure of CH, (in torr) is:",
+      "options": [
+        "143",
+        "10.7",
+        "239",
+        "267"
+      ],
+      "answer": 2,
+      "explanation_ar": "نطبق قانون دالتون للضغوط الجزئية: P_total = ΣP_i و P_i = X_i · P_total (وعند الجمع فوق الماء نطرح ضغط بخار الماء). بحساب المولات أو الكسور المولية والتعويض نجد (239)."
+    },
+    {
+      "id": "ch5_q033",
+      "chapter": 5,
+      "qnum": 33,
+      "question": "The volume of an ideal gas sample measured at STP is 8.3 L. If the temperature of this sample is raised to 30 °C and its pressure is reduced to 0.4 atm, the volume (in L) will be:",
+      "options": [
+        "46.1",
+        "11.5",
+        "15.4",
+        "23.0"
+      ],
+      "answer": 3,
+      "explanation_ar": "وفق النظرية الحركية للغازات وقوانين الغازات (يسلك الغاز سلوكاً مثالياً عند الضغط المنخفض والحرارة المرتفعة، ومتوسط الطاقة الحركية يعتمد على درجة الحرارة المطلقة T فقط)، تكون الإجابة الصحيحة (23.0)."
+    },
+    {
+      "id": "ch5_q034",
+      "chapter": 5,
+      "qnum": 34,
+      "question": "Calculate the density (in g/L) of O3(g) at 0°C if its pressure equals 344 mmHg.",
+      "options": [
+        "6.97",
+        "5",
+        "2",
+        "0.97"
+      ],
+      "answer": 3,
+      "explanation_ar": "نطبق قانون الغاز المثالي بصيغة الكثافة والكتلة المولية: d = (P·M) / (R·T) أو M = (d·R·T) / P = (m·R·T) / (P·V)، مع استخدام R = 0.08206 L·atm/(mol·K) وتحويل T للكلفن و P لـ atm، فنحصل على (0.97)."
+    },
+    {
+      "id": "ch5_q035",
+      "chapter": 5,
+      "qnum": 35,
+      "question": "what is the pressure (in atm) exerted by 76 g of F, in 1.50 L vessel at -37°C?",
+      "options": [
+        "25.83",
+        "29.8",
+        "261.61",
+        "2616.1"
+      ],
+      "answer": 0,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (25.83)."
+    },
+    {
+      "id": "ch5_q036",
+      "chapter": 5,
+      "qnum": 36,
+      "question": "A mixture of gases contains 0.31 moles He, 0.25 moles Ne, and 0.29 moles Ar. The total pressure is 1.50 atm. What is the partial pressure (in atm) of Ne gas in the mixture?",
+      "options": [
+        "0.63",
+        "0.29",
+        "0.38",
+        "0.44"
+      ],
+      "answer": 3,
+      "explanation_ar": "نطبق قانون دالتون للضغوط الجزئية: P_total = ΣP_i و P_i = X_i · P_total (وعند الجمع فوق الماء نطرح ضغط بخار الماء). بحساب المولات أو الكسور المولية والتعويض نجد (0.44)."
+    },
+    {
+      "id": "ch5_q037",
+      "chapter": 5,
+      "qnum": 37,
+      "question": "What is the density (in g/L) of BrF; at STP?",
+      "options": [
+        "6.11",
+        "7.02",
+        "5.23",
+        "4.35"
+      ],
+      "answer": 0,
+      "explanation_ar": "نطبق قانون الغاز المثالي بصيغة الكثافة والكتلة المولية: d = (P·M) / (R·T) أو M = (d·R·T) / P = (m·R·T) / (P·V)، مع استخدام R = 0.08206 L·atm/(mol·K) وتحويل T للكلفن و P لـ atm، فنحصل على (6.11)."
+    },
+    {
+      "id": "ch5_q038",
+      "chapter": 5,
+      "qnum": 38,
+      "question": "A mixture of 15.0 g Ne and 30.1 g Ar occupies 3.90 L at 10.0 atm and 45 °C. What is the partial pressure (in atm) of Ne?",
+      "options": [
+        "5.36",
+        "4.96",
+        "5.16",
+        "6.12"
+      ],
+      "answer": 1,
+      "explanation_ar": "نطبق قانون دالتون للضغوط الجزئية: P_total = ΣP_i و P_i = X_i · P_total (وعند الجمع فوق الماء نطرح ضغط بخار الماء). بحساب المولات أو الكسور المولية والتعويض نجد (4.96)."
+    },
+    {
+      "id": "ch5_q039",
+      "chapter": 5,
+      "qnum": 39,
+      "question": "A 3.99 g of an ideal gas occupies 1.0 L 20 °C and 1140 mmHg. The molar mass (in g/mol), is:",
+      "options": [
+        "16",
+        "64",
+        "32",
+        "40",
+        "54"
+      ],
+      "answer": 1,
+      "explanation_ar": "نطبق قانون الغاز المثالي بصيغة الكثافة والكتلة المولية: d = (P·M) / (R·T) أو M = (d·R·T) / P = (m·R·T) / (P·V)، مع استخدام R = 0.08206 L·atm/(mol·K) وتحويل T للكلفن و P لـ atm، فنحصل على (64)."
+    },
+    {
+      "id": "ch5_q040",
+      "chapter": 5,
+      "qnum": 40,
+      "question": "At STP, 175.7 mL of an unknown gas weighs 0.2668 g. What is this gas?",
+      "options": [
+        "He",
+        "HCN",
+        "HS",
+        "C,H,"
+      ],
+      "answer": 2,
+      "explanation_ar": "نطبق القانون العام للغازات (P₁V₁/T₁ = P₂V₂/T₂) أو قانون الغاز المثالي (PV = nRT) مع تحويل جميع درجات الحرارة إلى كلفن (K = °C + 273.15) وتوحيد وحدات الضغط والحجم، فتنتج القيمة (HS)."
+    },
+    {
+      "id": "ch5_q041",
+      "chapter": 5,
+      "qnum": 41,
+      "question": "If 3.0 g of a gas occupies 2.1 L at STP, the gas is:",
+      "options": [
+        "CO,",
+        "Np",
+        "O,",
+        "Co"
+      ],
+      "answer": 2,
+      "explanation_ar": "نطبق القانون العام للغازات (P₁V₁/T₁ = P₂V₂/T₂) أو قانون الغاز المثالي (PV = nRT) مع تحويل جميع درجات الحرارة إلى كلفن (K = °C + 273.15) وتوحيد وحدات الضغط والحجم، فتنتج القيمة (O,)."
+    },
+    {
+      "id": "ch5_q042",
+      "chapter": 5,
+      "qnum": 42,
+      "question": "If 3.5 g of a gas occupies 2.1 L at STP, the molecular weight of a gas (in g/mol) is:",
+      "options": [
+        "37",
+        "46",
+        "41",
+        "55"
+      ],
+      "answer": 0,
+      "explanation_ar": "نطبق قانون الغاز المثالي بصيغة الكثافة والكتلة المولية: d = (P·M) / (R·T) أو M = (d·R·T) / P = (m·R·T) / (P·V)، مع استخدام R = 0.08206 L·atm/(mol·K) وتحويل T للكلفن و P لـ atm، فنحصل على (37)."
+    },
+    {
+      "id": "ch5_q043",
+      "chapter": 5,
+      "qnum": 43,
+      "question": "A sample of gas has a mass of 0.309 g. Its volume is 0.108 L at STP. Which of the following could be the gas?",
+      "options": [
+        "CO",
+        "SO,",
+        "CLO",
+        "SF,"
+      ],
+      "answer": 1,
+      "explanation_ar": "نطبق القانون العام للغازات (P₁V₁/T₁ = P₂V₂/T₂) أو قانون الغاز المثالي (PV = nRT) مع تحويل جميع درجات الحرارة إلى كلفن (K = °C + 273.15) وتوحيد وحدات الضغط والحجم، فتنتج القيمة (SO,)."
+    },
+    {
+      "id": "ch5_q044",
+      "chapter": 5,
+      "qnum": 44,
+      "question": "Calculate the root-mean-square speed (in m/s) of CH,(g) molecules at 273 K.",
+      "options": [
+        "64.7",
+        "651.5",
+        "4.2",
+        "20.6"
+      ],
+      "answer": 1,
+      "explanation_ar": "نطبق قانون السرعة الجذرية التربيعية المتوسطة: u_rms = √(3RT / M)، حيث R = 8.314 J/(mol·K)، و T بالكلفن (°C + 273.15)، والكتلة المولية M بوحدة kg/mol (نقسم g/mol على 1000). بالتعويض نحصل على (651.5)."
+    },
+    {
+      "id": "ch5_q045",
+      "chapter": 5,
+      "qnum": 45,
+      "question": "At constant temperature, a sample of gas occupies 5.0 L at 0.98 atm. If the pressure becomes 3.25 atm, the gas volume (in mL) will be:",
+      "options": [
+        "1508",
+        "2186",
+        "2889",
+        "3896",
+        "1252"
+      ],
+      "answer": 0,
+      "explanation_ar": "نطبق القانون العام للغازات (P₁V₁/T₁ = P₂V₂/T₂) أو قانون الغاز المثالي (PV = nRT) مع تحويل جميع درجات الحرارة إلى كلفن (K = °C + 273.15) وتوحيد وحدات الضغط والحجم، فتنتج القيمة (1508)."
+    },
+    {
+      "id": "ch5_q046",
+      "chapter": 5,
+      "qnum": 46,
+      "question": "A mixture of 7.0 moles of \"H.\", 3.0 moles of \"No\", and 2.0 moles of \"O,\" are placed in a flask. When the partial pressure of oxygen is 78.00 mmHg, what is the total pressure (in mmHg) in the flask?",
+      "options": [
+        "468",
+        "780",
+        "936",
+        "234"
+      ],
+      "answer": 0,
+      "explanation_ar": "نطبق قانون دالتون للضغوط الجزئية: P_total = ΣP_i و P_i = X_i · P_total (وعند الجمع فوق الماء نطرح ضغط بخار الماء). بحساب المولات أو الكسور المولية والتعويض نجد (468)."
+    },
+    {
+      "id": "ch5_q047",
+      "chapter": 5,
+      "qnum": 47,
+      "question": "A sample of air occupies 3.8 L when the pressure is 1.2 atm, what volume (in mL) does it occupy at 5.7 atm?",
+      "options": [
+        "0.8",
+        "2.0",
+        "800.0",
+        "1950.0"
+      ],
+      "answer": 2,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (800.0)."
+    },
+    {
+      "id": "ch5_q048",
+      "chapter": 5,
+      "qnum": 48,
+      "question": "If the pressure of NO(g) is 1.5 atm in a flask with a volume equals 2.5 L at 32°C, the mass, in g, of the gas is:",
+      "options": [
+        "94.4",
+        "44.9",
+        "9.44",
+        "4.49"
+      ],
+      "answer": 3,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (4.49)."
+    },
+    {
+      "id": "ch5_q049",
+      "chapter": 5,
+      "qnum": 49,
+      "question": "At temperature of 378.74 K, 0.444 mol of CO gas occupies...........L at 1.17 atm.",
+      "options": [
+        "11.8",
+        "22.3",
+        "15.7",
+        "6.8"
+      ],
+      "answer": 0,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (11.8)."
+    },
+    {
+      "id": "ch5_q050",
+      "chapter": 5,
+      "qnum": 50,
+      "question": "A gaseous mixture contains 5.0 moles of N₂and 10.0 moles of He. The total pressure in the container is 3 atm. What is the partial pressure of N, (in atm)?",
+      "options": [
+        "0.5",
+        "3.0",
+        "1.0",
+        "2.0"
+      ],
+      "answer": 2,
+      "explanation_ar": "نطبق قانون دالتون للضغوط الجزئية: P_total = ΣP_i و P_i = X_i · P_total (وعند الجمع فوق الماء نطرح ضغط بخار الماء). بحساب المولات أو الكسور المولية والتعويض نجد (1.0)."
+    },
+    {
+      "id": "ch5_q051",
+      "chapter": 5,
+      "qnum": 51,
+      "question": "A gas originally at 27°C in a 3.9 L flask is cooled at constant pressure until the temperature is 11°C. What is the new volume of the gas (in liters)?",
+      "options": [
+        "0.27",
+        "3.7",
+        "1.5",
+        "4.1"
+      ],
+      "answer": 1,
+      "explanation_ar": "نطبق القانون العام للغازات (P₁V₁/T₁ = P₂V₂/T₂) أو قانون الغاز المثالي (PV = nRT) مع تحويل جميع درجات الحرارة إلى كلفن (K = °C + 273.15) وتوحيد وحدات الضغط والحجم، فتنتج القيمة (3.7)."
+    },
+    {
+      "id": "ch5_q052",
+      "chapter": 5,
+      "qnum": 52,
+      "question": "The mass (in g) of \"CO,\" gas present at STP in a 5.9 L container is: [Mwt(C02) = 44.01 g/mol]",
+      "options": [
+        "0.24",
+        "0.26",
+        "11.58",
+        "17.0"
+      ],
+      "answer": 2,
+      "explanation_ar": "نطبق القانون العام للغازات (P₁V₁/T₁ = P₂V₂/T₂) أو قانون الغاز المثالي (PV = nRT) مع تحويل جميع درجات الحرارة إلى كلفن (K = °C + 273.15) وتوحيد وحدات الضغط والحجم، فتنتج القيمة (11.58)."
+    },
+    {
+      "id": "ch5_q053",
+      "chapter": 5,
+      "qnum": 53,
+      "question": "A flask contains a mixture of 2.0 mole of He gas and 5.0 mole of Ne gas at a total pressure of 2.6 atm. What is the partial pressure (in mmHg) of He?",
+      "options": [
+        "1.2 x 107",
+        "2.40",
+        "245.1",
+        "560.22"
+      ],
+      "answer": 3,
+      "explanation_ar": "نطبق قانون دالتون للضغوط الجزئية: P_total = ΣP_i و P_i = X_i · P_total (وعند الجمع فوق الماء نطرح ضغط بخار الماء). بحساب المولات أو الكسور المولية والتعويض نجد (560.22)."
+    },
+    {
+      "id": "ch5_q054",
+      "chapter": 5,
+      "qnum": 54,
+      "question": "In a gas mixture of He, Ne, and Ar with a total pressure of 8.40 atm. If the partial pressure of He is 1.50 and Ne is 3.91 atm, the mole fraction of Ar is:",
+      "options": [
+        "0.179",
+        "0.238",
+        "0.583",
+        "0.356"
+      ],
+      "answer": 3,
+      "explanation_ar": "نطبق قانون دالتون للضغوط الجزئية: P_total = ΣP_i و P_i = X_i · P_total (وعند الجمع فوق الماء نطرح ضغط بخار الماء). بحساب المولات أو الكسور المولية والتعويض نجد (0.356)."
+    },
+    {
+      "id": "ch5_q055",
+      "chapter": 5,
+      "qnum": 55,
+      "question": "The mole fraction of O, in air is 0.2192 when the total atmospheric pressure is 1 atm. What is the partial pressure (in mmHg) of O, in air at this condition?",
+      "options": [
+        "593",
+        "219",
+        "167",
+        "760"
+      ],
+      "answer": 2,
+      "explanation_ar": "نطبق قانون دالتون للضغوط الجزئية: P_total = ΣP_i و P_i = X_i · P_total (وعند الجمع فوق الماء نطرح ضغط بخار الماء). بحساب المولات أو الكسور المولية والتعويض نجد (167)."
+    },
+    {
+      "id": "ch5_q056",
+      "chapter": 5,
+      "qnum": 56,
+      "question": "What is the root-mean-square speed (in m/s) of O, molecules in a sample of oxygen gas at 294 K? [Mwt(O2) = 32 g/mol]",
+      "options": [
+        "15",
+        "479",
+        "48",
+        "294"
+      ],
+      "answer": 1,
+      "explanation_ar": "نطبق قانون السرعة الجذرية التربيعية المتوسطة: u_rms = √(3RT / M)، حيث R = 8.314 J/(mol·K)، و T بالكلفن (°C + 273.15)، والكتلة المولية M بوحدة kg/mol (نقسم g/mol على 1000). بالتعويض نحصل على (479)."
+    },
+    {
+      "id": "ch5_q057",
+      "chapter": 5,
+      "qnum": 57,
+      "question": "A gaseous mixture made of 2.51 moles of He and 4.96 moles of Ne. If the total pressure of the gas mixture is 2.5 atm, what is the partial pressure (in atm) of He gas in the mixture?",
+      "options": [
+        "1.19",
+        "1.84",
+        "0.19",
+        "0.84"
+      ],
+      "answer": 3,
+      "explanation_ar": "نطبق قانون دالتون للضغوط الجزئية: P_total = ΣP_i و P_i = X_i · P_total (وعند الجمع فوق الماء نطرح ضغط بخار الماء). بحساب المولات أو الكسور المولية والتعويض نجد (0.84)."
+    },
+    {
+      "id": "ch5_q058",
+      "chapter": 5,
+      "qnum": 58,
+      "question": "The volume occupied by 88.02 g of CO, at 6.54 atm and 75 °C is: [Mwt(C02) = 44.01 g/mol]",
+      "options": [
+        "1.88*10° mL",
+        "8.74108 mL",
+        "8.74«10° mL",
+        "8.74 mL"
+      ],
+      "answer": 1,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (8.74108 mL)."
+    },
+    {
+      "id": "ch5_q059",
+      "chapter": 5,
+      "qnum": 59,
+      "question": "Calculate the molar mass (in g/mol) of a gas if 35.44 of this gas stored in a 7.50 L tank exerts a pressure of 60.0 atm. At a constant temperature of 35.5 °C.",
+      "options": [
+        "4.4",
+        "25.3",
+        "17.7",
+        "2.0"
+      ],
+      "answer": 3,
+      "explanation_ar": "نطبق قانون الغاز المثالي بصيغة الكثافة والكتلة المولية: d = (P·M) / (R·T) أو M = (d·R·T) / P = (m·R·T) / (P·V)، مع استخدام R = 0.08206 L·atm/(mol·K) وتحويل T للكلفن و P لـ atm، فنحصل على (2.0)."
+    },
+    {
+      "id": "ch5_q060",
+      "chapter": 5,
+      "qnum": 60,
+      "question": "The volume of a gas is 400 mL at 750 torr and 273 K. If the gas is allowed to expand to 600 mL at 550 torr, what is the final temperature (in K)?",
+      "options": [
+        "295.8",
+        "315.2",
+        "311.6",
+        "300.3"
+      ],
+      "answer": 3,
+      "explanation_ar": "نطبق القانون العام للغازات (P₁V₁/T₁ = P₂V₂/T₂) أو قانون الغاز المثالي (PV = nRT) مع تحويل جميع درجات الحرارة إلى كلفن (K = °C + 273.15) وتوحيد وحدات الضغط والحجم، فتنتج القيمة (300.3)."
+    },
+    {
+      "id": "ch5_q061",
+      "chapter": 5,
+      "qnum": 61,
+      "question": "What is the density (in g/L) of ozone gas, O;, at STP? [Mwt(O3) = 48 g/mol]",
+      "options": [
+        "0.71",
+        "0.007",
+        "0.02",
+        "2.14"
+      ],
+      "answer": 3,
+      "explanation_ar": "نطبق قانون الغاز المثالي بصيغة الكثافة والكتلة المولية: d = (P·M) / (R·T) أو M = (d·R·T) / P = (m·R·T) / (P·V)، مع استخدام R = 0.08206 L·atm/(mol·K) وتحويل T للكلفن و P لـ atm، فنحصل على (2.14)."
+    },
+    {
+      "id": "ch5_q062",
+      "chapter": 5,
+      "qnum": 62,
+      "question": "At a temperature of . . . . °C, 12.432 g of CO gas occupies 11.8 L at 1.17 atm.",
+      "options": [
+        "32",
+        "73",
+        "106",
+        "379"
+      ],
+      "answer": 2,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (106)."
+    },
+    {
+      "id": "ch5_q063",
+      "chapter": 5,
+      "qnum": 63,
+      "question": "What is the density (in g/L) of CO, at 1140 torr and 60.0°C?",
+      "options": [
+        "16.26",
+        "44.59",
+        "5.70",
+        "2.42"
+      ],
+      "answer": 3,
+      "explanation_ar": "نطبق قانون الغاز المثالي بصيغة الكثافة والكتلة المولية: d = (P·M) / (R·T) أو M = (d·R·T) / P = (m·R·T) / (P·V)، مع استخدام R = 0.08206 L·atm/(mol·K) وتحويل T للكلفن و P لـ atm، فنحصل على (2.42)."
+    },
+    {
+      "id": "ch5_q064",
+      "chapter": 5,
+      "qnum": 64,
+      "question": "Under constant pressure conditions, at what temperature in “K” will the volume of the gas be double of its original volume at 0°C?",
+      "options": [
+        "136",
+        "237",
+        "409",
+        "546"
+      ],
+      "answer": 3,
+      "explanation_ar": "نطبق القانون العام للغازات (P₁V₁/T₁ = P₂V₂/T₂) أو قانون الغاز المثالي (PV = nRT) مع تحويل جميع درجات الحرارة إلى كلفن (K = °C + 273.15) وتوحيد وحدات الضغط والحجم، فتنتج القيمة (546)."
+    },
+    {
+      "id": "ch5_q065",
+      "chapter": 5,
+      "qnum": 65,
+      "question": "How many moles of He gas atoms are present in a 450 mL container at 35°C and 740 mmHg?",
+      "options": [
+        "1.144",
+        "0.017",
+        "1.505",
+        "0.152"
+      ],
+      "answer": 1,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (0.017)."
+    },
+    {
+      "id": "ch5_q066",
+      "chapter": 5,
+      "qnum": 66,
+      "question": "The mass (in g) of NO, contained in a 4.320 L vessel at 321 K and 1.397 atm is:",
+      "options": [
+        "53.5",
+        "70.5",
+        "27.5",
+        "10.5"
+      ],
+      "answer": 3,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (10.5)."
+    },
+    {
+      "id": "ch5_q067",
+      "chapter": 5,
+      "qnum": 67,
+      "question": "A sample of gas in a container has a pressure of 1 atm at 298 K. What is the pressure (in atm) in the container if the temperature is increased to 323 K?",
+      "options": [
+        "1.50",
+        "1.08",
+        "1.75",
+        "2.00"
+      ],
+      "answer": 1,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (1.08)."
+    },
+    {
+      "id": "ch5_q068",
+      "chapter": 5,
+      "qnum": 68,
+      "question": "what is the density (in g.L™') of Cl, gas at 273 K and 1 atm?",
+      "options": [
+        "2.91",
+        "1.66",
+        "0.0313",
+        "3.16"
+      ],
+      "answer": 3,
+      "explanation_ar": "نطبق قانون الغاز المثالي بصيغة الكثافة والكتلة المولية: d = (P·M) / (R·T) أو M = (d·R·T) / P = (m·R·T) / (P·V)، مع استخدام R = 0.08206 L·atm/(mol·K) وتحويل T للكلفن و P لـ atm، فنحصل على (3.16)."
+    },
+    {
+      "id": "ch5_q069",
+      "chapter": 5,
+      "qnum": 69,
+      "question": "The density (in g/L) of chlorine gas \"Cl,\" at 25 °C and 0.166 atm is:",
+      "options": [
+        "1.7",
+        "2.0",
+        "0.5",
+        "0.7"
+      ],
+      "answer": 2,
+      "explanation_ar": "نطبق قانون الغاز المثالي بصيغة الكثافة والكتلة المولية: d = (P·M) / (R·T) أو M = (d·R·T) / P = (m·R·T) / (P·V)، مع استخدام R = 0.08206 L·atm/(mol·K) وتحويل T للكلفن و P لـ atm، فنحصل على (0.5)."
+    },
+    {
+      "id": "ch5_q070",
+      "chapter": 5,
+      "qnum": 70,
+      "question": "the root-mean-square of H.S at 26°C (in m.s\"') is: [Mwt(H2S) = 34.08 g/mol]",
+      "options": [
+        "684",
+        "1314",
+        "468",
+        "846"
+      ],
+      "answer": 2,
+      "explanation_ar": "نطبق قانون السرعة الجذرية التربيعية المتوسطة: u_rms = √(3RT / M)، حيث R = 8.314 J/(mol·K)، و T بالكلفن (°C + 273.15)، والكتلة المولية M بوحدة kg/mol (نقسم g/mol على 1000). بالتعويض نحصل على (468)."
+    },
+    {
+      "id": "ch5_q071",
+      "chapter": 5,
+      "qnum": 71,
+      "question": "Calculate the root-mean-square speed (in m/s) of argon atoms at 10°C.",
+      "options": [
+        "420.45",
+        "13.29",
+        "41.78",
+        "1.32"
+      ],
+      "answer": 0,
+      "explanation_ar": "نطبق قانون السرعة الجذرية التربيعية المتوسطة: u_rms = √(3RT / M)، حيث R = 8.314 J/(mol·K)، و T بالكلفن (°C + 273.15)، والكتلة المولية M بوحدة kg/mol (نقسم g/mol على 1000). بالتعويض نحصل على (420.45)."
+    },
+    {
+      "id": "ch5_q072",
+      "chapter": 5,
+      "qnum": 72,
+      "question": "If the volume of a gas cylinder is 30.0 L and it contains 200 moles of C,Hio(g) and 100 moles of C,H,(g) at 45°C, the total pressure, in atm, inside the cylinder is:",
+      "options": [
+        "126",
+        "162",
+        "261",
+        "621"
+      ],
+      "answer": 2,
+      "explanation_ar": "نطبق قانون دالتون للضغوط الجزئية: P_total = ΣP_i و P_i = X_i · P_total (وعند الجمع فوق الماء نطرح ضغط بخار الماء). بحساب المولات أو الكسور المولية والتعويض نجد (261)."
+    },
+    {
+      "id": "ch5_q073",
+      "chapter": 5,
+      "qnum": 73,
+      "question": "A gas sample occupies 300 mL at STP. What is the volume of the sample (in mL) if the pressure is doubled at constant temperature?",
+      "options": [
+        "250",
+        "150",
+        "350",
+        "600"
+      ],
+      "answer": 1,
+      "explanation_ar": "نطبق القانون العام للغازات (P₁V₁/T₁ = P₂V₂/T₂) أو قانون الغاز المثالي (PV = nRT) مع تحويل جميع درجات الحرارة إلى كلفن (K = °C + 273.15) وتوحيد وحدات الضغط والحجم، فتنتج القيمة (150)."
+    },
+    {
+      "id": "ch5_q074",
+      "chapter": 5,
+      "qnum": 74,
+      "question": "A sample of gas occupies 2.50 L at 1.00 atm. What volume (in liters) will this gas occupy if the pressure is reduced to 0.83 atm at constant temperature?",
+      "options": [
+        "2.50",
+        "0.33",
+        "2.08",
+        "3.01"
+      ],
+      "answer": 3,
+      "explanation_ar": "نطبق القانون العام للغازات (P₁V₁/T₁ = P₂V₂/T₂) أو قانون الغاز المثالي (PV = nRT) مع تحويل جميع درجات الحرارة إلى كلفن (K = °C + 273.15) وتوحيد وحدات الضغط والحجم، فتنتج القيمة (3.01)."
+    },
+    {
+      "id": "ch5_q075",
+      "chapter": 5,
+      "qnum": 75,
+      "question": "A sample of gas mixture contains 70.0 g of Hz and 30.0 g of He at 750 torr. The partial pressure (in torr) of He gas is:",
+      "options": [
+        "31",
+        "719",
+        "375",
+        "132",
+        "225"
+      ],
+      "answer": 3,
+      "explanation_ar": "نطبق قانون دالتون للضغوط الجزئية: P_total = ΣP_i و P_i = X_i · P_total (وعند الجمع فوق الماء نطرح ضغط بخار الماء). بحساب المولات أو الكسور المولية والتعويض نجد (132)."
+    },
+    {
+      "id": "ch5_q076",
+      "chapter": 5,
+      "qnum": 76,
+      "question": "The pressure (in atm) of 12x10 moles of methane gas stored in 3000.0 L tank at 48°C, is:",
+      "options": [
+        "105.4",
+        "15.8",
+        "60.2",
+        "117.5"
+      ],
+      "answer": 0,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (105.4)."
+    },
+    {
+      "id": "ch5_q077",
+      "chapter": 5,
+      "qnum": 77,
+      "question": "What is the density of CCI,F, gas in grams per liter (g/L) at 779 mmHg and 62°C?",
+      "options": [
+        "24.35",
+        "0.22",
+        "0.04",
+        "4.5"
+      ],
+      "answer": 3,
+      "explanation_ar": "نطبق قانون الغاز المثالي بصيغة الكثافة والكتلة المولية: d = (P·M) / (R·T) أو M = (d·R·T) / P = (m·R·T) / (P·V)، مع استخدام R = 0.08206 L·atm/(mol·K) وتحويل T للكلفن و P لـ atm، فنحصل على (4.5)."
+    },
+    {
+      "id": "ch5_q078",
+      "chapter": 5,
+      "qnum": 78,
+      "question": "What is the density of argon (Ar) at STP ?",
+      "options": [
+        "1.784",
+        "1.634",
+        "0.018",
+        "0.016"
+      ],
+      "answer": 0,
+      "explanation_ar": "نطبق قانون الغاز المثالي بصيغة الكثافة والكتلة المولية: d = (P·M) / (R·T) أو M = (d·R·T) / P = (m·R·T) / (P·V)، مع استخدام R = 0.08206 L·atm/(mol·K) وتحويل T للكلفن و P لـ atm، فنحصل على (1.784)."
+    },
+    {
+      "id": "ch5_q079",
+      "chapter": 5,
+      "qnum": 79,
+      "question": "At 323 K, the volume of an ideal gas sample is 1.0 L. If its volume increased to 3.0 L at constant pressure, what is the final temperature (in °C)?",
+      "options": [
+        "969",
+        "742",
+        "498",
+        "696",
+        "415"
+      ],
+      "answer": 3,
+      "explanation_ar": "وفق النظرية الحركية للغازات وقوانين الغازات (يسلك الغاز سلوكاً مثالياً عند الضغط المنخفض والحرارة المرتفعة، ومتوسط الطاقة الحركية يعتمد على درجة الحرارة المطلقة T فقط)، تكون الإجابة الصحيحة (696)."
+    },
+    {
+      "id": "ch5_q080",
+      "chapter": 5,
+      "qnum": 80,
+      "question": "A sample of gas initially at 9.6 L and 88°C is cooled under constant pressure until its final volume is 3.4 L. What is its final temperature (in kelvin)?",
+      "options": [
+        "31",
+        "128",
+        "304",
+        "-145"
+      ],
+      "answer": 1,
+      "explanation_ar": "نطبق القانون العام للغازات (P₁V₁/T₁ = P₂V₂/T₂) أو قانون الغاز المثالي (PV = nRT) مع تحويل جميع درجات الحرارة إلى كلفن (K = °C + 273.15) وتوحيد وحدات الضغط والحجم، فتنتج القيمة (128)."
+    },
+    {
+      "id": "ch5_q081",
+      "chapter": 5,
+      "qnum": 81,
+      "question": "A sample of nitrogen gas kept in a container of volume 2.31 L and at 300 K exerts a pressure of 4.70 atm. What is the total number of moles (in moles) of gas present?",
+      "options": [
+        "4.90",
+        "0.441",
+        "0.050",
+        "2.27"
+      ],
+      "answer": 1,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (0.441)."
+    },
+    {
+      "id": "ch5_q082",
+      "chapter": 5,
+      "qnum": 82,
+      "question": "A 0.271 g sample of an unknown vapor occupies 294 mL at 140°C and 847 mmHg. The empirical formula of the compound is CH». What is the molecular formula of the compound?",
+      "options": [
+        "CH,",
+        "C2Hy",
+        "CsHe",
+        "CyHe"
+      ],
+      "answer": 1,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (C2Hy)."
+    },
+    {
+      "id": "ch5_q083",
+      "chapter": 5,
+      "qnum": 83,
+      "question": "A gas sample has a pressure of 1.2 atm at 25 °C. If the temperature changes to -23 °C, the final pressure (in atm) of gas, is:",
+      "options": [
+        "1.50",
+        "0.50",
+        "1.00",
+        "1.75",
+        "0.75"
+      ],
+      "answer": 2,
+      "explanation_ar": "نطبق القانون العام للغازات (P₁V₁/T₁ = P₂V₂/T₂) أو قانون الغاز المثالي (PV = nRT) مع تحويل جميع درجات الحرارة إلى كلفن (K = °C + 273.15) وتوحيد وحدات الضغط والحجم، فتنتج القيمة (1.00)."
+    },
+    {
+      "id": "ch5_q084",
+      "chapter": 5,
+      "qnum": 84,
+      "question": "If the density of Kr is 1.7 g/L at -25 °C What is the pressure (in atm)?",
+      "options": [
+        "0.413",
+        "0.758",
+        "0.495",
+        "0.349"
+      ],
+      "answer": 0,
+      "explanation_ar": "نطبق قانون الغاز المثالي بصيغة الكثافة والكتلة المولية: d = (P·M) / (R·T) أو M = (d·R·T) / P = (m·R·T) / (P·V)، مع استخدام R = 0.08206 L·atm/(mol·K) وتحويل T للكلفن و P لـ atm، فنحصل على (0.413)."
+    },
+    {
+      "id": "ch5_q085",
+      "chapter": 5,
+      "qnum": 85,
+      "question": "A sample of gas occupies 50.0 L at 15.0 °C and 640.0 mmHg pressure. What is the volume (in L) at STP?",
+      "options": [
+        "47.4",
+        "39.9",
+        "42.1",
+        "44.7"
+      ],
+      "answer": 1,
+      "explanation_ar": "نطبق القانون العام للغازات (P₁V₁/T₁ = P₂V₂/T₂) أو قانون الغاز المثالي (PV = nRT) مع تحويل جميع درجات الحرارة إلى كلفن (K = °C + 273.15) وتوحيد وحدات الضغط والحجم، فتنتج القيمة (39.9)."
+    },
+    {
+      "id": "ch5_q086",
+      "chapter": 5,
+      "qnum": 86,
+      "question": "A mixture of gases contains O., N2 and Ar. If the partial pressures of these gases are: [Po. = 0.34 atm, Pyz = 0.35 atm, and Pa, = 0.99 atm] What is the total pressure of the mixture in pascal?",
+      "options": [
+        "170226",
+        "100312",
+        "101325",
+        "1.68"
+      ],
+      "answer": 0,
+      "explanation_ar": "نطبق قانون دالتون للضغوط الجزئية: P_total = ΣP_i و P_i = X_i · P_total (وعند الجمع فوق الماء نطرح ضغط بخار الماء). بحساب المولات أو الكسور المولية والتعويض نجد (170226)."
+    },
+    {
+      "id": "ch5_q087",
+      "chapter": 5,
+      "qnum": 87,
+      "question": "The volume of a nitrogen gas (N2) sample is 6.0 L at 35°C and 740 torr. What volume in (L) will it occupy at STP?",
+      "options": [
+        "6.95",
+        "4.28",
+        "5.18",
+        "3.86"
+      ],
+      "answer": 2,
+      "explanation_ar": "نطبق القانون العام للغازات (P₁V₁/T₁ = P₂V₂/T₂) أو قانون الغاز المثالي (PV = nRT) مع تحويل جميع درجات الحرارة إلى كلفن (K = °C + 273.15) وتوحيد وحدات الضغط والحجم، فتنتج القيمة (5.18)."
+    },
+    {
+      "id": "ch5_q088",
+      "chapter": 5,
+      "qnum": 88,
+      "question": "The volume of 0.05 moles of CO, at 27°C and 570 mmbgis......... liters. [Mwt(C02) = 44.01 g/mol]",
+      "options": [
+        "3.82",
+        "4.83",
+        "1.64",
+        "0.82"
+      ],
+      "answer": 2,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (1.64)."
+    },
+    {
+      "id": "ch5_q089",
+      "chapter": 5,
+      "qnum": 89,
+      "question": "5 g of \"CO\" occupied 5.0 L at 25 °C. If the temperature increased to 320 °C at constant pressure, the gas volume (in L) will be:",
+      "options": [
+        "6.6",
+        "8.3",
+        "9.9",
+        "11.6"
+      ],
+      "answer": 2,
+      "explanation_ar": "نطبق القانون العام للغازات (P₁V₁/T₁ = P₂V₂/T₂) أو قانون الغاز المثالي (PV = nRT) مع تحويل جميع درجات الحرارة إلى كلفن (K = °C + 273.15) وتوحيد وحدات الضغط والحجم، فتنتج القيمة (9.9)."
+    },
+    {
+      "id": "ch5_q090",
+      "chapter": 5,
+      "qnum": 90,
+      "question": "A gas-evolved volume was found to be 25.01 L at 295.5 K and 702 mmHg. The moles of the gas were:",
+      "options": [
+        "1.05",
+        "12.5",
+        "0.95",
+        "22.4"
+      ],
+      "answer": 2,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (0.95)."
+    },
+    {
+      "id": "ch5_q091",
+      "chapter": 5,
+      "qnum": 91,
+      "question": "A diver uses compressed air to breathe underwater. He starts with an air volume of 3.2 L and a pressure level (1 atm) and a temperature of 30°C. What is the volume of air in litters with a pressure level (3 atm) and a temperature of 24°C?",
+      "options": [
+        "1.418L",
+        "9.41L",
+        "1.05 L",
+        "0.85L"
+      ],
+      "answer": 2,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (1.05 L)."
+    },
+    {
+      "id": "ch5_q092",
+      "chapter": 5,
+      "qnum": 92,
+      "question": "The gas pressure in an aerosol can is 1.8 atm at 25°C. If the gas is an ideal gas, what pressure (in atm) would develop in the can if it were heated to 475°C.",
+      "options": [
+        "0.095",
+        "0.72",
+        "4.5",
+        "3.3"
+      ],
+      "answer": 2,
+      "explanation_ar": "وفق النظرية الحركية للغازات وقوانين الغازات (يسلك الغاز سلوكاً مثالياً عند الضغط المنخفض والحرارة المرتفعة، ومتوسط الطاقة الحركية يعتمد على درجة الحرارة المطلقة T فقط)، تكون الإجابة الصحيحة (4.5)."
+    },
+    {
+      "id": "ch5_q093",
+      "chapter": 5,
+      "qnum": 93,
+      "question": "A flask contains a mixture of 2.0 moles of He and 5.0 moles of Ne at a total pressure of 2.59 atm. The partial pressure of He is in atm:",
+      "options": [
+        "9.10",
+        "6.50",
+        "1.04",
+        "0.74"
+      ],
+      "answer": 3,
+      "explanation_ar": "نطبق قانون دالتون للضغوط الجزئية: P_total = ΣP_i و P_i = X_i · P_total (وعند الجمع فوق الماء نطرح ضغط بخار الماء). بحساب المولات أو الكسور المولية والتعويض نجد (0.74)."
+    },
+    {
+      "id": "ch5_q094",
+      "chapter": 5,
+      "qnum": 94,
+      "question": "A sample of helium gas occupies 2.00 L at 1520 torr at 400 K. At what temperature (in °C) would the gas occupy 3.0 L and 1.0 atm?",
+      "options": [
+        "300",
+        "573",
+        "27",
+        "127"
+      ],
+      "answer": 2,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (27)."
+    },
+    {
+      "id": "ch5_q095",
+      "chapter": 5,
+      "qnum": 95,
+      "question": "What is the volume (in L) occupied by 2.12 moles of a gas at 662665.5 Pa and 76°C?",
+      "options": [
+        "9.29",
+        "2.02",
+        "0.49",
+        "0.11"
+      ],
+      "answer": 0,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (9.29)."
+    },
+    {
+      "id": "ch5_q096",
+      "chapter": 5,
+      "qnum": 96,
+      "question": "A gas initially at STP is raised to 150 °C at constant volume. The final pressure of the gas (in atm) is:",
+      "options": [
+        "1.55",
+        "2.65",
+        "1.92",
+        "2.28"
+      ],
+      "answer": 0,
+      "explanation_ar": "نستخدم معاملات تحويل الضغط القياسية: 1 atm = 760 mmHg = 760 torr = 101.325 kPa. بالتحويل المباشر للقيمة المعطاة نحصل على (1.55)."
+    },
+    {
+      "id": "ch5_q097",
+      "chapter": 5,
+      "qnum": 97,
+      "question": "At STP, 0.25 L of a gas has a mass of 0.18 g. What is the molar mass of the gas?",
+      "options": [
+        "28.02",
+        "16.1",
+        "32.0",
+        "44.0"
+      ],
+      "answer": 1,
+      "explanation_ar": "نطبق قانون الغاز المثالي بصيغة الكثافة والكتلة المولية: d = (P·M) / (R·T) أو M = (d·R·T) / P = (m·R·T) / (P·V)، مع استخدام R = 0.08206 L·atm/(mol·K) وتحويل T للكلفن و P لـ atm، فنحصل على (16.1)."
+    },
+    {
+      "id": "ch5_q098",
+      "chapter": 5,
+      "qnum": 98,
+      "question": "A 1.995 g of an ideal gas occupies 1.0 L at 20 °C and 1.5 atm. The molar mass (in g.mot\"), is:",
+      "options": [
+        "46",
+        "32",
+        "40",
+        "54",
+        "16"
+      ],
+      "answer": 1,
+      "explanation_ar": "نطبق قانون الغاز المثالي بصيغة الكثافة والكتلة المولية: d = (P·M) / (R·T) أو M = (d·R·T) / P = (m·R·T) / (P·V)، مع استخدام R = 0.08206 L·atm/(mol·K) وتحويل T للكلفن و P لـ atm، فنحصل على (32)."
+    },
+    {
+      "id": "ch5_q099",
+      "chapter": 5,
+      "qnum": 99,
+      "question": "What is the root-mean-square speed (in m/s) of Ne atoms at 298 K?",
+      "options": [
+        "607",
+        "60",
+        "19",
+        "3637"
+      ],
+      "answer": 0,
+      "explanation_ar": "نطبق قانون السرعة الجذرية التربيعية المتوسطة: u_rms = √(3RT / M)، حيث R = 8.314 J/(mol·K)، و T بالكلفن (°C + 273.15)، والكتلة المولية M بوحدة kg/mol (نقسم g/mol على 1000). بالتعويض نحصل على (607)."
+    },
+    {
+      "id": "ch5_q100",
+      "chapter": 5,
+      "qnum": 100,
+      "question": "A gas sample occupies 0.5 L STP. What is the final volume (in L) if the temperature increases to 1092 K at constant pressure?",
+      "options": [
+        "4.0",
+        "2.0",
+        "1.0",
+        "1.5"
+      ],
+      "answer": 1,
+      "explanation_ar": "نطبق القانون العام للغازات (P₁V₁/T₁ = P₂V₂/T₂) أو قانون الغاز المثالي (PV = nRT) مع تحويل جميع درجات الحرارة إلى كلفن (K = °C + 273.15) وتوحيد وحدات الضغط والحجم، فتنتج القيمة (2.0)."
+    },
+    {
+      "id": "ch5_q101",
+      "chapter": 5,
+      "qnum": 101,
+      "question": "A sample of gas mixture at 750 torr contains 70.0 g of He and 30.0 g of Ar. The partial pressure (in torr) of He gas is:",
+      "options": [
+        "719",
+        "375",
+        "525",
+        "225",
+        "31"
+      ],
+      "answer": 0,
+      "explanation_ar": "نطبق قانون دالتون للضغوط الجزئية: P_total = ΣP_i و P_i = X_i · P_total (وعند الجمع فوق الماء نطرح ضغط بخار الماء). بحساب المولات أو الكسور المولية والتعويض نجد (719)."
+    },
+    {
+      "id": "ch5_q102",
+      "chapter": 5,
+      "qnum": 102,
+      "question": "The pressure of a gas is 750 torr when its volume is 400 mL. Calculate the pressure (in atm) if the gas is allowed to expand to 877 mL at constant temperature:",
+      "options": [
+        "0.18",
+        "0.45",
+        "1.48",
+        "0.88"
+      ],
+      "answer": 1,
+      "explanation_ar": "نطبق القانون العام للغازات (P₁V₁/T₁ = P₂V₂/T₂) أو قانون الغاز المثالي (PV = nRT) مع تحويل جميع درجات الحرارة إلى كلفن (K = °C + 273.15) وتوحيد وحدات الضغط والحجم، فتنتج القيمة (0.45)."
+    },
+    {
+      "id": "ch5_q103",
+      "chapter": 5,
+      "qnum": 103,
+      "question": "F103] 03 A sample of gas at 52°C and 1 atm has a volume of 188 mL. What volume (in mL) will this gas occupy at -17°C and 1 atm?",
+      "options": [
+        "148",
+        "61",
+        "109",
+        "239"
+      ],
+      "answer": 0,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (148)."
+    },
+    {
+      "id": "ch5_q104",
+      "chapter": 5,
+      "qnum": 104,
+      "question": "The density (in g/L) of \"CO,\" gas at -78°C and 0.98 atm is:",
+      "options": [
+        "1.98",
+        "1.25",
+        "2.38",
+        "3.11",
+        "2.70"
+      ],
+      "answer": 4,
+      "explanation_ar": "نطبق قانون الغاز المثالي بصيغة الكثافة والكتلة المولية: d = (P·M) / (R·T) أو M = (d·R·T) / P = (m·R·T) / (P·V)، مع استخدام R = 0.08206 L·atm/(mol·K) وتحويل T للكلفن و P لـ atm، فنحصل على (2.70)."
+    },
+    {
+      "id": "ch5_q105",
+      "chapter": 5,
+      "qnum": 105,
+      "question": "A mixture of 1.27 mol COz, 3.04 mol Nz and 1.5 mol Ar has a total pressure of 2.0 atm. What is the partial pressure of Ar in “mmHg”? [Mwt(C02) = 44.01 g/mol - Mwt(N2) = 28.01 g/mol]",
+      "options": [
+        "392",
+        "361",
+        "428",
+        "332"
+      ],
+      "answer": 0,
+      "explanation_ar": "نطبق قانون دالتون للضغوط الجزئية: P_total = ΣP_i و P_i = X_i · P_total (وعند الجمع فوق الماء نطرح ضغط بخار الماء). بحساب المولات أو الكسور المولية والتعويض نجد (392)."
+    },
+    {
+      "id": "ch5_q106",
+      "chapter": 5,
+      "qnum": 106,
+      "question": "A gas sample occupies 0.5 L at STP. What is the final temperature (in °C) if the volume increases to 2.0 L at constant pressure?",
+      "options": [
+        "1092",
+        "592",
+        "387",
+        "819"
+      ],
+      "answer": 3,
+      "explanation_ar": "نطبق القانون العام للغازات (P₁V₁/T₁ = P₂V₂/T₂) أو قانون الغاز المثالي (PV = nRT) مع تحويل جميع درجات الحرارة إلى كلفن (K = °C + 273.15) وتوحيد وحدات الضغط والحجم، فتنتج القيمة (819)."
+    },
+    {
+      "id": "ch5_q107",
+      "chapter": 5,
+      "qnum": 107,
+      "question": "F107] 07 If the pressure of a sample of a gas is increased by 25% of its initial pressure at a constant temperature, what would be the final volume of the gas sample? [‘Mwt(V2) = 101.88 g/mol - Mwt(\\V1) = 50.94 g/mol]",
+      "options": [
+        "V,=0.8 *V,",
+        "V2 = 0.9 x V,",
+        "Vp= 0.6 x V,",
+        "V2= 0.7 * V,"
+      ],
+      "answer": 0,
+      "explanation_ar": "نطبق القانون العام للغازات (P₁V₁/T₁ = P₂V₂/T₂) أو قانون الغاز المثالي (PV = nRT) مع تحويل جميع درجات الحرارة إلى كلفن (K = °C + 273.15) وتوحيد وحدات الضغط والحجم، فتنتج القيمة (V,=0.8 *V,)."
+    },
+    {
+      "id": "ch5_q108",
+      "chapter": 5,
+      "qnum": 108,
+      "question": "as _farto ] A cylinder contains exactly equal masses of the three gases CO2, No, O2. Which one of the following statements is true?",
+      "options": [
+        "The partial pressures of the three gases are equal.",
+        "The partial pressure of CO, gas is the highest.",
+        "The partial pressure of N2 gas is the highest.",
+        "The partial pressure of O, gas is the highest."
+      ],
+      "answer": 2,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (The partial pressure of N2 gas is the highest.)."
+    },
+    {
+      "id": "ch5_q109",
+      "chapter": 5,
+      "qnum": 109,
+      "question": "At SEEGRREITSEREONE flasks are filled with different gases as follows: 16 g of N2, 16 g of O, and 16 g of CO,, respectively. Which of the following statements is true?",
+      "options": [
+        "The flask with CO, has the most molecules.",
+        "All flask has the same number of gas molecules.",
+        "The flask with N, has the most molecules.",
+        "The flask with O2 has the most molecules."
+      ],
+      "answer": 2,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (The flask with N, has the most molecules.)."
+    },
+    {
+      "id": "ch5_q110",
+      "chapter": 5,
+      "qnum": 110,
+      "question": "If the effusion of 200 mL through a hole in a container requires 95 seconds for Kr(g) and 55 second for an unknown gas, the unknown gas could be:",
+      "options": [
+        "CO",
+        "O,",
+        "Co,",
+        "SO;"
+      ],
+      "answer": 0,
+      "explanation_ar": "نطبق قانون غراهام للتدفق والانتشار: r₁ / r₂ = √(M₂ / M₁) (أو بالنسبة للزمن t₁ / t₂ = √(M₁ / M₂))، حيث يتناسب معدل الانتشار عكسياً مع الجذر التربيعي للكتلة المولية. بالتعويض نحصل على (CO)."
+    },
+    {
+      "id": "ch5_q111",
+      "chapter": 5,
+      "qnum": 111,
+      "question": "Under which of the following conditions would a real gas not behave ideally? Lait",
+      "options": [
+        "Low Pressure",
+        "High Pressure",
+        "1-mol quantity",
+        "High temperature"
+      ],
+      "answer": 1,
+      "explanation_ar": "وفق النظرية الحركية للغازات وقوانين الغازات (يسلك الغاز سلوكاً مثالياً عند الضغط المنخفض والحرارة المرتفعة، ومتوسط الطاقة الحركية يعتمد على درجة الحرارة المطلقة T فقط)، تكون الإجابة الصحيحة (High Pressure)."
+    },
+    {
+      "id": "ch5_q112",
+      "chapter": 5,
+      "qnum": 112,
+      "question": "Methanol (CH;OH) can be synthesized by the reaction: CO(g) + 2H.(g) → CH;OH(g) What volume (in liters) of hydrogen gas, at a temperature of 355 K and a pressure of 9.83 x 10‘ Pa, is needed to synthesize 37.5 g of methanol?",
+      "options": [
+        "2.34",
+        "70.32",
+        "35.16",
+        "76.30"
+      ],
+      "answer": 1,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (70.32)."
+    },
+    {
+      "id": "ch5_q113",
+      "chapter": 5,
+      "qnum": 113,
+      "question": "What mass of KCIO; must be decomposed to produce 126 L of oxygen gas at 133°C and 0.880 atm, according to following reaction? 2KCIO,(s) - 2KCI(s) + 30,(g)",
+      "options": [
+        "24.6",
+        "70.8 g",
+        "408 g",
+        "272g"
+      ],
+      "answer": 3,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (272g)."
+    },
+    {
+      "id": "ch5_q114",
+      "chapter": 5,
+      "qnum": 114,
+      "question": "At constant temperature, the pressure of a gas is increased to three times, then its volume becomes: [Mwt(V) = 50.94 g/mol]",
+      "options": [
+        "1/3V",
+        "3V",
+        "2/3V",
+        "none of these"
+      ],
+      "answer": 0,
+      "explanation_ar": "نطبق القانون العام للغازات (P₁V₁/T₁ = P₂V₂/T₂) أو قانون الغاز المثالي (PV = nRT) مع تحويل جميع درجات الحرارة إلى كلفن (K = °C + 273.15) وتوحيد وحدات الضغط والحجم، فتنتج القيمة (1/3V)."
+    },
+    {
+      "id": "ch5_q115",
+      "chapter": 5,
+      "qnum": 115,
+      "question": "Knowing that 4.50 mol of methane (CH,) at 55°C behaves as a real gas in a 7600 cm* cylinder, calculate the pressure (in atm). (a = 2.25, b = 0.043)",
+      "options": [
+        "15.57",
+        "14.01",
+        "16.09",
+        "14.35"
+      ],
+      "answer": 0,
+      "explanation_ar": "وفق النظرية الحركية للغازات وقوانين الغازات (يسلك الغاز سلوكاً مثالياً عند الضغط المنخفض والحرارة المرتفعة، ومتوسط الطاقة الحركية يعتمد على درجة الحرارة المطلقة T فقط)، تكون الإجابة الصحيحة (15.57)."
+    },
+    {
+      "id": "ch5_q116",
+      "chapter": 5,
+      "qnum": 116,
+      "question": "Two gases were mixed in the same container. If the mole fraction of the first gas is 0.3 and its partial pressure is 5 atm, what is the partial pressure of the other gas with 0.7 mole fraction?",
+      "options": [
+        "11.64",
+        "2.12",
+        "1.4",
+        "0.04"
+      ],
+      "answer": 0,
+      "explanation_ar": "نطبق قانون دالتون للضغوط الجزئية: P_total = ΣP_i و P_i = X_i · P_total (وعند الجمع فوق الماء نطرح ضغط بخار الماء). بحساب المولات أو الكسور المولية والتعويض نجد (11.64)."
+    },
+    {
+      "id": "ch5_q117",
+      "chapter": 5,
+      "qnum": 117,
+      "question": "2.0 mmol of He gas effuses through a pinhole in 53 s. The same amount of an unknown gas, under the same conditions, effuses through the pinhole in 248 s. What is the molecular mass of the unknown gas (in g/mol)?",
+      "options": [
+        "18.73",
+        "87.63",
+        "0.18",
+        "5.50"
+      ],
+      "answer": 1,
+      "explanation_ar": "نطبق قانون غراهام للتدفق والانتشار: r₁ / r₂ = √(M₂ / M₁) (أو بالنسبة للزمن t₁ / t₂ = √(M₁ / M₂))، حيث يتناسب معدل الانتشار عكسياً مع الجذر التربيعي للكتلة المولية. بالتعويض نحصل على (87.63)."
+    },
+    {
+      "id": "ch5_q118",
+      "chapter": 5,
+      "qnum": 118,
+      "question": "A 0.225 mole of sample has a volume of 4.65 L. How many moles must be added to give 6.48 L?",
+      "options": [
+        "0.314 mole",
+        "0.225 mole",
+        "0.089 mole",
+        "0.465 mole"
+      ],
+      "answer": 2,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (0.089 mole)."
+    },
+    {
+      "id": "ch5_q119",
+      "chapter": 5,
+      "qnum": 119,
+      "question": "According to the equation below, calculate the mass of calcium needed to produce H,(g) over water at 25°C in 6 L vessel with a total pressure of 0.7855 atm. (The vapor pressure of water at 25°C = 23.76 mmHg) Ca(s) + 2HCl(aq) + CaCl,(aq) + H2(g)",
+      "options": [
+        "5.23g",
+        "7.419",
+        "10.50",
+        "12.30"
+      ],
+      "answer": 1,
+      "explanation_ar": "نطبق قانون دالتون للضغوط الجزئية: P_total = ΣP_i و P_i = X_i · P_total (وعند الجمع فوق الماء نطرح ضغط بخار الماء). بحساب المولات أو الكسور المولية والتعويض نجد (7.419)."
+    },
+    {
+      "id": "ch5_q120",
+      "chapter": 5,
+      "qnum": 120,
+      "question": "One way to increase pressure on a gas is to .",
+      "options": [
+        "decrease temperature",
+        "increase volume",
+        "increase the number of gas particles",
+        "lower the kinetic energy of the gas molecules"
+      ],
+      "answer": 2,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (increase the number of gas particles)."
+    },
+    {
+      "id": "ch5_q121",
+      "chapter": 5,
+      "qnum": 121,
+      "question": "For a gas, which pair of variables are inversely proportional to each other (if all other conditions remain constant)?",
+      "options": [
+        "P,T",
+        "P,V",
+        "v,T",
+        "n,V"
+      ],
+      "answer": 1,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (P,V)."
+    },
+    {
+      "id": "ch5_q122",
+      "chapter": 5,
+      "qnum": 122,
+      "question": "What is the volume of O, , collected at 20 °C and 728 mmHg would be produced by the decomposition of 8.15 g of KCIO;? 2KCIO,(s) - 2KCI(s) + 30,(g)",
+      "options": [
+        "2.52L",
+        "1.48L",
+        "1.58L",
+        "1.124"
+      ],
+      "answer": 0,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (2.52L)."
+    },
+    {
+      "id": "ch5_q123",
+      "chapter": 5,
+      "qnum": 123,
+      "question": "2123] 23 Three identical flasks filled with different gases as below: Flask! Flask Il Flask III CO at °C O, at 0°C H, at 0°C In which flask will the molecules have the greatest average kinetic energy? [Mwt(02) = 22 glmot - Mwt(H2) = 2.02 g/mol]",
+      "options": [
+        "Flask Ill",
+        "All the same",
+        "Flask |",
+        "Flask II"
+      ],
+      "answer": 1,
+      "explanation_ar": "وفق النظرية الحركية للغازات وقوانين الغازات (يسلك الغاز سلوكاً مثالياً عند الضغط المنخفض والحرارة المرتفعة، ومتوسط الطاقة الحركية يعتمد على درجة الحرارة المطلقة T فقط)، تكون الإجابة الصحيحة (All the same)."
+    },
+    {
+      "id": "ch5_q124",
+      "chapter": 5,
+      "qnum": 124,
+      "question": "If the pressure of a sample of a gas increases at a constant temperature, the density of the gas.",
+      "options": [
+        "remains constant",
+        "cannot be determined",
+        "increases",
+        "decreases"
+      ],
+      "answer": 2,
+      "explanation_ar": "نطبق قانون الغاز المثالي بصيغة الكثافة والكتلة المولية: d = (P·M) / (R·T) أو M = (d·R·T) / P = (m·R·T) / (P·V)، مع استخدام R = 0.08206 L·atm/(mol·K) وتحويل T للكلفن و P لـ atm، فنحصل على (increases)."
+    },
+    {
+      "id": "ch5_q125",
+      "chapter": 5,
+      "qnum": 125,
+      "question": "A mixture of helium and neon gases is collected over water at 28.0°C and 745 mmHg. If the partial pressure of helium is 368 mmHg, what is the partial pressure of neon (in mmHg)? (Vapor pressure of water at 28°C = 28.3 mmHg.)",
+      "options": [
+        "368",
+        "377",
+        "718",
+        "349"
+      ],
+      "answer": 3,
+      "explanation_ar": "نطبق قانون دالتون للضغوط الجزئية: P_total = ΣP_i و P_i = X_i · P_total (وعند الجمع فوق الماء نطرح ضغط بخار الماء). بحساب المولات أو الكسور المولية والتعويض نجد (349)."
+    },
+    {
+      "id": "ch5_q126",
+      "chapter": 5,
+      "qnum": 126,
+      "question": "When 0.5 L of \"C2H,\" react with enough amount of \"O,\", the volume (in L) of H₂O(g) produced at constant temperature and pressure, is: 2C,H,(g) + 70, - 4CO-(g) + 6H,0(g)",
+      "options": [
+        "3",
+        "1.5",
+        "48",
+        "24.0"
+      ],
+      "answer": 1,
+      "explanation_ar": "نطبق القانون العام للغازات (P₁V₁/T₁ = P₂V₂/T₂) أو قانون الغاز المثالي (PV = nRT) مع تحويل جميع درجات الحرارة إلى كلفن (K = °C + 273.15) وتوحيد وحدات الضغط والحجم، فتنتج القيمة (1.5)."
+    },
+    {
+      "id": "ch5_q127",
+      "chapter": 5,
+      "qnum": 127,
+      "question": "a f 0127] Using the van der Waals equation, the pressure in a 22.4 L vessel containing 20.16 g of Ne gas at 100°C is: (a = 0.211 L? atm/mol’, b = 0.0171 L/mol)",
+      "options": [
+        "1.37",
+        "8.28",
+        "1.21",
+        "1.00"
+      ],
+      "answer": 0,
+      "explanation_ar": "وفق النظرية الحركية للغازات وقوانين الغازات (يسلك الغاز سلوكاً مثالياً عند الضغط المنخفض والحرارة المرتفعة، ومتوسط الطاقة الحركية يعتمد على درجة الحرارة المطلقة T فقط)، تكون الإجابة الصحيحة (1.37)."
+    },
+    {
+      "id": "ch5_q128",
+      "chapter": 5,
+      "qnum": 128,
+      "question": "The diagram below shows the change in the volume (V) with temperature (T) of an ideal gas at constant pressure and number of mole (n): v2=3V1 vt 323 K 72 The final temperature (in °C) is:",
+      "options": [
+        "742",
+        "498",
+        "696",
+        "415 fam] Pate ea",
+        "969 Sats"
+      ],
+      "answer": 2,
+      "explanation_ar": "وفق النظرية الحركية للغازات وقوانين الغازات (يسلك الغاز سلوكاً مثالياً عند الضغط المنخفض والحرارة المرتفعة، ومتوسط الطاقة الحركية يعتمد على درجة الحرارة المطلقة T فقط)، تكون الإجابة الصحيحة (696)."
+    },
+    {
+      "id": "ch5_q129",
+      "chapter": 5,
+      "qnum": 129,
+      "question": "H, gas generated when Ca metal reacts with water. If the volume of H, gas collected at 25 °C and pressure of 988 mmHg is 461 mL, what is the mass of the H, gas obtained? (The pressure of water vapor at 25 °C is 23.76 mmHg)",
+      "options": [
+        "4.78%102 g",
+        "9.6x10? g",
+        "3.3%10?",
+        "6.7107 g"
+      ],
+      "answer": 0,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (4.78%102 g)."
+    },
+    {
+      "id": "ch5_q130",
+      "chapter": 5,
+      "qnum": 130,
+      "question": "A gas will deviate from ideality and behave most like a real gas under conditions of",
+      "options": [
+        "STP",
+        "Low temperatures",
+        "Low pressure",
+        "Low molar mass"
+      ],
+      "answer": 1,
+      "explanation_ar": "وفق النظرية الحركية للغازات وقوانين الغازات (يسلك الغاز سلوكاً مثالياً عند الضغط المنخفض والحرارة المرتفعة، ومتوسط الطاقة الحركية يعتمد على درجة الحرارة المطلقة T فقط)، تكون الإجابة الصحيحة (Low temperatures)."
+    },
+    {
+      "id": "ch5_q131",
+      "chapter": 5,
+      "qnum": 131,
+      "question": "How many liters of chlorine gas at 25°C and 0.950 atm can be produced by the reaction of 12.0 g of MnO, with excess HCl(aq) according to the following chemical equation? MnO,(s) + 4HCI(aq) → MnCl,(aq) + 2H,O(1) + Cl(g)",
+      "options": [
+        "3.55",
+        "3.09",
+        "0.282",
+        "0.138"
+      ],
+      "answer": 0,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (3.55)."
+    },
+    {
+      "id": "ch5_q132",
+      "chapter": 5,
+      "qnum": 132,
+      "question": "The combustion of butane (C,H;o) is shown in the equation below: 2C4Hio + 1302 → 8CO, + 10H,O What is the volume of O, required for the complete combustion of 12.9 L of CyHio at constant temperature and pressure? [Mwt(C4H10) = 68.12 glmol - Mwt(02) = 32 glmol - Mu(CO2) = 44.01 g/mol - Mwr(H20) = 18.02 g/mol]",
+      "options": [
+        "83.85 L",
+        "0.99L",
+        "1.01L",
+        "1.98 L"
+      ],
+      "answer": 0,
+      "explanation_ar": "نطبق القانون العام للغازات (P₁V₁/T₁ = P₂V₂/T₂) أو قانون الغاز المثالي (PV = nRT) مع تحويل جميع درجات الحرارة إلى كلفن (K = °C + 273.15) وتوحيد وحدات الضغط والحجم، فتنتج القيمة (83.85 L)."
+    },
+    {
+      "id": "ch5_q133",
+      "chapter": 5,
+      "qnum": 133,
+      "question": "2133] 33 At the same temperature and pressure, the rates of effusion of O3(g), O2(g), He(g) and CH,(g) are arranged as follows: [Mwt(03) = 48 glmot - Mwt(©2) = 32 glmol - Mwt(CHA) = 16.04 gimo]",
+      "options": [
+        "O; → O2 → CH, → He",
+        "O3 < O2 < CH, < He",
+        "CH, → O3 → O2 → He",
+        "O, < O3 < CH, < He"
+      ],
+      "answer": 1,
+      "explanation_ar": "نطبق قانون غراهام للتدفق والانتشار: r₁ / r₂ = √(M₂ / M₁) (أو بالنسبة للزمن t₁ / t₂ = √(M₁ / M₂))، حيث يتناسب معدل الانتشار عكسياً مع الجذر التربيعي للكتلة المولية. بالتعويض نحصل على (O3 < O2 < CH, < He)."
+    },
+    {
+      "id": "ch5_q134",
+      "chapter": 5,
+      "qnum": 134,
+      "question": "0.580 g sample of a compound contains 0.480 g of carbon and 0.100 g of hydrogen. At STP, 33.6 mL of the gas has a mass of 0.087 g. What is the molecular formula for the compound? [Mwt(C4H8) = 56.11 g/mol - Mwt(C4H6) = 54.09 glmo - Mwt(C2HS) = 29.06 g/mol- Mav(CSH10) = 58.12 g/mol]",
+      "options": [
+        "CaHs.",
+        "CuHe",
+        "CoHs",
+        "CuHio"
+      ],
+      "answer": 3,
+      "explanation_ar": "نطبق القانون العام للغازات (P₁V₁/T₁ = P₂V₂/T₂) أو قانون الغاز المثالي (PV = nRT) مع تحويل جميع درجات الحرارة إلى كلفن (K = °C + 273.15) وتوحيد وحدات الضغط والحجم، فتنتج القيمة (CuHio)."
+    },
+    {
+      "id": "ch5_q135",
+      "chapter": 5,
+      "qnum": 135,
+      "question": "A gas occupies a volume of 3 m° at a temperature of 546 K and a pressure of 101.325 kPa. The volume (in m°) occupied by the same gas at STP is:",
+      "options": [
+        "1.5",
+        "3",
+        "6",
+        "0.5"
+      ],
+      "answer": 0,
+      "explanation_ar": "نطبق القانون العام للغازات (P₁V₁/T₁ = P₂V₂/T₂) أو قانون الغاز المثالي (PV = nRT) مع تحويل جميع درجات الحرارة إلى كلفن (K = °C + 273.15) وتوحيد وحدات الضغط والحجم، فتنتج القيمة (1.5)."
+    },
+    {
+      "id": "ch5_q136",
+      "chapter": 5,
+      "qnum": 136,
+      "question": "Assuming ideal behavior, which of the following gaseous samples will have the greatest volume at STP? [‘Mwt(F2) = 38 g/mol - Mwt(N2) = 28.01 g/mol]",
+      "options": [
+        "1 mole of He",
+        "All samples have the same volume",
+        "6.022 x 10° molecules of F,",
+        "28.02 grams of N."
+      ],
+      "answer": 1,
+      "explanation_ar": "نطبق القانون العام للغازات (P₁V₁/T₁ = P₂V₂/T₂) أو قانون الغاز المثالي (PV = nRT) مع تحويل جميع درجات الحرارة إلى كلفن (K = °C + 273.15) وتوحيد وحدات الضغط والحجم، فتنتج القيمة (All samples have the same volume)."
+    },
+    {
+      "id": "ch5_q137",
+      "chapter": 5,
+      "qnum": 137,
+      "question": "ST _f 0137] Arrange the gases in terms of their average kinetic energy (at 25°C). 10 g of H2, 12 g of Ne, and 28 g of N,",
+      "options": [
+        "No> Ne → Hp",
+        "H, → Ne> No",
+        "Ne → H,> Np",
+        "H, = Ne=N,"
+      ],
+      "answer": 3,
+      "explanation_ar": "نطبق قانون السرعة الجذرية التربيعية المتوسطة: u_rms = √(3RT / M)، حيث R = 8.314 J/(mol·K)، و T بالكلفن (°C + 273.15)، والكتلة المولية M بوحدة kg/mol (نقسم g/mol على 1000). بالتعويض نحصل على (H, = Ne=N,)."
+    },
+    {
+      "id": "ch5_q138",
+      "chapter": 5,
+      "qnum": 138,
+      "question": "The average speed (in m/s) of the atoms of a gas at 100 K is 200 m/s. What will be the average speed of the atoms at 300 K?",
+      "options": [
+        "600",
+        "67",
+        "350",
+        "140"
+      ],
+      "answer": 2,
+      "explanation_ar": "نطبق قانون السرعة الجذرية التربيعية المتوسطة: u_rms = √(3RT / M)، حيث R = 8.314 J/(mol·K)، و T بالكلفن (°C + 273.15)، والكتلة المولية M بوحدة kg/mol (نقسم g/mol على 1000). بالتعويض نحصل على (350)."
+    },
+    {
+      "id": "ch5_q139",
+      "chapter": 5,
+      "qnum": 139,
+      "question": "How many molecules are in 1.00 L of gaseous oxygen if the pressure is 3.29 x 10°’ atm and the temperature is 1225 K?",
+      "options": [
+        "7.88 x 10",
+        "1.05 x 107?",
+        "1.97 x 10°",
+        "3.94 x 10"
+      ],
+      "answer": 2,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (1.97 x 10°)."
+    },
+    {
+      "id": "ch5_q140",
+      "chapter": 5,
+      "qnum": 140,
+      "question": "At 373 K, if the volume of a gas cylinder is 0.536 L and it contains 1 mole of a nonideal gas, the pressure of this gas is: (the van der Waals equation constants are: a = 3.61 atm.L?/mol? and b = 0.0428 L/mol)",
+      "options": [
+        "36.55",
+        "55.66",
+        "49.33",
+        "63.55"
+      ],
+      "answer": 2,
+      "explanation_ar": "وفق النظرية الحركية للغازات وقوانين الغازات (يسلك الغاز سلوكاً مثالياً عند الضغط المنخفض والحرارة المرتفعة، ومتوسط الطاقة الحركية يعتمد على درجة الحرارة المطلقة T فقط)، تكون الإجابة الصحيحة (49.33)."
+    },
+    {
+      "id": "ch5_q141",
+      "chapter": 5,
+      "qnum": 141,
+      "question": "a real gas will behave most like an ideal gas under conditions of:",
+      "options": [
+        "STP",
+        "High temperature and high pressure",
+        "low temperature and high pressure",
+        "none of the above"
+      ],
+      "answer": 3,
+      "explanation_ar": "وفق النظرية الحركية للغازات وقوانين الغازات (يسلك الغاز سلوكاً مثالياً عند الضغط المنخفض والحرارة المرتفعة، ومتوسط الطاقة الحركية يعتمد على درجة الحرارة المطلقة T فقط)، تكون الإجابة الصحيحة (none of the above)."
+    },
+    {
+      "id": "ch5_q142",
+      "chapter": 5,
+      "qnum": 142,
+      "question": "The pressure of sodium vapor in a 1.00 L container is 10 torr at 1000.0 °C. How many atoms in the container?",
+      "options": [
+        "9.7 x 10\"",
+        "4.2 x 10'7",
+        "7.6 x 10”",
+        "7.6 x 10"
+      ],
+      "answer": 3,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (7.6 x 10)."
+    },
+    {
+      "id": "ch5_q143",
+      "chapter": 5,
+      "qnum": 143,
+      "question": "At constant temperature and pressure, gas volume is directly proportional to the:",
+      "options": [
+        "molar mass of the gas",
+        "number of moles of gas",
+        "density of gas at STP",
+        "rate of diffusion"
+      ],
+      "answer": 1,
+      "explanation_ar": "نطبق القانون العام للغازات (P₁V₁/T₁ = P₂V₂/T₂) أو قانون الغاز المثالي (PV = nRT) مع تحويل جميع درجات الحرارة إلى كلفن (K = °C + 273.15) وتوحيد وحدات الضغط والحجم، فتنتج القيمة (number of moles of gas)."
+    },
+    {
+      "id": "ch5_q144",
+      "chapter": 5,
+      "qnum": 144,
+      "question": "How many molecules are there in 4 L of oxygen at 500°C and 0.0658 atm?",
+      "options": [
+        "1.3 x 102",
+        "2.49 x 107",
+        "6.0 x 108",
+        "5.2 x 107\""
+      ],
+      "answer": 1,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (2.49 x 107)."
+    },
+    {
+      "id": "ch5_q145",
+      "chapter": 5,
+      "qnum": 145,
+      "question": "The volume (in L) of 2.41 x 10% NO, molecules at STP, is:",
+      "options": [
+        "34.1",
+        "22.4",
+        "14.5",
+        "89.7",
+        "67.7"
+      ],
+      "answer": 3,
+      "explanation_ar": "نطبق القانون العام للغازات (P₁V₁/T₁ = P₂V₂/T₂) أو قانون الغاز المثالي (PV = nRT) مع تحويل جميع درجات الحرارة إلى كلفن (K = °C + 273.15) وتوحيد وحدات الضغط والحجم، فتنتج القيمة (89.7)."
+    },
+    {
+      "id": "ch5_q146",
+      "chapter": 5,
+      "qnum": 146,
+      "question": "The molar volume of a gas at STP is :",
+      "options": [
+        "22.4 mL",
+        "2.24L",
+        "44.8L",
+        "22.4L"
+      ],
+      "answer": 3,
+      "explanation_ar": "نطبق القانون العام للغازات (P₁V₁/T₁ = P₂V₂/T₂) أو قانون الغاز المثالي (PV = nRT) مع تحويل جميع درجات الحرارة إلى كلفن (K = °C + 273.15) وتوحيد وحدات الضغط والحجم، فتنتج القيمة (22.4L)."
+    },
+    {
+      "id": "ch5_q147",
+      "chapter": 5,
+      "qnum": 147,
+      "question": "keeping the pressure of a gas constant, the effect of increasing its temperature will:",
+      "options": [
+        "increase its density",
+        "decrease its density",
+        "have no effect on its density",
+        "have unexpected effect on its density"
+      ],
+      "answer": 1,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (decrease its density)."
+    },
+    {
+      "id": "ch5_q148",
+      "chapter": 5,
+      "qnum": 148,
+      "question": "SI _ fates] Calculate the volume of \"NH;\" gas (in L), measured at 685 torr and 21 °C that is produced by the complete reaction of 27.0 g of \"CaO\" , with excess \"NH₃Cl\" , according to: CaQ(s) + 2NH,Cl(aq) → 2NH(g) + CaCl,(aq) + H₂O(1)",
+      "options": [
+        "25.8",
+        "29.4",
+        "32.5",
+        "35.3"
+      ],
+      "answer": 0,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (25.8)."
+    },
+    {
+      "id": "ch5_q149",
+      "chapter": 5,
+      "qnum": 149,
+      "question": "For H,(g), Ne(g) and Ar(g) at 20°C, the molar kinetic energy is:",
+      "options": [
+        "highest for H2(g)",
+        "lowest for H2(g)",
+        "highest for Ne(g)",
+        "the same for all"
+      ],
+      "answer": 3,
+      "explanation_ar": "وفق النظرية الحركية للغازات وقوانين الغازات (يسلك الغاز سلوكاً مثالياً عند الضغط المنخفض والحرارة المرتفعة، ومتوسط الطاقة الحركية يعتمد على درجة الحرارة المطلقة T فقط)، تكون الإجابة الصحيحة (the same for all)."
+    },
+    {
+      "id": "ch5_q150",
+      "chapter": 5,
+      "qnum": 150,
+      "question": "The total pressure (P;) for the gaseous products collected over water of the following reaction equals: A(s) + B(l) - C(s) + D(g)",
+      "options": [
+        "Pc + Po + Pro",
+        "Pa + Po + Pro",
+        "Pco+Pp",
+        "Po + Piizo"
+      ],
+      "answer": 3,
+      "explanation_ar": "نطبق قانون دالتون للضغوط الجزئية: P_total = ΣP_i و P_i = X_i · P_total (وعند الجمع فوق الماء نطرح ضغط بخار الماء). بحساب المولات أو الكسور المولية والتعويض نجد (Po + Piizo)."
+    },
+    {
+      "id": "ch5_q151",
+      "chapter": 5,
+      "qnum": 151,
+      "question": "What law does the following diagram of a gas represent at constant quantity and volume?",
+      "options": [
+        "Gay-Lussac's law",
+        "Avogadro's law",
+        "Boyle's law",
+        "Dalton's law"
+      ],
+      "answer": 0,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (Gay-Lussac's law)."
+    },
+    {
+      "id": "ch5_q152",
+      "chapter": 5,
+      "qnum": 152,
+      "question": "For the reaction: Zn(s) + 2HCI(aq) - ZnCl,(aq) + H2(g) If 0.927 L of hydrogen gas is released at 740 mmHg and 20 °C, what is the mass (in g) of Zn?",
+      "options": [
+        "2.38",
+        "2.46",
+        "2.56",
+        "2.31"
+      ],
+      "answer": 1,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (2.46)."
+    },
+    {
+      "id": "ch5_q153",
+      "chapter": 5,
+      "qnum": 153,
+      "question": "At STP conditions, one mole of an ideal gas occupies ..........",
+      "options": [
+        "22.41 liter",
+        "22.41 milliliter",
+        "22.41 gallon",
+        "22.41 cubic meter"
+      ],
+      "answer": 0,
+      "explanation_ar": "وفق النظرية الحركية للغازات وقوانين الغازات (يسلك الغاز سلوكاً مثالياً عند الضغط المنخفض والحرارة المرتفعة، ومتوسط الطاقة الحركية يعتمد على درجة الحرارة المطلقة T فقط)، تكون الإجابة الصحيحة (22.41 liter)."
+    },
+    {
+      "id": "ch5_q154",
+      "chapter": 5,
+      "qnum": 154,
+      "question": "According to the following equation: Zn + H₂SO, - ZnSO, + H, 4.0 L of wet hydrogen is collected at a temperature of 27°C and a pressure of 748 torr. The mass in “g” of Zn that has been consumed is: Knowing that the vapor pressure of water at 27°C is 26.74 torr.",
+      "options": [
+        "10",
+        "30",
+        "20",
+        "40"
+      ],
+      "answer": 0,
+      "explanation_ar": "نطبق قانون دالتون للضغوط الجزئية: P_total = ΣP_i و P_i = X_i · P_total (وعند الجمع فوق الماء نطرح ضغط بخار الماء). بحساب المولات أو الكسور المولية والتعويض نجد (10)."
+    },
+    {
+      "id": "ch5_q155",
+      "chapter": 5,
+      "qnum": 155,
+      "question": "The volume (in L) of 1.806 x 1074 CO, molecules at STP, is:",
+      "options": [
+        "56.3",
+        "22.4",
+        "67.2",
+        "49.3",
+        "89.7"
+      ],
+      "answer": 2,
+      "explanation_ar": "نطبق القانون العام للغازات (P₁V₁/T₁ = P₂V₂/T₂) أو قانون الغاز المثالي (PV = nRT) مع تحويل جميع درجات الحرارة إلى كلفن (K = °C + 273.15) وتوحيد وحدات الضغط والحجم، فتنتج القيمة (67.2)."
+    },
+    {
+      "id": "ch5_q156",
+      "chapter": 5,
+      "qnum": 156,
+      "question": "Assuming constant temperature, at which of these pressures (in atm) of a given gas sample, the sample behaves more like an ideal gas?",
+      "options": [
+        "5",
+        "10",
+        "0.1",
+        "1"
+      ],
+      "answer": 2,
+      "explanation_ar": "نستخدم معاملات تحويل الضغط القياسية: 1 atm = 760 mmHg = 760 torr = 101.325 kPa. بالتحويل المباشر للقيمة المعطاة نحصل على (0.1)."
+    },
+    {
+      "id": "ch5_q157",
+      "chapter": 5,
+      "qnum": 157,
+      "question": "as _f 0187] The unit of mole fraction is:",
+      "options": [
+        "mol",
+        "has no unit",
+        "molt",
+        "mol g*"
+      ],
+      "answer": 1,
+      "explanation_ar": "نطبق قانون دالتون للضغوط الجزئية: P_total = ΣP_i و P_i = X_i · P_total (وعند الجمع فوق الماء نطرح ضغط بخار الماء). بحساب المولات أو الكسور المولية والتعويض نجد (has no unit)."
+    },
+    {
+      "id": "ch5_q158",
+      "chapter": 5,
+      "qnum": 158,
+      "question": "An unknown gas effuses through a porous barrier in 3.21 min. At the same conditions, an equal volume of oxygen gas effuses through the same barrier in 1.5 min. Which of the following might be the unknown gas?",
+      "options": [
+        "CO,",
+        "Br",
+        "Xe",
+        "SF,"
+      ],
+      "answer": 3,
+      "explanation_ar": "نطبق قانون غراهام للتدفق والانتشار: r₁ / r₂ = √(M₂ / M₁) (أو بالنسبة للزمن t₁ / t₂ = √(M₁ / M₂))، حيث يتناسب معدل الانتشار عكسياً مع الجذر التربيعي للكتلة المولية. بالتعويض نحصل على (SF,)."
+    },
+    {
+      "id": "ch5_q159",
+      "chapter": 5,
+      "qnum": 159,
+      "question": "The highest average kinetic energy among this ( Hz , Nz, and Cl, ) at 25 °C is: [Mwt(H2) = 2.02 g/mol - Mwt(N2) = 28.01 glmol- Mwt(Cl2) = 70.9 g/mol]",
+      "options": [
+        "He",
+        "No",
+        "Ch",
+        "all three gases have the same average kinetic energy."
+      ],
+      "answer": 3,
+      "explanation_ar": "وفق النظرية الحركية للغازات وقوانين الغازات (يسلك الغاز سلوكاً مثالياً عند الضغط المنخفض والحرارة المرتفعة، ومتوسط الطاقة الحركية يعتمد على درجة الحرارة المطلقة T فقط)، تكون الإجابة الصحيحة (all three gases have the same average kinetic energy.)."
+    },
+    {
+      "id": "ch5_q160",
+      "chapter": 5,
+      "qnum": 160,
+      "question": "Arrange the following gases in order of increasing average molecular speed at 25°C (slowest to fastest) [Mua(Ci2) = 70.9 g/mol - Mwt(02) = 32 g/mol - Mat(F2) = 38 glmol - Mwt(N2) = 28.01 g/mol]",
+      "options": [
+        "Cl, < O2 < Fz < No",
+        "No < Fp < Cl, < O2",
+        "F,<O,<N.<Ch",
+        "Cl, < Fp < O2< Ny"
+      ],
+      "answer": 3,
+      "explanation_ar": "نطبق قانون السرعة الجذرية التربيعية المتوسطة: u_rms = √(3RT / M)، حيث R = 8.314 J/(mol·K)، و T بالكلفن (°C + 273.15)، والكتلة المولية M بوحدة kg/mol (نقسم g/mol على 1000). بالتعويض نحصل على (Cl, < Fp < O2< Ny)."
+    },
+    {
+      "id": "ch5_q161",
+      "chapter": 5,
+      "qnum": 161,
+      "question": "A piece of sodium metal reacts completely with water as follows: 2Na(s) + 2H,O(I) → 2NaOH(aq) + H,(g) The hydrogen gas generated is collected over water at 25.0°C. The volume of the gas is 246 mL measured at 1.00 atm. Calculate the number of grams of sodium used in the reaction. (Vapor pressure of water at 25°C = 0.0313 atm.)",
+      "options": [
+        "0.45",
+        "2.05",
+        "0.90",
+        "0.23"
+      ],
+      "answer": 0,
+      "explanation_ar": "نطبق قانون دالتون للضغوط الجزئية: P_total = ΣP_i و P_i = X_i · P_total (وعند الجمع فوق الماء نطرح ضغط بخار الماء). بحساب المولات أو الكسور المولية والتعويض نجد (0.45)."
+    },
+    {
+      "id": "ch5_q162",
+      "chapter": 5,
+      "qnum": 162,
+      "question": "A 0.2 L vessel containing 1.00 mol of Ne gas at 100°C. Calculate the measured pressure of gas (in atm) using the van der Waals equation. (a= 0.211 L?. atm/mol’, b = 0.0171 L/mol)",
+      "options": [
+        "39.62",
+        "30.41",
+        "162.02",
+        "272.57"
+      ],
+      "answer": 2,
+      "explanation_ar": "وفق النظرية الحركية للغازات وقوانين الغازات (يسلك الغاز سلوكاً مثالياً عند الضغط المنخفض والحرارة المرتفعة، ومتوسط الطاقة الحركية يعتمد على درجة الحرارة المطلقة T فقط)، تكون الإجابة الصحيحة (162.02)."
+    },
+    {
+      "id": "ch5_q163",
+      "chapter": 5,
+      "qnum": 163,
+      "question": "ST _f 0863] According to the following reaction: 2NaN,(s) -> 2Na(s) + 3N,(g) What volume (in L) of N2 is produced at 25°C and 763 torr when 71 g of NaN; is used.",
+      "options": [
+        "17.8",
+        "26.7",
+        "32.7",
+        "40.0"
+      ],
+      "answer": 3,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (40.0)."
+    },
+    {
+      "id": "ch5_q164",
+      "chapter": 5,
+      "qnum": 164,
+      "question": "The total pressure (P;) for the gaseous products collected over water of the following reaction equals: A(s) + B(l) - C(s) + Dig)",
+      "options": [
+        "Pa + Po + Pro",
+        "Po + Puzo",
+        "Pot Pp",
+        "Po + Pp + Pro"
+      ],
+      "answer": 1,
+      "explanation_ar": "نطبق قانون دالتون للضغوط الجزئية: P_total = ΣP_i و P_i = X_i · P_total (وعند الجمع فوق الماء نطرح ضغط بخار الماء). بحساب المولات أو الكسور المولية والتعويض نجد (Po + Puzo)."
+    },
+    {
+      "id": "ch5_q165",
+      "chapter": 5,
+      "qnum": 165,
+      "question": "The pressure of a mixture of N. , CO,, and O, is 150 kPa. If the partial pressure of Nand CO, are 100 kPa and 24 kPa, respectively, the partial pressure of O, in this gaseous mixture is: [‘Mwt(N2) = 28.01 gmat - Mwt(CO2) = 44.01 glmel - Mwt(O2) = 32 gio!]",
+      "options": [
+        "2.60 atm",
+        "2.74*10? atm",
+        "2.63x10° atm",
+        "2.60x10\" atm"
+      ],
+      "answer": 3,
+      "explanation_ar": "نطبق قانون دالتون للضغوط الجزئية: P_total = ΣP_i و P_i = X_i · P_total (وعند الجمع فوق الماء نطرح ضغط بخار الماء). بحساب المولات أو الكسور المولية والتعويض نجد (2.60x10\" atm)."
+    },
+    {
+      "id": "ch5_q166",
+      "chapter": 5,
+      "qnum": 166,
+      "question": "Calculate the temperature of 12 moles of real helium gas in a 7 m° container with pressure of 5 kPa. (a = 0.034 atm.L?/mol?, b = 0.0237 L/mol)",
+      "options": [
+        "850.3 K",
+        "380.8 K",
+        "350 K",
+        "300 K"
+      ],
+      "answer": 2,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (350 K)."
+    },
+    {
+      "id": "ch5_q167",
+      "chapter": 5,
+      "qnum": 167,
+      "question": "One of the following is impossible for an ideal gas:",
+      "options": [
+        "V₁ / T₁ = V₂ / T₂",
+        "V₂ = (T₂ / T₁) · V₁",
+        "V₁ / V₂ = T₁ / T₂",
+        "V₁ · T₁ = V₂ · T₂"
+      ],
+      "answer": 3,
+      "explanation_ar": "وفق قانون شارل للغاز المثالي عند ثبوت الضغط، يتناسب الحجم طردياً مع درجة الحرارة المطلقة (V/T = ثابت)، وبالتالي فإن العلاقة العكسية V₁·T₁ = V₂·T₂ مستحيلة رياضياً وفيزيائياً."
+    },
+    {
+      "id": "ch5_q168",
+      "chapter": 5,
+      "qnum": 168,
+      "question": "ST _f artes ] A gaseous compound of phosphorus and fluorine with an empirical formula of PF, has a density of 5.60 g/L at 296 K and 0.987 atm. What is the molecular formula of this compound?",
+      "options": [
+        "P2F,",
+        "PF;",
+        "PF,",
+        "PF;"
+      ],
+      "answer": 0,
+      "explanation_ar": "نطبق قانون الغاز المثالي بصيغة الكثافة والكتلة المولية: d = (P·M) / (R·T) أو M = (d·R·T) / P = (m·R·T) / (P·V)، مع استخدام R = 0.08206 L·atm/(mol·K) وتحويل T للكلفن و P لـ atm، فنحصل على (P2F,)."
+    },
+    {
+      "id": "ch5_q169",
+      "chapter": 5,
+      "qnum": 169,
+      "question": "The diagram below shows the change in \"P\" with \"1/V\" of an ideal gas at \"T\" and \"n\": 7.5 atm -- 1.5.atm |- - | 0.2 1N2 The final volume \"V\" in \"L\" is:",
+      "options": [
+        "2.5",
+        "1.0",
+        "0.75",
+        "1.5"
+      ],
+      "answer": 1,
+      "explanation_ar": "وفق النظرية الحركية للغازات وقوانين الغازات (يسلك الغاز سلوكاً مثالياً عند الضغط المنخفض والحرارة المرتفعة، ومتوسط الطاقة الحركية يعتمد على درجة الحرارة المطلقة T فقط)، تكون الإجابة الصحيحة (1.0)."
+    },
+    {
+      "id": "ch5_q170",
+      "chapter": 5,
+      "qnum": 170,
+      "question": "F170] 70 standard temperature and pressure (STP), in the context gases refer to:",
+      "options": [
+        "273.15 K and 1 atm",
+        "273.15 K and 1 pascal",
+        "273.15 K and 1 mmHg",
+        "298.15 K and 1 atm"
+      ],
+      "answer": 0,
+      "explanation_ar": "نطبق القانون العام للغازات (P₁V₁/T₁ = P₂V₂/T₂) أو قانون الغاز المثالي (PV = nRT) مع تحويل جميع درجات الحرارة إلى كلفن (K = °C + 273.15) وتوحيد وحدات الضغط والحجم، فتنتج القيمة (273.15 K and 1 atm)."
+    },
+    {
+      "id": "ch5_q171",
+      "chapter": 5,
+      "qnum": 171,
+      "question": "The balanced equation for the decomposition of sodium azide \"NaN,\" is:",
+      "options": [
+        "2NaN,(s) → 2Na(s) + 2N,(g)",
+        "2NaN,(s) → 2Na(s) + 3N,(g)",
+        "NaN,(s) → Na(s) + N.(g)",
+        "NaN,(s) → Na(s) + N,(g) + N(g)"
+      ],
+      "answer": 1,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (2NaN,(s) → 2Na(s) + 3N,(g))."
+    },
+    {
+      "id": "ch5_q172",
+      "chapter": 5,
+      "qnum": 172,
+      "question": "Given that the vapour pressure of water at 35°C is 42.20 mmHg, calculate the mass (in grams) of Al needed in the following pee ccd produce H,(g) over water at 35°C in a 5 L vessel with a total pressure of 0.76 atm. 2Al(s) + BHCI(aq) → 2AICI;(aq) + 3H2(g)",
+      "options": [
+        "1.75",
+        "2.5",
+        "3.10",
+        "4.25"
+      ],
+      "answer": 1,
+      "explanation_ar": "نطبق قانون دالتون للضغوط الجزئية: P_total = ΣP_i و P_i = X_i · P_total (وعند الجمع فوق الماء نطرح ضغط بخار الماء). بحساب المولات أو الكسور المولية والتعويض نجد (2.5)."
+    },
+    {
+      "id": "ch5_q173",
+      "chapter": 5,
+      "qnum": 173,
+      "question": "a _fa073] A sample of oxygen gas was found to effuse at a rate equal to two times that of an unknown gas. The molecular weight of the unknown gas is g/mol",
+      "options": [
+        "64",
+        "128",
+        "8",
+        "16"
+      ],
+      "answer": 1,
+      "explanation_ar": "نطبق قانون غراهام للتدفق والانتشار: r₁ / r₂ = √(M₂ / M₁) (أو بالنسبة للزمن t₁ / t₂ = √(M₁ / M₂))، حيث يتناسب معدل الانتشار عكسياً مع الجذر التربيعي للكتلة المولية. بالتعويض نحصل على (128)."
+    },
+    {
+      "id": "ch5_q174",
+      "chapter": 5,
+      "qnum": 174,
+      "question": "Three 2.0 L flasks are filled with different gases as following: 17 g of NH; , 32 g of Oz, and 44 g of CO, , respectively, ER@aGnenGnMNenEN Which of the following statements is true?",
+      "options": [
+        "The flask with CO, has the most molecules.",
+        "The flask with NH, has the most molecules.",
+        "The flask with O, has the most molecules.",
+        "Each flask has the same number of gas molecules."
+      ],
+      "answer": 3,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (Each flask has the same number of gas molecules.)."
+    },
+    {
+      "id": "ch5_q175",
+      "chapter": 5,
+      "qnum": 175,
+      "question": "SI _-_ faz] arrange the following gases in order of increasing average molecular speed at 25°C (He, NO, CO ,CO,).",
+      "options": [
+        "He → CO → NO → CO,",
+        "CO, < NO < CO < He",
+        "He → NO → CO → CO,",
+        "He → CO= NO → CO,"
+      ],
+      "answer": 0,
+      "explanation_ar": "نطبق قانون السرعة الجذرية التربيعية المتوسطة: u_rms = √(3RT / M)، حيث R = 8.314 J/(mol·K)، و T بالكلفن (°C + 273.15)، والكتلة المولية M بوحدة kg/mol (نقسم g/mol على 1000). بالتعويض نحصل على (He → CO → NO → CO,)."
+    },
+    {
+      "id": "ch5_q176",
+      "chapter": 5,
+      "qnum": 176,
+      "question": "When 11.5 L of \"O,\" react with enough amount of \"C,H,\" , the volume (in L) of H₂O(g) at constant temperature and pressure, is: 2C,H¢(I) + 70,(g) - 4C0,(g) + 6H;0(g) [Mwt(02) = 32 g/mol - Mw(C2H6) = 30.07 g/mol - Mwt(H20) = 18.02 glmol - Mwt(CO2) = 44.01 glmol]",
+      "options": [
+        "6.12",
+        "3.28",
+        "19.6",
+        "9.86"
+      ],
+      "answer": 3,
+      "explanation_ar": "نطبق القانون العام للغازات (P₁V₁/T₁ = P₂V₂/T₂) أو قانون الغاز المثالي (PV = nRT) مع تحويل جميع درجات الحرارة إلى كلفن (K = °C + 273.15) وتوحيد وحدات الضغط والحجم، فتنتج القيمة (9.86)."
+    },
+    {
+      "id": "ch5_q177",
+      "chapter": 5,
+      "qnum": 177,
+      "question": "$f a77] 77 At STP, what volume is occupied by two moles of an ideal gas?",
+      "options": [
+        "22.4L",
+        "44.8 mL",
+        "44.8L",
+        "22.4 mL"
+      ],
+      "answer": 2,
+      "explanation_ar": "وفق النظرية الحركية للغازات وقوانين الغازات (يسلك الغاز سلوكاً مثالياً عند الضغط المنخفض والحرارة المرتفعة، ومتوسط الطاقة الحركية يعتمد على درجة الحرارة المطلقة T فقط)، تكون الإجابة الصحيحة (44.8L)."
+    },
+    {
+      "id": "ch5_q178",
+      "chapter": 5,
+      "qnum": 178,
+      "question": "ST _farz8 ] Which of the following gases will have the greatest rate of effusion at a given temperature and pressure?",
+      "options": [
+        "NH;",
+        "CH,",
+        "Ar",
+        "HBr"
+      ],
+      "answer": 1,
+      "explanation_ar": "نطبق قانون غراهام للتدفق والانتشار: r₁ / r₂ = √(M₂ / M₁) (أو بالنسبة للزمن t₁ / t₂ = √(M₁ / M₂))، حيث يتناسب معدل الانتشار عكسياً مع الجذر التربيعي للكتلة المولية. بالتعويض نحصل على (CH,)."
+    },
+    {
+      "id": "ch5_q179",
+      "chapter": 5,
+      "qnum": 179,
+      "question": "Which of the following gases will effuse faster at the same temperature and pressure?",
+      "options": [
+        "Os;",
+        "O,",
+        "He",
+        "CH,"
+      ],
+      "answer": 2,
+      "explanation_ar": "نطبق قانون غراهام للتدفق والانتشار: r₁ / r₂ = √(M₂ / M₁) (أو بالنسبة للزمن t₁ / t₂ = √(M₁ / M₂))، حيث يتناسب معدل الانتشار عكسياً مع الجذر التربيعي للكتلة المولية. بالتعويض نحصل على (He)."
+    },
+    {
+      "id": "ch5_q180",
+      "chapter": 5,
+      "qnum": 180,
+      "question": "I ___-_f at] A compound contains 36.84% \"N\" and 63.16% \"O\" by mass. If 3.61 g of this compound exerted a pressure of 1.2 atm when put ina 0.5L container at 35°C, what is the molecular formula of the compound?",
+      "options": [
+        "NcOx",
+        "N₂O5",
+        "NO;",
+        "N;O,"
+      ],
+      "answer": 1,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (N₂O5)."
+    },
+    {
+      "id": "ch5_q181",
+      "chapter": 5,
+      "qnum": 181,
+      "question": "Assuming that the temperature remains constant. How can you increase the pressure?",
+      "options": [
+        "Increases the container's volume",
+        "Add the molecules of the gas",
+        "Decreases the container's volume",
+        "None of the above"
+      ],
+      "answer": 1,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (Add the molecules of the gas)."
+    },
+    {
+      "id": "ch5_q182",
+      "chapter": 5,
+      "qnum": 182,
+      "question": "According to Boyle's Law, which of the following is true if the volume of a gas increases at constant amount and temperature?",
+      "options": [
+        "An increase in pressure",
+        "A decrease in pressure",
+        "The gas becomes liquid",
+        "No other changes happens"
+      ],
+      "answer": 1,
+      "explanation_ar": "وفق النظرية الحركية للغازات وقوانين الغازات (يسلك الغاز سلوكاً مثالياً عند الضغط المنخفض والحرارة المرتفعة، ومتوسط الطاقة الحركية يعتمد على درجة الحرارة المطلقة T فقط)، تكون الإجابة الصحيحة (A decrease in pressure)."
+    },
+    {
+      "id": "ch5_q183",
+      "chapter": 5,
+      "qnum": 183,
+      "question": "2183] 83 The rate of diffusion of an unknown gas was determined to be 2.92 times greater than NH3. What is the approximate molar mass of the unknown gas?",
+      "options": [
+        "16 g/mol",
+        "4 g/mol",
+        "2 g/mol",
+        "33 g/mol"
+      ],
+      "answer": 2,
+      "explanation_ar": "نطبق قانون غراهام للتدفق والانتشار: r₁ / r₂ = √(M₂ / M₁) (أو بالنسبة للزمن t₁ / t₂ = √(M₁ / M₂))، حيث يتناسب معدل الانتشار عكسياً مع الجذر التربيعي للكتلة المولية. بالتعويض نحصل على (2 g/mol)."
+    },
+    {
+      "id": "ch5_q184",
+      "chapter": 5,
+      "qnum": 184,
+      "question": "SS fat] Calcium carbide reacts with water to form calcium hydroxide and acetylene as shown in the chemical equation below: CaC,(s) + 2H,0(1) - Ca(OH),(aq) + CzH2(g) When the acetylene is collected over water, there is water vapor mixed with the acetylene gas. The vapor pressure of the water at 25°C is 24 mmHg. What amount (in moles) of acetylene gas is contained in 1.56 L of this mixture at 25°C if the total pressure is 0.97 atm?",
+      "options": [
+        "0.006",
+        "0.710",
+        "0.740",
+        "0.060"
+      ],
+      "answer": 3,
+      "explanation_ar": "نطبق قانون دالتون للضغوط الجزئية: P_total = ΣP_i و P_i = X_i · P_total (وعند الجمع فوق الماء نطرح ضغط بخار الماء). بحساب المولات أو الكسور المولية والتعويض نجد (0.060)."
+    },
+    {
+      "id": "ch5_q185",
+      "chapter": 5,
+      "qnum": 185,
+      "question": "If it takes 190 seconds for SF, gas to effuse through a porous wall, how long will it take for the same volume of N, gas to effuse at the same temperature and pressure?",
+      "options": [
+        "83.2",
+        "36.4",
+        "433.8",
+        "28.02"
+      ],
+      "answer": 0,
+      "explanation_ar": "نطبق قانون غراهام للتدفق والانتشار: r₁ / r₂ = √(M₂ / M₁) (أو بالنسبة للزمن t₁ / t₂ = √(M₁ / M₂))، حيث يتناسب معدل الانتشار عكسياً مع الجذر التربيعي للكتلة المولية. بالتعويض نحصل على (83.2)."
+    },
+    {
+      "id": "ch5_q186",
+      "chapter": 5,
+      "qnum": 186,
+      "question": "Which of the following gases would have the highest average molecular speed at 25°C?",
+      "options": [
+        "O,",
+        "CH,",
+        "No",
+        "Co,"
+      ],
+      "answer": 1,
+      "explanation_ar": "نطبق قانون السرعة الجذرية التربيعية المتوسطة: u_rms = √(3RT / M)، حيث R = 8.314 J/(mol·K)، و T بالكلفن (°C + 273.15)، والكتلة المولية M بوحدة kg/mol (نقسم g/mol على 1000). بالتعويض نحصل على (CH,)."
+    },
+    {
+      "id": "ch5_q187",
+      "chapter": 5,
+      "qnum": 187,
+      "question": "When 5.0 L of H2 react with enough amount of O,, the volume (in L) of \"H₂O(g)\" at constant temperature and pressure, is: 2H,2(g) + O2(g) - 2H,0(g)",
+      "options": [
+        "20.0",
+        "10.0",
+        "2.5",
+        "5.0"
+      ],
+      "answer": 3,
+      "explanation_ar": "نطبق القانون العام للغازات (P₁V₁/T₁ = P₂V₂/T₂) أو قانون الغاز المثالي (PV = nRT) مع تحويل جميع درجات الحرارة إلى كلفن (K = °C + 273.15) وتوحيد وحدات الضغط والحجم، فتنتج القيمة (5.0)."
+    },
+    {
+      "id": "ch5_q188",
+      "chapter": 5,
+      "qnum": 188,
+      "question": "Consider the following figure. Calculate the partial pressure (in atm) of helium after the stopcock is open. The temperature remains constant at 16°C. He Ne 1.2L 3.4L 0.63 atm 2.8 atm",
+      "options": [
+        "0.16",
+        "0.63",
+        "2.17",
+        "3.43"
+      ],
+      "answer": 0,
+      "explanation_ar": "نطبق قانون دالتون للضغوط الجزئية: P_total = ΣP_i و P_i = X_i · P_total (وعند الجمع فوق الماء نطرح ضغط بخار الماء). بحساب المولات أو الكسور المولية والتعويض نجد (0.16)."
+    },
+    {
+      "id": "ch5_q189",
+      "chapter": 5,
+      "qnum": 189,
+      "question": "Which of the following graphs represents a correct relationship for an ideal gas?",
+      "options": [
+        "PV/T vs P curving upward",
+        "V vs T(°C) passing through origin (0, 0)",
+        "1/P vs V as a decreasing hyperbola",
+        "V vs T(K) as a straight line passing through origin (0, 0)"
+      ],
+      "answer": 3,
+      "explanation_ar": "وفق قانون شارل V = k·T(K)، العلاقة بين الحجم ودرجة الحرارة بالكلفن خطية طردية تمر بنقطة الأصل (0, 0)، بينما عند °C لا تمر بالأصل بل تقطع المحور عند −273.15°C."
+    },
+    {
+      "id": "ch5_q190",
+      "chapter": 5,
+      "qnum": 190,
+      "question": "12.2 L vessel contains 0.080 mol of CO2, and 0.083 mol of Ar. If the total pressure of gas mixture is 0.346 atm, the temperature of this mixture (in K) is:",
+      "options": [
+        "21.2",
+        "42.8",
+        "116.2",
+        "315.8"
+      ],
+      "answer": 3,
+      "explanation_ar": "نطبق قانون دالتون للضغوط الجزئية: P_total = ΣP_i و P_i = X_i · P_total (وعند الجمع فوق الماء نطرح ضغط بخار الماء). بحساب المولات أو الكسور المولية والتعويض نجد (315.8)."
+    },
+    {
+      "id": "ch5_q191",
+      "chapter": 5,
+      "qnum": 191,
+      "question": "The decomposition reaction of 33 g of potassium bicarbonate (KHCOs) at 520°C and 880 torr according to the following equation is: 2KHCO,(s) → K;CO,(s) + CO(g) + H₂0(g)? The total gas volume in liter (L) obtained of this reaction is:",
+      "options": [
+        "56.0",
+        "37.0",
+        "10.0",
+        "18.5"
+      ],
+      "answer": 3,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (18.5)."
+    },
+    {
+      "id": "ch5_q192",
+      "chapter": 5,
+      "qnum": 192,
+      "question": "If a 22.4 L of a gas sample at 0°C contains 0.3 moles of Nz, 0.2 moles of O, and 0.5 moles of CO,, then the partial pressure (in atm) of No is:",
+      "options": [
+        "1.0",
+        "0.1",
+        "0.5",
+        "0.3"
+      ],
+      "answer": 3,
+      "explanation_ar": "نطبق قانون دالتون للضغوط الجزئية: P_total = ΣP_i و P_i = X_i · P_total (وعند الجمع فوق الماء نطرح ضغط بخار الماء). بحساب المولات أو الكسور المولية والتعويض نجد (0.3)."
+    },
+    {
+      "id": "ch5_q193",
+      "chapter": 5,
+      "qnum": 193,
+      "question": "SI _f 0193] At 42 °C, a 12.2 L vessel contains 0.053 mol of CO,, 0.027 mol of SO2, and 0.083 mol of Ar. The total pressure of gas mixture (in mmHg) is:",
+      "options": [
+        "134",
+        "262",
+        "116",
+        "395"
+      ],
+      "answer": 1,
+      "explanation_ar": "نطبق قانون دالتون للضغوط الجزئية: P_total = ΣP_i و P_i = X_i · P_total (وعند الجمع فوق الماء نطرح ضغط بخار الماء). بحساب المولات أو الكسور المولية والتعويض نجد (262)."
+    },
+    {
+      "id": "ch5_q194",
+      "chapter": 5,
+      "qnum": 194,
+      "question": "According to the molecular kinetic theory of gases, Boyle's law is correct because decreasing the volume of the gas:",
+      "options": [
+        "increases both the number and the force of collisions on walls",
+        "decreases both the number and the force of collisions on walls",
+        "decreases only the number of collisions on walls",
+        "increases only the number of collisions on walls"
+      ],
+      "answer": 0,
+      "explanation_ar": "وفق النظرية الحركية للغازات وقوانين الغازات (يسلك الغاز سلوكاً مثالياً عند الضغط المنخفض والحرارة المرتفعة، ومتوسط الطاقة الحركية يعتمد على درجة الحرارة المطلقة T فقط)، تكون الإجابة الصحيحة (increases both the number and the force of collisions on walls)."
+    },
+    {
+      "id": "ch5_q195",
+      "chapter": 5,
+      "qnum": 195,
+      "question": "At a temperature of 25°C and a pressure of 1.0 atm, the ratio of the speed of effusion of CO, gas to that of SO, gas is:",
+      "options": [
+        "1.2",
+        "1.6",
+        "14",
+        "1.8"
+      ],
+      "answer": 0,
+      "explanation_ar": "نطبق قانون السرعة الجذرية التربيعية المتوسطة: u_rms = √(3RT / M)، حيث R = 8.314 J/(mol·K)، و T بالكلفن (°C + 273.15)، والكتلة المولية M بوحدة kg/mol (نقسم g/mol على 1000). بالتعويض نحصل على (1.2)."
+    },
+    {
+      "id": "ch5_q196",
+      "chapter": 5,
+      "qnum": 196,
+      "question": "Which of these properties is/are characteristic(s) of gases:",
+      "options": [
+        "High compressibility",
+        "Relatively large distances between molecules",
+        "Formation of homogeneous mixtures regardless of the nature of gases",
+        "A, B, and C."
+      ],
+      "answer": 3,
+      "explanation_ar": "بتطبيق قانون الغاز المثالي PV = nRT (حيث R = 0.08206 L·atm/(mol·K)) وتحويل درجة الحرارة إلى كلفن والضغط إلى atm والحجم إلى لتر، نحصل بعد التعويض على (A, B, and C.)."
+    }
+  ]
+}

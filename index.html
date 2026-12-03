@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>بنك أسئلة CHEM 101 الشامل والفاينل التجريبي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container topbar">
+      <button class="brand" id="btnHome" type="button" aria-label="العودة للرئيسية">
+        <div class="brand-icon">101</div>
+        <div>
+          <div class="brand-title">منصة CHEM 101 التفاعلية</div>
+          <div class="brand-sub">بنك الشابترات الثمانية + الفاينل التجريبي + السبورة الذكية</div>
+        </div>
+      </button>
+      <div class="top-actions">
+        <span class="device-badge" id="deviceBadge" title="معرّف جهازك الدائم">DEV-0000</span>
+        <button class="btn btn-sm" id="btnTopCalc" type="button" title="فتح الآلة الحاسبة العلمية العائمة">🧮 الحاسبة</button>
+        <button class="btn btn-sm" id="btnTransfer" type="button">نقل التقدم لجهاز آخر</button>
+        <button class="btn btn-sm" id="btnTheme" type="button">الوضع النهاري ☀️</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="appMain"></main>
+
+  <footer>
+    <div class="container">
+      صُنع بكل حب وود من خلال: <span class="sig">[عمك سعد]</span>
+    </div>
+  </footer>
+
+  <!-- Transfer Progress Modal -->
+  <div class="modal-backdrop" id="transferModal" role="dialog" aria-modal="true" aria-labelledby="transferTitle">
+    <div class="modal-box">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+        <h3 id="transferTitle">نقل التقدم لجهاز آخر</h3>
+        <button class="btn btn-sm" id="btnCloseTransfer" type="button">إغلاق ✕</button>
+      </div>
+      <p style="margin:0 0 10px;font-size:13.5px;color:var(--text-muted);">
+        انسخ كود التقدم (Base64) لحفظه أو نقله إلى جهاز آخر، أو الصق كوداً سابقاً لاستعادة جميع إجاباتك وأخطائك والأسئلة المعلّمة ومواضع التوقف.
+      </p>
+      <label style="display:block;font-size:13px;font-weight:600;margin-bottom:4px;">كود جهازك الحالي (تصدير):</label>
+      <textarea class="input" id="exportCode" readonly></textarea>
+      <div style="margin:8px 0 14px;display:flex;gap:8px;">
+        <button class="btn btn-primary btn-sm" id="btnCopyExport" type="button">نسخ الكود 📋</button>
+      </div>
+      <label style="display:block;font-size:13px;font-weight:600;margin-bottom:4px;">استيراد كود من جهاز آخر:</label>
+      <textarea class="input" id="importCode" placeholder="الصق كود Base64 هنا..."></textarea>
+      <div style="margin-top:10px;display:flex;gap:8px;justify-content:flex-end;">
+        <button class="btn btn-primary btn-sm" id="btnDoImport" type="button">استعادة التقدم ✓</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mock Exam Mode Selection Modal -->
+  <div class="modal-backdrop" id="mockSetupModal" role="dialog" aria-modal="true" aria-labelledby="mockSetupTitle">
+    <div class="modal-box modal-box-wide">
+      <div class="modal-head-row">
+        <div>
+          <h3 id="mockSetupTitle">🎯 إعداد اختبار الفاينل التجريبي (40 سؤالاً)</h3>
+          <p class="modal-sub">توزيع معتمد عشوائي: Ch1(1) • Ch2(4) • Ch3(5) • Ch4(3) • Ch5(3) • Ch6(4) • Ch7(10) • Ch8(10)</p>
+        </div>
+        <button class="btn btn-sm" id="btnCloseMockSetup" type="button">إغلاق ✕</button>
+      </div>
+
+      <div id="resumeMockBanner" class="resume-mock-banner" style="display:none;"></div>
+
+      <div class="mock-source-bar">
+        <span class="mock-source-label">مصدر سحب الـ 40 سؤالاً:</span>
+        <div class="mastery-segmented" role="group" aria-label="مصدر أسئلة الفاينل التجريبي">
+          <button type="button" class="mastery-seg-btn active" data-mock-source="main">البنوك الأساسية (الشاملة)</button>
+          <button type="button" class="mastery-seg-btn" data-mock-source="concise">البنوك المختصرة ⚡</button>
+        </div>
+      </div>
+
+      <div class="mode-cards-grid">
+        <div class="mode-choice-card selected" data-mock-mode-card="real" id="modeCardReal" tabindex="0" role="button">
+          <div class="mode-card-top">
+            <span class="mode-pill mode-pill-real">محاكاة رسمية ⏱</span>
+            <span class="mode-radio-dot"></span>
+          </div>
+          <h4>وضع الاختبار الحقيقي (Real Exam Mode)</h4>
+          <p>مؤقت عدّ تنازلي، إخفاء التصحيح والشروحات حتى تسليم الاختبار، شريط تنقل سريع للـ 40 سؤالاً، وتقرير نهائي بمخطط رادار الأداء لكل شابتر.</p>
+          <div class="timer-config-row" id="timerConfigRow">
+            <label for="mockDurationInput">مدة الاختبار (بالدقائق):</label>
+            <div class="timer-Controls">
+              <input type="number" id="mockDurationInput" class="input mono timer-min-input" min="10" max="300" value="120" />
+              <div class="timer-presets">
+                <button type="button" class="timer-chip mono" data-min-preset="60">60m</button>
+                <button type="button" class="timer-chip mono" data-min-preset="90">90m</button>
+                <button type="button" class="timer-chip mono active" data-min-preset="120">120m</button>
+                <button type="button" class="timer-chip mono" data-min-preset="150">150m</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mode-choice-card" data-mock-mode-card="practice" id="modeCardPractice" tabindex="0" role="button">
+          <div class="mode-card-top">
+            <span class="mode-pill mode-pill-practice">تدريب تفاعلي ✓</span>
+            <span class="mode-radio-dot"></span>
+          </div>
+          <h4>وضع التدريب الفوري (Practice Mode)</h4>
+          <p>بدون ضغط وقت — يُظهر الصح (✓ أخضر) والخطأ (✗ أحمر) والشرح العربي المفصل بعد كل سؤال، مع إتاحة زر التلميح الذكي 💡 وسبورة الحل.</p>
+          <div class="mode-practice-note">مثالي للمراجعة الفورية وتثبيت القوانين قبل ليلة الاختبار</div>
+        </div>
+      </div>
+
+      <div class="modal-footer-row">
+        <span style="font-size:12.5px;color:var(--text-muted);">✨ السبورة الذكية والجدول الدوري والحاسبة متاحة طوال الاختبار</span>
+        <button class="btn btn-primary" id="btnConfirmStartMock" type="button">ابدأ الاختبار الآن ←</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Submit Confirmation Modal (for Real Exam Mode) -->
+  <div class="modal-backdrop" id="submitConfirmModal" role="dialog" aria-modal="true">
+    <div class="modal-box" style="max-width:440px;">
+      <h3 style="margin:0 0 8px;">تأكيد تسليم الاختبار النهائي</h3>
+      <p id="submitConfirmText" style="margin:0 0 18px;font-size:14.5px;color:var(--text-soft);"></p>
+      <div style="display:flex;gap:10px;justify-content:flex-end;">
+        <button type="button" class="btn" id="btnCancelSubmitMock">العودة للمراجعة</button>
+        <button type="button" class="btn btn-primary" id="btnForceSubmitMock">نعم، تسليم وعرض النتيجة ✓</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="./data/elements_data.js"></script>
+  <script src="./data/questions_data.js"></script>
+  <script src="./concise_data.js"></script>
+  <script src="./js/whiteboard.js"></script>
+  <script src="./js/chem_tools.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
