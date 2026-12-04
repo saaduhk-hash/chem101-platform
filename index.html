@@ -7,17 +7,30 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <!-- KaTeX Chemistry & Math Stylesheet -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
   <link rel="stylesheet" href="./css/styles.css" />
   <link rel="stylesheet" href="./css/super_upgrade.css" />
+  <link rel="stylesheet" href="./css/liquid_glass.css" />
 </head>
 <body>
+  <!-- SVG Refraction Filter for Apple Liquid Glass Surfaces -->
+  <svg width="0" height="0" style="position:absolute;pointer-events:none;opacity:0;" aria-hidden="true">
+    <defs>
+      <filter id="liquid-refract" x="-10%" y="-10%" width="120%" height="120%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.016" numOctaves="2" result="noise" />
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.5" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+    </defs>
+  </svg>
+
   <!-- Optional Admin Announcement Banner -->
   <div class="admin-announcement-bar" id="adminAnnouncementBar" style="display:none;"></div>
 
   <!-- Riyadh Prayer Times + Focus & Gamification Strip -->
   <div class="utility-strip" id="utilityStrip">
     <div class="container utility-strip-inner">
-      <div class="prayer-pill" id="prayerStatusPill" title="مواقيت الصلاة في مدينة الرياض — تقويم أم القرى">
+      <div class="prayer-pill liquid-glass" id="prayerStatusPill" title="مواقيت الصلاة في مدينة الرياض — تقويم أم القرى">
         <span>🕌 الرياض:</span>
         <strong id="prayerNextName">...</strong>
         <span>بعد</span>
@@ -25,14 +38,14 @@
       </div>
 
       <div class="focus-pills-group">
-        <span class="streak-pill" id="topStreakPill" title="سلسلة أيام المذاكرة المتتالية (محمية بتجميد أسبوعي ❄️)">🔥 0 يوم</span>
-        <span class="xp-pill mono" id="topXpPill" title="نقاط الخبرة (XP)">0 XP</span>
-        <button type="button" class="micro-pill-btn" id="btnPomoToggle" title="مؤقت بومودورو للتركيز العميق">
+        <span class="streak-pill liquid-glass" id="topStreakPill" title="سلسلة أيام المذاكرة المتتالية (محمية بتجميد أسبوعي ❄️)">🔥 0 يوم</span>
+        <span class="xp-pill liquid-glass mono" id="topXpPill" title="نقاط الخبرة (XP)">0 XP</span>
+        <button type="button" class="micro-pill-btn liquid-glass" id="btnPomoToggle" title="مؤقت بومودورو للتركيز العميق">
           <span id="pomoBtnText" class="mono">🍅 بومودورو 25:00 ▶</span>
         </button>
-        <button type="button" class="micro-pill-btn mono" id="btnPomoPreset" title="تبديل نظام بومودورو بين 25/5 و 50/10">25/5</button>
-        <button type="button" class="micro-pill-btn" id="btnZenToggle" title="وضع التركيز العميق بدون أي مشتتات">🧘 تركيز</button>
-        <button type="button" class="micro-pill-btn" id="btnSfxMute" title="كتم / تفعيل نقرات الواجهة اللمسية (بدون موسيقى)">🔊</button>
+        <button type="button" class="micro-pill-btn liquid-glass mono" id="btnPomoPreset" title="تبديل نظام بومودورو بين 25/5 و 50/10">25/5</button>
+        <button type="button" class="micro-pill-btn liquid-glass" id="btnZenToggle" title="وضع التركيز العميق بدون أي مشتتات">🧘 تركيز</button>
+        <button type="button" class="micro-pill-btn liquid-glass" id="btnSfxMute" title="كتم / تفعيل نقرات الواجهة اللمسية (بدون موسيقى)">🔊</button>
       </div>
     </div>
   </div>
@@ -43,20 +56,32 @@
   <header>
     <div class="container topbar">
       <button class="brand" id="btnHome" type="button" aria-label="العودة للرئيسية">
-        <div class="brand-icon">101</div>
+        <div class="brand-icon liquid-glass-icon">101</div>
         <div>
           <div class="brand-title">منصة CHEM 101 التفاعلية</div>
           <div class="brand-sub">الشاملة + المختصرة ⚡ + السبورة الذكية + هايزنبيرج 🤖</div>
         </div>
       </button>
       <div class="top-actions">
-        <span class="device-badge" id="deviceBadge" title="معرّف جهازك الدائم">DEV-0000</span>
-        <button class="btn btn-sm" id="btnNavReels" type="button">🎬 ريلز ⚡</button>
-        <button class="btn btn-sm" id="btnNavLab" type="button">🧪 المختبر</button>
-        <button class="btn btn-sm" id="btnNavAnalytics" type="button">📊 تحليلاتي</button>
-        <button class="btn btn-sm" id="btnTopCalc" type="button" title="فتح الآلة الحاسبة العلمية العائمة">🧮 الحاسبة</button>
-        <button class="btn btn-sm" id="btnTransfer" type="button">نقل التقدم</button>
-        <button class="btn btn-sm" id="btnTheme" type="button">الوضع النهاري ☀️</button>
+        <span class="device-badge liquid-glass" id="deviceBadge" title="معرّف جهازك الدائم">DEV-0000</span>
+        <button class="btn btn-sm liquid-glass" id="btnNavReels" type="button" style="border-radius:9999px;">
+          <svg class="lg-svg-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="4"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+          <span>ريلز ⚡</span>
+        </button>
+        <button class="btn btn-sm liquid-glass" id="btnNavLab" type="button" style="border-radius:9999px;">
+          <svg class="lg-svg-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v7.31"/><path d="M14 9.3V1.99"/><path d="M8.5 2h7"/><path d="M14 9.3a6.5 6.5 0 1 1-4 0"/><path d="M5.52 16h12.96"/></svg>
+          <span>المختبر</span>
+        </button>
+        <button class="btn btn-sm liquid-glass" id="btnNavAnalytics" type="button" style="border-radius:9999px;">
+          <svg class="lg-svg-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="18" x2="18" y1="20" y2="10"/><line x1="12" x2="12" y1="20" y2="4"/><line x1="6" x2="6" y1="20" y2="14"/></svg>
+          <span>تحليلاتي</span>
+        </button>
+        <button class="btn btn-sm liquid-glass" id="btnTopCalc" type="button" style="border-radius:9999px;" title="فتح الآلة الحاسبة العلمية العائمة">
+          <svg class="lg-svg-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="20" x="4" y="2" rx="2"/><line x1="8" x2="16" y1="6" y2="6"/><line x1="16" x2="16" y1="14" y2="18"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg>
+          <span>الحاسبة</span>
+        </button>
+        <button class="btn btn-sm liquid-glass" id="btnTransfer" type="button" style="border-radius:9999px;">نقل التقدم</button>
+        <button class="btn btn-sm liquid-glass" id="btnTheme" type="button" style="border-radius:9999px;">الوضع النهاري ☀️</button>
       </div>
     </div>
   </header>
@@ -66,26 +91,34 @@
   <footer>
     <div class="container" style="display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap;">
       <span>صُنع بكل حب وود من خلال: <span class="sig" id="footerSigName">سعد</span></span>
-      <button type="button" class="micro-pill-btn" id="btnOpenAdminPanel" style="font-size:11.5px;opacity:0.85;">🔒 لوحة الأدمن</button>
+      <button type="button" class="micro-pill-btn liquid-glass" id="btnOpenAdminPanel" style="font-size:11.5px;">
+        <svg class="lg-svg-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        <span>لوحة الأدمن</span>
+      </button>
     </div>
   </footer>
 
-  <!-- Mobile Bottom Navigation Bar -->
-  <nav class="mobile-bottom-nav" aria-label="التنقل السريع للجوال">
+  <!-- Mobile Bottom Navigation Floating Liquid Glass Capsule -->
+  <nav class="mobile-bottom-nav liquid-glass" aria-label="التنقل السريع للجوال">
     <button type="button" class="mob-nav-btn active" data-mob-nav="dashboard">
-      <span class="ico">🏠</span><span>الرئيسية</span>
+      <svg class="lg-svg-icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      <span>الرئيسية</span>
     </button>
     <button type="button" class="mob-nav-btn" data-mob-nav="reels">
-      <span class="ico">🎬</span><span>ريلز ⚡</span>
+      <svg class="lg-svg-icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="4"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+      <span>ريلز ⚡</span>
     </button>
     <button type="button" class="mob-nav-btn" data-mob-nav="lab">
-      <span class="ico">🧪</span><span>المختبر</span>
+      <svg class="lg-svg-icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v7.31"/><path d="M14 9.3V1.99"/><path d="M8.5 2h7"/><path d="M14 9.3a6.5 6.5 0 1 1-4 0"/><path d="M5.52 16h12.96"/></svg>
+      <span>المختبر</span>
     </button>
     <button type="button" class="mob-nav-btn" data-mob-nav="analytics">
-      <span class="ico">📊</span><span>تحليلاتي</span>
+      <svg class="lg-svg-icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="18" x2="18" y1="20" y2="10"/><line x1="12" x2="12" y1="20" y2="4"/><line x1="6" x2="6" y1="20" y2="14"/></svg>
+      <span>تحليلاتي</span>
     </button>
     <button type="button" class="mob-nav-btn" data-mob-nav="ai">
-      <span class="ico">🤖</span><span>هايزنبيرج</span>
+      <svg class="lg-svg-icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="3"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg>
+      <span>هايزنبيرج</span>
     </button>
   </nav>
 
@@ -229,15 +262,22 @@
     </div>
   </div>
 
-  <div class="toast" id="toast"></div>
+  <div class="toast liquid-glass" id="toast"></div>
+
+  <!-- Lightweight Trusted Markdown + Sanitizer + KaTeX + mhchem Libraries -->
+  <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/mhchem.min.js" crossorigin="anonymous"></script>
 
   <!-- Read-Only Core Data Banks -->
   <script src="./data/elements_data.js"></script>
   <script src="./data/questions_data.js"></script>
   <script src="./concise_data.js"></script>
 
-  <!-- Optional Default Public AI Proxy Config -->
+  <!-- Default Public AI Proxy Config & Liquid Glass SVG Icons -->
   <script src="./js/ai_proxy_config.js"></script>
+  <script src="./js/liquid_icons.js"></script>
 
   <!-- Super-Platform Feature Engines -->
   <script src="./js/riyadh_and_focus.js"></script>

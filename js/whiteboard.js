@@ -330,8 +330,18 @@
         </button>`;
     }).join("");
 
+    const IC = window.CHEM101_ICONS;
+    const penIco = IC ? IC.svg("pen", 15) : "✏️";
+    const hiIco  = IC ? IC.svg("highlighter", 15) : "🖍️";
+    const erIco  = IC ? IC.svg("eraser", 15) : "🧽";
+    const eyeIco = IC ? IC.svg("eye", 15) : "👁";
+    const undoIco = IC ? IC.svg("undo", 15) : "↩";
+    const redoIco = IC ? IC.svg("redo", 15) : "↪";
+    const trIco  = IC ? IC.svg("trash", 15) : "🗑";
+    const dlIco  = IC ? IC.svg("download", 15) : "⬇";
+
     return `
-      <div class="wb-toolbar" id="wbToolbar" role="toolbar" aria-label="أدوات السبورة الذكية">
+      <div class="wb-toolbar liquid-glass" id="wbToolbar" role="toolbar" aria-label="أدوات السبورة الذكية">
         <div class="wb-toolbar-group wb-colors" title="الألوان السريعة">
           ${swatchesHtml}
         </div>
@@ -340,13 +350,13 @@
 
         <div class="wb-toolbar-group" title="أدوات الكتابة">
           <button type="button" class="wb-tool-btn ${prefs.tool === "pen" ? "active" : ""}" data-wb-tool="pen" title="قلم حبر ناعم (Pen)">
-            ✏️ <span>قلم</span>
+            ${penIco} <span>قلم</span>
           </button>
           <button type="button" class="wb-tool-btn ${prefs.tool === "highlighter" ? "active" : ""}" data-wb-tool="highlighter" title="قلم تحديد شفاف (Highlighter)">
-            🖍️ <span>تحديد</span>
+            ${hiIco} <span>تحديد</span>
           </button>
           <button type="button" class="wb-tool-btn ${prefs.tool === "eraser" ? "active" : ""}" data-wb-tool="eraser" title="ممحاة (Eraser)">
-            🧽 <span>ممحاة</span>
+            ${erIco} <span>ممحاة</span>
           </button>
         </div>
 
@@ -368,19 +378,19 @@
         <div class="wb-toolbar-group">
           <button type="button" class="wb-tool-btn wb-pencil-btn ${prefs.pencilOnly ? "active" : ""}" id="wbBtnPencilOnly"
             title="وضع قلم الآيباد فقط (Apple Pencil Only) — يتجاهل راحة اليد واللمس بالإصبع">
-            ✒️ <span>Apple Pencil</span>
+            ${penIco} <span>Apple Pencil</span>
           </button>
           <button type="button" class="wb-tool-btn" id="wbBtnVisionGrade"
             title="تصحيح خطوات خط يدك بالذكاء الاصطناعي (Gemini Vision — M9)"
             style="border-color:rgba(99,102,241,0.45);color:var(--purple);">
-            👁 <span>صحّح خطي بالـ AI</span>
+            ${eyeIco} <span>صحّح خطي بالـ AI</span>
           </button>
           <button type="button" class="wb-icon-btn" id="wbBtnResetZoom" title="إعادة التكبير إلى 100%" style="display:none;">100%</button>
-          <button type="button" class="wb-icon-btn" id="wbBtnUndo" title="تراجع (Undo)" ${canUndo ? "" : "disabled"}>↩</button>
-          <button type="button" class="wb-icon-btn" id="wbBtnRedo" title="إعادة (Redo)" ${canRedo ? "" : "disabled"}>↪</button>
+          <button type="button" class="wb-icon-btn" id="wbBtnUndo" title="تراجع (Undo)" ${canUndo ? "" : "disabled"}>${undoIco}</button>
+          <button type="button" class="wb-icon-btn" id="wbBtnRedo" title="إعادة (Redo)" ${canRedo ? "" : "disabled"}>${redoIco}</button>
           <button type="button" class="wb-icon-btn" id="wbBtnExpand" title="إضافة مساحة حل إضافية أسفل السؤال">+ مساحة</button>
-          <button type="button" class="wb-icon-btn wb-danger-hover" id="wbBtnClear" title="مسح اللوحة (Clear)" ${canUndo ? "" : "disabled"}>🗑</button>
-          <button type="button" class="wb-icon-btn" id="wbBtnDownload" title="حفظ الرسمة كصورة PNG (Download)">⬇</button>
+          <button type="button" class="wb-icon-btn wb-danger-hover" id="wbBtnClear" title="مسح اللوحة (Clear)" ${canUndo ? "" : "disabled"}>${trIco}</button>
+          <button type="button" class="wb-icon-btn" id="wbBtnDownload" title="حفظ الرسمة كصورة PNG (Download)">${dlIco}</button>
           <button type="button" class="wb-close-btn" id="wbBtnClose" title="إغلاق طبقة الرسم لاختيار الإجابة">✕</button>
         </div>
       </div>

@@ -1,25 +1,23 @@
 /**
  * CHEM 101 Super-Platform — Live AI Chemistry Tutor: "هايزنبيرج 🤖"
- * - Real Gemini API (gemini-2.5-flash) with SSE Streaming
+ * - Real Gemini API (gemini-3.5-flash + automatic fallback) with SSE Streaming
+ * - Full Markdown + KaTeX + mhchem (\ce{...}) + DOMPurify + Strict RTL/LTR Math Isolation
  * - Dual Connection Architecture:
  *   1) Secure Serverless Proxy URL (for Friends / Public Visitors — zero exposed API key!)
  *   2) Direct Personal API Key in owner's local browser storage (via Admin Panel)
- * - Strictly ZERO fake/canned AI responses: clear Arabic guidance if unconfigured
- * - Automatic live awareness of current open question, options, student choice & official solution
  * - M3 (Twin Question Generator), M7 (Pin AI Explanation), M8 (Arabic Voice Input), M9 (Vision Whiteboard Grader)
  */
 (function () {
   "use strict";
 
   const AI_CFG_LS_KEY = "chem101_ai_config_v1";
-  // Default public serverless proxy endpoint (updated automatically when Cloudflare Worker is deployed, or via Admin Panel)
   const DEFAULT_PUBLIC_PROXY_URL = window.CHEM101_DEFAULT_AI_PROXY || "";
 
   let aiConfig = {
     enabled: true,
-    mode: "auto", // "auto" | "proxy" | "direct"
+    mode: "auto",
     proxyUrl: DEFAULT_PUBLIC_PROXY_URL,
-    apiKey: "",   // Stored locally ONLY if owner enters it in Admin Panel; NEVER hardcoded in code
+    apiKey: "",
     model: "gemini-3.5-flash"
   };
 
@@ -28,10 +26,8 @@
     if (raw) {
       const parsed = JSON.parse(raw);
       if (parsed && typeof parsed === "object") {
-        // Auto-migrate retired gemini-2.5-flash default to active gemini-3.5-flash
         if (parsed.model === "gemini-2.5-flash") parsed.model = "gemini-3.5-flash";
         aiConfig = Object.assign({}, aiConfig, parsed);
-        // If code ships a new DEFAULT_PUBLIC_PROXY_URL and stored proxyUrl was empty, adopt it automatically!
         if (!aiConfig.proxyUrl && DEFAULT_PUBLIC_PROXY_URL) {
           aiConfig.proxyUrl = DEFAULT_PUBLIC_PROXY_URL;
         }
@@ -79,7 +75,6 @@
         url: `${base}${stream ? "/stream" : "/generate"}?model=${encodeURIComponent(model)}`
       };
     }
-    // Auto mode: prefer direct key if owner set one locally, else public proxyUrl
     if (hasKey) {
       const action = stream ? "streamGenerateContent?alt=sse&" : "generateContent?";
       return {
@@ -101,7 +96,6 @@
     return { ok: false, reason: "missing_credentials" };
   }
 
-  // Context getter injected by app.js so Heisenberg always knows the open question & student's choice!
   let contextProvider = () => null;
   let pinExplanationCallback = null;
   let onToastCallback = null;
@@ -109,8 +103,14 @@
   function buildSystemInstruction() {
     const ctx = typeof contextProvider === "function" ? contextProvider() : null;
     let base = `أنت "هايزنبيرج 🤖"، المعلّم الخصوصي الذكي والودود لمقرر الكيمياء العامة (CHEM 101).
-تحدث بالعربية الواضحة والطبيعية (يمكنك المزج بلمسة سعودية ودودة ومشجعة دون مبالغة)، واكتب الصيغ والمعادلات والوحدات الإنجليزية بدقة علمية واضحة.
-اشرح القوانين خطوة بخطوة، وإذا طلب الطالب تلميحاً أو الوضع السقراطي لا تحرق الناتج النهائي بل قُده بسؤال ذكي. يمكنك أيضاً الدردشة الحرة مع الطالب والإجابة عن أي سؤال علمي أو دراسي بكل رحابة صدر.`;
+قواعد التنسيق الإلزامية ليكون شرحك مريحاً وجميلاً للعين:
+1. اشرح بعربية واضحة ومنظمة باستخدام عناوين قصيرة (###) ونقاط مرتبة، ولا تكثر من الفواصل الأفقية (---).
+2. اكتب كل معادلة كيميائية أو رياضية أو رمز مثل ΔH بصيغة LaTeX سليمة:
+   - للمعادلة داخل السطر: أحطها بعلامتي دولار مفردة هكذا $ ... $ مع ترك مسافة قبل وبعد علامة $ عند وجود نص عربي (مثال: قيمة $\\Delta H^\\circ$ تساوي $-114\\text{ kJ}$).
+   - للمعادلة في سطر مستقل: ضعها في سطر خاص محاطة بـ $$ ... $$ (ويمكنك استخدام \\ce{2NO(g) + O2(g) -> 2NO2(g)} أو \\text{...}).
+   - لا تكتب أوامر LaTeX خام مثل \\text أو \\rightarrow أو \\Delta خارج علامات $ أبداً.
+3. للصيغ الكيميائية البسيطة وسط الكلام، اكتبها إما بأسس سفلية مقروءة (مثل H₂O و CO₂) أو داخل $ مثل $\\ce{H2O}$.
+4. إذا طلب الطالب تلميحاً أو الوضع السقراطي، لا تحرق الجواب النهائي بل قُده بسؤال ذكي خطوة بخطوة. يمكنك أيضاً الدردشة الحرة مع الطالب بكل ود.`;
 
     if (ctx && ctx.question) {
       const q = ctx.question;
@@ -131,35 +131,247 @@
     return base;
   }
 
+  // =========================================================================
+  // MARKDOWN + KATEX (MHCHEM) + DOMPURIFY + STREAMING + RTL/LTR ISOLATION
+  // =========================================================================
+  function escapeHtmlBasic(str) {
+    return String(str || "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function humanizeTexFallback(tex) {
+    let s = escapeHtmlBasic(tex);
+    s = s
+      .replace(/\\ce\{([^{}]*)\}/g, "$1")
+      .replace(/\\text\{([^{}]*)\}/g, "$1")
+      .replace(/\\mathrm\{([^{}]*)\}/g, "$1")
+      .replace(/\\Delta\b/g, "Δ")
+      .replace(/\\longrightarrow|\\rightarrow|->/g, " → ")
+      .replace(/\\rightleftharpoons|<=>/g, " ⇌ ")
+      .replace(/\\leftarrow/g, " ← ")
+      .replace(/\\times/g, " × ")
+      .replace(/\\cdot/g, "·")
+      .replace(/\\approx/g, " ≈ ")
+      .replace(/\\pm/g, "±")
+      .replace(/\^\\circ|\^\{\\circ\}/g, "°")
+      .replace(/_\{([^{}]+)\}/g, "<sub>$1</sub>")
+      .replace(/_([0-9a-zA-Z]+)/g, "<sub>$1</sub>")
+      .replace(/\^\{([^{}]+)\}/g, "<sup>$1</sup>")
+      .replace(/\^([0-9+-]+)/g, "<sup>$1</sup>")
+      .replace(/\\frac\{([^{}]+)\}\{([^{}]+)\}/g, "($1)/($2)")
+      .replace(/\\[a-zA-Z]+/g, "");
+    return s;
+  }
+
+  function renderKatexSafe(tex, displayMode) {
+    const cleanTex = String(tex || "").trim();
+    if (!cleanTex) return "";
+    if (window.katex && typeof window.katex.renderToString === "function") {
+      try {
+        return window.katex.renderToString(cleanTex, {
+          displayMode: !!displayMode,
+          throwOnError: false,
+          strict: false,
+          trust: false
+        });
+      } catch (e) {
+        return humanizeTexFallback(cleanTex);
+      }
+    }
+    return humanizeTexFallback(cleanTex);
+  }
+
+  /**
+   * Handles trailing incomplete $... or $$... during live SSE streaming so raw LaTeX
+   * commands never flash on screen while tokens are arriving.
+   */
+  function guardStreamingIncompleteMath(src) {
+    let text = src;
+    let hasTrailingPendingMath = false;
+
+    // 1) Check unclosed $$ block
+    const dblMatches = text.match(/\$\$/g);
+    if (dblMatches && dblMatches.length % 2 === 1) {
+      const lastDbl = text.lastIndexOf("$$");
+      text = text.slice(0, lastDbl);
+      hasTrailingPendingMath = true;
+      return { text, hasTrailingPendingMath };
+    }
+
+    // 2) Check unclosed \[ block
+    const openBrk = text.lastIndexOf("\\[");
+    const closeBrk = text.lastIndexOf("\\]");
+    if (openBrk !== -1 && openBrk > closeBrk) {
+      text = text.slice(0, openBrk);
+      hasTrailingPendingMath = true;
+      return { text, hasTrailingPendingMath };
+    }
+
+    // 3) Check unclosed inline $ on the final line
+    const lastNl = text.lastIndexOf("\n");
+    const tailLine = text.slice(lastNl + 1);
+    const singleDollars = tailLine.replace(/\$\$/g, "").match(/\$/g);
+    if (singleDollars && singleDollars.length % 2 === 1) {
+      const lastDollarInFull = text.lastIndexOf("$");
+      text = text.slice(0, lastDollarInFull);
+      hasTrailingPendingMath = true;
+    }
+
+    return { text, hasTrailingPendingMath };
+  }
+
+  function applyPlainChemFallbacksOutsideTags(html) {
+    const parts = String(html || "").split(/(<[^>]+>)/g);
+    let skipDepth = 0;
+    return parts.map(part => {
+      if (part.startsWith("<")) {
+        if (/^<(span|div|code|pre)\b[^>]*(?:katex|math-inline|math-block|mono)/i.test(part)) {
+          skipDepth++;
+        } else if (/^<\/(span|div|code|pre)>/i.test(part) && skipDepth > 0) {
+          skipDepth = Math.max(0, skipDepth - 1);
+        }
+        return part;
+      }
+      if (skipDepth > 0) return part;
+      // Convert any leftover raw LaTeX tokens or H_2O subscript patterns in plain prose
+      let s = part
+        .replace(/\\longrightarrow|\\rightarrow/g, "→")
+        .replace(/\\rightleftharpoons/g, "⇌")
+        .replace(/\\leftarrow/g, "←")
+        .replace(/\\Delta\b/g, "Δ")
+        .replace(/\\times\b/g, "×")
+        .replace(/\\cdot\b/g, "·")
+        .replace(/\\approx\b/g, "≈")
+        .replace(/\\text\{([^{}]+)\}/g, "$1")
+        .replace(/\b([A-Z][a-z]?)_(\d+)\b/g, '<span dir="ltr" class="chem-ltr">$1<sub>$2</sub></span>');
+      return s;
+    }).join("");
+  }
+
+  function formatAiMessageHtml(rawText, isStreamingNow) {
+    let input = String(rawText || "");
+    if (!input.trim()) return "";
+
+    let pendingMathBadge = "";
+    if (isStreamingNow) {
+      const guarded = guardStreamingIncompleteMath(input);
+      input = guarded.text;
+      if (guarded.hasTrailingPendingMath) {
+        pendingMathBadge = ` <span dir="ltr" class="math-streaming-pill">⚗️ ...</span>`;
+      }
+    }
+
+    const codeSlots = [];
+    const mathSlots = [];
+
+    // 1. Protect fenced code blocks & inline code spans (zero underscores in placeholder tokens!)
+    input = input.replace(/```([\w-]*)\n?([\s\S]*?)```/g, (_, lang, code) => {
+      const idx = codeSlots.length;
+      codeSlots.push(`<pre class="mono hz-code-block" dir="ltr"><code>${escapeHtmlBasic(code.trim())}</code></pre>`);
+      return `@@CODEBLOCK${idx}END@@`;
+    });
+    input = input.replace(/`([^`\n]+)`/g, (_, code) => {
+      const idx = codeSlots.length;
+      codeSlots.push(`<code class="mono chem-ltr hz-inline-code" dir="ltr">${escapeHtmlBasic(code)}</code>`);
+      return `@@CODEINLINE${idx}END@@`;
+    });
+
+    // 2. Extract Display Math: $$...$$ and \[...\]
+    input = input.replace(/\$\$([\s\S]+?)\$\$/g, (_, tex) => {
+      const idx = mathSlots.length;
+      mathSlots.push({ display: true, tex });
+      return `\n\n@@MATHBLOCK${idx}END@@\n\n`;
+    });
+    input = input.replace(/\\\[([\s\S]+?)\\\]/g, (_, tex) => {
+      const idx = mathSlots.length;
+      mathSlots.push({ display: true, tex });
+      return `\n\n@@MATHBLOCK${idx}END@@\n\n`;
+    });
+
+    // 3. Extract Inline Math: $...$ and \(...\)
+    input = input.replace(/\\\(([\s\S]+?)\\\)/g, (_, tex) => {
+      const idx = mathSlots.length;
+      mathSlots.push({ display: false, tex });
+      return `@@MATHINLINE${idx}END@@`;
+    });
+    input = input.replace(/\$([^\n$]+?)\$/g, (_, tex) => {
+      const idx = mathSlots.length;
+      mathSlots.push({ display: false, tex });
+      return `@@MATHINLINE${idx}END@@`;
+    });
+
+    // 4. Catch bare \ce{...} if the model ever forgot $ delimiters around \ce{...}
+    input = input.replace(/\\ce\{([^{}]*(?:\{[^{}]*\}[^{}]*)*)\}/g, (full) => {
+      const idx = mathSlots.length;
+      mathSlots.push({ display: false, tex: full });
+      return `@@MATHINLINE${idx}END@@`;
+    });
+
+    // 5. Parse Markdown -> Clean Sanitized HTML
+    let html = "";
+    if (window.marked && typeof window.marked.parse === "function") {
+      try {
+        html = window.marked.parse(input, { breaks: true, gfm: true });
+      } catch (e) {
+        html = escapeHtmlBasic(input).replace(/\n/g, "<br/>");
+      }
+    } else {
+      html = escapeHtmlBasic(input)
+        .replace(/^###\s+(.+)$/gm, "<h3>$1</h3>")
+        .replace(/^##\s+(.+)$/gm, "<h2>$1</h2>")
+        .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+        .replace(/\n/g, "<br/>");
+    }
+
+    if (window.DOMPurify && typeof window.DOMPurify.sanitize === "function") {
+      html = window.DOMPurify.sanitize(html, { USE_PROFILES: { html: true } });
+    }
+
+    // 6. Reinject Code Blocks
+    html = html.replace(/@@CODEBLOCK(\d+)END@@/g, (_, i) => codeSlots[Number(i)] || "");
+    html = html.replace(/@@CODEINLINE(\d+)END@@/g, (_, i) => codeSlots[Number(i)] || "");
+
+    // 7. Reinject KaTeX Equations Strictly Isolated in dir="ltr" Containers
+    html = html.replace(/(?:<p>\s*)?@@MATHBLOCK(\d+)END@@(?:\s*<\/p>)?/g, (_, i) => {
+      const slot = mathSlots[Number(i)];
+      if (!slot) return "";
+      return `<div dir="ltr" class="math-block">${renderKatexSafe(slot.tex, true)}</div>`;
+    });
+    html = html.replace(/@@MATHINLINE(\d+)END@@/g, (_, i) => {
+      const slot = mathSlots[Number(i)];
+      if (!slot) return "";
+      return `<span dir="ltr" class="math-inline">${renderKatexSafe(slot.tex, false)}</span>`;
+    });
+
+    // 8. Final prose fallback for any stray arrows / plain formulas
+    html = applyPlainChemFallbacksOutsideTags(html);
+
+    return html + pendingMathBadge;
+  }
+
   // Chat UI & Conversation History
   let drawerEl = null;
   let isOpen = false;
   let isStreaming = false;
   let abortCtrl = null;
-  const chatHistory = []; // [{ role: "user"|"model", text: string, qid?: string }]
-
-  function formatAiMessageHtml(rawText) {
-    let s = String(rawText || "")
-      .replace(/&/g, "&amp;")
-      .replace(/</g, "&lt;")
-      .replace(/>/g, "&gt;");
-    // Code blocks / formulas
-    s = s.replace(/```([\s\S]*?)```/g, '<pre class="mono" dir="ltr" style="background:var(--bg);padding:8px 10px;border-radius:8px;overflow-x:auto;margin:6px 0;">$1</pre>');
-    s = s.replace(/`([^`]+)`/g, '<code class="mono chem-ltr" style="background:var(--bg);padding:1px 5px;border-radius:5px;">$1</code>');
-    s = s.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
-    s = s.replace(/\n/g, "<br/>");
-    return s;
-  }
+  const chatHistory = [];
 
   function ensureDrawerDom() {
     if (drawerEl) return drawerEl;
+    const ICONS = window.CHEM101_ICONS;
+    const botSvg = ICONS ? ICONS.svg("bot", 19) : "🤖";
+    const micSvg = ICONS ? ICONS.svg("mic", 17) : "🎙";
+    const sendSvg = ICONS ? ICONS.svg("send", 15) : "←";
 
-    // Floating Action Button: "هايزنبيرج 🤖"
+    // Floating Liquid Glass Action Capsule: "هايزنبيرج"
     const fab = document.createElement("button");
     fab.type = "button";
     fab.id = "heisenbergFab";
-    fab.className = "heisenberg-fab";
-    fab.innerHTML = `<span>هايزنبيرج 🤖</span>`;
+    fab.className = "heisenberg-fab liquid-glass liquid-capsule";
+    fab.innerHTML = `<span class="liquid-glass-icon tone-cyan" style="width:30px;height:30px;border-radius:9999px;">${botSvg}</span><span>هايزنبيرج</span>`;
     fab.addEventListener("click", () => toggleDrawer());
     document.body.appendChild(fab);
 
@@ -168,39 +380,41 @@
     wrap.className = "heisenberg-drawer";
     wrap.setAttribute("aria-label", "هايزنبيرج — وكيل الذكاء الاصطناعي للكيمياء");
     wrap.innerHTML = `
-      <div class="hz-header">
-        <div style="display:flex;align-items:center;gap:9px;">
-          <div class="brand-icon" style="width:34px;height:34px;font-size:16px;background:linear-gradient(135deg,#0284c7,#6366f1);">🤖</div>
+      <div class="hz-header liquid-glass">
+        <div style="display:flex;align-items:center;gap:10px;">
+          <div class="liquid-glass-icon tone-cyan">${botSvg}</div>
           <div>
             <div style="font-weight:700;font-size:14.5px;">هايزنبيرج — المعلّم الذكي</div>
-            <div style="font-size:11px;color:var(--text-muted);" id="hzSubStatus">مدعوم بـ Gemini 3.5 Flash • مدرك لسؤالك الحالي</div>
+            <div style="font-size:11px;color:var(--text-muted);" id="hzSubStatus">مدعوم بـ Gemini 3.5 Flash • معادلات كيميائية حية</div>
           </div>
         </div>
-        <div style="display:flex;gap:5px;">
-          <button type="button" class="btn btn-sm" id="hzClearBtn" title="مسح المحادثة" style="padding:4px 8px;font-size:12px;">مسح</button>
-          <button type="button" class="btn btn-sm" id="hzCloseBtn" title="إغلاق" style="padding:4px 9px;font-size:12px;">✕</button>
+        <div style="display:flex;gap:6px;">
+          <button type="button" class="btn btn-sm liquid-glass" id="hzClearBtn" title="مسح المحادثة" style="padding:4px 10px;font-size:12px;border-radius:9999px;">مسح</button>
+          <button type="button" class="btn btn-sm liquid-glass" id="hzCloseBtn" title="إغلاق" style="padding:4px 10px;font-size:12px;border-radius:9999px;">✕</button>
         </div>
       </div>
 
       <div class="hz-chips">
-        <button type="button" class="hz-chip" data-hz-quick="simple">اشرح لي ببساطة 💡</button>
-        <button type="button" class="hz-chip" data-hz-quick="why_wrong">ليش جوابي غلط؟ 🧐</button>
-        <button type="button" class="hz-chip" data-hz-quick="socratic">الوضع السقراطي 🧠</button>
-        <button type="button" class="hz-chip" data-hz-quick="twin">مغيّر الأرقام 🎲</button>
-        <button type="button" class="hz-chip" data-hz-quick="vision">صحّح السبورة 👁</button>
+        <button type="button" class="hz-chip liquid-glass" data-hz-quick="simple">اشرح لي ببساطة 💡</button>
+        <button type="button" class="hz-chip liquid-glass" data-hz-quick="why_wrong">ليش جوابي غلط؟ 🧐</button>
+        <button type="button" class="hz-chip liquid-glass" data-hz-quick="socratic">الوضع السقراطي 🧠</button>
+        <button type="button" class="hz-chip liquid-glass" data-hz-quick="twin">مغيّر الأرقام 🎲</button>
+        <button type="button" class="hz-chip liquid-glass" data-hz-quick="vision">صحّح السبورة 👁</button>
       </div>
 
       <div class="hz-messages" id="hzMessages">
         <div class="hz-msg ai">
-          أهلاً بك! أنا <strong>هايزنبيرج 🤖</strong> معلّمك الذكي في <strong>CHEM 101</strong>.<br/>
-          أقدر أشرح لك أي سؤال مفتوح قدامك، أفكك لك المسائل، أصحح خط يدك على السبورة، أو نسولف ونتناقش في أي فكرة كيميائية بحرية!
+          <div class="hz-markdown">
+            أهلاً بك! أنا <strong>هايزنبيرج</strong> معلّمك الذكي في <span dir="ltr" class="chem-ltr"><strong>CHEM 101</strong></span>.<br/>
+            أشرح لك أي سؤال أو معادلة كيميائية مثل <span dir="ltr" class="math-inline">${renderKatexSafe("\\ce{2NO(g) + O2(g) -> 2NO2(g)}", false)}</span> خطوة بخطوة، وأصحح خط يدك على السبورة أو ندردش في أي فكرة علمية بحرية!
+          </div>
         </div>
       </div>
 
-      <div class="hz-input-bar">
-        <button type="button" class="hz-mic-btn" id="hzMicBtn" title="اسأل هايزنبيرج بصوتك (العربية — M8)">🎙</button>
-        <input type="text" class="input" id="hzTextInput" placeholder="اسأل هايزنبيرج أي شيء أو دردش بحرية..." style="flex:1;font-size:13.5px;" autocomplete="off" />
-        <button type="button" class="btn btn-primary btn-sm" id="hzSendBtn" style="min-width:62px;">إرسال</button>
+      <div class="hz-input-bar liquid-glass">
+        <button type="button" class="hz-mic-btn liquid-glass-icon" id="hzMicBtn" title="اسأل هايزنبيرج بصوتك (العربية — M8)">${micSvg}</button>
+        <input type="text" class="input" id="hzTextInput" placeholder="اسأل هايزنبيرج أي معادلة أو مسألة..." style="flex:1;font-size:13.5px;border-radius:9999px;" autocomplete="off" />
+        <button type="button" class="btn btn-primary btn-sm" id="hzSendBtn" style="min-width:68px;border-radius:9999px;gap:5px;"><span>إرسال</span>${sendSvg}</button>
       </div>
     `;
     document.body.appendChild(wrap);
@@ -210,7 +424,7 @@
     document.getElementById("hzClearBtn").addEventListener("click", () => {
       chatHistory.length = 0;
       const box = document.getElementById("hzMessages");
-      box.innerHTML = `<div class="hz-msg ai">تم بدء محادثة جديدة ✨ تفضل بسؤالك!</div>`;
+      box.innerHTML = `<div class="hz-msg ai"><div class="hz-markdown">تم بدء محادثة جديدة ✨ تفضل بسؤالك!</div></div>`;
     });
 
     const inputEl = document.getElementById("hzTextInput");
@@ -231,7 +445,6 @@
       }
     });
 
-    // Quick Context Chips
     wrap.querySelectorAll("[data-hz-quick]").forEach(chip => {
       chip.addEventListener("click", () => {
         const kind = chip.getAttribute("data-hz-quick");
@@ -255,9 +468,7 @@
       });
     });
 
-    // M8: Voice Tutor via Web Speech API (Arabic)
     setupVoiceRecognition(document.getElementById("hzMicBtn"), inputEl);
-
     return wrap;
   }
 
@@ -330,7 +541,7 @@
     const div = document.createElement("div");
     div.className = "hz-msg ai";
     div.style.borderColor = "var(--amber-border)";
-    div.innerHTML = msgHtml;
+    div.innerHTML = `<div class="hz-markdown">${msgHtml}</div>`;
     box.appendChild(div);
     box.scrollTop = box.scrollHeight;
   }
@@ -358,50 +569,33 @@
     const ctx = contextProvider();
     const currentQid = ctx && ctx.question ? ctx.question.id : null;
 
-    // Render User Bubble
     const uDiv = document.createElement("div");
     uDiv.className = "hz-msg user";
-    uDiv.innerHTML = (imageBase64Png ? `<div style="font-size:11.5px;color:var(--accent);margin-bottom:4px;">📷 [مرفق: لقطة خط اليد من سبورة الحل]</div>` : "") + formatAiMessageHtml(userText);
+    uDiv.innerHTML = `<div class="hz-markdown">${imageBase64Png ? `<div style="font-size:11.5px;color:var(--accent);margin-bottom:4px;">📷 [مرفق: لقطة خط اليد من سبورة الحل]</div>` : ""}${formatAiMessageHtml(userText, false)}</div>`;
     box.appendChild(uDiv);
 
-    // Render AI Streaming Bubble
     const aiDiv = document.createElement("div");
     aiDiv.className = "hz-msg ai";
-    aiDiv.innerHTML = `<span style="color:var(--text-muted);">هايزنبيرج يفكّر ويكتب الآن... ⏳</span>`;
+    aiDiv.innerHTML = `<div class="hz-markdown"><span style="color:var(--text-muted);">هايزنبيرج يفكّر ويكتب الآن... ⏳</span></div>`;
     box.appendChild(aiDiv);
     box.scrollTop = box.scrollHeight;
 
-    // Build Gemini contents payload (last 10 turns + current turn)
     const contents = [];
-    const recent = chatHistory.slice(-10);
-    recent.forEach(turn => {
-      contents.push({
-        role: turn.role,
-        parts: [{ text: turn.text }]
-      });
+    chatHistory.slice(-10).forEach(turn => {
+      contents.push({ role: turn.role, parts: [{ text: turn.text }] });
     });
 
     const userParts = [];
     if (imageBase64Png) {
-      userParts.push({
-        inline_data: {
-          mime_type: "image/png",
-          data: imageBase64Png
-        }
-      });
+      userParts.push({ inline_data: { mime_type: "image/png", data: imageBase64Png } });
     }
     userParts.push({ text: userText });
     contents.push({ role: "user", parts: userParts });
 
     const payload = {
-      system_instruction: {
-        parts: [{ text: buildSystemInstruction() }]
-      },
+      system_instruction: { parts: [{ text: buildSystemInstruction() }] },
       contents,
-      generationConfig: {
-        temperature: 0.45,
-        maxOutputTokens: 1400
-      }
+      generationConfig: { temperature: 0.45, maxOutputTokens: 1600 }
     };
 
     isStreaming = true;
@@ -462,14 +656,13 @@
               const parts = obj.candidates && obj.candidates[0] && obj.candidates[0].content && obj.candidates[0].content.parts;
               if (Array.isArray(parts)) {
                 parts.forEach(p => { if (p.text) fullReply += p.text; });
-                aiDiv.innerHTML = formatAiMessageHtml(fullReply);
+                aiDiv.innerHTML = `<div class="hz-markdown">${formatAiMessageHtml(fullReply, true)}</div>`;
                 box.scrollTop = box.scrollHeight;
               }
             } catch (e) {}
           }
         }
       } else {
-        // Fallback if proxy returns standard JSON response
         const json = await resp.json();
         const parts = json.candidates && json.candidates[0] && json.candidates[0].content && json.candidates[0].content.parts;
         if (Array.isArray(parts)) {
@@ -484,17 +677,16 @@
       chatHistory.push({ role: "user", text: userText });
       chatHistory.push({ role: "model", text: fullReply });
 
-      // Add M7 "Pin Explanation Under Question" button when a question is open!
       let pinBtnHtml = "";
       if (currentQid && pinExplanationCallback) {
         pinBtnHtml = `
-          <div style="margin-top:8px;padding-top:6px;border-top:1px dashed var(--border);display:flex;justify-content:flex-end;">
-            <button type="button" class="btn btn-sm hz-pin-btn" style="padding:3px 9px;font-size:11.5px;">
+          <div style="margin-top:10px;padding-top:8px;border-top:1px dashed var(--border);display:flex;justify-content:flex-end;">
+            <button type="button" class="btn btn-sm liquid-glass hz-pin-btn" style="padding:4px 11px;font-size:11.5px;border-radius:9999px;">
               📌 تثبيت هذا الشرح تحت السؤال (M7)
             </button>
           </div>`;
       }
-      aiDiv.innerHTML = `<div>${formatAiMessageHtml(fullReply)}</div>${pinBtnHtml}`;
+      aiDiv.innerHTML = `<div class="hz-markdown">${formatAiMessageHtml(fullReply, false)}</div>${pinBtnHtml}`;
       const pinBtn = aiDiv.querySelector(".hz-pin-btn");
       if (pinBtn) {
         pinBtn.addEventListener("click", () => {
@@ -506,16 +698,13 @@
       box.scrollTop = box.scrollHeight;
     } catch (err) {
       aiDiv.style.borderColor = "var(--red-border)";
-      aiDiv.innerHTML = `⚠️ <strong>تعذّر الاتصال بـ Gemini API:</strong><br/><span class="mono" style="font-size:12px;color:var(--red);">${ formatAiMessageHtml(err.message || String(err)) }</span><br/><span style="font-size:12px;color:var(--text-muted);">تحقق من المفتاح أو رابط الـ Proxy داخل «لوحة الأدمن 🔒».</span>`;
+      aiDiv.innerHTML = `<div class="hz-markdown">⚠️ <strong>تعذّر الاتصال بـ Gemini API:</strong><br/><span class="mono" style="font-size:12px;color:var(--red);">${escapeHtmlBasic(err.message || String(err))}</span><br/><span style="font-size:12px;color:var(--text-muted);">تحقق من المفتاح أو رابط الـ Proxy داخل «لوحة الأدمن 🔒».</span></div>`;
     } finally {
       isStreaming = false;
       if (sendBtn) sendBtn.disabled = false;
     }
   }
 
-  /**
-   * M9: AI Whiteboard Vision Grader
-   */
   function gradeWhiteboardSnapshot(base64Png) {
     if (!base64Png) {
       if (onToastCallback) onToastCallback("تعذّر التقاط صورة السبورة");
@@ -528,9 +717,6 @@
     );
   }
 
-  /**
-   * M3: Generate Dynamic Number-Changed Twin Problem via Gemini JSON
-   */
   async function generateTwinQuestion(q) {
     const cfg = getAiConfig();
     const endpoint = resolveEndpoint(cfg, false);
@@ -549,10 +735,7 @@
 
     const reqBody = JSON.stringify({
       contents: [{ role: "user", parts: [{ text: prompt }] }],
-      generationConfig: {
-        temperature: 0.4,
-        responseMimeType: "application/json"
-      }
+      generationConfig: { temperature: 0.4, responseMimeType: "application/json" }
     });
 
     try {
@@ -584,17 +767,11 @@
     }
   }
 
-  /**
-   * Real Live Connection Test for Admin Panel ("اختبار اتصال الـ AI الآن")
-   */
   async function testConnectionNow(overrideCfg) {
     const cfg = Object.assign({}, getAiConfig(), overrideCfg || {});
     const endpoint = resolveEndpoint(cfg, false);
     if (!endpoint.ok) {
-      return {
-        ok: false,
-        error: "لم يتم إدخال Gemini API Key أو رابط Proxy URL صالح بعد."
-      };
+      return { ok: false, error: "لم يتم إدخال Gemini API Key أو رابط Proxy URL صالح بعد." };
     }
 
     const testBody = JSON.stringify({
@@ -633,13 +810,7 @@
       if (!reply.trim()) {
         return { ok: false, latencyMs, via: endpoint.via, model: usedModel, error: "وصلت استجابة فارغة من الخادم" };
       }
-      return {
-        ok: true,
-        latencyMs,
-        via: endpoint.via,
-        model: usedModel,
-        reply: reply.trim()
-      };
+      return { ok: true, latencyMs, via: endpoint.via, model: usedModel, reply: reply.trim() };
     } catch (err) {
       return {
         ok: false,
@@ -660,6 +831,7 @@
     getAiConfig,
     saveAiConfig,
     testConnectionNow,
+    renderRichAiHtml: (txt) => formatAiMessageHtml(txt, false),
     setContextProvider: (fn) => { contextProvider = fn; },
     onPinExplanation: (fn) => { pinExplanationCallback = fn; },
     onToast: (fn) => { onToastCallback = fn; }

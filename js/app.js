@@ -925,19 +925,23 @@
 
     const mmPtHtml = TOOLS ? TOOLS.renderMolarMassWidgetHtml(ui.mmFormula, "PT") : "";
     const mmConvHtml = TOOLS ? TOOLS.renderMolarMassWidgetHtml(ui.mmFormula, "Conv") : "";
+    const IC = window.CHEM101_ICONS;
+    const ptIco = IC ? IC.svg("flask", 15) : "🧪";
+    const convIco = IC ? IC.svg("sliders", 15) : "📐";
+    const calcIco = IC ? IC.svg("calculator", 15) : "🧮";
 
     return `
       <div class="tools-panel">
-        <div class="tools-bar ${isOpen ? "open" : ""}">
+        <div class="tools-bar liquid-glass ${isOpen ? "open" : ""}">
           <span class="tools-bar-label">الأدوات المساعدة:</span>
           <button type="button" class="btn btn-sm ${ptOpen ? "btn-primary" : ""}" data-tool-toggle="pt">
-            🧪 الجدول الدوري وحاسبة الكتلة المولية
+            ${ptIco} <span>الجدول الدوري والكتلة المولية</span>
           </button>
           <button type="button" class="btn btn-sm ${convOpen ? "btn-primary" : ""}" data-tool-toggle="conv">
-            📐 التحويلات والثوابت ومحوّل الحرارة
+            ${convIco} <span>التحويلات والثوابت والحرارة</span>
           </button>
           <button type="button" class="btn btn-sm ${calcOpen ? "btn-primary" : ""}" id="btnToggleSciCalc">
-            🧮 الآلة الحاسبة العلمية
+            ${calcIco} <span>الآلة الحاسبة العلمية</span>
           </button>
         </div>
 
@@ -1141,25 +1145,38 @@
       `;
     }
 
-    // Quick Launch Strip
+    // Quick Launch Strip with Liquid Glass Squircle Icons
+    const IC = window.CHEM101_ICONS;
     const quickLaunchHtml = `
       <section class="quick-launch-strip">
         ${admFeat.reels !== false ? `
-          <button type="button" class="quick-mode-tile reels-tile" data-open-view="reels">
-            <strong><span>🎬 ريلز الأسئلة ⚡</span><span>→</span></strong>
+          <button type="button" class="quick-mode-tile reels-tile liquid-glass" data-open-view="reels">
+            <div style="display:flex;align-items:center;gap:10px;margin-bottom:2px;">
+              ${IC ? IC.squircle("reels", "rose", 19) : ""}
+              <strong style="flex:1;"><span>ريلز الأسئلة ⚡</span><span>→</span></strong>
+            </div>
             <span>تصفح عمودي سريع بلمسة واحدة مع عدّاد الكومبو 🔥</span>
           </button>
         ` : ""}
-        <button type="button" class="quick-mode-tile" id="btnOpenChallengeHub">
-          <strong><span>⚔️ أطوار التحدي والسرعة</span><span>→</span></strong>
+        <button type="button" class="quick-mode-tile liquid-glass" id="btnOpenChallengeHub">
+          <div style="display:flex;align-items:center;gap:10px;margin-bottom:2px;">
+            ${IC ? IC.squircle("swords", "amber", 19) : ""}
+            <strong style="flex:1;"><span>أطوار التحدي والسرعة</span><span>→</span></strong>
+          </div>
           <span>وضع النجاة 💀 • سباق 5 دقائق ⚡ • رابط تحدي الأصدقاء</span>
         </button>
-        <button type="button" class="quick-mode-tile" data-open-view="lab">
-          <strong><span>🧪 المختبر والبطاقات</span><span>→</span></strong>
+        <button type="button" class="quick-mode-tile liquid-glass" data-open-view="lab">
+          <div style="display:flex;align-items:center;gap:10px;margin-bottom:2px;">
+            ${IC ? IC.squircle("flask", "emerald", 19) : ""}
+            <strong style="flex:1;"><span>المختبر والبطاقات</span><span>→</span></strong>
+          </div>
           <span>موازن المعادلات • راسم الأفلاك • فلاش كاردز وتكرار متباعد</span>
         </button>
-        <button type="button" class="quick-mode-tile" data-open-view="analytics">
-          <strong><span>📊 تحليلاتي وورقة الإنقاذ</span><span>→</span></strong>
+        <button type="button" class="quick-mode-tile liquid-glass" data-open-view="analytics">
+          <div style="display:flex;align-items:center;gap:10px;margin-bottom:2px;">
+            ${IC ? IC.squircle("chart", "cyan", 19) : ""}
+            <strong style="flex:1;"><span>تحليلاتي وورقة الإنقاذ</span><span>→</span></strong>
+          </div>
           <span>توقع درجتك من 40 + خريطة الضعف + ملخص أخطائك PDF</span>
         </button>
       </section>
@@ -1190,7 +1207,8 @@
         <button type="button" class="section-card ${ch.isConcise ? "concise-card" : ""}"
           data-open-chapter="${ch.chapter}" data-bank-type="${bankType}">
           <div class="card-top">
-            <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
+            <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+              ${IC ? IC.chapterSquircle(ch.chapter) : ""}
               <span class="ch-num">Chapter ${ch.chapter}</span>
               ${ch.isConcise ? `<span class="badge-concise">مختصر ⚡ (${st.total} سؤالاً)</span>` : ""}
             </div>
@@ -1214,14 +1232,17 @@
     cardsHtml += `
       <button type="button" class="section-card special-mistakes" data-open-view="mistakes">
         <div class="card-top">
-          <span class="ch-num" style="background:var(--red-bg);color:var(--red);">قسم 9</span>
+          <div style="display:flex;gap:8px;align-items:center;">
+            ${IC ? IC.squircle("alert", "rose", 20) : ""}
+            <span class="ch-num" style="background:var(--red-bg);color:var(--red);">قسم 9</span>
+          </div>
           <div style="display:flex;gap:6px;align-items:center;">
             ${conciseMistakesCount > 0 ? `<span class="badge-concise">${conciseMistakesCount} مختصر ⚡</span>` : ""}
             <span class="badge-err">${mistakesCount} سؤال</span>
           </div>
         </div>
         <div>
-          <h3 class="card-title">🔴 أخطائي — نظام الإتقان الذكي + ورقة الإنقاذ</h3>
+          <h3 class="card-title">أخطائي — نظام الإتقان الذكي + ورقة الإنقاذ</h3>
           <div class="card-en">${state.smartMistakeMode ? "الوضع الذكي مفعّل: يتطلب الحل الصحيح مرتين متتاليتين (2/2) لإتقان السؤال" : "الوضع العادي مفعّل: يُحذف السؤال بعد حله صحيحاً مرة واحدة"}</div>
         </div>
         <div class="card-meta">
@@ -1233,14 +1254,17 @@
     cardsHtml += `
       <button type="button" class="section-card special-bookmarks" data-open-view="bookmarks">
         <div class="card-top">
-          <span class="ch-num" style="background:var(--amber-bg);color:var(--amber);">قسم 10</span>
+          <div style="display:flex;gap:8px;align-items:center;">
+            ${IC ? IC.squircle("star", "amber", 20) : ""}
+            <span class="ch-num" style="background:var(--amber-bg);color:var(--amber);">قسم 10</span>
+          </div>
           <div style="display:flex;gap:6px;align-items:center;">
             ${conciseBookmarksCount > 0 ? `<span class="badge-concise">${conciseBookmarksCount} مختصر ⚡</span>` : ""}
             <span class="badge-ok" style="background:var(--amber-bg);color:var(--amber);border-color:var(--amber-border);">${bookmarksCount} سؤال</span>
           </div>
         </div>
         <div>
-          <h3 class="card-title">⭐ الأسئلة المعلّمة (Bookmarked)</h3>
+          <h3 class="card-title">الأسئلة المعلّمة (Bookmarked)</h3>
           <div class="card-en">جميع الأسئلة التي علّمتها للمراجعة السريعة من البنوك الأساسية والمختصرة</div>
         </div>
         <div class="card-meta">
@@ -1253,7 +1277,10 @@
     cardsHtml += `
       <button type="button" class="section-card special-mock" id="btnStartMock">
         <div class="card-top">
-          <span class="ch-num">قسم 11 — محاكاة الفاينل (وضعان للاختبار)</span>
+          <div style="display:flex;gap:8px;align-items:center;">
+            ${IC ? IC.squircle("target", "cyan", 20) : ""}
+            <span class="ch-num">قسم 11 — محاكاة الفاينل (وضعان للاختبار)</span>
+          </div>
           <div style="display:flex;gap:6px;align-items:center;">
             ${hasUnfinishedMock ? `<span class="badge-streak">اختبار جارٍ محفوظ ↩</span>` : ""}
             <span class="badge-ok">أعلى درجة: ${bestMock}</span>
@@ -1683,15 +1710,18 @@
         </div>`;
     }
 
-    // M7: Pinned AI Explanation Card
+    // M7: Pinned AI Explanation Card (Rendered with Rich Markdown + KaTeX!)
     const pinnedTxt = state.pinnedAiExplanations && state.pinnedAiExplanations[q.id];
+    const m7BodyHtml = pinnedTxt
+      ? (AI && typeof AI.renderRichAiHtml === "function" ? AI.renderRichAiHtml(pinnedTxt) : escapeHtml(pinnedTxt))
+      : "";
     const m7Html = pinnedTxt ? `
-      <div class="m7-pinned-box">
-        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+      <div class="m7-pinned-box liquid-glass">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
           <strong style="color:var(--purple);font-size:13px;">📌 شرح هايزنبيرج المثبّت لهذا السؤال (M7):</strong>
-          <button type="button" class="btn btn-sm" id="btnUnpinM7" style="padding:2px 8px;font-size:11px;">إلغاء التثبيت ✕</button>
+          <button type="button" class="btn btn-sm" id="btnUnpinM7" style="padding:2px 8px;font-size:11px;border-radius:9999px;">إلغاء التثبيت ✕</button>
         </div>
-        <div style="line-height:1.75;white-space:pre-wrap;">${escapeHtml(pinnedTxt)}</div>
+        <div class="hz-markdown">${m7BodyHtml}</div>
       </div>` : "";
 
     const canAdvance = ui.pinnedQuestion ? list.length > 0 : ui.qIndex + 1 < list.length;

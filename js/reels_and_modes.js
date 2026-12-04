@@ -77,15 +77,21 @@
     }).join("");
 
     const hintText = window.CHEM101_TOOLS ? window.CHEM101_TOOLS.getSmartHint(q) : "";
+    const IC = window.CHEM101_ICONS;
+    const icoStar = IC ? IC.svg("star", 19) : "⭐";
+    const icoBulb = IC ? IC.svg("lightbulb", 19) : "💡";
+    const icoPen  = IC ? IC.svg("pen", 18) : "✏️";
+    const icoBot  = IC ? IC.svg("bot", 19) : "🤖";
+    const icoShare= IC ? IC.svg("share", 18) : "📤";
 
     return `
       <article class="reel-slide" data-slide-idx="${slideIdx}" data-qid="${escapeHtml(q.id)}">
         <div class="reel-side-rail">
-          <button type="button" class="reel-rail-btn ${isBookmarked ? "active" : ""}" data-reel-bm="${escapeHtml(q.id)}" title="علّم السؤال ⭐">⭐</button>
-          <button type="button" class="reel-rail-btn ${hintOpen ? "active" : ""}" data-reel-hint="${slideIdx}" title="تلميح بدون حرق 💡">💡</button>
-          <button type="button" class="reel-rail-btn" data-reel-wb="${escapeHtml(q.id)}" title="فتح السؤال مع سبورة الحل الكاملة ✏️">✏️</button>
-          <button type="button" class="reel-rail-btn" data-reel-ai="${escapeHtml(q.id)}" title="اسأل هايزنبيرج عن هذا السؤال 🤖">🤖</button>
-          <button type="button" class="reel-rail-btn" data-reel-share="${escapeHtml(q.id)}" title="إنشاء رابط تحدي 15 سؤالاً للأصدقاء 📤">📤</button>
+          <button type="button" class="reel-rail-btn liquid-glass-icon pill ${isBookmarked ? "active tone-amber" : ""}" data-reel-bm="${escapeHtml(q.id)}" title="علّم السؤال ⭐">${icoStar}</button>
+          <button type="button" class="reel-rail-btn liquid-glass-icon pill ${hintOpen ? "active tone-cyan" : ""}" data-reel-hint="${slideIdx}" title="تلميح بدون حرق 💡">${icoBulb}</button>
+          <button type="button" class="reel-rail-btn liquid-glass-icon pill" data-reel-wb="${escapeHtml(q.id)}" title="فتح السؤال مع سبورة الحل الكاملة ✏️">${icoPen}</button>
+          <button type="button" class="reel-rail-btn liquid-glass-icon pill tone-cyan" data-reel-ai="${escapeHtml(q.id)}" title="اسأل هايزنبيرج عن هذا السؤال 🤖">${icoBot}</button>
+          <button type="button" class="reel-rail-btn liquid-glass-icon pill" data-reel-share="${escapeHtml(q.id)}" title="إنشاء رابط تحدي 15 سؤالاً للأصدقاء 📤">${icoShare}</button>
         </div>
 
         <div style="max-width:740px;width:100%;margin:0 auto;">
