@@ -728,7 +728,7 @@
     }
 
     const unresolvedCount = errorReports.filter(r => !r.resolved).length;
-    const aiCfg = window.CHEM101_AI ? window.CHEM101_AI.getAiConfig() : { enabled: true, mode: "auto", proxyUrl: "", apiKey: "", model: "gemini-2.5-flash" };
+    const aiCfg = window.CHEM101_AI ? window.CHEM101_AI.getAiConfig() : { enabled: true, mode: "auto", proxyUrl: "", apiKey: "", model: "gemini-3.5-flash" };
     const { chapters, conciseChapters } = appCallbacks.getCollections();
 
     let tabBodyHtml = "";
@@ -762,9 +762,9 @@
             <div>
               <label style="font-size:12.5px;font-weight:700;display:block;margin-bottom:4px;">نموذج Gemini:</label>
               <select class="input mono" id="admAiModel">
-                <option value="gemini-2.5-flash" ${aiCfg.model === "gemini-2.5-flash" ? "selected" : ""}>gemini-2.5-flash (سريع وموصى به)</option>
-                <option value="gemini-2.5-pro" ${aiCfg.model === "gemini-2.5-pro" ? "selected" : ""}>gemini-2.5-pro</option>
-                <option value="gemini-2.0-flash" ${aiCfg.model === "gemini-2.0-flash" ? "selected" : ""}>gemini-2.0-flash</option>
+                <option value="gemini-3.5-flash" ${aiCfg.model === "gemini-3.5-flash" ? "selected" : ""}>gemini-3.5-flash (سريع وذكي — موصى به)</option>
+                <option value="gemini-3.5-flash-lite" ${aiCfg.model === "gemini-3.5-flash-lite" ? "selected" : ""}>gemini-3.5-flash-lite (فائق السرعة)</option>
+                <option value="gemini-3.1-pro-preview" ${aiCfg.model === "gemini-3.1-pro-preview" ? "selected" : ""}>gemini-3.1-pro-preview</option>
               </select>
             </div>
           </div>

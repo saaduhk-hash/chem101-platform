@@ -20,7 +20,7 @@
     mode: "auto", // "auto" | "proxy" | "direct"
     proxyUrl: DEFAULT_PUBLIC_PROXY_URL,
     apiKey: "",   // Stored locally ONLY if owner enters it in Admin Panel; NEVER hardcoded in code
-    model: "gemini-2.5-flash"
+    model: "gemini-3.5-flash"
   };
 
   try {
@@ -28,6 +28,8 @@
     if (raw) {
       const parsed = JSON.parse(raw);
       if (parsed && typeof parsed === "object") {
+        // Auto-migrate retired gemini-2.5-flash default to active gemini-3.5-flash
+        if (parsed.model === "gemini-2.5-flash") parsed.model = "gemini-3.5-flash";
         aiConfig = Object.assign({}, aiConfig, parsed);
         // If code ships a new DEFAULT_PUBLIC_PROXY_URL and stored proxyUrl was empty, adopt it automatically!
         if (!aiConfig.proxyUrl && DEFAULT_PUBLIC_PROXY_URL) {
@@ -52,9 +54,10 @@
     return Object.assign({}, aiConfig);
   }
 
-  function resolveEndpoint(cfg, stream) {
+  function resolveEndpoint(cfg, stream, overrideModel) {
     const c = cfg || getAiConfig();
-    const model = (c.model || "gemini-2.5-flash").trim();
+    const rawM = overrideModel || c.model || "gemini-3.5-flash";
+    const model = (rawM === "gemini-2.5-flash" ? "gemini-3.5-flash" : rawM).trim();
     const hasKey = !!(c.apiKey && c.apiKey.trim().length > 10);
     const hasProxy = !!(c.proxyUrl && c.proxyUrl.trim().startsWith("http"));
 
@@ -170,7 +173,7 @@
           <div class="brand-icon" style="width:34px;height:34px;font-size:16px;background:linear-gradient(135deg,#0284c7,#6366f1);">🤖</div>
           <div>
             <div style="font-weight:700;font-size:14.5px;">هايزنبيرج — المعلّم الذكي</div>
-            <div style="font-size:11px;color:var(--text-muted);" id="hzSubStatus">مدعوم بـ Gemini 2.5 Flash • مدرك لسؤالك الحالي</div>
+            <div style="font-size:11px;color:var(--text-muted);" id="hzSubStatus">مدعوم بـ Gemini 3.5 Flash • مدرك لسؤالك الحالي</div>
           </div>
         </div>
         <div style="display:flex;gap:5px;">
@@ -408,12 +411,24 @@
 
     let fullReply = "";
     try {
-      const resp = await fetch(endpoint.url, {
+      let resp = await fetch(endpoint.url, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(payload),
         signal: abortCtrl.signal
       });
+
+      if ((resp.status === 404 || resp.status === 503 || resp.status === 429) && endpoint.model !== "gemini-3.5-flash-lite") {
+        const fbEndpoint = resolveEndpoint(cfg, true, "gemini-3.5-flash-lite");
+        if (fbEndpoint.ok) {
+          resp = await fetch(fbEndpoint.url, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload),
+            signal: abortCtrl.signal
+          });
+        }
+      }
 
       if (!resp.ok) {
         let errDetail = `HTTP ${resp.status}`;
@@ -532,18 +547,26 @@
 أرجع النتيجة بصيغة JSON فقط بهذا الشكل الدقيق بدون أي نص إضافي:
 {"question":"...","options":["...","...","...","..."],"answer":0,"explanation_ar":"..."}`;
 
+    const reqBody = JSON.stringify({
+      contents: [{ role: "user", parts: [{ text: prompt }] }],
+      generationConfig: {
+        temperature: 0.4,
+        responseMimeType: "application/json"
+      }
+    });
+
     try {
-      const resp = await fetch(endpoint.url, {
+      let resp = await fetch(endpoint.url, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          contents: [{ role: "user", parts: [{ text: prompt }] }],
-          generationConfig: {
-            temperature: 0.4,
-            responseMimeType: "application/json"
-          }
-        })
+        body: reqBody
       });
+      if ((resp.status === 404 || resp.status === 503 || resp.status === 429) && endpoint.model !== "gemini-3.5-flash-lite") {
+        const fb = resolveEndpoint(cfg, false, "gemini-3.5-flash-lite");
+        if (fb.ok) {
+          resp = await fetch(fb.url, { method: "POST", headers: { "Content-Type": "application/json" }, body: reqBody });
+        }
+      }
       if (!resp.ok) {
         const errTxt = await resp.text();
         throw new Error(`HTTP ${resp.status}: ${errTxt.slice(0, 140)}`);
@@ -574,19 +597,28 @@
       };
     }
 
+    const testBody = JSON.stringify({
+      contents: [{
+        role: "user",
+        parts: [{ text: "رد بجملة عربية قصيرة واحدة فقط تؤكد أنك هايزنبيرج مساعد الكيمياء CHEM 101 وتعمل بنجاح." }]
+      }],
+      generationConfig: { maxOutputTokens: 80, temperature: 0.2 }
+    });
     const t0 = performance.now();
     try {
-      const resp = await fetch(endpoint.url, {
+      let usedModel = endpoint.model;
+      let resp = await fetch(endpoint.url, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          contents: [{
-            role: "user",
-            parts: [{ text: "رد بجملة عربية قصيرة واحدة فقط تؤكد أنك هايزنبيرج مساعد الكيمياء CHEM 101 وتعمل بنجاح." }]
-          }],
-          generationConfig: { maxOutputTokens: 80, temperature: 0.2 }
-        })
+        body: testBody
       });
+      if ((resp.status === 404 || resp.status === 503 || resp.status === 429) && endpoint.model !== "gemini-3.5-flash-lite") {
+        const fb = resolveEndpoint(cfg, false, "gemini-3.5-flash-lite");
+        if (fb.ok) {
+          usedModel = fb.model;
+          resp = await fetch(fb.url, { method: "POST", headers: { "Content-Type": "application/json" }, body: testBody });
+        }
+      }
       const latencyMs = Math.round(performance.now() - t0);
       if (!resp.ok) {
         let msg = `HTTP ${resp.status}`;
@@ -594,18 +626,18 @@
           const j = await resp.json();
           msg = (j.error && (j.error.message || j.error)) || JSON.stringify(j);
         } catch (e) {}
-        return { ok: false, latencyMs, via: endpoint.via, model: endpoint.model, error: msg };
+        return { ok: false, latencyMs, via: endpoint.via, model: usedModel, error: msg };
       }
       const data = await resp.json();
       const reply = (data.candidates && data.candidates[0] && data.candidates[0].content && data.candidates[0].content.parts && data.candidates[0].content.parts[0].text) || "";
       if (!reply.trim()) {
-        return { ok: false, latencyMs, via: endpoint.via, model: endpoint.model, error: "وصلت استجابة فارغة من الخادم" };
+        return { ok: false, latencyMs, via: endpoint.via, model: usedModel, error: "وصلت استجابة فارغة من الخادم" };
       }
       return {
         ok: true,
         latencyMs,
         via: endpoint.via,
-        model: endpoint.model,
+        model: usedModel,
         reply: reply.trim()
       };
     } catch (err) {
