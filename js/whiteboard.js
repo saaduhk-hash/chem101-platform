@@ -370,6 +370,12 @@
             title="وضع قلم الآيباد فقط (Apple Pencil Only) — يتجاهل راحة اليد واللمس بالإصبع">
             ✒️ <span>Apple Pencil</span>
           </button>
+          <button type="button" class="wb-tool-btn" id="wbBtnVisionGrade"
+            title="تصحيح خطوات خط يدك بالذكاء الاصطناعي (Gemini Vision — M9)"
+            style="border-color:rgba(99,102,241,0.45);color:var(--purple);">
+            👁 <span>صحّح خطي بالـ AI</span>
+          </button>
+          <button type="button" class="wb-icon-btn" id="wbBtnResetZoom" title="إعادة التكبير إلى 100%" style="display:none;">100%</button>
           <button type="button" class="wb-icon-btn" id="wbBtnUndo" title="تراجع (Undo)" ${canUndo ? "" : "disabled"}>↩</button>
           <button type="button" class="wb-icon-btn" id="wbBtnRedo" title="إعادة (Redo)" ${canRedo ? "" : "disabled"}>↪</button>
           <button type="button" class="wb-icon-btn" id="wbBtnExpand" title="إضافة مساحة حل إضافية أسفل السؤال">+ مساحة</button>
@@ -488,15 +494,39 @@
       return activeController;
     }
 
-    // Active Pointer Drawing State
+    // Active Multi-Touch & Pointer Drawing State (GoodNotes Two-Finger Gesture Support)
+    const activePointers = new Map(); // pointerId -> { x, y, type }
     let activePointerId = null;
     let currentStroke = null;
+    let strokeStartedAt = 0;
+    let gestureMode = false;
+    let lastGestureMidY = 0;
+    let startPinchDist = 0;
+    let zoomScale = 1;
+    let startZoomScale = 1;
     let rafPending = false;
+
+    function applyZoomTransform() {
+      const btnZoom = document.getElementById("wbBtnResetZoom");
+      if (zoomScale > 1.02) {
+        stageEl.style.transform = `scale(${zoomScale.toFixed(3)})`;
+        stageEl.style.transformOrigin = "center top";
+        if (btnZoom) {
+          btnZoom.style.display = "inline-flex";
+          btnZoom.textContent = `${Math.round(zoomScale * 100)}%`;
+        }
+      } else {
+        zoomScale = 1;
+        stageEl.style.transform = "";
+        stageEl.style.transformOrigin = "";
+        if (btnZoom) btnZoom.style.display = "none";
+      }
+    }
 
     function getCanvasPoint(ev) {
       const rect = canvasEl.getBoundingClientRect();
-      const x = round1(ev.clientX - rect.left);
-      const y = round1(ev.clientY - rect.top);
+      const x = round1((ev.clientX - rect.left) / zoomScale);
+      const y = round1((ev.clientY - rect.top) / zoomScale);
       let p = 0.5;
       if (ev.pointerType === "pen" && typeof ev.pressure === "number" && ev.pressure > 0) {
         p = round2(ev.pressure);
@@ -506,9 +536,55 @@
       return [x, y, p];
     }
 
+    function getTwoFingerMetrics() {
+      const pts = Array.from(activePointers.values());
+      if (pts.length < 2) return null;
+      const p1 = pts[0], p2 = pts[1];
+      return {
+        midX: (p1.x + p2.x) / 2,
+        midY: (p1.y + p2.y) / 2,
+        dist: Math.max(10, Math.hypot(p2.x - p1.x, p2.y - p1.y))
+      };
+    }
+
     function onPointerDown(e) {
       if (e.button !== undefined && e.button !== 0 && e.pointerType === "mouse") return;
-      // Palm Rejection: Apple Pencil Only mode
+      activePointers.set(e.pointerId, { x: e.clientX, y: e.clientY, type: e.pointerType });
+
+      // TWO-FINGER GESTURE (activePointers.size >= 2):
+      // Immediately halt drawing, cancel stray accidental touch stroke, enable Pan/Scroll & Pinch-to-Zoom!
+      if (activePointers.size >= 2) {
+        e.preventDefault();
+        gestureMode = true;
+        if (activePointerId !== null) {
+          try { canvasEl.releasePointerCapture(activePointerId); } catch (err) {}
+          activePointerId = null;
+        }
+        if (currentStroke) {
+          const elapsed = performance.now() - strokeStartedAt;
+          if (currentStroke.points.length > 16 && elapsed > 420) {
+            // Long deliberate stroke before 2nd finger touched: trim last 2 jitter points & save
+            currentStroke.points = currentStroke.points.slice(0, -2);
+            rec.strokes.push(currentStroke);
+            persistQuestionStrokes(qid);
+            updateToolbarButtons();
+          }
+          // Otherwise discard completely so zero stray dot/scribble appears!
+          currentStroke = null;
+          redrawAll();
+        }
+        const m = getTwoFingerMetrics();
+        if (m) {
+          lastGestureMidY = m.midY;
+          startPinchDist = m.dist;
+          startZoomScale = zoomScale;
+        }
+        return;
+      }
+
+      if (gestureMode) return;
+
+      // Single pointer (activePointers.size === 1): check Palm Rejection (Apple Pencil Only)
       if (prefs.pencilOnly && e.pointerType !== "pen") {
         return;
       }
@@ -516,6 +592,7 @@
 
       e.preventDefault();
       activePointerId = e.pointerId;
+      strokeStartedAt = performance.now();
       try { canvasEl.setPointerCapture(e.pointerId); } catch (err) {}
 
       const pt = getCanvasPoint(e);
@@ -531,6 +608,34 @@
     }
 
     function onPointerMove(e) {
+      if (activePointers.has(e.pointerId)) {
+        activePointers.set(e.pointerId, { x: e.clientX, y: e.clientY, type: e.pointerType });
+      }
+
+      // Handle Two-Finger Pan/Scroll + Pinch-to-Zoom smoothly
+      if (activePointers.size >= 2 || gestureMode) {
+        if (activePointers.size >= 2) {
+          e.preventDefault();
+          const m = getTwoFingerMetrics();
+          if (m) {
+            const deltaY = lastGestureMidY - m.midY;
+            if (Math.abs(deltaY) > 0.5) {
+              window.scrollBy(0, deltaY);
+            }
+            lastGestureMidY = m.midY;
+
+            if (startPinchDist > 20) {
+              const ratio = m.dist / startPinchDist;
+              if (Math.abs(ratio - 1) > 0.06) {
+                zoomScale = Math.max(1, Math.min(2.4, startZoomScale * ratio));
+                applyZoomTransform();
+              }
+            }
+          }
+        }
+        return;
+      }
+
       if (activePointerId === null || e.pointerId !== activePointerId || !currentStroke) return;
       if (prefs.pencilOnly && e.pointerType !== "pen") return;
       e.preventDefault();
@@ -545,7 +650,6 @@
         const prev = pts[pts.length - 1];
         const dx = pt[0] - prev[0];
         const dy = pt[1] - prev[1];
-        // Filter sub-pixel jitter (< 1.2px) to keep vector JSON ultra-lightweight
         if (dx * dx + dy * dy >= 1.44) {
           pts.push(pt);
         }
@@ -561,21 +665,30 @@
     }
 
     function finishPointer(e) {
+      activePointers.delete(e.pointerId);
+      if (activePointers.size === 0) {
+        gestureMode = false;
+      }
       if (activePointerId === null || e.pointerId !== activePointerId) return;
       try { canvasEl.releasePointerCapture(e.pointerId); } catch (err) {}
       activePointerId = null;
 
-      if (currentStroke && currentStroke.points.length > 0) {
+      if (currentStroke && currentStroke.points.length > 0 && !gestureMode) {
         rec.strokes.push(currentStroke);
         redoStacks[qid] = []; // Clear redo history upon new stroke
         persistQuestionStrokes(qid);
         currentStroke = null;
         redrawAll();
         updateToolbarButtons();
+      } else {
+        currentStroke = null;
+        redrawAll();
       }
     }
 
     function onPointerCancel(e) {
+      activePointers.delete(e.pointerId);
+      if (activePointers.size === 0) gestureMode = false;
       if (activePointerId === null || e.pointerId !== activePointerId) return;
       activePointerId = null;
       currentStroke = null;
@@ -714,7 +827,33 @@
       const btnClose = document.getElementById("wbBtnClose");
       if (btnClose) {
         btnClose.addEventListener("click", () => {
+          zoomScale = 1;
+          stageEl.style.transform = "";
           if (typeof onClose === "function") onClose();
+        });
+      }
+
+      // Reset Zoom button
+      const btnResetZoom = document.getElementById("wbBtnResetZoom");
+      if (btnResetZoom) {
+        btnResetZoom.addEventListener("click", () => {
+          zoomScale = 1;
+          applyZoomTransform();
+        });
+      }
+
+      // M9: AI Vision Whiteboard Grader button
+      const btnVision = document.getElementById("wbBtnVisionGrade");
+      if (btnVision) {
+        btnVision.addEventListener("click", () => {
+          if (rec.strokes.length === 0) {
+            if (onToast) onToast("اكتب خطوات حلك على السبورة أولاً ثم اضغط لتصحيحها بالـ AI ✏️");
+            return;
+          }
+          if (window.CHEM101_AI && typeof window.CHEM101_AI.gradeWhiteboardSnapshot === "function") {
+            const snap = captureVisionSnapshotBase64(qid, logicalW, logicalH, rec.strokes);
+            window.CHEM101_AI.gradeWhiteboardSnapshot(snap);
+          }
         });
       }
     }
@@ -819,6 +958,39 @@
     }
   }
 
+  /**
+   * Captures a clean, high-contrast PNG base64 string of the student's handwritten strokes
+   * for Gemini Vision M9 step-by-step grading.
+   */
+  function captureVisionSnapshotBase64(qid, w, h, strokes) {
+    try {
+      const width = Math.max(480, w || 680);
+      const height = Math.max(320, h || 420);
+      const out = document.createElement("canvas");
+      out.width = width * 1.5;
+      out.height = height * 1.5;
+      const octx = out.getContext("2d");
+      octx.scale(1.5, 1.5);
+      octx.fillStyle = "#ffffff";
+      octx.fillRect(0, 0, width, height);
+
+      const inkCanvas = document.createElement("canvas");
+      inkCanvas.width = width * 1.5;
+      inkCanvas.height = height * 1.5;
+      const ictx = inkCanvas.getContext("2d");
+      ictx.scale(1.5, 1.5);
+      const list = strokes || (memoryStore[qid] ? memoryStore[qid].strokes : []);
+      for (let i = 0; i < list.length; i++) {
+        drawVectorStroke(ictx, list[i], width, "light");
+      }
+      octx.drawImage(inkCanvas, 0, 0, width, height);
+      const dataUrl = out.toDataURL("image/png");
+      return dataUrl.replace(/^data:image\/png;base64,/, "");
+    } catch (e) {
+      return null;
+    }
+  }
+
   window.CHEM101_WB = {
     hasDrawing,
     getStrokeCount,
@@ -826,6 +998,7 @@
     renderToolbarHtml,
     mount,
     unmountActive,
+    captureVisionSnapshotBase64,
     refreshTheme: () => {
       if (activeController && typeof activeController.redraw === "function") {
         activeController.redraw();

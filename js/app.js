@@ -6,22 +6,21 @@
   const ELEMENTS = window.CHEM101_ELEMENTS || [];
   const WB = window.CHEM101_WB;
   const TOOLS = window.CHEM101_TOOLS;
+  const FOCUS = window.CHEM101_FOCUS;
+  const WEAPONS = window.CHEM101_WEAPONS;
+  const AI = window.CHEM101_AI;
+  const ANALYTICS = window.CHEM101_ANALYTICS;
+  const ADMIN = window.CHEM101_ADMIN;
+  const MODES = window.CHEM101_MODES;
+
   const MOCK_DISTRIBUTION = { 1: 1, 2: 4, 3: 5, 4: 3, 5: 3, 6: 4, 7: 10, 8: 10 };
 
-  // Build flat lookup map by question ID (Read-Only reference to both Main & Concise banks)
+  // Build flat lookup map by question ID (Read-Only reference to source data; Admin overrides apply in-memory)
   const QUESTION_MAP = {};
-  const CHAPTER_INDEX_MAP = {}; // { qid: indexInMainChapter }
-  const CONCISE_INDEX_MAP = {}; // { qid: indexInConciseChapter }
+  const CHAPTER_INDEX_MAP = {};
+  const CONCISE_INDEX_MAP = {};
   let TOTAL_MAIN_QUESTIONS = 0;
   let TOTAL_CONCISE_QUESTIONS = 0;
-
-  CHAPTERS.forEach(ch => {
-    ch.questions.forEach((q, idx) => {
-      QUESTION_MAP[q.id] = q;
-      CHAPTER_INDEX_MAP[q.id] = idx;
-      TOTAL_MAIN_QUESTIONS++;
-    });
-  });
 
   // Build normalized read-only view of window.CONCISE_BANKS without mutating source data
   const CONCISE_CHAPTERS = [];
@@ -39,7 +38,7 @@
       const optsArr = optKeys.map(k => rq.options[k]);
       const corrLetter = String(rq.correct || "A").trim().toUpperCase();
       const ansIdx = Math.max(0, optKeys.indexOf(corrLetter));
-      const normQ = {
+      return {
         id: rq.id,
         chapter: Number(rq.chapter) || chNum,
         qnum: idx + 1,
@@ -50,10 +49,6 @@
         explanation_ar: rq.explanation_ar,
         isConcise: true
       };
-      QUESTION_MAP[normQ.id] = normQ;
-      CONCISE_INDEX_MAP[normQ.id] = idx;
-      TOTAL_CONCISE_QUESTIONS++;
-      return normQ;
     });
     CONCISE_CHAPTERS.push({
       chapter: chNum,
@@ -65,7 +60,29 @@
       questions: normQs
     });
   }
-  const TOTAL_QUESTIONS = TOTAL_MAIN_QUESTIONS;
+
+  function rebuildQuestionIndexes() {
+    if (ADMIN) {
+      ADMIN.applyOverridesToRuntime(CHAPTERS, CONCISE_CHAPTERS, QUESTION_MAP);
+    }
+    TOTAL_MAIN_QUESTIONS = 0;
+    TOTAL_CONCISE_QUESTIONS = 0;
+    CHAPTERS.forEach(ch => {
+      ch.questions.forEach((q, idx) => {
+        QUESTION_MAP[q.id] = q;
+        CHAPTER_INDEX_MAP[q.id] = idx;
+        TOTAL_MAIN_QUESTIONS++;
+      });
+    });
+    CONCISE_CHAPTERS.forEach(ch => {
+      ch.questions.forEach((q, idx) => {
+        QUESTION_MAP[q.id] = q;
+        CONCISE_INDEX_MAP[q.id] = idx;
+        TOTAL_CONCISE_QUESTIONS++;
+      });
+    });
+  }
+  rebuildQuestionIndexes();
 
   // ========================================================
   // Persistence: localStorage (try/catch) + IndexedDB backup
@@ -84,17 +101,35 @@
       bankVersion: 2,
       deviceId: generateDeviceId(),
       theme: "dark",
-      answered: {},           // { qid: { chosen: idx, correct: bool } }
-      mistakes: {},           // { qid: true }
-      mistakeStreak: {},      // { qid: 0 | 1 } consecutive correct solves in Smart Mastery Mode
-      smartMistakeMode: true, // true = 2 consecutive solves required, false = 1 solve removes
-      bookmarks: {},          // { qid: true }
-      activeBankTab: "main",  // "main" | "concise"
-      lastChapterPos: {},     // { [chNum]: { qId, qnum, allIdx, ts } }
-      lastConcisePos: {},     // { [chNum]: { qId, qnum, allIdx, ts } }
-      mockHistory: [],        // [{ date, score, total, mode, source, durationSec, perChapter }]
-      activeMockSession: null,// Persisted active mock exam across browser Refresh!
-      lastActiveView: "dashboard"
+      answered: {},
+      mistakes: {},
+      mistakeStreak: {},
+      smartMistakeMode: true,
+      bookmarks: {},
+      activeBankTab: "main",
+      lastChapterPos: {},
+      lastConcisePos: {},
+      mockHistory: [],
+      activeMockSession: null,
+      lastActiveView: "dashboard",
+      // Super-Platform Persistent Study State
+      gamification: {
+        xp: 0,
+        streak: 0,
+        lastStudyDate: null,
+        freezeWeekUsed: null,
+        dailyGoal: 25,
+        dailyCounts: {},
+        combo: 0,
+        bestCombo: 0,
+        badges: {},
+        bestSuddenDeath: 0,
+        bestBlitz5m: 0
+      },
+      mistakeReasons: {},       // M4: { [qid]: reasonId }
+      pinnedAiExplanations: {}, // M7: { [qid]: markdownStr }
+      questionTimings: {},      // M10 + #44: { [qid]: { sec, correct } }
+      anki: {}                  // #21/#25: { [qid]: { reps, intervalDays, ease, dueAt, lastRated } }
     };
   }
 
@@ -115,6 +150,15 @@
     if (!st.lastConcisePos || typeof st.lastConcisePos !== "object") st.lastConcisePos = {};
     if (st.activeBankTab !== "concise" && st.activeBankTab !== "main") st.activeBankTab = "main";
     if (!Array.isArray(st.mockHistory)) st.mockHistory = [];
+    if (!st.gamification || typeof st.gamification !== "object") {
+      st.gamification = createDefaultState().gamification;
+    } else {
+      st.gamification = Object.assign(createDefaultState().gamification, st.gamification);
+    }
+    if (!st.mistakeReasons || typeof st.mistakeReasons !== "object") st.mistakeReasons = {};
+    if (!st.pinnedAiExplanations || typeof st.pinnedAiExplanations !== "object") st.pinnedAiExplanations = {};
+    if (!st.questionTimings || typeof st.questionTimings !== "object") st.questionTimings = {};
+    if (!st.anki || typeof st.anki !== "object") st.anki = {};
     return st;
   }
 
@@ -132,9 +176,7 @@
   }
 
   function saveToLocalStorage(st) {
-    try {
-      window.localStorage.setItem(LS_KEY, JSON.stringify(st));
-    } catch (e) {}
+    try { window.localStorage.setItem(LS_KEY, JSON.stringify(st)); } catch (e) {}
   }
 
   function openIDB() {
@@ -144,9 +186,7 @@
         const req = window.indexedDB.open(IDB_NAME, 1);
         req.onupgradeneeded = () => {
           const db = req.result;
-          if (!db.objectStoreNames.contains(IDB_STORE)) {
-            db.createObjectStore(IDB_STORE);
-          }
+          if (!db.objectStoreNames.contains(IDB_STORE)) db.createObjectStore(IDB_STORE);
         };
         req.onsuccess = () => resolve(req.result);
         req.onerror = () => reject(req.error);
@@ -176,43 +216,64 @@
   }
 
   // ========================================================
-  // UI State
+  // UI Runtime State
   // ========================================================
   const ui = {
-    view: "dashboard",     // dashboard | chapter | mistakes | bookmarks | mock | mock_result
-    chapterBank: "main",   // "main" | "concise"
+    view: "dashboard",     // dashboard | chapter | mistakes | bookmarks | custom_queue | reels | lab | analytics | mock | mock_result
+    chapterBank: "main",
     chapterNum: 1,
-    filter: "all",         // all | unanswered | mistakes | bookmarked
-    sourceFilter: "all",   // all | main | concise (inside mistakes / bookmarks)
+    filter: "all",         // all | unanswered | mistakes | bookmarked | stars3
+    sourceFilter: "all",   // all | main | concise
     qIndex: 0,
     selectedOpt: null,
     checked: false,
-    pinnedQuestion: null,  // Keeps just-checked question visible even if removed from filter list
-    lastMasteryStatus: null, // { type: "progress"|"mastered_smart"|"mastered_normal", streak: 1|2 }
+    pinnedQuestion: null,
+    lastMasteryStatus: null,
     hintOpen: false,
     wbOpen: false,
     wbHideSavedPeek: false,
-    activeTool: null,      // null | "pt" | "conv"
+    skipGridOpen: false,   // #10 Quick Skip & Jump Grid
+    // M1–M10 Weapons UI State
+    m1GlossEnabled: true,  // M1 Smart Partial Glossing active by default on scientific terms
+    m2Open: false,         // M2 3-Line Deconstructor
+    m3Loading: false,
+    m3TwinData: null,      // { question, options, answer, explanation_ar, chosenOpt }
+    m6DiffOpen: false,     // M6 Side-by-Side Trap Diff
+    shuffleOptions: false, // #8 Option Shuffle toggle
+    optionPermMap: {},     // { [qid]: [0,1,2,3] }
+    stepRevealMode: false, // #11 Progressive Step-by-Step explanation reveal
+    stepRevealCount: 1,
+    questionOpenedAtMs: Date.now(),
+    lastOpenedQid: null,
+    reportTargetQ: null,
+    // Custom Challenge Queue (#6 Sudden Death, #7 Blitz 5m, #95 Friend Challenge, #21 Anki)
+    customQueueTitle: "",
+    customQueueMode: "",   // "sudden_death" | "blitz" | "friend_challenge" | "anki"
+    customQueueList: [],
+    customQueueScore: 0,
+    blitzEndTimeMs: 0,
+    // Helper tools
+    activeTool: null,
     ptQuery: "",
     ptSelectedZ: 6,
-    mmFormula: "",         // Shared Instant Molar Mass input across PT & Conversions
+    mmFormula: "",
     tempC: "25",
     tempK: "298.15",
     tempF: "77.00",
-    // Mock exam setup & runtime state
-    setupMockMode: "real", // "real" | "practice"
-    setupMockSource: "main", // "main" | "concise"
+    // Mock exam
+    setupMockMode: "real",
+    setupMockSource: "main",
     setupDurationMin: 120,
-    mockMode: "real",      // "real" | "practice"
-    mockSource: "main",    // "main" | "concise"
+    mockMode: "real",
+    mockSource: "main",
     mockDurationMin: 120,
     mockStartedAtMs: 0,
     mockEndTimeMs: 0,
     mockRemainingSec: 7200,
     mockQuestions: [],
-    mockAnswers: {},       // { idx: chosenOptIdx }
-    mockChecked: {},       // { idx: true } (used in Practice Mode)
-    mockFlagged: {},       // { idx: true } (exam review flag)
+    mockAnswers: {},
+    mockChecked: {},
+    mockFlagged: {},
     mockIdx: 0,
     mockResult: null
   };
@@ -232,9 +293,7 @@
     const mins = Math.floor((s % 3600) / 60);
     const secs = s % 60;
     const pad = n => String(n).padStart(2, "0");
-    return hrs > 0
-      ? `${pad(hrs)}:${pad(mins)}:${pad(secs)}`
-      : `${pad(mins)}:${pad(secs)}`;
+    return hrs > 0 ? `${pad(hrs)}:${pad(mins)}:${pad(secs)}` : `${pad(mins)}:${pad(secs)}`;
   }
 
   function syncActiveMockToState() {
@@ -312,7 +371,7 @@
     }, 1000);
   }
 
-  // Initialize state from localStorage / IndexedDB
+  // Hydrate State
   const lsLoaded = loadFromLocalStorage();
   if (lsLoaded) {
     state = migrateState(Object.assign(createDefaultState(), lsLoaded));
@@ -339,22 +398,8 @@
     restoreMockFromSession(state.activeMockSession);
   }
 
-  if (WB && typeof WB.onHydrate === "function") {
-    WB.onHydrate(() => {
-      if (ui.view !== "dashboard") render();
-    });
-  }
-  if (TOOLS && typeof TOOLS.onCalculatorToggle === "function") {
-    TOOLS.onCalculatorToggle((isOpen) => {
-      const btn = document.getElementById("btnToggleSciCalc");
-      if (btn) btn.classList.toggle("btn-primary", isOpen);
-      const topBtn = document.getElementById("btnTopCalc");
-      if (topBtn) topBtn.classList.toggle("btn-primary", isOpen);
-    });
-  }
-
   // ========================================================
-  // Helpers
+  // Helpers & Formatting
   // ========================================================
   function showToast(msg) {
     const el = document.getElementById("toast");
@@ -362,21 +407,24 @@
     el.textContent = msg;
     el.classList.add("show");
     clearTimeout(window.__toastTimer);
-    window.__toastTimer = setTimeout(() => el.classList.remove("show"), 2600);
+    window.__toastTimer = setTimeout(() => el.classList.remove("show"), 2900);
   }
 
   function escapeHtml(str) {
-    return String(str)
+    return String(str == null ? "" : str)
       .replace(/&/g, "&amp;")
       .replace(/</g, "&lt;")
       .replace(/>/g, "&gt;")
       .replace(/"/g, "&quot;");
   }
 
-  function formatChemHtml(str) {
+  function formatChemHtml(str, useGlossing) {
     let s = escapeHtml(str);
     s = s.replace(/([A-Za-z\)])(\d+)(?![A-Za-z]*=)/g, "$1<sub>$2</sub>");
     s = s.replace(/10\^(-?\d+)/g, "10<sup>$1</sup>");
+    if (useGlossing && WEAPONS) {
+      s = WEAPONS.applyPartialGlossingToHtml(s);
+    }
     return s;
   }
 
@@ -387,9 +435,55 @@
     if (WB && typeof WB.refreshTheme === "function") WB.refreshTheme();
   }
 
+  function applyAdminSiteSettingsToDom() {
+    if (!ADMIN) return;
+    const s = ADMIN.getSettings();
+    const annBar = document.getElementById("adminAnnouncementBar");
+    if (annBar) {
+      if (s.announcementEnabled && s.announcementText) {
+        annBar.style.display = "block";
+        annBar.textContent = "📢 " + s.announcementText;
+      } else {
+        annBar.style.display = "none";
+      }
+    }
+    const sig = document.getElementById("footerSigName");
+    if (sig) sig.textContent = s.signatureName || "سعد";
+
+    const f = s.features || {};
+    const fab = document.getElementById("heisenbergFab");
+    if (fab) fab.style.display = f.aiTutor === false ? "none" : "inline-flex";
+    const prayerPill = document.getElementById("prayerStatusPill");
+    if (prayerPill) prayerPill.style.display = f.prayerBar === false ? "none" : "inline-flex";
+    const navReels = document.getElementById("btnNavReels");
+    if (navReels) navReels.style.display = f.reels === false ? "none" : "inline-flex";
+    const streakPill = document.getElementById("topStreakPill");
+    const xpPill = document.getElementById("topXpPill");
+    if (streakPill) streakPill.style.display = f.gamification === false ? "none" : "inline-flex";
+    if (xpPill) xpPill.style.display = f.gamification === false ? "none" : "inline-flex";
+  }
+
   function updateTopbar() {
     const badge = document.getElementById("deviceBadge");
     if (badge) badge.textContent = state.deviceId;
+    const g = state.gamification || {};
+    const streakEl = document.getElementById("topStreakPill");
+    if (streakEl) {
+      const hasFreeze = !g.freezeWeekUsed;
+      streakEl.innerHTML = `🔥 ${g.streak || 0} يوم ${hasFreeze ? '<span title="لديك تجميد أسبوعي متاح لحماية السلسلة">❄️</span>' : ""}`;
+    }
+    const xpEl = document.getElementById("topXpPill");
+    if (xpEl) xpEl.textContent = `${g.xp || 0} XP`;
+
+    const sfxBtn = document.getElementById("btnSfxMute");
+    if (sfxBtn && FOCUS) sfxBtn.textContent = FOCUS.isMuted() ? "🔇" : "🔊";
+
+    // Sync mobile bottom nav active tab
+    document.querySelectorAll("[data-mob-nav]").forEach(btn => {
+      const nav = btn.getAttribute("data-mob-nav");
+      btn.classList.toggle("active", nav === ui.view || (nav === "dashboard" && ["chapter", "mistakes", "bookmarks", "custom_queue", "mock", "mock_result"].includes(ui.view)));
+    });
+    applyAdminSiteSettingsToDom();
   }
 
   function shuffleArray(arr) {
@@ -402,10 +496,7 @@
   }
 
   function getChapterStats(ch) {
-    let answeredCount = 0;
-    let correctCount = 0;
-    let mistakeCount = 0;
-    let bookmarkedCount = 0;
+    let answeredCount = 0, correctCount = 0, mistakeCount = 0, bookmarkedCount = 0, stars3Count = 0;
     ch.questions.forEach(q => {
       if (state.answered[q.id]) {
         answeredCount++;
@@ -413,9 +504,17 @@
       }
       if (state.mistakes[q.id]) mistakeCount++;
       if (state.bookmarks[q.id]) bookmarkedCount++;
+      if (WEAPONS && WEAPONS.getQuestionImportanceStars(q) === 3) stars3Count++;
     });
-    const unansweredCount = ch.questions.length - answeredCount;
-    return { answeredCount, unansweredCount, correctCount, mistakeCount, bookmarkedCount, total: ch.questions.length };
+    return {
+      answeredCount,
+      unansweredCount: ch.questions.length - answeredCount,
+      correctCount,
+      mistakeCount,
+      bookmarkedCount,
+      stars3Count,
+      total: ch.questions.length
+    };
   }
 
   function getActiveChaptersCollection() {
@@ -423,6 +522,9 @@
   }
 
   function getFilteredList() {
+    if (ui.view === "custom_queue") {
+      return ui.customQueueList || [];
+    }
     if (ui.view === "mistakes" || ui.view === "bookmarks") {
       const bucket = ui.view === "mistakes" ? state.mistakes : state.bookmarks;
       const items = Object.keys(bucket).map(id => QUESTION_MAP[id]).filter(Boolean);
@@ -437,35 +539,23 @@
       if (ui.filter === "unanswered") return !state.answered[q.id];
       if (ui.filter === "mistakes") return !!state.mistakes[q.id];
       if (ui.filter === "bookmarked") return !!state.bookmarks[q.id];
+      if (ui.filter === "stars3") return WEAPONS ? WEAPONS.getQuestionImportanceStars(q) === 3 : true;
       return true;
     });
   }
 
-  /**
-   * Records the student's current position in a Main or Concise chapter independently for "متابعة من حيث توقفت".
-   */
   function recordChapterPosition(q) {
     if (!q || ui.view !== "chapter") return;
     const isConcise = !!q.isConcise;
     const allIdx = isConcise ? CONCISE_INDEX_MAP[q.id] : CHAPTER_INDEX_MAP[q.id];
     if (typeof allIdx !== "number") return;
     const posStore = isConcise ? state.lastConcisePos : state.lastChapterPos;
-    // Only update if index > 0 or no saved position yet (so merely opening Q1 doesn't overwrite Q42!)
     const existing = posStore[q.chapter];
     if (allIdx === 0 && existing && existing.allIdx > 0) return;
-    posStore[q.chapter] = {
-      qId: q.id,
-      qnum: q.qnum,
-      allIdx,
-      ts: Date.now()
-    };
+    posStore[q.chapter] = { qId: q.id, qnum: q.qnum, allIdx, ts: Date.now() };
     persistState();
   }
 
-  /**
-   * Computes the Smart Resume target for a Main or Concise chapter:
-   * Uses explicitly saved position if > 0; otherwise finds the first unanswered question after answered ones.
-   */
   function getChapterResumeTarget(ch) {
     if (!ch) return null;
     const posStore = ch.isConcise ? state.lastConcisePos : state.lastChapterPos;
@@ -473,15 +563,11 @@
     if (saved && typeof saved.allIdx === "number" && saved.allIdx > 0 && saved.allIdx < ch.questions.length) {
       return { allIdx: saved.allIdx, qnum: ch.questions[saved.allIdx].qnum, source: "saved" };
     }
-    // Fallback: if some questions are answered, find first unanswered question
     let anyAnswered = false;
     let firstUnansweredIdx = -1;
     for (let i = 0; i < ch.questions.length; i++) {
-      if (state.answered[ch.questions[i].id]) {
-        anyAnswered = true;
-      } else if (firstUnansweredIdx === -1) {
-        firstUnansweredIdx = i;
-      }
+      if (state.answered[ch.questions[i].id]) anyAnswered = true;
+      else if (firstUnansweredIdx === -1) firstUnansweredIdx = i;
     }
     if (anyAnswered && firstUnansweredIdx > 0) {
       return { allIdx: firstUnansweredIdx, qnum: ch.questions[firstUnansweredIdx].qnum, source: "unanswered" };
@@ -489,13 +575,6 @@
     return null;
   }
 
-  /**
-   * Smart Mistake Mastery handler when answering a question:
-   * - Wrong answer -> adds to state.mistakes and resets streak to 0.
-   * - Correct answer on a question in state.mistakes:
-   *   * Smart Mode (default): increments streak (0 -> 1 -> 2). Removed only at 2/2 consecutive!
-   *   * Normal Mode: removed immediately on 1st correct solve.
-   */
   function applyMistakeMasteryOnAnswer(qid, isCorrect) {
     const wasInMistakes = !!state.mistakes[qid];
     if (!isCorrect) {
@@ -503,11 +582,7 @@
       state.mistakeStreak[qid] = 0;
       return { wasInMistakes, status: "wrong", streak: 0 };
     }
-
-    if (!wasInMistakes) {
-      return { wasInMistakes: false, status: "clean", streak: 0 };
-    }
-
+    if (!wasInMistakes) return { wasInMistakes: false, status: "clean", streak: 0 };
     if (state.smartMistakeMode) {
       const nextStreak = (Number(state.mistakeStreak[qid]) || 0) + 1;
       if (nextStreak >= 2) {
@@ -526,6 +601,32 @@
     }
   }
 
+  /**
+   * Unified Answer Recorder across Runner, Reels & Practice Modes
+   */
+  function handleQuestionGraded(q, chosenIdx, isCorrect, elapsedSec) {
+    state.answered[q.id] = { chosen: chosenIdx, correct: isCorrect };
+    if (elapsedSec > 0 && elapsedSec < 900) {
+      state.questionTimings[q.id] = { sec: Math.round(elapsedSec), correct: isCorrect };
+    }
+    const masteryRes = applyMistakeMasteryOnAnswer(q.id, isCorrect);
+
+    if (FOCUS) {
+      const gRes = FOCUS.recordDailyStudyActivity(state, isCorrect);
+      if (isCorrect) FOCUS.playCorrect(gRes.combo);
+      else FOCUS.playWrong();
+      if (gRes.justHitDailyGoal) {
+        FOCUS.fireConfetti();
+        showToast("🎉 كفو! حققت هدفك اليومي في CHEM 101 بنجاح!");
+      } else if (gRes.newBadge) {
+        showToast(`🏅 وسام جديد: ${gRes.newBadge}`);
+      }
+    }
+    persistState();
+    updateTopbar();
+    return masteryRes;
+  }
+
   function resetQuestionTransientState() {
     ui.selectedOpt = null;
     ui.checked = false;
@@ -533,15 +634,123 @@
     ui.lastMasteryStatus = null;
     ui.hintOpen = false;
     ui.wbHideSavedPeek = false;
+    ui.m2Open = false;
+    ui.m3Loading = false;
+    ui.m3TwinData = null;
+    ui.m6DiffOpen = false;
+    ui.stepRevealCount = 1;
+    ui.questionOpenedAtMs = Date.now();
+  }
+
+  function getOptionPermutation(q) {
+    const n = (q.options || []).length;
+    const ident = Array.from({ length: n }, (_, i) => i);
+    if (!ui.shuffleOptions) return ident;
+    if (!ui.optionPermMap[q.id] || ui.optionPermMap[q.id].length !== n) {
+      ui.optionPermMap[q.id] = shuffleArray(ident);
+    }
+    return ui.optionPermMap[q.id];
   }
 
   // ========================================================
-  // Mock Final Exam Setup & Lifecycle (40 Qs: 1,4,5,3,3,4,10,10)
+  // Heisenberg AI Context Provider
+  // ========================================================
+  function getActiveQuestionForAi() {
+    if (ui.view === "reels" && MODES && MODES.reelsState.activeQuestion) {
+      return { question: MODES.reelsState.activeQuestion, selectedOpt: null };
+    }
+    if (ui.view === "mock" && ui.mockQuestions[ui.mockIdx]) {
+      return {
+        question: ui.mockQuestions[ui.mockIdx],
+        selectedOpt: ui.mockAnswers[ui.mockIdx] !== undefined ? ui.mockAnswers[ui.mockIdx] : null
+      };
+    }
+    if (["chapter", "mistakes", "bookmarks", "custom_queue"].includes(ui.view)) {
+      const list = getFilteredList();
+      const q = ui.pinnedQuestion || list[ui.qIndex];
+      if (q) return { question: q, selectedOpt: ui.selectedOpt };
+    }
+    return null;
+  }
+
+  if (AI) {
+    AI.setContextProvider(getActiveQuestionForAi);
+    AI.onToast(showToast);
+    AI.onPinExplanation((qid, replyText) => {
+      state.pinnedAiExplanations[qid] = replyText;
+      persistState();
+      showToast("📌 تم تثبيت شرح هايزنبيرج تحت هذا السؤال دائماً (M7)!");
+      if (["chapter", "mistakes", "bookmarks", "custom_queue"].includes(ui.view)) render();
+    });
+  }
+
+  if (ADMIN) {
+    ADMIN.configureCallbacks({
+      onToast: showToast,
+      getCollections: () => ({ chapters: CHAPTERS, conciseChapters: CONCISE_CHAPTERS, questionMap: QUESTION_MAP }),
+      onApplyChanges: () => {
+        rebuildQuestionIndexes();
+        applyAdminSiteSettingsToDom();
+        render();
+      }
+    });
+  }
+
+  if (WB && typeof WB.onHydrate === "function") {
+    WB.onHydrate(() => { if (ui.view !== "dashboard") render(); });
+  }
+  if (TOOLS && typeof TOOLS.onCalculatorToggle === "function") {
+    TOOLS.onCalculatorToggle((isOpen) => {
+      const btn = document.getElementById("btnToggleSciCalc");
+      if (btn) btn.classList.toggle("btn-primary", isOpen);
+      const topBtn = document.getElementById("btnTopCalc");
+      if (topBtn) topBtn.classList.toggle("btn-primary", isOpen);
+    });
+  }
+
+  // ========================================================
+  // Custom Challenge Modes (#6 Sudden Death, #7 Blitz 5m, #95 Friend Challenge)
+  // ========================================================
+  function startCustomQueueSession(title, questionsArr, modeName) {
+    stopMockTimer();
+    ui.customQueueTitle = title;
+    ui.customQueueMode = modeName;
+    ui.customQueueList = questionsArr.slice();
+    ui.customQueueScore = 0;
+    ui.qIndex = 0;
+    ui.wbOpen = false;
+    ui.view = "custom_queue";
+    if (modeName === "blitz") {
+      ui.blitzEndTimeMs = Date.now() + 5 * 60 * 1000;
+    } else {
+      ui.blitzEndTimeMs = 0;
+    }
+    resetQuestionTransientState();
+    render();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  function copyFriendChallengeLink() {
+    if (!MODES) return;
+    const pool = CONCISE_CHAPTERS.flatMap(c => c.questions);
+    const { url } = MODES.encodeChallengeLink(pool.length ? pool : CHAPTERS.flatMap(c => c.questions));
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(() => {
+        showToast("🔗 تم نسخ رابط تحدي الـ 15 سؤالاً! أرسله لأصدقائك الآن.");
+      }).catch(() => {
+        window.prompt("انسخ رابط تحدي الأصدقاء:", url);
+      });
+    } else {
+      window.prompt("انسخ رابط تحدي الأصدقاء:", url);
+    }
+  }
+
+  // ========================================================
+  // Mock Final Exam Setup & Lifecycle
   // ========================================================
   function openMockSetupModal() {
     const modal = document.getElementById("mockSetupModal");
     if (!modal) return;
-
     const resumeBanner = document.getElementById("resumeMockBanner");
     if (resumeBanner) {
       if (state.activeMockSession && Array.isArray(state.activeMockSession.qIds) && state.activeMockSession.qIds.length === 40) {
@@ -570,15 +779,13 @@
         resumeBanner.style.display = "none";
       }
     }
-
     syncMockSetupCards();
     modal.classList.add("open");
   }
 
   function syncMockSetupCards() {
     document.querySelectorAll("[data-mock-mode-card]").forEach(card => {
-      const m = card.getAttribute("data-mock-mode-card");
-      card.classList.toggle("selected", m === ui.setupMockMode);
+      card.classList.toggle("selected", card.getAttribute("data-mock-mode-card") === ui.setupMockMode);
     });
     document.querySelectorAll("[data-mock-source]").forEach(btn => {
       btn.classList.toggle("active", btn.getAttribute("data-mock-source") === ui.setupMockSource);
@@ -598,15 +805,11 @@
     for (let chNum = 1; chNum <= 8; chNum++) {
       const need = MOCK_DISTRIBUTION[chNum];
       const ch = bankCollection.find(c => c.chapter === chNum);
-      if (ch) {
-        const shuffled = shuffleArray(ch.questions);
-        picked.push(...shuffled.slice(0, need));
-      }
+      if (ch) picked.push(...shuffleArray(ch.questions).slice(0, need));
     }
 
     const dur = Math.max(5, Math.min(300, Number(durationMin) || 120));
     const now = Date.now();
-
     ui.mockMode = mode === "practice" ? "practice" : "real";
     ui.mockSource = useConcise ? "concise" : "main";
     ui.mockDurationMin = dur;
@@ -625,18 +828,13 @@
     ui.view = "mock";
 
     syncActiveMockToState();
-    if (ui.mockMode === "real") {
-      startMockCountdown();
-    }
+    if (ui.mockMode === "real") startMockCountdown();
     render();
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
   function requestSubmitMockExam() {
-    if (ui.mockMode === "practice") {
-      finishMockExam(true);
-      return;
-    }
+    if (ui.mockMode === "practice") return finishMockExam(true);
     const answeredCount = Object.keys(ui.mockAnswers).length;
     const unanswered = ui.mockQuestions.length - answeredCount;
     const confirmModal = document.getElementById("submitConfirmModal");
@@ -657,9 +855,7 @@
 
     let score = 0;
     const perChapter = {};
-    for (let c = 1; c <= 8; c++) {
-      perChapter[c] = { correct: 0, total: MOCK_DISTRIBUTION[c] };
-    }
+    for (let c = 1; c <= 8; c++) perChapter[c] = { correct: 0, total: MOCK_DISTRIBUTION[c] };
 
     const details = ui.mockQuestions.map((q, idx) => {
       const chosen = ui.mockAnswers[idx] !== undefined ? ui.mockAnswers[idx] : null;
@@ -669,23 +865,16 @@
       if (isCorrect) {
         score++;
         perChapter[q.chapter].correct++;
-        if (!alreadyRecordedInPractice) {
-          applyMistakeMasteryOnAnswer(q.id, true);
-        }
+        if (!alreadyRecordedInPractice) applyMistakeMasteryOnAnswer(q.id, true);
       } else {
-        if (!alreadyRecordedInPractice) {
-          applyMistakeMasteryOnAnswer(q.id, false);
-        }
+        if (!alreadyRecordedInPractice) applyMistakeMasteryOnAnswer(q.id, false);
       }
-      if (chosen !== null) {
-        state.answered[q.id] = { chosen, correct: isCorrect };
-      }
+      if (chosen !== null) state.answered[q.id] = { chosen, correct: isCorrect };
       return { q, chosen, isCorrect };
     });
 
     const elapsedSec = Math.max(1, Math.round((Date.now() - (ui.mockStartedAtMs || Date.now())) / 1000));
-
-    const rec = {
+    state.mockHistory.unshift({
       date: new Date().toLocaleString("ar-SA"),
       score,
       total: ui.mockQuestions.length,
@@ -693,22 +882,14 @@
       source: ui.mockSource || "main",
       elapsedSec,
       perChapter
-    };
-    state.mockHistory.unshift(rec);
+    });
     if (state.mockHistory.length > 20) state.mockHistory.pop();
     state.activeMockSession = null;
     state.lastActiveView = "dashboard";
+    if (FOCUS && score >= 32) FOCUS.fireConfetti();
     persistState();
 
-    ui.mockResult = {
-      score,
-      total: ui.mockQuestions.length,
-      mode: ui.mockMode,
-      source: ui.mockSource || "main",
-      elapsedSec,
-      perChapter,
-      details
-    };
+    ui.mockResult = { score, total: ui.mockQuestions.length, mode: ui.mockMode, source: ui.mockSource || "main", elapsedSec, perChapter, details };
     ui.wbOpen = false;
     ui.view = "mock_result";
     render();
@@ -716,7 +897,7 @@
   }
 
   // ========================================================
-  // Render Helper Toolbar (Periodic Table + Molar Mass + Conversions + Sci Calc)
+  // Render Helper Toolbar (PT + Molar Mass + Conversions + Calc)
   // ========================================================
   function renderToolsHtml() {
     const ptOpen = ui.activeTool === "pt";
@@ -730,11 +911,7 @@
     let ptCells = "";
     ELEMENTS.forEach(el => {
       const [z, sym, name, mass, row, col, cat] = el;
-      const matched = qLower && (
-        sym.toLowerCase().includes(qLower) ||
-        name.toLowerCase().includes(qLower) ||
-        String(z) === qLower
-      );
+      const matched = qLower && (sym.toLowerCase().includes(qLower) || name.toLowerCase().includes(qLower) || String(z) === qLower);
       const dim = qLower && !matched;
       ptCells += `
         <button type="button" class="el-cell cat-${cat} ${matched ? "match" : ""} ${dim ? "dim" : ""}"
@@ -769,7 +946,7 @@
           <div class="pt-search-row">
             <input type="text" class="input" id="ptSearchInput" value="${escapeHtml(ui.ptQuery)}"
               placeholder="ابحث بالرمز أو الاسم أو العدد الذري (مثال: Fe أو Oxygen أو 17)..." style="flex:1;min-width:220px;" />
-            <span style="font-size:12px;color:var(--text-muted);">💡 اضغط على أي عنصر في الجدول لإضافته للصيغة أعلاه</span>
+            <span style="font-size:12px;color:var(--text-muted);">💡 اضغط على أي عنصر لإضافته للصيغة أعلاه</span>
           </div>
           <div class="pt-detail">
             <div class="brand-icon" style="width:44px;height:44px;font-size:17px;">${selEl[1]}</div>
@@ -780,9 +957,7 @@
               </div>
             </div>
           </div>
-          <div class="pt-scroll">
-            <div class="pt-grid">${ptCells}</div>
-          </div>
+          <div class="pt-scroll"><div class="pt-grid">${ptCells}</div></div>
         </div>
 
         <div class="tool-content ${convOpen ? "active" : ""}">
@@ -808,7 +983,6 @@
                 <li>K = °C + 273.15</li>
                 <li>°F = (9/5)°C + 32</li>
                 <li>°C = (5/9)(°F − 32)</li>
-                <li>K = (5/9)(°F − 32) + 273.15</li>
               </ul>
             </div>
             <div class="conv-card">
@@ -837,9 +1011,6 @@
     `;
   }
 
-  // ========================================================
-  // Render Question Stage with Smart Transparent Whiteboard
-  // ========================================================
   function renderWhiteboardButtonHtml(qid) {
     const hasSaved = WB ? WB.hasDrawing(qid) : false;
     return `
@@ -850,7 +1021,7 @@
     `;
   }
 
-  function renderQuestionStageHtml(q, optsHtml) {
+  function renderQuestionStageHtml(q, optsHtml, applyGloss) {
     const hasSaved = WB ? WB.hasDrawing(q.id) : false;
     const showPeek = !ui.wbOpen && hasSaved && !ui.wbHideSavedPeek;
     const showCanvasOverlay = ui.wbOpen || showPeek;
@@ -859,7 +1030,7 @@
       ${ui.wbOpen && WB ? WB.renderToolbarHtml(q.id) : ""}
       <div class="wb-stage ${ui.wbOpen ? "wb-open" : ""}" id="wbStage" data-wb-qid="${q.id}">
         <div class="wb-underlay">
-          <div class="q-text">${formatChemHtml(q.question)}</div>
+          <div class="q-text">${formatChemHtml(q.question, applyGloss)}</div>
           <div class="options-list">${optsHtml}</div>
           <div class="wb-extra-space"></div>
         </div>
@@ -873,7 +1044,7 @@
   }
 
   // ========================================================
-  // Render Dashboard (11 Sections in 2-Column Grid)
+  // Render Dashboard
   // ========================================================
   function renderDashboard() {
     const isConciseTab = state.activeBankTab === "concise";
@@ -905,6 +1076,107 @@
       ? Math.max(...state.mockHistory.map(m => m.score)) + "/40"
       : "—";
 
+    const admFeat = ADMIN ? ADMIN.getSettings().features : {};
+
+    // Super Command Grid: #63+#64 Final Countdown (17 Dec 2026 1:00 PM Riyadh) + Discipline/Rank Card
+    let commandGridHtml = "";
+    if (FOCUS && admFeat.finalCountdown !== false) {
+      const fc = FOCUS.getFinalCountdownAndPlan(TOTAL_MAIN_QUESTIONS - mainAnswered, TOTAL_CONCISE_QUESTIONS - conciseAnswered);
+      const g = state.gamification || {};
+      const todayKey = FOCUS.getTodayKeyRiyadh();
+      const todaySolved = (g.dailyCounts && g.dailyCounts[todayKey]) || 0;
+      const goal = g.dailyGoal || 25;
+      const goalFrac = Math.min(1, todaySolved / goal);
+      const dashOffset = (157 * (1 - goalFrac)).toFixed(1);
+      const rankInfo = FOCUS.getRankInfo(g.xp || 0);
+      const quest = MODES ? MODES.getDailyQuestInfo(state) : null;
+
+      commandGridHtml = `
+        <section class="super-command-grid">
+          <div class="final-countdown-card">
+            <div class="fc-top">
+              <div>
+                <div style="font-weight:700;font-size:15.5px;">⏳ العدّ التنازلي لاختبار الفاينل الرسمي — <span class="chem-ltr">CHEM 101</span></div>
+                <div style="font-size:12px;color:var(--text-muted);margin-top:2px;">الخميس 8 رجب 1448 هـ • 17 ديسمبر 2026 الساعة 1:00 ظهراً بتوقيت الرياض</div>
+              </div>
+              <span class="fc-date-tag">توقيت الرياض 🇸🇦</span>
+            </div>
+
+            <div class="fc-clock-boxes">
+              <div class="fc-box"><div class="fc-num" id="fcDays">${fc.days}</div><div class="fc-lbl">يوم</div></div>
+              <div class="fc-box"><div class="fc-num" id="fcHours">${String(fc.hours).padStart(2, "0")}</div><div class="fc-lbl">ساعة</div></div>
+              <div class="fc-box"><div class="fc-num" id="fcMins">${String(fc.mins).padStart(2, "0")}</div><div class="fc-lbl">دقيقة</div></div>
+              <div class="fc-box"><div class="fc-num" id="fcSecs">${String(fc.secs).padStart(2, "0")}</div><div class="fc-lbl">ثانية</div></div>
+            </div>
+
+            <div class="fc-plan-bar">
+              <span>📅 <strong>خطة الختم التلقائية (${fc.studyDaysLeft} يوم متبقي):</strong></span>
+              <span>المختصر ⚡: <strong class="mono" style="color:var(--amber);">${fc.concisePerDay} سؤال/يوم</strong> &nbsp;|&nbsp; الشامل: <strong class="mono" style="color:var(--accent);">${fc.mainPerDay} سؤال/يوم</strong></span>
+            </div>
+          </div>
+
+          <div class="discipline-card">
+            <div class="goal-ring-row">
+              <svg viewBox="0 0 60 60" class="goal-ring-svg">
+                <circle cx="30" cy="30" r="25" fill="none" stroke="var(--border)" stroke-width="5" />
+                <circle cx="30" cy="30" r="25" fill="none" stroke="var(--green)" stroke-width="5"
+                  stroke-dasharray="157" stroke-dashoffset="${dashOffset}" stroke-linecap="round"
+                  transform="rotate(-90 30 30)" />
+                <text x="30" y="34" text-anchor="middle" fill="var(--text)" font-size="11.5" font-weight="700" class="mono">${todaySolved}/${goal}</text>
+              </svg>
+              <div style="flex:1;">
+                <div style="font-size:12px;color:var(--purple);font-weight:700;">${escapeHtml(rankInfo.current.title)}</div>
+                <div style="font-weight:700;font-size:14.5px;margin:2px 0;">هدفك اليومي: ${todaySolved} من ${goal} سؤالاً</div>
+                <div style="font-size:12px;color:var(--text-muted);">أطول سلسلة صحيحة: <strong class="mono">${g.bestCombo || 0} 🔥</strong> • الأوسمة: <strong class="mono">${Object.keys(g.badges || {}).length} 🏅</strong></div>
+              </div>
+            </div>
+            ${quest ? `
+              <div style="padding:8px 11px;border-radius:9px;background:var(--bg);border:1px solid ${quest.done ? "var(--green-border)" : "var(--border)"};font-size:12px;display:flex;justify-content:space-between;align-items:center;gap:8px;">
+                <span>🎯 <strong>مهمة اليوم:</strong> ${escapeHtml(quest.title)}</span>
+                <strong class="mono" style="color:${quest.done ? "var(--green)" : "var(--accent)"};">${quest.done ? "مكتملة ✓" : `${quest.progress}/${quest.target}`}</strong>
+              </div>
+            ` : ""}
+          </div>
+        </section>
+      `;
+    }
+
+    // Quick Launch Strip
+    const quickLaunchHtml = `
+      <section class="quick-launch-strip">
+        ${admFeat.reels !== false ? `
+          <button type="button" class="quick-mode-tile reels-tile" data-open-view="reels">
+            <strong><span>🎬 ريلز الأسئلة ⚡</span><span>→</span></strong>
+            <span>تصفح عمودي سريع بلمسة واحدة مع عدّاد الكومبو 🔥</span>
+          </button>
+        ` : ""}
+        <button type="button" class="quick-mode-tile" id="btnOpenChallengeHub">
+          <strong><span>⚔️ أطوار التحدي والسرعة</span><span>→</span></strong>
+          <span>وضع النجاة 💀 • سباق 5 دقائق ⚡ • رابط تحدي الأصدقاء</span>
+        </button>
+        <button type="button" class="quick-mode-tile" data-open-view="lab">
+          <strong><span>🧪 المختبر والبطاقات</span><span>→</span></strong>
+          <span>موازن المعادلات • راسم الأفلاك • فلاش كاردز وتكرار متباعد</span>
+        </button>
+        <button type="button" class="quick-mode-tile" data-open-view="analytics">
+          <strong><span>📊 تحليلاتي وورقة الإنقاذ</span><span>→</span></strong>
+          <span>توقع درجتك من 40 + خريطة الضعف + ملخص أخطائك PDF</span>
+        </button>
+      </section>
+    `;
+
+    // #48 Weakest 3 Concepts Alert on Dashboard (when user has recorded mistakes)
+    const weakList = ANALYTICS ? ANALYTICS.getWeakestThreeConcepts(state, QUESTION_MAP) : [];
+    const weakBannerHtml = weakList.length > 0 ? `
+      <div style="margin-bottom:18px;padding:12px 15px;border-radius:13px;background:var(--red-bg);border:1px solid var(--red-border);display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+        <div style="font-size:13px;">
+          <strong style="color:var(--red);">🎯 رادار المفاهيم الأضعف لديك حالياً (#48):</strong>
+          <span style="color:var(--text-soft);margin-right:6px;">${weakList.map(w => escapeHtml(w.bucket.label)).join("  •  ")}</span>
+        </div>
+        <button type="button" class="btn btn-sm" data-open-view="analytics">فتح التشخيص وورقة الإنقاذ PDF ←</button>
+      </div>
+    ` : "";
+
     const activeChapters = isConciseTab ? CONCISE_CHAPTERS : CHAPTERS;
     let cardsHtml = "";
 
@@ -924,9 +1196,7 @@
             </div>
             <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
               ${resumeInfo ? `<span class="ch-num" style="background:var(--purple-bg);color:var(--purple);">سؤال #${resumeInfo.qnum} ↩</span>` : ""}
-              ${st.mistakeCount > 0
-                ? `<span class="badge-err">أخطاء: ${st.mistakeCount}</span>`
-                : `<span class="badge-ok">${pct}% منجز</span>`}
+              ${st.mistakeCount > 0 ? `<span class="badge-err">أخطاء: ${st.mistakeCount}</span>` : `<span class="badge-ok">${pct}% منجز</span>`}
             </div>
           </div>
           <div>
@@ -941,7 +1211,6 @@
         </button>`;
     });
 
-    // 9: Mistakes Bank (Unified: Main + Concise)
     cardsHtml += `
       <button type="button" class="section-card special-mistakes" data-open-view="mistakes">
         <div class="card-top">
@@ -952,8 +1221,8 @@
           </div>
         </div>
         <div>
-          <h3 class="card-title">🔴 أخطائي — نظام الإتقان الذكي</h3>
-          <div class="card-en">${state.smartMistakeMode ? "الوضع الذكي مفعّل: يتطلب الحل الصحيح مرتين متتاليتين (2/2) لإتقان السؤال (شامل + مختصر)" : "الوضع العادي مفعّل: يُحذف السؤال بعد حله صحيحاً مرة واحدة"}</div>
+          <h3 class="card-title">🔴 أخطائي — نظام الإتقان الذكي + ورقة الإنقاذ</h3>
+          <div class="card-en">${state.smartMistakeMode ? "الوضع الذكي مفعّل: يتطلب الحل الصحيح مرتين متتاليتين (2/2) لإتقان السؤال" : "الوضع العادي مفعّل: يُحذف السؤال بعد حله صحيحاً مرة واحدة"}</div>
         </div>
         <div class="card-meta">
           <span>اضغط لمراجعة وإتقان الأخطاء</span>
@@ -961,7 +1230,6 @@
         </div>
       </button>`;
 
-    // 10: Bookmarks (Unified: Main + Concise)
     cardsHtml += `
       <button type="button" class="section-card special-bookmarks" data-open-view="bookmarks">
         <div class="card-top">
@@ -981,7 +1249,6 @@
         </div>
       </button>`;
 
-    // 11: Mock Final Exam
     const hasUnfinishedMock = !!(state.activeMockSession && state.activeMockSession.qIds && state.activeMockSession.qIds.length === 40);
     cardsHtml += `
       <button type="button" class="section-card special-mock" id="btnStartMock">
@@ -1004,19 +1271,17 @@
         </div>
       </button>`;
 
-    const heroSolvedTxt = isConciseTab
-      ? `${conciseAnswered}/${TOTAL_CONCISE_QUESTIONS}`
-      : `${mainAnswered}/${TOTAL_MAIN_QUESTIONS}`;
+    const heroSolvedTxt = isConciseTab ? `${conciseAnswered}/${TOTAL_CONCISE_QUESTIONS}` : `${mainAnswered}/${TOTAL_MAIN_QUESTIONS}`;
     const heroCorrectTxt = isConciseTab ? conciseCorrect : mainCorrect;
 
     return `
       <section class="hero-panel">
         <div>
-          <h1 class="hero-title">بنك أسئلة الكيمياء العامة (CHEM 101)</h1>
+          <h1 class="hero-title">بنك أسئلة الكيمياء العامة <span class="chem-ltr">(CHEM 101)</span></h1>
           <p class="hero-desc">
             ${isConciseTab
-              ? `البنوك المختصرة ⚡ (${TOTAL_CONCISE_QUESTIONS} سؤالاً مكثفاً بأفكار غير مكررة) للمراجعة السريعة والمركّزة مع السبورة الذكية وكامل الأدوات.`
-              : `البنوك الأساسية الشاملة (${TOTAL_MAIN_QUESTIONS} سؤالاً) + البنوك المختصرة ⚡ (${TOTAL_CONCISE_QUESTIONS} سؤالاً) مع السبورة الذكية والحفظ التلقائي.`}
+              ? `البنوك المختصرة ⚡ (${TOTAL_CONCISE_QUESTIONS} سؤالاً مكثفاً بأفكار غير مكررة) مع السبورة الذكية بإصبعين وأسلحة الفهم M1–M10 وهايزنبيرج 🤖.`
+              : `البنوك الأساسية الشاملة (${TOTAL_MAIN_QUESTIONS} سؤالاً) + البنوك المختصرة ⚡ (${TOTAL_CONCISE_QUESTIONS} سؤالاً) مع السبورة الذكية وهايزنبيرج 🤖.`}
           </p>
         </div>
         <div class="stats-row">
@@ -1034,6 +1299,10 @@
           </div>
         </div>
       </section>
+
+      ${commandGridHtml}
+      ${quickLaunchHtml}
+      ${weakBannerHtml}
 
       <nav class="bank-switcher-wrap" aria-label="التبديل بين البنوك الأساسية والبنوك المختصرة">
         <div class="bank-switcher-tabs">
@@ -1064,7 +1333,7 @@
   }
 
   // ========================================================
-  // Render Chapter / Mistakes / Bookmarks Quiz Runner
+  // Render Quiz Runner (Chapters, Mistakes, Bookmarks, Challenge Modes)
   // ========================================================
   function renderQuizRunner() {
     const rawList = getFilteredList();
@@ -1072,11 +1341,11 @@
     const chObj = getActiveChaptersCollection().find(c => c.chapter === ui.chapterNum);
     const isConciseChapter = ui.view === "chapter" && ui.chapterBank === "concise";
 
-    if (ui.view === "mistakes") headerTitle = "🔴 أخطائي (Mistakes Bank)";
+    if (ui.view === "mistakes") headerTitle = "🔴 أخطائي — نظام الإتقان وورقة الإنقاذ";
     else if (ui.view === "bookmarks") headerTitle = "⭐ الأسئلة المعلّمة (Bookmarked)";
+    else if (ui.view === "custom_queue") headerTitle = ui.customQueueTitle || "⚔️ جولة التحدي";
     else headerTitle = chObj ? chObj.title_ar : "";
 
-    // Feature 6: Fast Filters + Prominent Smart Resume Bar inside Chapters (Main & Concise)
     let topSubBarHtml = "";
     if (ui.view === "chapter" && chObj) {
       const st = getChapterStats(chObj);
@@ -1093,23 +1362,28 @@
               غير المحلولة <span class="filter-count">${st.unansweredCount}</span>
             </button>
             <button type="button" class="filter-tab ${ui.filter === "mistakes" ? "active" : ""}" data-filter="mistakes">
-              أخطاء هذا الشابتر <span class="filter-count">${st.mistakeCount}</span>
+              أخطاء الشابتر <span class="filter-count">${st.mistakeCount}</span>
             </button>
             <button type="button" class="filter-tab ${ui.filter === "bookmarked" ? "active" : ""}" data-filter="bookmarked">
               المعلّمة ⭐ <span class="filter-count">${st.bookmarkedCount}</span>
             </button>
-          </div>
-          ${resumeTarget ? `
-            <button type="button" class="btn btn-sm btn-resume-smart" id="btnSmartResume"
-              data-resume-idx="${resumeTarget.allIdx}"
-              ${!showResumeBtn ? 'title="أنت الآن عند موضع التوقف المحفوظ"' : ""}>
-              متابعة من حيث توقفت (سؤال #${resumeTarget.qnum}) ↩
+            <button type="button" class="filter-tab ${ui.filter === "stars3" ? "active" : ""}" data-filter="stars3">
+              الأهم ★★★ <span class="filter-count">${st.stars3Count}</span>
             </button>
-          ` : ""}
+          </div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            <button type="button" class="btn btn-sm ${ui.skipGridOpen ? "btn-primary" : ""}" id="btnToggleSkipGrid">🔢 خريطة الأسئلة (#10)</button>
+            ${resumeTarget ? `
+              <button type="button" class="btn btn-sm btn-resume-smart" id="btnSmartResume"
+                data-resume-idx="${resumeTarget.allIdx}"
+                ${!showResumeBtn ? 'title="أنت الآن عند موضع التوقف المحفوظ"' : ""}>
+                متابعة (سؤال #${resumeTarget.qnum}) ↩
+              </button>
+            ` : ""}
+          </div>
         </div>`;
     }
 
-    // Source Filter Pills for Mistakes / Bookmarks (All | Main | Concise)
     let sourceTabsHtml = "";
     if (ui.view === "mistakes" || ui.view === "bookmarks") {
       const bucket = ui.view === "mistakes" ? state.mistakes : state.bookmarks;
@@ -1132,23 +1406,21 @@
       }
     }
 
-    // Feature 7: Smart Mistake Mastery Toggle Bar inside Mistakes view
     if (ui.view === "mistakes") {
       topSubBarHtml = `
         <div class="mastery-mode-bar">
           <div class="mastery-info">
             <strong>نظام إتقان الأخطاء:</strong>
             <span>${state.smartMistakeMode
-              ? "الوضع الذكي مفعّل — لا يُحذف السؤال إلا بعد حله صحيحاً <strong>مرتين متتاليتين (2/2)</strong> لضمان الفهم الحقيقي."
+              ? "الوضع الذكي مفعّل — لا يُحذف السؤال إلا بعد حله صحيحاً <strong>مرتين متتاليتين (2/2)</strong>."
               : "الوضع العادي مفعّل — يُحذف السؤال فور حله بشكل صحيح مرة واحدة."}</span>
           </div>
-          <div class="mastery-segmented" role="group" aria-label="وضع إتقان الأخطاء">
-            <button type="button" class="mastery-seg-btn ${state.smartMistakeMode ? "active" : ""}" data-mastery-mode="smart">
-              الوضع الذكي (2/2) 🧠
-            </button>
-            <button type="button" class="mastery-seg-btn ${!state.smartMistakeMode ? "active" : ""}" data-mastery-mode="normal">
-              الوضع العادي (1/1) ⚡
-            </button>
+          <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+            <button type="button" class="btn btn-sm btn-primary" id="btnMistakesRescuePdf">📄 ورقة الإنقاذ PDF (M5)</button>
+            <div class="mastery-segmented" role="group">
+              <button type="button" class="mastery-seg-btn ${state.smartMistakeMode ? "active" : ""}" data-mastery-mode="smart">الذكي (2/2) 🧠</button>
+              <button type="button" class="mastery-seg-btn ${!state.smartMistakeMode ? "active" : ""}" data-mastery-mode="normal">العادي (1/1) ⚡</button>
+            </div>
           </div>
         </div>
         ${sourceTabsHtml}`;
@@ -1156,7 +1428,6 @@
       topSubBarHtml = sourceTabsHtml;
     }
 
-    // Use pinnedQuestion when checked so a newly mastered question stays visible with its feedback until Next
     const list = rawList;
     if (list.length === 0 && !ui.pinnedQuestion) {
       return `
@@ -1186,60 +1457,164 @@
       displayCounter = `سؤال ${ui.qIndex + 1} / ${list.length}`;
     } else {
       const idxInNow = list.findIndex(item => item.id === q.id);
-      displayCounter = idxInNow >= 0
-        ? `سؤال ${idxInNow + 1} / ${list.length}`
-        : `تم إتقان السؤال ✓ (متبقي ${list.length})`;
+      displayCounter = idxInNow >= 0 ? `سؤال ${idxInNow + 1} / ${list.length}` : `تم إتقان السؤال ✓ (متبقي ${list.length})`;
+    }
+
+    if (ui.lastOpenedQid !== q.id) {
+      ui.lastOpenedQid = q.id;
+      ui.questionOpenedAtMs = Date.now();
     }
 
     recordChapterPosition(q);
+
+    // #10 Quick Skip & Review Grid inside chapters
+    let skipGridHtml = "";
+    if (ui.skipGridOpen && list.length > 0) {
+      const pills = list.map((item, idx) => {
+        const ans = state.answered[item.id];
+        let cls = "exam-nav-pill";
+        if (idx === ui.qIndex) cls += " current";
+        if (ans) cls += ans.correct ? " ok" : " err";
+        if (state.bookmarks[item.id]) cls += " flagged";
+        return `<button type="button" class="${cls}" data-runner-jump="${idx}">${idx + 1}</button>`;
+      }).join("");
+      skipGridHtml = `
+        <div class="exam-nav-panel" style="margin-bottom:14px;">
+          <div style="font-size:12.5px;font-weight:700;margin-bottom:6px;">خريطة الانتقال السريع للأسئلة (${list.length}):</div>
+          <div class="exam-nav-grid" style="max-height:150px;overflow-y:auto;">${pills}</div>
+        </div>`;
+    }
 
     const isBookmarked = !!state.bookmarks[q.id];
     const isMistake = !!state.mistakes[q.id];
     const curStreak = Number(state.mistakeStreak[q.id]) || 0;
     const hasSavedWb = WB ? WB.hasDrawing(q.id) : false;
+    const stars = WEAPONS ? WEAPONS.getQuestionImportanceStars(q) : 2;
 
-    // Streak / Mastery Badge
     let mistakeBadgeHtml = "";
     if (ui.lastMasteryStatus && (ui.lastMasteryStatus.status === "mastered_smart" || ui.lastMasteryStatus.status === "mastered_normal")) {
       mistakeBadgeHtml = `<span class="badge-streak mastered">إتقان كامل ✓</span>`;
     } else if (isMistake) {
-      if (state.smartMistakeMode) {
-        mistakeBadgeHtml = `<span class="badge-streak" title="تحتاج لحل السؤال صحيحاً مرتين متتاليتين لإزالته من أخطائي">إتقان: ${curStreak}/2</span>`;
-      } else {
-        mistakeBadgeHtml = `<span class="badge-err">في أخطائي</span>`;
-      }
+      mistakeBadgeHtml = state.smartMistakeMode
+        ? `<span class="badge-streak" title="تحتاج لحل السؤال صحيحاً مرتين متتاليتين لإزالته من أخطائي">إتقان: ${curStreak}/2</span>`
+        : `<span class="badge-err">في أخطائي</span>`;
     }
 
+    // Build options (respecting #8 Option Shuffle cleanly via permutation mapping)
+    const perm = getOptionPermutation(q);
     let optsHtml = "";
-    q.options.forEach((opt, idx) => {
-      const ltr = (q.optionLetters && q.optionLetters[idx]) || String.fromCharCode(65 + idx);
+    perm.forEach((realIdx, visualPos) => {
+      const opt = q.options[realIdx];
+      const ltr = String.fromCharCode(65 + visualPos);
       let cls = "option-btn";
       let statusIcon = "";
       if (ui.checked) {
-        if (idx === q.answer) {
-          cls += " correct";
-          statusIcon = "✓";
-        } else if (idx === ui.selectedOpt && idx !== q.answer) {
-          cls += " wrong";
-          statusIcon = "✗";
-        }
-      } else if (idx === ui.selectedOpt) {
+        if (realIdx === q.answer) { cls += " correct"; statusIcon = "✓"; }
+        else if (realIdx === ui.selectedOpt && realIdx !== q.answer) { cls += " wrong"; statusIcon = "✗"; }
+      } else if (realIdx === ui.selectedOpt) {
         cls += " selected";
       }
       optsHtml += `
-        <button type="button" class="${cls}" data-opt-idx="${idx}" ${ui.checked ? "disabled" : ""}>
+        <button type="button" class="${cls}" data-opt-idx="${realIdx}" ${ui.checked ? "disabled" : ""}>
           <span class="opt-letter">${ltr}</span>
-          <span class="opt-text">${formatChemHtml(opt)}</span>
+          <span class="opt-text">${formatChemHtml(opt, ui.m1GlossEnabled)}</span>
           ${statusIcon ? `<span class="opt-status">${statusIcon}</span>` : ""}
         </button>`;
     });
 
-    // Smart Hint Box (Feature 4 — before checking answer)
+    // M10: Exam Pace Guard bar
+    const elapsedNow = Math.max(0, Math.floor((Date.now() - ui.questionOpenedAtMs) / 1000));
+    const pacePct = Math.min(100, Math.round((elapsedNow / 180) * 100));
+    const isSlowPace = elapsedNow >= 120 && !ui.checked;
+    const paceGuardHtml = `
+      <div class="pace-guard-wrap ${isSlowPace ? "slow" : ""}" id="paceGuardWrap">
+        <span id="paceElapsedTxt">⏱ منبه سرعة الاختبار (M10): <strong class="mono">${formatDurationClock(elapsedNow)}</strong> ${isSlowPace ? "• تجاوزت دقيقتين! في الفاينل علّم السؤال وانتقل للتالي" : "(المعدل المثالي للفاينل ≤ 02:00)"}</span>
+        <div class="pace-bar-track"><div class="pace-bar-fill" id="paceBarFill" style="width:${pacePct}%;"></div></div>
+      </div>
+    `;
+
+    // M1–M6 + #8 + #11 + #97 Weapons Bar
+    const weaponsBarHtml = `
+      <div class="weapons-bar">
+        <button type="button" class="weapon-chip ${ui.m1GlossEnabled ? "active" : ""}" id="btnWeaponM1" title="ترجمة المصطلحات العلمية الصعبة فقط فوق الكلمة (M1)">🔤 ترجمة المصطلحات</button>
+        <button type="button" class="weapon-chip ${ui.m2Open ? "active" : ""}" id="btnWeaponM2" title="تفكيك السؤال إلى: المعطيات | المطلوب | القانون الرابط بدون حرق الحل (M2)">🧩 مفكّك المسائل</button>
+        <button type="button" class="weapon-chip ${ui.m3TwinData ? "active" : ""}" id="btnWeaponM3" title="توليد مسألة مشابهة بأرقام جديدة عبر الذكاء الاصطناعي (M3)">🎲 مغيّر الأرقام AI</button>
+        <button type="button" class="weapon-chip ${ui.m6DiffOpen ? "active" : ""}" id="btnWeaponM6" title="مقارنة السؤال بأقرب سؤال مشابه لتوضيح الكلمة الفارقة باللون الأحمر (M6)">⚖️ مقارنة الفخاخ</button>
+        <button type="button" class="weapon-chip ${ui.shuffleOptions ? "active" : ""}" id="btnWeaponShuffle" title="خلط ترتيب الخيارات للتأكد من فهمك لا حفظ موقع الحرف (#8)">🔀 خلط الخيارات</button>
+        <button type="button" class="weapon-chip ${ui.stepRevealMode ? "active" : ""}" id="btnWeaponStepMode" title="كشف شرح الحل خطوة بخطوة بدلاً من دفعة واحدة (#11)">👣 شرح متدرج</button>
+        <button type="button" class="weapon-chip" id="btnWeaponAskAi" title="اسأل هايزنبيرج عن هذا السؤال">🤖 اسأل هايزنبيرج</button>
+        <button type="button" class="weapon-chip" id="btnWeaponReport" title="الإبلاغ عن خطأ مطبعي أو علمي في السؤال (#97)">🚩 إبلاغ</button>
+      </div>
+    `;
+
+    // M2 Deconstructor Box
+    let m2Html = "";
+    if (ui.m2Open && WEAPONS) {
+      const dec = WEAPONS.deconstructQuestionM2(q);
+      if (dec) {
+        m2Html = `
+          <div class="m2-deconstruct-box">
+            <div class="m2-row"><span class="m2-tag">📊 المعطيات:</span><span class="chem-ltr mono">${escapeHtml(dec.givens)}</span></div>
+            <div class="m2-row"><span class="m2-tag">🎯 المطلوب:</span><span>${escapeHtml(dec.required)}</span></div>
+            <div class="m2-row"><span class="m2-tag">📐 القانون الرابط:</span><span>${escapeHtml(dec.law)}</span></div>
+          </div>`;
+      }
+    }
+
+    // M6 Trap Diff Box
+    let m6Html = "";
+    if (ui.m6DiffOpen && WEAPONS) {
+      const sameChPool = (CHAPTERS.find(c => c.chapter === q.chapter) || { questions: [] }).questions;
+      const diff = WEAPONS.findTrapTwinQuestion(q, sameChPool);
+      m6Html = diff ? `
+        <div class="m2-deconstruct-box" style="border-color:var(--red-border);">
+          <div style="font-weight:700;font-size:13px;color:var(--red);">⚖️ كاشف الفخاخ المتشابهة (M6 — الكلمات الفارقة ملوّنة بالأحمر):</div>
+          <div class="m6-diff-grid">
+            <div class="m6-card">
+              <div style="font-size:11.5px;color:var(--text-muted);margin-bottom:4px;">سؤالك الحالي (${escapeHtml(q.id)}):</div>
+              <div style="direction:ltr;text-align:left;font-size:13.5px;">${diff.htmlCurrent}</div>
+            </div>
+            <div class="m6-card">
+              <div style="font-size:11.5px;color:var(--text-muted);margin-bottom:4px;">السؤال المشابه في نفس الشابتر (${escapeHtml(diff.twin.id)}):</div>
+              <div style="direction:ltr;text-align:left;font-size:13.5px;">${diff.htmlTwin}</div>
+              <div style="margin-top:6px;font-size:12px;color:var(--green);" dir="ltr">Correct: ${escapeHtml(diff.twin.options[diff.twin.answer])}</div>
+            </div>
+          </div>
+        </div>` : `<div class="hint-box">هذا السؤال فريد الصياغة في هذا الشابتر ولا يوجد له سؤال توأم خادع مطابق.</div>`;
+    }
+
+    // M3 Dynamic Number Changer Box
+    let m3Html = "";
+    if (ui.m3Loading) {
+      m3Html = `<div class="m3-twin-box">⏳ يقوم <strong>هايزنبيرج 🤖</strong> الآن بتوليد مسألة جديدة بأرقام مختلفة وحساب خياراتها بدقة...</div>`;
+    } else if (ui.m3TwinData) {
+      if (ui.m3TwinData.error) {
+        m3Html = `<div class="m3-twin-box" style="border-color:var(--amber-border);">${escapeHtml(ui.m3TwinData.error)}</div>`;
+      } else {
+        const tw = ui.m3TwinData;
+        const twAnswered = tw.chosenOpt !== undefined;
+        m3Html = `
+          <div class="m3-twin-box">
+            <div style="font-weight:700;color:var(--purple);margin-bottom:6px;">🎲 مسألة مولّدة بأرقام جديدة لاختبار الفهم الحقيقي (M3):</div>
+            <div class="q-text" style="font-size:15.5px;margin-bottom:10px;">${formatChemHtml(tw.question, false)}</div>
+            <div class="options-list">
+              ${(tw.options || []).map((o, idx) => {
+                let c = "option-btn";
+                if (twAnswered) {
+                  if (idx === Number(tw.answer)) c += " correct";
+                  else if (idx === tw.chosenOpt) c += " wrong";
+                }
+                return `<button type="button" class="${c}" data-m3-opt="${idx}" ${twAnswered ? "disabled" : ""}><span class="opt-letter">${String.fromCharCode(65 + idx)}</span><span class="opt-text">${formatChemHtml(o, false)}</span></button>`;
+              }).join("")}
+            </div>
+            ${twAnswered ? `<div style="margin-top:10px;padding:10px;border-radius:8px;background:var(--bg-card);font-size:13.5px;"><strong>الشرح:</strong> ${escapeHtml(tw.explanation_ar || "")}</div>` : ""}
+          </div>`;
+      }
+    }
+
     const hintBoxHtml = (!ui.checked && ui.hintOpen && TOOLS) ? `
       <div class="hint-box" id="smartHintBox">
-        <div class="hint-box-title">
-          <span>💡 مفتاح الحل والفكرة الأساسية (بدون حرق الإجابة):</span>
-        </div>
+        <div class="hint-box-title">💡 مفتاح الحل والفكرة الأساسية (بدون حرق الإجابة):</div>
         <div>${escapeHtml(TOOLS.getSmartHint(q))}</div>
       </div>
     ` : "";
@@ -1247,17 +1622,50 @@
     let feedbackHtml = "";
     if (ui.checked) {
       const ok = ui.selectedOpt === q.answer;
-      const correctLtr = (q.optionLetters && q.optionLetters[q.answer]) || String.fromCharCode(65 + q.answer);
+      const visualCorrPos = perm.indexOf(q.answer);
+      const correctLtr = String.fromCharCode(65 + (visualCorrPos >= 0 ? visualCorrPos : q.answer));
       let masteryNote = "";
       if (ui.lastMasteryStatus) {
-        if (ui.lastMasteryStatus.status === "progress") {
-          masteryNote = ` • تقدّم الإتقان الذكي: 1/2 (حلّه صحيحاً مرة ثانية لإتقانه بالكامل)`;
-        } else if (ui.lastMasteryStatus.status === "mastered_smart") {
-          masteryNote = ` • ✓ إتقان كامل (2/2) — أُزيل من أخطائي!`;
-        } else if (ui.lastMasteryStatus.status === "mastered_normal") {
-          masteryNote = ` • ✓ أُزيل من أخطائي!`;
-        }
+        if (ui.lastMasteryStatus.status === "progress") masteryNote = ` • تقدّم الإتقان الذكي: 1/2`;
+        else if (ui.lastMasteryStatus.status === "mastered_smart") masteryNote = ` • ✓ إتقان كامل (2/2) — أُزيل من أخطائي!`;
+        else if (ui.lastMasteryStatus.status === "mastered_normal") masteryNote = ` • ✓ أُزيل من أخطائي!`;
       }
+
+      // #11 Progressive Step-by-Step explanation support
+      const steps = WEAPONS ? WEAPONS.splitExplanationSteps(q.explanation_ar) : [q.explanation_ar];
+      const useSteps = ui.stepRevealMode && steps.length > 1;
+      const visibleSteps = useSteps ? steps.slice(0, ui.stepRevealCount) : steps;
+      const expInnerHtml = useSteps
+        ? visibleSteps.map((st, idx) => `<div style="margin-bottom:6px;"><strong>خطوة ${idx + 1}:</strong> ${escapeHtml(st)}</div>`).join("") +
+          (ui.stepRevealCount < steps.length
+            ? `<button type="button" class="btn btn-sm" id="btnRevealNextStep" style="margin-top:6px;">إظهار الخطوة التالية (${ui.stepRevealCount}/${steps.length}) ↓</button>`
+            : "")
+        : `<div>${escapeHtml(q.explanation_ar)}</div>`;
+
+      // M4 Root-Cause Mistake Diagnosis (when wrong)
+      let m4Html = "";
+      if (!ok && WEAPONS) {
+        const curReason = state.mistakeReasons[q.id] || "";
+        m4Html = `
+          <div class="m4-diagnosis-bar">
+            <span style="font-size:12px;font-weight:700;color:var(--text-soft);">شخّص سبب خطئك بضغطة (M4):</span>
+            ${WEAPONS.MISTAKE_REASONS.map(r => `
+              <button type="button" class="m4-reason-btn ${curReason === r.id ? "selected" : ""}" data-m4-reason="${r.id}">${r.label}</button>
+            `).join("")}
+            <button type="button" class="m4-reason-btn" id="btnPracticeSimilarBankQ" title="افتح سؤالاً مشابهاً من البنك للتعويض الفوري (#15)">🔁 سؤال مشابه للتدريب</button>
+          </div>`;
+      }
+
+      // #21 + #25 Anki SM-2 Spaced Repetition Rating
+      const ankiCur = (state.anki && state.anki[q.id] && state.anki[q.id].lastRated) || "";
+      const ankiHtml = `
+        <div class="anki-rate-bar">
+          <span style="color:var(--text-muted);">🧠 جدولة المراجعة المتباعدة (Anki):</span>
+          <button type="button" class="micro-pill-btn ${ankiCur === "hard" ? "active" : ""}" data-anki-rate="hard">صعب (بعد ساعة) 🔴</button>
+          <button type="button" class="micro-pill-btn ${ankiCur === "good" ? "active" : ""}" data-anki-rate="good">متوسط (غداً) 🟡</button>
+          <button type="button" class="micro-pill-btn ${ankiCur === "easy" ? "active" : ""}" data-anki-rate="easy">سهل (بعد 3+ أيام) 🟢</button>
+        </div>`;
+
       feedbackHtml = `
         <div class="feedback-box ${ok ? "ok" : "err"}">
           <div class="feedback-banner">
@@ -1268,39 +1676,67 @@
             <div class="feedback-body-title">
               ${ok ? "شرح الحل:" : "شرح الحل — لماذا أخطأت وكيف جاء الحل الصحيح:"}
             </div>
-            <div>${escapeHtml(q.explanation_ar)}</div>
+            ${expInnerHtml}
+            ${m4Html}
+            ${ankiHtml}
           </div>
         </div>`;
     }
 
-    const canAdvance = ui.pinnedQuestion
-      ? list.length > 0
-      : ui.qIndex + 1 < list.length;
+    // M7: Pinned AI Explanation Card
+    const pinnedTxt = state.pinnedAiExplanations && state.pinnedAiExplanations[q.id];
+    const m7Html = pinnedTxt ? `
+      <div class="m7-pinned-box">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+          <strong style="color:var(--purple);font-size:13px;">📌 شرح هايزنبيرج المثبّت لهذا السؤال (M7):</strong>
+          <button type="button" class="btn btn-sm" id="btnUnpinM7" style="padding:2px 8px;font-size:11px;">إلغاء التثبيت ✕</button>
+        </div>
+        <div style="line-height:1.75;white-space:pre-wrap;">${escapeHtml(pinnedTxt)}</div>
+      </div>` : "";
+
+    const canAdvance = ui.pinnedQuestion ? list.length > 0 : ui.qIndex + 1 < list.length;
+
+    // Special header badge for Sudden Death / Blitz / Friend Challenge
+    let challengeBadgeHtml = "";
+    if (ui.view === "custom_queue") {
+      if (ui.customQueueMode === "sudden_death") {
+        challengeBadgeHtml = `<span class="badge-err mono">💀 سلسلة النجاة: ${ui.customQueueScore} (أعلى رقم: ${state.gamification.bestSuddenDeath || 0})</span>`;
+      } else if (ui.customQueueMode === "blitz") {
+        const remBlitz = Math.max(0, Math.ceil((ui.blitzEndTimeMs - Date.now()) / 1000));
+        challengeBadgeHtml = `<span class="exam-timer-badge mono" id="blitzTimerBadge">⚡ ${formatDurationClock(remBlitz)} • نقاطك: ${ui.customQueueScore}</span>`;
+      } else if (ui.customQueueMode === "friend_challenge") {
+        challengeBadgeHtml = `<span class="badge-ok mono">🏆 تحدي الأصدقاء: ${ui.customQueueScore} / ${list.length}</span>`;
+      }
+    }
 
     return `
       <div class="quiz-header">
         <div class="quiz-title-group" style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
           <h2>${escapeHtml(headerTitle)}</h2>
           ${isConciseChapter ? `<span class="badge-concise">⚡ البنك المختصر</span>` : ""}
+          ${challengeBadgeHtml}
         </div>
         <div class="quiz-controls">
           <button type="button" class="btn btn-sm" id="btnBackDash">→ العودة للرئيسية</button>
         </div>
       </div>
       ${topSubBarHtml}
+      ${skipGridHtml}
       <div class="question-card">
+        ${paceGuardHtml}
         <div class="q-meta-bar">
           <div class="q-counter">
             <span>${displayCounter}</span>
             <span style="opacity:0.4;">|</span>
             <span>Ch ${q.chapter} • #${q.qnum}</span>
+            <span class="imp-stars" title="أهمية السؤال في الاختبارات">${"★".repeat(stars)}</span>
             ${q.isConcise ? `<span class="badge-concise">⚡ مختصر</span>` : ""}
             ${mistakeBadgeHtml}
           </div>
           <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
             ${renderWhiteboardButtonHtml(q.id)}
             ${(!ui.wbOpen && hasSavedWb) ? `
-              <button type="button" class="btn btn-sm" id="btnToggleWbPeek" title="إظهار أو إخفاء خطوات حلك المرسومة فوق السؤال">
+              <button type="button" class="btn btn-sm" id="btnToggleWbPeek">
                 ${ui.wbHideSavedPeek ? "👁 إظهار الرسمة" : "🙈 إخفاء الرسمة"}
               </button>
             ` : ""}
@@ -1310,7 +1746,11 @@
           </div>
         </div>
 
-        ${renderQuestionStageHtml(q, optsHtml)}
+        ${weaponsBarHtml}
+        ${m2Html}
+        ${m6Html}
+
+        ${renderQuestionStageHtml(q, optsHtml, ui.m1GlossEnabled)}
 
         <div class="action-bar">
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
@@ -1332,6 +1772,8 @@
 
         ${hintBoxHtml}
         ${feedbackHtml}
+        ${m3Html}
+        ${m7Html}
 
         ${list.length > 0 ? `
           <div class="q-jump-row">
@@ -1346,7 +1788,7 @@
   }
 
   // ========================================================
-  // Render Mock Final Exam (Practice Mode & Real Exam Mode)
+  // Render Mock Final Exam & Results
   // ========================================================
   function renderMockExam() {
     const q = ui.mockQuestions[ui.mockIdx];
@@ -1358,16 +1800,12 @@
     const isBookmarked = !!state.bookmarks[q.id];
     const hasSavedWb = WB ? WB.hasDrawing(q.id) : false;
 
-    // 40-Question Quick Navigator Strip
     let navPillsHtml = "";
     ui.mockQuestions.forEach((mq, idx) => {
       let cls = "exam-nav-pill";
       if (idx === ui.mockIdx) cls += " current";
-      if (isPractice && ui.mockChecked[idx]) {
-        cls += ui.mockAnswers[idx] === mq.answer ? " ok" : " err";
-      } else if (ui.mockAnswers[idx] !== undefined) {
-        cls += " solved";
-      }
+      if (isPractice && ui.mockChecked[idx]) cls += ui.mockAnswers[idx] === mq.answer ? " ok" : " err";
+      else if (ui.mockAnswers[idx] !== undefined) cls += " solved";
       if (ui.mockFlagged[idx] || state.bookmarks[mq.id]) cls += " flagged";
       navPillsHtml += `<button type="button" class="${cls}" data-mock-jump="${idx}" title="سؤال ${idx + 1} (Ch ${mq.chapter})">${idx + 1}</button>`;
     });
@@ -1378,20 +1816,13 @@
       let cls = "option-btn";
       let statusIcon = "";
       if (isQChecked) {
-        if (idx === q.answer) {
-          cls += " correct";
-          statusIcon = "✓";
-        } else if (idx === chosen && idx !== q.answer) {
-          cls += " wrong";
-          statusIcon = "✗";
-        }
-      } else if (chosen === idx) {
-        cls += " selected";
-      }
+        if (idx === q.answer) { cls += " correct"; statusIcon = "✓"; }
+        else if (idx === chosen && idx !== q.answer) { cls += " wrong"; statusIcon = "✗"; }
+      } else if (chosen === idx) cls += " selected";
       optsHtml += `
         <button type="button" class="${cls}" data-mock-opt="${idx}" ${isQChecked ? "disabled" : ""}>
           <span class="opt-letter">${ltr}</span>
-          <span class="opt-text">${formatChemHtml(opt)}</span>
+          <span class="opt-text">${formatChemHtml(opt, false)}</span>
           ${statusIcon ? `<span class="opt-status">${statusIcon}</span>` : ""}
         </button>`;
     });
@@ -1400,8 +1831,7 @@
       <div class="hint-box">
         <div class="hint-box-title">💡 مفتاح الحل (وضع التدريب):</div>
         <div>${escapeHtml(TOOLS.getSmartHint(q))}</div>
-      </div>
-    ` : "";
+      </div>` : "";
 
     let practiceFeedbackHtml = "";
     if (isQChecked) {
@@ -1417,8 +1847,7 @@
             <div class="feedback-body-title">شرح الحل العربي:</div>
             <div>${escapeHtml(q.explanation_ar)}</div>
           </div>
-        </div>
-      `;
+        </div>`;
     }
 
     const rem = ui.mockRemainingSec;
@@ -1433,7 +1862,7 @@
           ${!isPractice ? `<span class="exam-timer-badge ${timerCls}" id="mockTimerBadge">⏱ ${formatDurationClock(rem)}</span>` : `<span class="mode-pill mode-pill-practice">وضع التدريب ✓</span>`}
           <span class="badge-ok mono">تم حل ${answeredCount} / 40</span>
           <button type="button" class="btn btn-sm btn-primary" id="btnSubmitMock">تسليم الاختبار ✓</button>
-          <button type="button" class="btn btn-sm" id="btnExitMockSave" title="حفظ التقدم والعودة للرئيسية">خروج وحفظ</button>
+          <button type="button" class="btn btn-sm" id="btnExitMockSave">خروج وحفظ</button>
         </div>
       </div>
 
@@ -1460,20 +1889,18 @@
           <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
             ${renderWhiteboardButtonHtml(q.id)}
             ${(!ui.wbOpen && hasSavedWb) ? `
-              <button type="button" class="btn btn-sm" id="btnToggleWbPeek">
-                ${ui.wbHideSavedPeek ? "👁 إظهار الرسمة" : "🙈 إخفاء الرسمة"}
-              </button>
+              <button type="button" class="btn btn-sm" id="btnToggleWbPeek">${ui.wbHideSavedPeek ? "👁 إظهار الرسمة" : "🙈 إخفاء الرسمة"}</button>
             ` : ""}
-            <button type="button" class="btn btn-sm ${isFlagged ? "btn-amber" : ""}" id="btnToggleMockFlag" title="تعليم السؤال للرجوع إليه قبل التسليم">
+            <button type="button" class="btn btn-sm ${isFlagged ? "btn-amber" : ""}" id="btnToggleMockFlag">
               ${isFlagged ? "معلّم للرجوع 🚩" : "علّم للرجوع 🚩"}
             </button>
-            <button type="button" class="btn btn-sm ${isBookmarked ? "btn-amber" : ""}" id="btnToggleBookmark" title="حفظ في قائمة الأسئلة المعلّمة الدائمة">
+            <button type="button" class="btn btn-sm ${isBookmarked ? "btn-amber" : ""}" id="btnToggleBookmark">
               ${isBookmarked ? "⭐ محفوظ" : "⭐"}
             </button>
           </div>
         </div>
 
-        ${renderQuestionStageHtml(q, optsHtml)}
+        ${renderQuestionStageHtml(q, optsHtml, isPractice && ui.m1GlossEnabled)}
 
         <div class="action-bar">
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
@@ -1497,21 +1924,14 @@
     `;
   }
 
-  // ========================================================
-  // Render SVG Octagonal Radar Chart for 8 Chapters
-  // ========================================================
   function renderChapterRadarSvg(perChapter) {
     const cx = 180, cy = 165, maxR = 108;
     const rings = [0.25, 0.5, 0.75, 1.0];
     const numAxes = 8;
-
-    function polarToXY(angleIdx, radiusFrac) {
+    const polarToXY = (angleIdx, radiusFrac) => {
       const angle = -Math.PI / 2 + (angleIdx * 2 * Math.PI) / numAxes;
-      return [
-        cx + maxR * radiusFrac * Math.cos(angle),
-        cy + maxR * radiusFrac * Math.sin(angle)
-      ];
-    }
+      return [cx + maxR * radiusFrac * Math.cos(angle), cy + maxR * radiusFrac * Math.sin(angle)];
+    };
 
     let gridPolygons = "";
     rings.forEach(r => {
@@ -1523,47 +1943,27 @@
       gridPolygons += `<polygon points="${pts.join(" ")}" fill="none" stroke="var(--border-strong)" stroke-width="${r === 1 ? 1.4 : 0.9}" stroke-dasharray="${r < 1 ? "3,3" : "none"}" opacity="0.65" />`;
     });
 
-    let axesLines = "";
-    let labelsSvg = "";
+    let axesLines = "", labelsSvg = "", dotsSvg = "";
     const dataPts = [];
-    let dotsSvg = "";
-
     for (let i = 0; i < numAxes; i++) {
       const chNum = i + 1;
       const b = perChapter[chNum] || { correct: 0, total: 1 };
       const pct = b.total > 0 ? b.correct / b.total : 0;
       const [axX, axY] = polarToXY(i, 1);
       axesLines += `<line x1="${cx}" y1="${cy}" x2="${axX.toFixed(1)}" y2="${axY.toFixed(1)}" stroke="var(--border)" stroke-width="1" />`;
-
-      const visualFrac = Math.max(0.06, pct);
-      const [dx, dy] = polarToXY(i, visualFrac);
+      const [dx, dy] = polarToXY(i, Math.max(0.06, pct));
       dataPts.push(`${dx.toFixed(1)},${dy.toFixed(1)}`);
-
       const dotColor = pct >= 0.75 ? "var(--green)" : pct >= 0.5 ? "var(--amber)" : "var(--red)";
       dotsSvg += `<circle cx="${dx.toFixed(1)}" cy="${dy.toFixed(1)}" r="4.8" fill="${dotColor}" stroke="var(--bg-card)" stroke-width="1.8" />`;
-
       const [lx, ly] = polarToXY(i, 1.27);
-      const pctRound = Math.round(pct * 100);
       labelsSvg += `
-        <text x="${lx.toFixed(1)}" y="${(ly - 5).toFixed(1)}" text-anchor="middle" fill="var(--text)" font-size="11.5" font-weight="700" font-family="Inter, sans-serif">Ch ${chNum}</text>
-        <text x="${lx.toFixed(1)}" y="${(ly + 9).toFixed(1)}" text-anchor="middle" fill="${dotColor}" font-size="10.5" font-weight="700" font-family="JetBrains Mono, monospace">${pctRound}%</text>
-      `;
+        <text x="${lx.toFixed(1)}" y="${(ly - 5).toFixed(1)}" text-anchor="middle" fill="var(--text)" font-size="11.5" font-weight="700">Ch ${chNum}</text>
+        <text x="${lx.toFixed(1)}" y="${(ly + 9).toFixed(1)}" text-anchor="middle" fill="${dotColor}" font-size="10.5" font-weight="700" class="mono">${Math.round(pct * 100)}%</text>`;
     }
 
-    return `
-      <svg viewBox="0 0 360 330" class="radar-svg-wrap" role="img" aria-label="مخطط رادار أداء الشابترات الثمانية">
-        ${gridPolygons}
-        ${axesLines}
-        <polygon points="${dataPts.join(" ")}" fill="var(--accent-bg)" stroke="var(--accent)" stroke-width="2.4" />
-        ${dotsSvg}
-        ${labelsSvg}
-      </svg>
-    `;
+    return `<svg viewBox="0 0 360 330" class="radar-svg-wrap">${gridPolygons}${axesLines}<polygon points="${dataPts.join(" ")}" fill="var(--accent-bg)" stroke="var(--accent)" stroke-width="2.4" />${dotsSvg}${labelsSvg}</svg>`;
   }
 
-  // ========================================================
-  // Render Mock Final Results & Full Review
-  // ========================================================
   function renderMockResult() {
     const res = ui.mockResult;
     const pct = Math.round((res.score / res.total) * 100);
@@ -1578,25 +1978,19 @@
       barsHtml += `
         <div class="ch-bar-row">
           <span style="font-weight:600;">الشابتر ${c}</span>
-          <div class="ch-bar-track">
-            <div class="ch-bar-fill" style="width:${chPct}%;background:${barColor};"></div>
-          </div>
+          <div class="ch-bar-track"><div class="ch-bar-fill" style="width:${chPct}%;background:${barColor};"></div></div>
           <span class="mono" style="text-align:left;font-weight:700;color:${barColor};">${b.correct}/${b.total} (${chPct}%)</span>
         </div>`;
     }
 
     const weakLinksHtml = weakChapters.length > 0
-      ? `
-        <div style="margin-top:14px;padding:11px 13px;border-radius:10px;background:var(--red-bg);border:1px solid var(--red-border);font-size:13.5px;">
-          <strong style="color:var(--red);">🎯 توصية المراجعة الذكية (نقاط تحتاج لتقوية):</strong>
+      ? `<div style="margin-top:14px;padding:11px 13px;border-radius:10px;background:var(--red-bg);border:1px solid var(--red-border);font-size:13.5px;">
+          <strong style="color:var(--red);">🎯 توصية المراجعة الذكية:</strong>
           <div style="margin-top:6px;display:flex;gap:6px;flex-wrap:wrap;">
             ${weakChapters.map(c => `<button type="button" class="btn btn-sm" data-open-chapter="${c}" data-bank-type="${res.source || "main"}">مراجعة الشابتر ${c} ←</button>`).join("")}
           </div>
         </div>`
-      : `
-        <div style="margin-top:14px;padding:11px 13px;border-radius:10px;background:var(--green-bg);border:1px solid var(--green-border);font-size:13.5px;color:var(--green);font-weight:600;">
-          🏆 أداء استثنائي متوازن في جميع الشابترات الثمانية! استمر بهذا المستوى.
-        </div>`;
+      : `<div style="margin-top:14px;padding:11px 13px;border-radius:10px;background:var(--green-bg);border:1px solid var(--green-border);font-size:13.5px;color:var(--green);font-weight:600;">🏆 أداء استثنائي متوازن في جميع الشابترات الثمانية!</div>`;
 
     let reviewHtml = "";
     res.details.forEach((d, idx) => {
@@ -1607,16 +2001,13 @@
       reviewHtml += `
         <div class="review-item ${d.isCorrect ? "ok" : "err"}">
           <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap;">
-            <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
-              <strong class="mono">سؤال ${idx + 1} (Ch ${d.q.chapter} • #${d.q.qnum})</strong>
-              ${d.q.isConcise ? `<span class="badge-concise">⚡ مختصر</span>` : ""}
-            </div>
+            <strong class="mono">سؤال ${idx + 1} (Ch ${d.q.chapter} • #${d.q.qnum})</strong>
             <span class="${d.isCorrect ? "badge-ok" : "badge-err"}">${d.isCorrect ? "✓ صحيح" : "✗ خطأ (أُضيف لأخطائي)"}</span>
           </div>
-          <div class="q-text" style="font-size:16px;margin-bottom:8px;">${formatChemHtml(d.q.question)}</div>
+          <div class="q-text" style="font-size:16px;margin-bottom:8px;">${formatChemHtml(d.q.question, false)}</div>
           <div style="font-size:14px;margin-bottom:8px;direction:ltr;text-align:left;font-family:var(--font-en);">
-            <div><strong>Your answer:</strong> ${formatChemHtml(chosenTxt)}</div>
-            <div style="color:var(--green);"><strong>Correct answer:</strong> ${formatChemHtml(corrTxt)}</div>
+            <div><strong>Your answer:</strong> ${formatChemHtml(chosenTxt, false)}</div>
+            <div style="color:var(--green);"><strong>Correct answer:</strong> ${formatChemHtml(corrTxt, false)}</div>
           </div>
           <div style="font-size:15px;color:var(--text-soft);background:var(--bg-card);padding:10px 13px;border-radius:8px;border:1px solid var(--border);">
             <strong>شرح الحل:</strong> ${escapeHtml(d.q.explanation_ar)}
@@ -1629,9 +2020,7 @@
         <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;">
           <div>
             <div style="display:flex;gap:8px;align-items:center;margin-bottom:6px;flex-wrap:wrap;">
-              <span class="mode-pill ${res.mode === "practice" ? "mode-pill-practice" : "mode-pill-real"}">
-                ${res.mode === "practice" ? "وضع التدريب" : "وضع الاختبار الحقيقي"}
-              </span>
+              <span class="mode-pill ${res.mode === "practice" ? "mode-pill-practice" : "mode-pill-real"}">${res.mode === "practice" ? "وضع التدريب" : "وضع الاختبار الحقيقي"}</span>
               ${res.elapsedSec ? `<span class="ch-num mono">الزمن: ${formatDurationClock(res.elapsedSec)}</span>` : ""}
             </div>
             <h2 style="margin:0 0 4px;">تقرير نتيجة الفاينل التجريبي التفصيلي</h2>
@@ -1668,16 +2057,33 @@
   }
 
   // ========================================================
-  // Main Render & Event Wiring
+  // Main Render Router & Event Wiring
   // ========================================================
   function render() {
     if (WB) WB.unmountActive();
+    updateTopbar();
 
     const main = document.getElementById("appMain");
-    if (ui.view === "dashboard") main.innerHTML = renderDashboard();
-    else if (ui.view === "mock") main.innerHTML = renderMockExam();
-    else if (ui.view === "mock_result") main.innerHTML = renderMockResult();
-    else main.innerHTML = renderQuizRunner();
+    if (ui.view === "dashboard") {
+      main.innerHTML = renderDashboard();
+    } else if (ui.view === "reels" && MODES) {
+      main.innerHTML = MODES.renderReelsViewHtml({
+        state,
+        chapters: CHAPTERS,
+        conciseChapters: CONCISE_CHAPTERS,
+        formatChemHtml: (txt) => formatChemHtml(txt, ui.m1GlossEnabled)
+      });
+    } else if (ui.view === "lab" && MODES) {
+      main.innerHTML = MODES.renderLabAndCardsViewHtml(state, QUESTION_MAP);
+    } else if (ui.view === "analytics" && ANALYTICS) {
+      main.innerHTML = ANALYTICS.renderAnalyticsViewHtml(state, CHAPTERS, CONCISE_CHAPTERS, QUESTION_MAP);
+    } else if (ui.view === "mock") {
+      main.innerHTML = renderMockExam();
+    } else if (ui.view === "mock_result") {
+      main.innerHTML = renderMockResult();
+    } else {
+      main.innerHTML = renderQuizRunner();
+    }
 
     bindViewEvents();
     mountWhiteboardIfPresent();
@@ -1697,10 +2103,7 @@
       canvasEl,
       overlayEl,
       isInteractive: ui.wbOpen,
-      onClose: () => {
-        ui.wbOpen = false;
-        render();
-      },
+      onClose: () => { ui.wbOpen = false; render(); },
       onStateChange: ({ hasDrawing }) => {
         const badge = document.getElementById("wbSavedBadge");
         if (badge) badge.style.display = hasDrawing ? "inline-flex" : "none";
@@ -1712,8 +2115,7 @@
   function appendElementSymbolToFormula(current, sym) {
     const cur = String(current || "").trim();
     const esc = sym.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-    const tailRe = new RegExp(`${esc}(\\d*)$`);
-    const m = cur.match(tailRe);
+    const m = cur.match(new RegExp(`${esc}(\\d*)$`));
     if (m) {
       const prevCount = m[1] ? parseInt(m[1], 10) : 1;
       return cur.slice(0, cur.length - m[0].length) + sym + String(prevCount + 1);
@@ -1725,35 +2127,87 @@
     if (!TOOLS) return;
     ["PT", "Conv"].forEach(sfx => {
       const inp = document.getElementById(`mmInput_${sfx}`);
-      if (inp && inp !== excludeInputEl) {
-        inp.value = ui.mmFormula;
-      }
+      if (inp && inp !== excludeInputEl) inp.value = ui.mmFormula;
       const container = document.querySelector(`[data-mm-widget="${sfx}"]`);
       if (container) {
-        // Re-render output section cleanly without touching focused input
         const tmp = document.createElement("div");
         tmp.innerHTML = TOOLS.renderMolarMassWidgetHtml(ui.mmFormula, sfx);
         const freshOut = tmp.querySelector(`[data-mm-output="${sfx}"]`);
         const curOut = container.querySelector(`[data-mm-output="${sfx}"]`);
-        if (freshOut && curOut) {
-          curOut.innerHTML = freshOut.innerHTML;
-        }
+        if (freshOut && curOut) curOut.innerHTML = freshOut.innerHTML;
       }
     });
   }
 
+  function openSingleQuestionWithWhiteboard(q, openWb) {
+    ui.chapterBank = q.isConcise ? "concise" : "main";
+    ui.chapterNum = q.chapter;
+    ui.filter = "all";
+    const col = getActiveChaptersCollection().find(c => c.chapter === q.chapter);
+    const idx = col ? col.questions.findIndex(item => item.id === q.id) : 0;
+    ui.qIndex = Math.max(0, idx);
+    ui.view = "chapter";
+    resetQuestionTransientState();
+    ui.wbOpen = !!openWb;
+    render();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
   function bindViewEvents() {
-    // Dashboard Bank Switcher ([البنوك الأساسية] ⇄ [البنوك المختصرة ⚡])
+    // Sub-module view bindings
+    if (ui.view === "reels" && MODES) {
+      MODES.bindReelsEvents({
+        state,
+        chapters: CHAPTERS,
+        conciseChapters: CONCISE_CHAPTERS,
+        questionMap: QUESTION_MAP,
+        formatChemHtml: (txt) => formatChemHtml(txt, ui.m1GlossEnabled),
+        onAnswerRecorded: handleQuestionGraded,
+        onOpenQuestionInRunner: openSingleQuestionWithWhiteboard,
+        onStartFriendChallengeShare: copyFriendChallengeLink,
+        onRerender: render,
+        persistState,
+        showToast
+      });
+    }
+    if (ui.view === "lab" && MODES) {
+      MODES.bindLabEvents({
+        state,
+        questionMap: QUESTION_MAP,
+        onRerender: render,
+        onStartCustomQueue: startCustomQueueSession
+      });
+    }
+
+    // Analytics view buttons
+    const btnRescue = document.getElementById("btnExportRescueM5");
+    if (btnRescue && WEAPONS) btnRescue.onclick = () => WEAPONS.openPersonalRescueSheet(state, QUESTION_MAP);
+    const btnMistakesRescue = document.getElementById("btnMistakesRescuePdf");
+    if (btnMistakesRescue && WEAPONS) btnMistakesRescue.onclick = () => WEAPONS.openPersonalRescueSheet(state, QUESTION_MAP);
+    const btnPrintAn = document.getElementById("btnPrintAnalytics");
+    if (btnPrintAn) btnPrintAn.onclick = () => window.print();
+
+    // Challenge Hub opener on Dashboard
+    const btnChallengeHub = document.getElementById("btnOpenChallengeHub");
+    if (btnChallengeHub) {
+      btnChallengeHub.onclick = () => {
+        const m = document.getElementById("challengeHubModal");
+        if (m) m.classList.add("open");
+      };
+    }
+
+    // Dashboard Bank Switcher
     document.querySelectorAll("[data-switch-bank]").forEach(btn => {
       btn.addEventListener("click", () => {
         const b = btn.getAttribute("data-switch-bank");
         state.activeBankTab = b === "concise" ? "concise" : "main";
+        if (FOCUS) FOCUS.playClick();
         persistState();
         render();
       });
     });
 
-    // Dashboard / Result chapter openers (Main & Concise)
+    // Chapter cards
     document.querySelectorAll("[data-open-chapter]").forEach(btn => {
       btn.addEventListener("click", () => {
         stopMockTimer();
@@ -1765,6 +2219,7 @@
         ui.filter = "all";
         ui.qIndex = 0;
         ui.wbOpen = false;
+        ui.skipGridOpen = false;
         ui.activeTool = null;
         state.lastActiveView = "chapter";
         persistState();
@@ -1774,6 +2229,7 @@
       });
     });
 
+    // Generic view openers
     document.querySelectorAll("[data-open-view]").forEach(btn => {
       btn.addEventListener("click", () => {
         stopMockTimer();
@@ -1792,7 +2248,6 @@
 
     const btnStartMock = document.getElementById("btnStartMock");
     if (btnStartMock) btnStartMock.addEventListener("click", openMockSetupModal);
-
     const btnRetakeMock = document.getElementById("btnRetakeMock");
     if (btnRetakeMock) btnRetakeMock.addEventListener("click", openMockSetupModal);
 
@@ -1802,6 +2257,7 @@
         el.addEventListener("click", () => {
           stopMockTimer();
           ui.wbOpen = false;
+          ui.blitzEndTimeMs = 0;
           ui.view = "dashboard";
           state.lastActiveView = "dashboard";
           persistState();
@@ -1824,7 +2280,7 @@
       });
     }
 
-    // Feature 6: Filter tabs + Source Filter tabs + Smart Resume button
+    // Chapter filters & skip grid
     document.querySelectorAll("[data-filter]").forEach(btn => {
       btn.addEventListener("click", () => {
         ui.filter = btn.getAttribute("data-filter");
@@ -1845,6 +2301,18 @@
       });
     });
 
+    const btnSkipGrid = document.getElementById("btnToggleSkipGrid");
+    if (btnSkipGrid) {
+      btnSkipGrid.onclick = () => { ui.skipGridOpen = !ui.skipGridOpen; render(); };
+    }
+    document.querySelectorAll("[data-runner-jump]").forEach(pill => {
+      pill.onclick = () => {
+        ui.qIndex = Number(pill.getAttribute("data-runner-jump")) || 0;
+        resetQuestionTransientState();
+        render();
+      };
+    });
+
     const btnSmartResume = document.getElementById("btnSmartResume");
     if (btnSmartResume) {
       btnSmartResume.addEventListener("click", () => {
@@ -1858,20 +2326,16 @@
       });
     }
 
-    // Feature 7: Smart Mistake Mastery Mode Toggle
     document.querySelectorAll("[data-mastery-mode]").forEach(btn => {
       btn.addEventListener("click", () => {
-        const m = btn.getAttribute("data-mastery-mode");
-        state.smartMistakeMode = m === "smart";
+        state.smartMistakeMode = btn.getAttribute("data-mastery-mode") === "smart";
         persistState();
-        showToast(state.smartMistakeMode
-          ? "تم تفعيل الوضع الذكي (يتطلب الحل الصحيح مرتين متتاليتين 2/2) 🧠"
-          : "تم تفعيل الوضع العادي (يُحذف الخطأ من أول إجابة صحيحة) ⚡");
+        showToast(state.smartMistakeMode ? "تم تفعيل الوضع الذكي (2/2) 🧠" : "تم تفعيل الوضع العادي (1/1) ⚡");
         render();
       });
     });
 
-    // Feature 1: Smart Whiteboard Toggle & Peek Toggle
+    // Whiteboard & Hint
     const btnWb = document.getElementById("btnToggleWhiteboard");
     if (btnWb) {
       btnWb.addEventListener("click", () => {
@@ -1881,32 +2345,137 @@
       });
     }
     const btnWbPeek = document.getElementById("btnToggleWbPeek");
-    if (btnWbPeek) {
-      btnWbPeek.addEventListener("click", () => {
-        ui.wbHideSavedPeek = !ui.wbHideSavedPeek;
-        render();
-      });
-    }
-
-    // Feature 4: Smart Hint Toggle
+    if (btnWbPeek) btnWbPeek.addEventListener("click", () => { ui.wbHideSavedPeek = !ui.wbHideSavedPeek; render(); });
     const btnHint = document.getElementById("btnToggleHint");
-    if (btnHint) {
-      btnHint.addEventListener("click", () => {
-        ui.hintOpen = !ui.hintOpen;
+    if (btnHint) btnHint.addEventListener("click", () => { ui.hintOpen = !ui.hintOpen; render(); });
+
+    // M1–M10 Weapons Bar Actions
+    const curList = getFilteredList();
+    const curQ = ui.pinnedQuestion || curList[ui.qIndex];
+
+    const btnM1 = document.getElementById("btnWeaponM1");
+    if (btnM1) btnM1.onclick = () => { ui.m1GlossEnabled = !ui.m1GlossEnabled; render(); };
+
+    const btnM2 = document.getElementById("btnWeaponM2");
+    if (btnM2) btnM2.onclick = () => { ui.m2Open = !ui.m2Open; render(); };
+
+    const btnM6 = document.getElementById("btnWeaponM6");
+    if (btnM6) btnM6.onclick = () => { ui.m6DiffOpen = !ui.m6DiffOpen; render(); };
+
+    const btnShuf = document.getElementById("btnWeaponShuffle");
+    if (btnShuf) {
+      btnShuf.onclick = () => {
+        ui.shuffleOptions = !ui.shuffleOptions;
+        ui.optionPermMap = {};
+        showToast(ui.shuffleOptions ? "🔀 تم تفعيل خلط ترتيب الخيارات" : "تمت إعادة ترتيب الخيارات الأصلي");
         render();
-      });
+      };
     }
 
-    // Option selection (normal quiz)
+    const btnStepMode = document.getElementById("btnWeaponStepMode");
+    if (btnStepMode) {
+      btnStepMode.onclick = () => {
+        ui.stepRevealMode = !ui.stepRevealMode;
+        ui.stepRevealCount = 1;
+        render();
+      };
+    }
+
+    const btnRevNext = document.getElementById("btnRevealNextStep");
+    if (btnRevNext) btnRevNext.onclick = () => { ui.stepRevealCount++; render(); };
+
+    const btnAskAi = document.getElementById("btnWeaponAskAi");
+    if (btnAskAi && AI) btnAskAi.onclick = () => AI.toggleDrawer(true);
+
+    const btnRep = document.getElementById("btnWeaponReport");
+    if (btnRep && curQ) {
+      btnRep.onclick = () => {
+        ui.reportTargetQ = curQ;
+        const info = document.getElementById("reportModalQInfo");
+        if (info) info.textContent = `السؤال: ${curQ.id} (Chapter ${curQ.chapter})`;
+        document.getElementById("reportNoteInput").value = "";
+        document.getElementById("reportErrorModal").classList.add("open");
+      };
+    }
+
+    const btnM3 = document.getElementById("btnWeaponM3");
+    if (btnM3 && curQ && AI) {
+      btnM3.onclick = async () => {
+        if (ui.m3Loading) return;
+        ui.m3Loading = true;
+        ui.m3TwinData = null;
+        render();
+        const res = await AI.generateTwinQuestion(curQ);
+        ui.m3Loading = false;
+        ui.m3TwinData = res.ok ? res.twin : { error: res.error };
+        render();
+      };
+    }
+    document.querySelectorAll("[data-m3-opt]").forEach(btn => {
+      btn.onclick = () => {
+        if (!ui.m3TwinData) return;
+        ui.m3TwinData.chosenOpt = Number(btn.getAttribute("data-m3-opt"));
+        render();
+      };
+    });
+
+    // M4 Mistake Diagnosis chips + #15 Similar Question jump
+    document.querySelectorAll("[data-m4-reason]").forEach(btn => {
+      btn.onclick = () => {
+        if (!curQ) return;
+        state.mistakeReasons[curQ.id] = btn.getAttribute("data-m4-reason");
+        persistState();
+        showToast("تم تسجيل سبب الخطأ في ملفك التشخيصي وورقة الإنقاذ ✓");
+        render();
+      };
+    });
+    const btnSimBank = document.getElementById("btnPracticeSimilarBankQ");
+    if (btnSimBank && curQ && WEAPONS) {
+      btnSimBank.onclick = () => {
+        const pool = (CHAPTERS.find(c => c.chapter === curQ.chapter) || { questions: [] }).questions;
+        const match = WEAPONS.findTrapTwinQuestion(curQ, pool);
+        if (match && match.twin) {
+          openSingleQuestionWithWhiteboard(match.twin, false);
+          showToast("🔁 تم فتح سؤال مشابه من نفس الشابتر للتدريب الفوري!");
+        } else {
+          showToast("انتقل للسؤال التالي لمواصلة التدريب على نفس الشابتر");
+        }
+      };
+    }
+
+    // #21/#25 Anki rating
+    document.querySelectorAll("[data-anki-rate]").forEach(btn => {
+      btn.onclick = () => {
+        if (!curQ || !WEAPONS) return;
+        const diff = btn.getAttribute("data-anki-rate");
+        const rec = WEAPONS.rateAnkiCard(state.anki, curQ.id, diff);
+        persistState();
+        showToast(`🧠 تمت جدولة السؤال في نظام Anki (المراجعة القادمة بعد ${rec.intervalDays < 1 ? "ساعة" : rec.intervalDays + " يوم"})`);
+        render();
+      };
+    });
+
+    // M7 Unpin
+    const btnUnpin = document.getElementById("btnUnpinM7");
+    if (btnUnpin && curQ) {
+      btnUnpin.onclick = () => {
+        delete state.pinnedAiExplanations[curQ.id];
+        persistState();
+        render();
+      };
+    }
+
+    // Option Selection (Normal Quiz)
     document.querySelectorAll("[data-opt-idx]").forEach(btn => {
       btn.addEventListener("click", () => {
         if (ui.checked) return;
+        if (FOCUS) FOCUS.playClick();
         ui.selectedOpt = Number(btn.getAttribute("data-opt-idx"));
         render();
       });
     });
 
-    // Check answer (normal quiz)
+    // Check Answer (Normal Quiz + Challenge Queues)
     const btnCheck = document.getElementById("btnCheckAnswer");
     if (btnCheck) {
       btnCheck.addEventListener("click", () => {
@@ -1917,18 +2486,40 @@
         ui.hintOpen = false;
         ui.pinnedQuestion = q;
 
+        const elapsedSec = Math.max(1, (Date.now() - ui.questionOpenedAtMs) / 1000);
         const isCorrect = ui.selectedOpt === q.answer;
-        state.answered[q.id] = { chosen: ui.selectedOpt, correct: isCorrect };
-        const masteryRes = applyMistakeMasteryOnAnswer(q.id, isCorrect);
+        const masteryRes = handleQuestionGraded(q, ui.selectedOpt, isCorrect, elapsedSec);
         ui.lastMasteryStatus = masteryRes;
 
-        if (masteryRes.status === "progress") {
-          showToast("أحسنت! تقدّم الإتقان 1/2 — حلّه صحيحاً مرة أخرى لحذفه من أخطائي");
-        } else if (masteryRes.status === "mastered_smart") {
-          showToast("🎉 إتقان كامل (2/2)! تم حذف السؤال من قائمة أخطائي");
+        // Custom Challenge Modes scoring (#6 Sudden Death, #7 Blitz, #95 Friend Challenge)
+        if (ui.view === "custom_queue") {
+          if (ui.customQueueMode === "sudden_death") {
+            if (isCorrect) {
+              ui.customQueueScore++;
+              if (ui.customQueueScore > (state.gamification.bestSuddenDeath || 0)) {
+                state.gamification.bestSuddenDeath = ui.customQueueScore;
+                persistState();
+              }
+            } else {
+              showToast(`💀 انتهت جولة النجاة! حققت سلسلة ${ui.customQueueScore} إجابات صحيحة.`);
+              ui.customQueueList = [q]; // Ends run after reviewing explanation
+            }
+          } else if (ui.customQueueMode === "blitz" || ui.customQueueMode === "friend_challenge") {
+            if (isCorrect) {
+              ui.customQueueScore++;
+              if (ui.customQueueMode === "blitz" && ui.customQueueScore > (state.gamification.bestBlitz5m || 0)) {
+                state.gamification.bestBlitz5m = ui.customQueueScore;
+                persistState();
+              }
+            }
+          }
+        } else {
+          if (masteryRes.status === "progress") {
+            showToast("أحسنت! تقدّم الإتقان 1/2 — حلّه صحيحاً مرة أخرى لحذفه من أخطائي");
+          } else if (masteryRes.status === "mastered_smart") {
+            showToast("🎉 إتقان كامل (2/2)! تم حذف السؤال من قائمة أخطائي");
+          }
         }
-
-        persistState();
         render();
       });
     }
@@ -1939,18 +2530,12 @@
       if (list.length === 0) {
         resetQuestionTransientState();
         ui.wbOpen = false;
-        if (delta > 0 && ui.view === "mistakes") {
-          showToast("🎉 مبروك! أتقنت جميع الأسئلة في قائمة أخطائي");
-        }
         render();
         return;
       }
-
       if (prevPinned) {
         const stillIdx = list.findIndex(item => item.id === prevPinned.id);
         if (stillIdx === -1) {
-          // The question was removed from current filtered list (e.g. mastered in mistakes or answered in unanswered filter)!
-          // Current ui.qIndex already points to the next item in the shrunk list!
           if (delta < 0) ui.qIndex = Math.max(0, ui.qIndex - 1);
           else ui.qIndex = Math.min(list.length - 1, ui.qIndex);
         } else {
@@ -1959,7 +2544,6 @@
       } else {
         ui.qIndex = Math.max(0, Math.min(list.length - 1, ui.qIndex + delta));
       }
-
       resetQuestionTransientState();
       render();
     }
@@ -1985,6 +2569,10 @@
         if (ui.qIndex + 1 < list.length) {
           advanceNormalQuiz(1);
         } else {
+          if (ui.view === "custom_queue" && ui.customQueueMode === "friend_challenge") {
+            if (FOCUS) FOCUS.fireConfetti();
+            showToast(`🏆 أنهيت تحدي الأصدقاء بنتيجة ${ui.customQueueScore} من ${list.length}!`);
+          }
           resetQuestionTransientState();
           ui.wbOpen = false;
           ui.view = "dashboard";
@@ -1995,7 +2583,6 @@
 
     const btnNextQNav = document.getElementById("btnNextQNav");
     if (btnNextQNav) btnNextQNav.addEventListener("click", () => advanceNormalQuiz(1));
-
     const btnPrevQ = document.getElementById("btnPrevQ");
     if (btnPrevQ) btnPrevQ.addEventListener("click", () => advanceNormalQuiz(-1));
 
@@ -2004,11 +2591,8 @@
       btnRetryQ.addEventListener("click", () => {
         const keepQ = ui.pinnedQuestion;
         resetQuestionTransientState();
-        // Keep question pinned if user wants to retry it right away
         const list = getFilteredList();
-        if (keepQ && !list.some(x => x.id === keepQ.id)) {
-          ui.pinnedQuestion = keepQ;
-        }
+        if (keepQ && !list.some(x => x.id === keepQ.id)) ui.pinnedQuestion = keepQ;
         render();
       });
     }
@@ -2030,9 +2614,7 @@
     const btnBm = document.getElementById("btnToggleBookmark");
     if (btnBm) {
       btnBm.addEventListener("click", () => {
-        const q = ui.view === "mock"
-          ? ui.mockQuestions[ui.mockIdx]
-          : (ui.pinnedQuestion || getFilteredList()[ui.qIndex]);
+        const q = ui.view === "mock" ? ui.mockQuestions[ui.mockIdx] : (ui.pinnedQuestion || getFilteredList()[ui.qIndex]);
         if (!q) return;
         if (state.bookmarks[q.id]) {
           delete state.bookmarks[q.id];
@@ -2046,7 +2628,7 @@
       });
     }
 
-    // Mock exam controls (Real & Practice modes)
+    // Mock Exam Controls
     document.querySelectorAll("[data-mock-opt]").forEach(btn => {
       btn.addEventListener("click", () => {
         if (ui.mockMode === "practice" && ui.mockChecked[ui.mockIdx]) return;
@@ -2064,9 +2646,7 @@
         if (chosen === undefined || !q) return;
         ui.mockChecked[ui.mockIdx] = true;
         ui.hintOpen = false;
-        const isCorrect = chosen === q.answer;
-        state.answered[q.id] = { chosen, correct: isCorrect };
-        applyMistakeMasteryOnAnswer(q.id, isCorrect);
+        handleQuestionGraded(q, chosen, chosen === q.answer, 30);
         syncActiveMockToState();
         render();
       });
@@ -2095,25 +2675,13 @@
     const btnMockPrev = document.getElementById("btnMockPrev");
     if (btnMockPrev) {
       btnMockPrev.addEventListener("click", () => {
-        if (ui.mockIdx > 0) {
-          ui.mockIdx--;
-          ui.hintOpen = false;
-          ui.wbHideSavedPeek = false;
-          syncActiveMockToState();
-          render();
-        }
+        if (ui.mockIdx > 0) { ui.mockIdx--; ui.hintOpen = false; ui.wbHideSavedPeek = false; syncActiveMockToState(); render(); }
       });
     }
     const btnMockNext = document.getElementById("btnMockNext");
     if (btnMockNext) {
       btnMockNext.addEventListener("click", () => {
-        if (ui.mockIdx < ui.mockQuestions.length - 1) {
-          ui.mockIdx++;
-          ui.hintOpen = false;
-          ui.wbHideSavedPeek = false;
-          syncActiveMockToState();
-          render();
-        }
+        if (ui.mockIdx < ui.mockQuestions.length - 1) { ui.mockIdx++; ui.hintOpen = false; ui.wbHideSavedPeek = false; syncActiveMockToState(); render(); }
       });
     }
     ["btnSubmitMock", "btnSubmitMockBottom"].forEach(id => {
@@ -2121,7 +2689,7 @@
       if (el) el.addEventListener("click", requestSubmitMockExam);
     });
 
-    // Helper toolbar toggles
+    // Helper Toolbar Toggles & Calculators
     document.querySelectorAll("[data-tool-toggle]").forEach(btn => {
       btn.addEventListener("click", () => {
         const t = btn.getAttribute("data-tool-toggle");
@@ -2131,39 +2699,21 @@
     });
 
     const btnToggleSciCalc = document.getElementById("btnToggleSciCalc");
-    if (btnToggleSciCalc && TOOLS) {
-      btnToggleSciCalc.addEventListener("click", () => {
-        TOOLS.toggleCalculator();
-      });
-    }
+    if (btnToggleSciCalc && TOOLS) btnToggleSciCalc.addEventListener("click", () => TOOLS.toggleCalculator());
 
-    // Feature 2: Molar Mass Calculator live wiring
     document.querySelectorAll("[data-mm-input]").forEach(inp => {
-      inp.addEventListener("input", () => {
-        ui.mmFormula = inp.value;
-        refreshMolarMassOutputsOnly(inp);
-      });
+      inp.addEventListener("input", () => { ui.mmFormula = inp.value; refreshMolarMassOutputsOnly(inp); });
     });
     document.querySelectorAll("[data-mm-preset]").forEach(chip => {
-      chip.addEventListener("click", () => {
-        ui.mmFormula = chip.getAttribute("data-mm-preset");
-        refreshMolarMassOutputsOnly(null);
-      });
+      chip.addEventListener("click", () => { ui.mmFormula = chip.getAttribute("data-mm-preset"); refreshMolarMassOutputsOnly(null); });
     });
     document.querySelectorAll("[data-mm-insert]").forEach(btn => {
-      btn.addEventListener("click", () => {
-        ui.mmFormula = (ui.mmFormula || "") + btn.getAttribute("data-mm-insert");
-        refreshMolarMassOutputsOnly(null);
-      });
+      btn.addEventListener("click", () => { ui.mmFormula = (ui.mmFormula || "") + btn.getAttribute("data-mm-insert"); refreshMolarMassOutputsOnly(null); });
     });
     document.querySelectorAll("[data-mm-clear]").forEach(btn => {
-      btn.addEventListener("click", () => {
-        ui.mmFormula = "";
-        refreshMolarMassOutputsOnly(null);
-      });
+      btn.addEventListener("click", () => { ui.mmFormula = ""; refreshMolarMassOutputsOnly(null); });
     });
 
-    // Periodic Table search & click-to-append-element
     const ptInput = document.getElementById("ptSearchInput");
     if (ptInput) {
       ptInput.addEventListener("input", (e) => {
@@ -2178,14 +2728,11 @@
       cell.addEventListener("click", () => {
         ui.ptSelectedZ = Number(cell.getAttribute("data-el-z"));
         const sym = cell.getAttribute("data-el-sym");
-        if (sym) {
-          ui.mmFormula = appendElementSymbolToFormula(ui.mmFormula, sym);
-        }
+        if (sym) ui.mmFormula = appendElementSymbolToFormula(ui.mmFormula, sym);
         render();
       });
     });
 
-    // Live Temperature Converter
     const cIn = document.getElementById("calcC");
     const kIn = document.getElementById("calcK");
     const fIn = document.getElementById("calcF");
@@ -2193,55 +2740,133 @@
       cIn.addEventListener("input", () => {
         ui.tempC = cIn.value;
         const v = parseFloat(cIn.value);
-        if (!isNaN(v)) {
-          ui.tempK = (v + 273.15).toFixed(2);
-          ui.tempF = ((v * 9) / 5 + 32).toFixed(2);
-          kIn.value = ui.tempK;
-          fIn.value = ui.tempF;
-        }
+        if (!isNaN(v)) { ui.tempK = (v + 273.15).toFixed(2); ui.tempF = ((v * 9) / 5 + 32).toFixed(2); kIn.value = ui.tempK; fIn.value = ui.tempF; }
       });
       kIn.addEventListener("input", () => {
         ui.tempK = kIn.value;
         const v = parseFloat(kIn.value);
-        if (!isNaN(v)) {
-          const c = v - 273.15;
-          ui.tempC = c.toFixed(2);
-          ui.tempF = ((c * 9) / 5 + 32).toFixed(2);
-          cIn.value = ui.tempC;
-          fIn.value = ui.tempF;
-        }
+        if (!isNaN(v)) { const c = v - 273.15; ui.tempC = c.toFixed(2); ui.tempF = ((c * 9) / 5 + 32).toFixed(2); cIn.value = ui.tempC; fIn.value = ui.tempF; }
       });
       fIn.addEventListener("input", () => {
         ui.tempF = fIn.value;
         const v = parseFloat(fIn.value);
-        if (!isNaN(v)) {
-          const c = ((v - 32) * 5) / 9;
-          ui.tempC = c.toFixed(2);
-          ui.tempK = (c + 273.15).toFixed(2);
-          cIn.value = ui.tempC;
-          kIn.value = ui.tempK;
-        }
+        if (!isNaN(v)) { const c = ((v - 32) * 5) / 9; ui.tempC = c.toFixed(2); ui.tempK = (c + 273.15).toFixed(2); cIn.value = ui.tempC; kIn.value = ui.tempK; }
       });
     }
   }
 
   // ========================================================
-  // Global Header & Modals Controls
+  // Global Header, Utility Strip, Mobile Nav & Modals
   // ========================================================
-  document.getElementById("btnHome").addEventListener("click", () => {
+  function navigateToView(targetView) {
     if (ui.view === "mock") syncActiveMockToState();
     stopMockTimer();
     ui.wbOpen = false;
-    ui.view = "dashboard";
-    state.lastActiveView = "dashboard";
+    ui.blitzEndTimeMs = 0;
+    ui.view = targetView;
+    state.lastActiveView = targetView;
     persistState();
     render();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  document.getElementById("btnHome").addEventListener("click", () => navigateToView("dashboard"));
+  const btnNavReels = document.getElementById("btnNavReels");
+  if (btnNavReels) btnNavReels.addEventListener("click", () => navigateToView("reels"));
+  const btnNavLab = document.getElementById("btnNavLab");
+  if (btnNavLab) btnNavLab.addEventListener("click", () => navigateToView("lab"));
+  const btnNavAnalytics = document.getElementById("btnNavAnalytics");
+  if (btnNavAnalytics) btnNavAnalytics.addEventListener("click", () => navigateToView("analytics"));
+
+  document.querySelectorAll("[data-mob-nav]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const target = btn.getAttribute("data-mob-nav");
+      if (target === "ai") {
+        if (AI) AI.toggleDrawer();
+      } else {
+        navigateToView(target);
+      }
+    });
   });
 
-  const btnTopCalc = document.getElementById("btnTopCalc");
-  if (btnTopCalc && TOOLS) {
-    btnTopCalc.addEventListener("click", () => TOOLS.toggleCalculator());
+  // Utility Strip: Pomodoro, Zen Mode, SFX Mute, Admin Panel
+  const btnPomoToggle = document.getElementById("btnPomoToggle");
+  if (btnPomoToggle && FOCUS) {
+    btnPomoToggle.addEventListener("click", () => FOCUS.togglePomodoro(showToast));
   }
+  const btnPomoPreset = document.getElementById("btnPomoPreset");
+  if (btnPomoPreset && FOCUS) {
+    btnPomoPreset.addEventListener("click", () => {
+      const next = FOCUS.pomo.preset === "25/5" ? "50/10" : "25/5";
+      FOCUS.setPomodoroPreset(next);
+      btnPomoPreset.textContent = next;
+      showToast(`🍅 تم ضبط مؤقت بومودورو على نظام ${next} دقيقة`);
+    });
+  }
+
+  const toggleZen = (force) => {
+    const active = typeof force === "boolean" ? force : !document.body.classList.contains("zen-mode");
+    document.body.classList.toggle("zen-mode", active);
+    if (active) showToast("🧘 وضع التركيز العميق مفعّل — اضغط زر الإنهاء أعلى اليسار للعودة");
+  };
+  const btnZen = document.getElementById("btnZenToggle");
+  if (btnZen) btnZen.addEventListener("click", () => toggleZen());
+  const btnZenExit = document.getElementById("btnZenExit");
+  if (btnZenExit) btnZenExit.addEventListener("click", () => toggleZen(false));
+
+  const btnSfx = document.getElementById("btnSfxMute");
+  if (btnSfx && FOCUS) {
+    btnSfx.addEventListener("click", () => {
+      const muted = FOCUS.toggleMute();
+      btnSfx.textContent = muted ? "🔇" : "🔊";
+      showToast(muted ? "🔇 تم كتم نقرات الواجهة" : "🔊 تم تفعيل نقرات الواجهة اللمسية الناعمة");
+    });
+  }
+
+  const btnAdmin = document.getElementById("btnOpenAdminPanel");
+  if (btnAdmin && ADMIN) btnAdmin.addEventListener("click", () => ADMIN.openAdminModal());
+
+  // Challenge Hub Modal listeners (#6, #7, #95)
+  const challengeHubModal = document.getElementById("challengeHubModal");
+  if (challengeHubModal) {
+    document.getElementById("btnCloseChallengeHub").onclick = () => challengeHubModal.classList.remove("open");
+    challengeHubModal.onclick = (e) => { if (e.target === challengeHubModal) challengeHubModal.classList.remove("open"); };
+
+    document.getElementById("cardStartSuddenDeath").onclick = () => {
+      challengeHubModal.classList.remove("open");
+      const pool = shuffleArray([...CONCISE_CHAPTERS.flatMap(c => c.questions), ...CHAPTERS.flatMap(c => c.questions)]);
+      startCustomQueueSession("💀 وضع النجاة (Sudden Death — خطأ واحد ينهي السلسلة)", pool, "sudden_death");
+    };
+
+    document.getElementById("cardStartBlitz5m").onclick = () => {
+      challengeHubModal.classList.remove("open");
+      const pool = shuffleArray([...CONCISE_CHAPTERS.flatMap(c => c.questions), ...CHAPTERS.flatMap(c => c.questions)]);
+      startCustomQueueSession("⚡ سباق الـ 5 دقائق (Blitz Challenge)", pool, "blitz");
+    };
+
+    document.getElementById("btnCreateFriendChallengeUrl").onclick = () => {
+      copyFriendChallengeLink();
+    };
+  }
+
+  // Report Question Error Modal (#97)
+  const repModal = document.getElementById("reportErrorModal");
+  if (repModal) {
+    document.getElementById("btnCloseReportModal").onclick = () => repModal.classList.remove("open");
+    repModal.onclick = (e) => { if (e.target === repModal) repModal.classList.remove("open"); };
+    document.getElementById("btnSubmitReportModal").onclick = () => {
+      const note = document.getElementById("reportNoteInput").value.trim();
+      if (!note) { showToast("يرجى كتابة ملاحظتك أولاً"); return; }
+      if (ADMIN && ui.reportTargetQ) {
+        ADMIN.submitQuestionReport(ui.reportTargetQ, note, state.deviceId);
+        repModal.classList.remove("open");
+        showToast("🚩 شكراً لك! وصل البلاغ لصندوق الأدمن للمراجعة.");
+      }
+    };
+  }
+
+  const btnTopCalc = document.getElementById("btnTopCalc");
+  if (btnTopCalc && TOOLS) btnTopCalc.addEventListener("click", () => TOOLS.toggleCalculator());
 
   document.getElementById("btnTheme").addEventListener("click", () => {
     state.theme = state.theme === "dark" ? "light" : "dark";
@@ -2250,15 +2875,11 @@
     if (ui.wbOpen) render();
   });
 
-  // Mock Exam Setup Modal global listeners
+  // Mock Setup Modal
   const mockSetupModal = document.getElementById("mockSetupModal");
   if (mockSetupModal) {
-    document.getElementById("btnCloseMockSetup").addEventListener("click", () => {
-      mockSetupModal.classList.remove("open");
-    });
-    mockSetupModal.addEventListener("click", (e) => {
-      if (e.target === mockSetupModal) mockSetupModal.classList.remove("open");
-    });
+    document.getElementById("btnCloseMockSetup").addEventListener("click", () => mockSetupModal.classList.remove("open"));
+    mockSetupModal.addEventListener("click", (e) => { if (e.target === mockSetupModal) mockSetupModal.classList.remove("open"); });
 
     document.querySelectorAll("[data-mock-mode-card]").forEach(card => {
       card.addEventListener("click", (e) => {
@@ -2273,12 +2894,7 @@
       durInput.addEventListener("input", () => {
         ui.setupDurationMin = Math.max(5, Math.min(300, parseInt(durInput.value, 10) || 120));
         ui.setupMockMode = "real";
-        document.querySelectorAll("[data-min-preset]").forEach(chip => {
-          chip.classList.toggle("active", Number(chip.getAttribute("data-min-preset")) === ui.setupDurationMin);
-        });
-        document.querySelectorAll("[data-mock-mode-card]").forEach(card => {
-          card.classList.toggle("selected", card.getAttribute("data-mock-mode-card") === "real");
-        });
+        syncMockSetupCards();
       });
     }
 
@@ -2308,26 +2924,17 @@
   // Submit Confirmation Modal
   const submitConfirmModal = document.getElementById("submitConfirmModal");
   if (submitConfirmModal) {
-    document.getElementById("btnCancelSubmitMock").addEventListener("click", () => {
-      submitConfirmModal.classList.remove("open");
-    });
-    document.getElementById("btnForceSubmitMock").addEventListener("click", () => {
-      finishMockExam(true);
-    });
-    submitConfirmModal.addEventListener("click", (e) => {
-      if (e.target === submitConfirmModal) submitConfirmModal.classList.remove("open");
-    });
+    document.getElementById("btnCancelSubmitMock").addEventListener("click", () => submitConfirmModal.classList.remove("open"));
+    document.getElementById("btnForceSubmitMock").addEventListener("click", () => finishMockExam(true));
+    submitConfirmModal.addEventListener("click", (e) => { if (e.target === submitConfirmModal) submitConfirmModal.classList.remove("open"); });
   }
 
-  // Transfer Progress Modal (includes Device ID + state + whiteboard vectors)
+  // Transfer Progress Modal
   const transferModal = document.getElementById("transferModal");
   document.getElementById("btnTransfer").addEventListener("click", () => {
     try {
-      const payload = Object.assign({}, state, {
-        __wbVectors: WB ? WB.exportAllVectors() : {}
-      });
-      const jsonStr = JSON.stringify(payload);
-      const bytes = new TextEncoder().encode(jsonStr);
+      const payload = Object.assign({}, state, { __wbVectors: WB ? WB.exportAllVectors() : {} });
+      const bytes = new TextEncoder().encode(JSON.stringify(payload));
       let bin = "";
       bytes.forEach(b => { bin += String.fromCharCode(b); });
       document.getElementById("exportCode").value = btoa(bin);
@@ -2337,13 +2944,8 @@
     document.getElementById("importCode").value = "";
     transferModal.classList.add("open");
   });
-
-  document.getElementById("btnCloseTransfer").addEventListener("click", () => {
-    transferModal.classList.remove("open");
-  });
-  transferModal.addEventListener("click", (e) => {
-    if (e.target === transferModal) transferModal.classList.remove("open");
-  });
+  document.getElementById("btnCloseTransfer").addEventListener("click", () => transferModal.classList.remove("open"));
+  transferModal.addEventListener("click", (e) => { if (e.target === transferModal) transferModal.classList.remove("open"); });
 
   document.getElementById("btnCopyExport").addEventListener("click", () => {
     const ta = document.getElementById("exportCode");
@@ -2366,9 +2968,7 @@
       const bin = atob(raw);
       const bytes = Uint8Array.from(bin, c => c.charCodeAt(0));
       const decoded = JSON.parse(new TextDecoder().decode(bytes));
-      if (!decoded || typeof decoded !== "object" || !decoded.deviceId) {
-        throw new Error("invalid");
-      }
+      if (!decoded || typeof decoded !== "object" || !decoded.deviceId) throw new Error("invalid");
       if (decoded.__wbVectors && WB) {
         WB.importAllVectors(decoded.__wbVectors);
         delete decoded.__wbVectors;
@@ -2385,8 +2985,82 @@
     }
   });
 
-  // Boot
+  // ========================================================
+  // Live 1-Second Heartbeat (Riyadh Prayer + Final Countdown + M10 Pace Guard + Blitz)
+  // ========================================================
+  function updateLiveClocksDom() {
+    if (FOCUS) {
+      const pr = FOCUS.getRiyadhPrayerStatus();
+      const pill = document.getElementById("prayerStatusPill");
+      if (pill) {
+        if (pr.enteredPrayer) {
+          pill.classList.add("entered");
+          pill.innerHTML = `<span>🕌 حان الآن وقت صلاة <strong>${pr.enteredPrayer.nameAr}</strong> في الرياض</span>`;
+        } else {
+          pill.classList.remove("entered");
+          pill.innerHTML = `<span>🕌 الرياض:</span><strong>${pr.nextNameAr} (${pr.nextAtFormatted})</strong><span>بعد</span><span class="prayer-countdown">${pr.countdown}</span>`;
+        }
+      }
+
+      const dEl = document.getElementById("fcDays");
+      if (dEl) {
+        const fc = FOCUS.getFinalCountdownAndPlan(0, 0);
+        dEl.textContent = fc.days;
+        const hEl = document.getElementById("fcHours");
+        const mEl = document.getElementById("fcMins");
+        const sEl = document.getElementById("fcSecs");
+        if (hEl) hEl.textContent = String(fc.hours).padStart(2, "0");
+        if (mEl) mEl.textContent = String(fc.mins).padStart(2, "0");
+        if (sEl) sEl.textContent = String(fc.secs).padStart(2, "0");
+      }
+    }
+
+    // M10 Pace Guard Live Tick
+    const paceWrap = document.getElementById("paceGuardWrap");
+    if (paceWrap && !ui.checked && ["chapter", "mistakes", "bookmarks", "custom_queue"].includes(ui.view)) {
+      const elapsed = Math.max(0, Math.floor((Date.now() - ui.questionOpenedAtMs) / 1000));
+      const pct = Math.min(100, Math.round((elapsed / 180) * 100));
+      const slow = elapsed >= 120;
+      paceWrap.classList.toggle("slow", slow);
+      const txtEl = document.getElementById("paceElapsedTxt");
+      const fillEl = document.getElementById("paceBarFill");
+      if (txtEl) {
+        txtEl.innerHTML = `⏱ منبه سرعة الاختبار (M10): <strong class="mono">${formatDurationClock(elapsed)}</strong> ${slow ? "• تجاوزت دقيقتين! في الفاينل علّم السؤال وانتقل للتالي" : "(المعدل المثالي للفاينل ≤ 02:00)"}`;
+      }
+      if (fillEl) fillEl.style.width = pct + "%";
+    }
+
+    // #7 Blitz 5m Live Countdown
+    if (ui.view === "custom_queue" && ui.customQueueMode === "blitz" && ui.blitzEndTimeMs > 0) {
+      const rem = Math.max(0, Math.ceil((ui.blitzEndTimeMs - Date.now()) / 1000));
+      const bBadge = document.getElementById("blitzTimerBadge");
+      if (bBadge) bBadge.textContent = `⚡ ${formatDurationClock(rem)} • نقاطك: ${ui.customQueueScore}`;
+      if (rem <= 0) {
+        ui.blitzEndTimeMs = 0;
+        if (FOCUS) FOCUS.fireConfetti();
+        showToast(`⏰ انتهت الـ 5 دقائق! أحرزت ${ui.customQueueScore} إجابات صحيحة ⚡`);
+        ui.view = "dashboard";
+        render();
+      }
+    }
+  }
+
+  setInterval(updateLiveClocksDom, 1000);
+
+  // ========================================================
+  // Boot Sequence
+  // ========================================================
+  if (AI) AI.ensureDrawerDom();
   applyTheme();
   updateTopbar();
-  render();
+
+  // Check if URL contains a shared 15-Question Friend Challenge (?challenge=...) (#95)
+  const sharedChallengeQs = MODES ? MODES.decodeChallengeFromUrl(QUESTION_MAP) : null;
+  if (sharedChallengeQs && sharedChallengeQs.length > 0) {
+    startCustomQueueSession(`🏆 تحدي الأصدقاء المشترك (${sharedChallengeQs.length} سؤالاً)`, sharedChallengeQs, "friend_challenge");
+    showToast("🔥 تم فتح رابط تحدي الأصدقاء — بالتوفيق!");
+  } else {
+    render();
+  }
+  updateLiveClocksDom();
 })();

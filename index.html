@@ -3,26 +3,59 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>بنك أسئلة CHEM 101 الشامل والفاينل التجريبي</title>
+  <title>منصة CHEM 101 التفاعلية — البنوك الشاملة والمختصرة + هايزنبيرج AI</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./css/styles.css" />
+  <link rel="stylesheet" href="./css/super_upgrade.css" />
 </head>
 <body>
+  <!-- Optional Admin Announcement Banner -->
+  <div class="admin-announcement-bar" id="adminAnnouncementBar" style="display:none;"></div>
+
+  <!-- Riyadh Prayer Times + Focus & Gamification Strip -->
+  <div class="utility-strip" id="utilityStrip">
+    <div class="container utility-strip-inner">
+      <div class="prayer-pill" id="prayerStatusPill" title="مواقيت الصلاة في مدينة الرياض — تقويم أم القرى">
+        <span>🕌 الرياض:</span>
+        <strong id="prayerNextName">...</strong>
+        <span>بعد</span>
+        <span class="prayer-countdown" id="prayerCountdownTxt">--:--:--</span>
+      </div>
+
+      <div class="focus-pills-group">
+        <span class="streak-pill" id="topStreakPill" title="سلسلة أيام المذاكرة المتتالية (محمية بتجميد أسبوعي ❄️)">🔥 0 يوم</span>
+        <span class="xp-pill mono" id="topXpPill" title="نقاط الخبرة (XP)">0 XP</span>
+        <button type="button" class="micro-pill-btn" id="btnPomoToggle" title="مؤقت بومودورو للتركيز العميق">
+          <span id="pomoBtnText" class="mono">🍅 بومودورو 25:00 ▶</span>
+        </button>
+        <button type="button" class="micro-pill-btn mono" id="btnPomoPreset" title="تبديل نظام بومودورو بين 25/5 و 50/10">25/5</button>
+        <button type="button" class="micro-pill-btn" id="btnZenToggle" title="وضع التركيز العميق بدون أي مشتتات">🧘 تركيز</button>
+        <button type="button" class="micro-pill-btn" id="btnSfxMute" title="كتم / تفعيل نقرات الواجهة اللمسية (بدون موسيقى)">🔊</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Exit Button when Zen Mode is Active -->
+  <button type="button" class="btn btn-sm btn-primary zen-exit-fab" id="btnZenExit">إنهاء وضع التركيز ✕</button>
+
   <header>
     <div class="container topbar">
       <button class="brand" id="btnHome" type="button" aria-label="العودة للرئيسية">
         <div class="brand-icon">101</div>
         <div>
           <div class="brand-title">منصة CHEM 101 التفاعلية</div>
-          <div class="brand-sub">بنك الشابترات الثمانية + الفاينل التجريبي + السبورة الذكية</div>
+          <div class="brand-sub">الشاملة + المختصرة ⚡ + السبورة الذكية + هايزنبيرج 🤖</div>
         </div>
       </button>
       <div class="top-actions">
         <span class="device-badge" id="deviceBadge" title="معرّف جهازك الدائم">DEV-0000</span>
+        <button class="btn btn-sm" id="btnNavReels" type="button">🎬 ريلز ⚡</button>
+        <button class="btn btn-sm" id="btnNavLab" type="button">🧪 المختبر</button>
+        <button class="btn btn-sm" id="btnNavAnalytics" type="button">📊 تحليلاتي</button>
         <button class="btn btn-sm" id="btnTopCalc" type="button" title="فتح الآلة الحاسبة العلمية العائمة">🧮 الحاسبة</button>
-        <button class="btn btn-sm" id="btnTransfer" type="button">نقل التقدم لجهاز آخر</button>
+        <button class="btn btn-sm" id="btnTransfer" type="button">نقل التقدم</button>
         <button class="btn btn-sm" id="btnTheme" type="button">الوضع النهاري ☀️</button>
       </div>
     </div>
@@ -31,20 +64,40 @@
   <main class="container" id="appMain"></main>
 
   <footer>
-    <div class="container">
-      صُنع بكل حب وود من خلال: <span class="sig">سعد</span>
+    <div class="container" style="display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap;">
+      <span>صُنع بكل حب وود من خلال: <span class="sig" id="footerSigName">سعد</span></span>
+      <button type="button" class="micro-pill-btn" id="btnOpenAdminPanel" style="font-size:11.5px;opacity:0.85;">🔒 لوحة الأدمن</button>
     </div>
   </footer>
+
+  <!-- Mobile Bottom Navigation Bar -->
+  <nav class="mobile-bottom-nav" aria-label="التنقل السريع للجوال">
+    <button type="button" class="mob-nav-btn active" data-mob-nav="dashboard">
+      <span class="ico">🏠</span><span>الرئيسية</span>
+    </button>
+    <button type="button" class="mob-nav-btn" data-mob-nav="reels">
+      <span class="ico">🎬</span><span>ريلز ⚡</span>
+    </button>
+    <button type="button" class="mob-nav-btn" data-mob-nav="lab">
+      <span class="ico">🧪</span><span>المختبر</span>
+    </button>
+    <button type="button" class="mob-nav-btn" data-mob-nav="analytics">
+      <span class="ico">📊</span><span>تحليلاتي</span>
+    </button>
+    <button type="button" class="mob-nav-btn" data-mob-nav="ai">
+      <span class="ico">🤖</span><span>هايزنبيرج</span>
+    </button>
+  </nav>
 
   <!-- Transfer Progress Modal -->
   <div class="modal-backdrop" id="transferModal" role="dialog" aria-modal="true" aria-labelledby="transferTitle">
     <div class="modal-box">
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
-        <h3 id="transferTitle">نقل التقدم لجهاز آخر</h3>
+        <h3 id="transferTitle">نقل التقدم لجهاز آخر (Sync Code)</h3>
         <button class="btn btn-sm" id="btnCloseTransfer" type="button">إغلاق ✕</button>
       </div>
       <p style="margin:0 0 10px;font-size:13.5px;color:var(--text-muted);">
-        انسخ كود التقدم (Base64) لحفظه أو نقله إلى جهاز آخر، أو الصق كوداً سابقاً لاستعادة جميع إجاباتك وأخطائك والأسئلة المعلّمة ومواضع التوقف.
+        انسخ كود التقدم (Base64) لحفظه أو نقله إلى جهاز آخر، أو الصق كوداً سابقاً لاستعادة جميع إجاباتك وأخطائك والسبورة الذكية ونقاط الخبرة.
       </p>
       <label style="display:block;font-size:13px;font-weight:600;margin-bottom:4px;">كود جهازك الحالي (تصدير):</label>
       <textarea class="input" id="exportCode" readonly></textarea>
@@ -55,6 +108,50 @@
       <textarea class="input" id="importCode" placeholder="الصق كود Base64 هنا..."></textarea>
       <div style="margin-top:10px;display:flex;gap:8px;justify-content:flex-end;">
         <button class="btn btn-primary btn-sm" id="btnDoImport" type="button">استعادة التقدم ✓</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Report Question Error Modal (#97) -->
+  <div class="modal-backdrop" id="reportErrorModal" role="dialog" aria-modal="true">
+    <div class="modal-box" style="max-width:460px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+        <h3 style="margin:0;">🚩 الإبلاغ عن ملاحظة أو خطأ في السؤال</h3>
+        <button type="button" class="btn btn-sm" id="btnCloseReportModal">✕</button>
+      </div>
+      <p id="reportModalQInfo" style="margin:0 0 8px;font-size:12.5px;color:var(--accent);" class="mono"></p>
+      <textarea class="input" id="reportNoteInput" placeholder="اكتب ملاحظتك هنا (مثال: خطأ مطبعي في الخيار B أو استفسار في الشرح)..." style="min-height:80px;"></textarea>
+      <div style="margin-top:10px;display:flex;justify-content:flex-end;gap:8px;">
+        <button type="button" class="btn btn-primary btn-sm" id="btnSubmitReportModal">إرسال البلاغ للأدمن ✓</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Challenge Modes Quick Launcher Modal (#6 Sudden Death, #7 Blitz 5m, #95 Friend Challenge) -->
+  <div class="modal-backdrop" id="challengeHubModal" role="dialog" aria-modal="true">
+    <div class="modal-box modal-box-wide" style="max-width:660px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+        <h3 style="margin:0;">⚔️ أطوار التحدي والسرعة ومنافسة الأصدقاء</h3>
+        <button type="button" class="btn btn-sm" id="btnCloseChallengeHub">إغلاق ✕</button>
+      </div>
+      <div class="mode-cards-grid">
+        <div class="mode-choice-card" id="cardStartSuddenDeath" role="button" tabindex="0">
+          <span class="mode-pill" style="background:var(--red-bg);color:var(--red);border:1px solid var(--red-border);">💀 وضع النجاة (#6)</span>
+          <h4 style="margin:8px 0 4px;">Sudden Death — خطأ واحد يُنهي الجولة!</h4>
+          <p style="margin:0;font-size:13px;color:var(--text-muted);">اختبر تركيزك الحديدي في سلسلة متواصلة من الأسئلة العشوائية وحطّم رقمك القياسي.</p>
+        </div>
+        <div class="mode-choice-card" id="cardStartBlitz5m" role="button" tabindex="0">
+          <span class="mode-pill mode-pill-real">⚡ سباق الـ 5 دقائق (#7)</span>
+          <h4 style="margin:8px 0 4px;">Blitz 5m — أكبر عدد من الحلول الصحيحة!</h4>
+          <p style="margin:0;font-size:13px;color:var(--text-muted);">مؤقت تنازلي 300 ثانية لتدريب سرعتك الذهنية تحت ضغط الوقت الحقيقي.</p>
+        </div>
+      </div>
+      <div style="margin-top:12px;padding:13px;border-radius:12px;background:var(--bg);border:1px solid var(--accent-border);display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
+        <div>
+          <strong style="font-size:14px;">🔗 تحدي الأصدقاء بنفس الـ 15 سؤالاً (#95)</strong>
+          <div style="font-size:12.5px;color:var(--text-muted);">ولّد رابطاً عاماً مباشراً وشاركه في القروب ليتنافس الجميع على نفس الأسئلة!</div>
+        </div>
+        <button type="button" class="btn btn-primary btn-sm" id="btnCreateFriendChallengeUrl">نسخ رابط تحدي 15 سؤالاً 📤</button>
       </div>
     </div>
   </div>
@@ -134,11 +231,22 @@
 
   <div class="toast" id="toast"></div>
 
+  <!-- Read-Only Core Data Banks -->
   <script src="./data/elements_data.js"></script>
   <script src="./data/questions_data.js"></script>
   <script src="./concise_data.js"></script>
+
+  <!-- Optional Default Public AI Proxy Config -->
+  <script src="./js/ai_proxy_config.js"></script>
+
+  <!-- Super-Platform Feature Engines -->
+  <script src="./js/riyadh_and_focus.js"></script>
   <script src="./js/whiteboard.js"></script>
   <script src="./js/chem_tools.js"></script>
+  <script src="./js/study_weapons.js"></script>
+  <script src="./js/ai_tutor.js"></script>
+  <script src="./js/analytics_and_admin.js"></script>
+  <script src="./js/reels_and_modes.js"></script>
   <script src="./js/app.js"></script>
 </body>
 </html>
