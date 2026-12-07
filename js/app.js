@@ -234,7 +234,7 @@
     wbHideSavedPeek: false,
     skipGridOpen: false,   // #10 Quick Skip & Jump Grid
     // M1–M10 Weapons UI State
-    m1GlossEnabled: true,  // M1 Smart Partial Glossing active by default on scientific terms
+    m1GlossEnabled: false, // M1 Smart Partial Glossing OFF by default; only runs on explicit user click
     m2Open: false,         // M2 3-Line Deconstructor
     m3Loading: false,
     m3TwinData: null,      // { question, options, answer, explanation_ar, chosenOpt }
@@ -632,6 +632,7 @@
     ui.lastMasteryStatus = null;
     ui.hintOpen = false;
     ui.wbHideSavedPeek = false;
+    ui.m1GlossEnabled = false;
     ui.m2Open = false;
     ui.m3Loading = false;
     ui.m3TwinData = null;
@@ -1878,7 +1879,7 @@
           </div>
         </div>
 
-        ${renderQuestionStageHtml(q, optsHtml, isPractice && ui.m1GlossEnabled)}
+        ${renderQuestionStageHtml(q, optsHtml, false)}
 
         <div class="action-bar">
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
