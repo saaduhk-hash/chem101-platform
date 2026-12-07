@@ -886,7 +886,6 @@
           <div style="padding:12px;border-radius:10px;background:var(--bg);border:1px solid var(--border);">
             <h4 style="margin:0 0 8px;font-size:14px;">🎛️ تفعيل / إخفاء أقسام المنصة والتوقيع</h4>
             <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px;font-size:13px;margin-bottom:10px;">
-              <label><input type="checkbox" id="admFeatReels" ${f.reels !== false ? "checked" : ""}/> وضع ريلز الأسئلة ⚡🎬</label>
               <label><input type="checkbox" id="admFeatAi" ${f.aiTutor !== false ? "checked" : ""}/> زر هايزنبيرج الذكي 🤖</label>
               <label><input type="checkbox" id="admFeatPrayer" ${f.prayerBar !== false ? "checked" : ""}/> شريط صلاة الرياض 🕌</label>
               <label><input type="checkbox" id="admFeatCountdown" ${f.finalCountdown !== false ? "checked" : ""}/> عدّاد الفاينل 17 ديسمبر 📅</label>
@@ -1124,7 +1123,6 @@
         adminSettings.announcementText = document.getElementById("admAnnText").value.trim();
         adminSettings.signatureName = document.getElementById("admSigName").value.trim() || "سعد";
         adminSettings.features = {
-          reels: document.getElementById("admFeatReels").checked,
           aiTutor: document.getElementById("admFeatAi").checked,
           prayerBar: document.getElementById("admFeatPrayer").checked,
           finalCountdown: document.getElementById("admFeatCountdown").checked,

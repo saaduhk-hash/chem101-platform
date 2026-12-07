@@ -455,8 +455,6 @@
     if (fab) fab.style.display = f.aiTutor === false ? "none" : "inline-flex";
     const prayerPill = document.getElementById("prayerStatusPill");
     if (prayerPill) prayerPill.style.display = f.prayerBar === false ? "none" : "inline-flex";
-    const navReels = document.getElementById("btnNavReels");
-    if (navReels) navReels.style.display = f.reels === false ? "none" : "inline-flex";
     const streakPill = document.getElementById("topStreakPill");
     const xpPill = document.getElementById("topXpPill");
     if (streakPill) streakPill.style.display = f.gamification === false ? "none" : "inline-flex";
@@ -656,9 +654,6 @@
   // Heisenberg AI Context Provider
   // ========================================================
   function getActiveQuestionForAi() {
-    if (ui.view === "reels" && MODES && MODES.reelsState.activeQuestion) {
-      return { question: MODES.reelsState.activeQuestion, selectedOpt: null };
-    }
     if (ui.view === "mock" && ui.mockQuestions[ui.mockIdx]) {
       return {
         question: ui.mockQuestions[ui.mockIdx],
@@ -719,7 +714,7 @@
   }
 
   // ========================================================
-  // Custom Challenge Modes (#6 Sudden Death, #7 Blitz 5m, #95 Friend Challenge)
+  // Custom Quiz Queue (Used by Heisenberg AI Interactive Quiz)
   // ========================================================
   function startCustomQueueSession(title, questionsArr, modeName) {
     stopMockTimer();
@@ -730,29 +725,10 @@
     ui.qIndex = 0;
     ui.wbOpen = false;
     ui.view = "custom_queue";
-    if (modeName === "blitz") {
-      ui.blitzEndTimeMs = Date.now() + 5 * 60 * 1000;
-    } else {
-      ui.blitzEndTimeMs = 0;
-    }
+    ui.blitzEndTimeMs = 0;
     resetQuestionTransientState();
     render();
     window.scrollTo({ top: 0, behavior: "smooth" });
-  }
-
-  function copyFriendChallengeLink() {
-    if (!MODES) return;
-    const pool = CONCISE_CHAPTERS.flatMap(c => c.questions);
-    const { url } = MODES.encodeChallengeLink(pool.length ? pool : CHAPTERS.flatMap(c => c.questions));
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(url).then(() => {
-        showToast("🔗 تم نسخ رابط تحدي الـ 15 سؤالاً! أرسله لأصدقائك الآن.");
-      }).catch(() => {
-        window.prompt("انسخ رابط تحدي الأصدقاء:", url);
-      });
-    } else {
-      window.prompt("انسخ رابط تحدي الأصدقاء:", url);
-    }
   }
 
   // ========================================================
@@ -1159,29 +1135,6 @@
     const IC = window.CHEM101_ICONS;
     const quickLaunchHtml = `
       <section class="quick-launch-strip">
-        ${admFeat.reels !== false ? `
-          <button type="button" class="quick-mode-tile reels-tile liquid-glass" data-open-view="reels">
-            <div style="display:flex;align-items:center;gap:10px;margin-bottom:2px;">
-              ${IC ? IC.squircle("reels", "rose", 19) : ""}
-              <strong style="flex:1;"><span>ريلز الأسئلة ⚡</span><span>→</span></strong>
-            </div>
-            <span>تصفح عمودي سريع بلمسة واحدة مع عدّاد الكومبو 🔥</span>
-          </button>
-        ` : ""}
-        <button type="button" class="quick-mode-tile liquid-glass" id="btnOpenChallengeHub">
-          <div style="display:flex;align-items:center;gap:10px;margin-bottom:2px;">
-            ${IC ? IC.squircle("swords", "amber", 19) : ""}
-            <strong style="flex:1;"><span>أطوار التحدي والسرعة</span><span>→</span></strong>
-          </div>
-          <span>وضع النجاة 💀 • سباق 5 دقائق ⚡ • رابط تحدي الأصدقاء</span>
-        </button>
-        <button type="button" class="quick-mode-tile liquid-glass" data-open-view="lab">
-          <div style="display:flex;align-items:center;gap:10px;margin-bottom:2px;">
-            ${IC ? IC.squircle("flask", "emerald", 19) : ""}
-            <strong style="flex:1;"><span>المختبر والبطاقات</span><span>→</span></strong>
-          </div>
-          <span>موازن المعادلات • راسم الأفلاك • فلاش كاردز وتكرار متباعد</span>
-        </button>
         <button type="button" class="quick-mode-tile liquid-glass" data-open-view="analytics">
           <div style="display:flex;align-items:center;gap:10px;margin-bottom:2px;">
             ${IC ? IC.squircle("chart", "cyan", 19) : ""}
@@ -1693,16 +1646,6 @@
           </div>`;
       }
 
-      // #21 + #25 Anki SM-2 Spaced Repetition Rating
-      const ankiCur = (state.anki && state.anki[q.id] && state.anki[q.id].lastRated) || "";
-      const ankiHtml = `
-        <div class="anki-rate-bar">
-          <span style="color:var(--text-muted);">🧠 جدولة المراجعة المتباعدة (Anki):</span>
-          <button type="button" class="micro-pill-btn ${ankiCur === "hard" ? "active" : ""}" data-anki-rate="hard">صعب (بعد ساعة) 🔴</button>
-          <button type="button" class="micro-pill-btn ${ankiCur === "good" ? "active" : ""}" data-anki-rate="good">متوسط (غداً) 🟡</button>
-          <button type="button" class="micro-pill-btn ${ankiCur === "easy" ? "active" : ""}" data-anki-rate="easy">سهل (بعد 3+ أيام) 🟢</button>
-        </div>`;
-
       feedbackHtml = `
         <div class="feedback-box ${ok ? "ok" : "err"}">
           <div class="feedback-banner">
@@ -1715,7 +1658,6 @@
             </div>
             ${expInnerHtml}
             ${m4Html}
-            ${ankiHtml}
           </div>
         </div>`;
     }
@@ -1739,19 +1681,10 @@
       ? (pinnedIdxInList >= 0 ? pinnedIdxInList + 1 < list.length : list.length > 0)
       : (ui.qIndex + 1 < list.length);
 
-    // Special header badge for Sudden Death / Blitz / Friend Challenge / AI Quiz
+    // Header badge for Heisenberg AI Interactive Quiz
     let challengeBadgeHtml = "";
-    if (ui.view === "custom_queue") {
-      if (ui.customQueueMode === "sudden_death") {
-        challengeBadgeHtml = `<span class="badge-err mono">💀 سلسلة النجاة: ${ui.customQueueScore} (أعلى رقم: ${state.gamification.bestSuddenDeath || 0})</span>`;
-      } else if (ui.customQueueMode === "blitz") {
-        const remBlitz = Math.max(0, Math.ceil((ui.blitzEndTimeMs - Date.now()) / 1000));
-        challengeBadgeHtml = `<span class="exam-timer-badge mono" id="blitzTimerBadge">⚡ ${formatDurationClock(remBlitz)} • نقاطك: ${ui.customQueueScore}</span>`;
-      } else if (ui.customQueueMode === "friend_challenge") {
-        challengeBadgeHtml = `<span class="badge-ok mono">🏆 تحدي الأصدقاء: ${ui.customQueueScore} / ${list.length}</span>`;
-      } else if (ui.customQueueMode === "ai_quiz") {
-        challengeBadgeHtml = `<span class="badge-ok mono">🎯 النتيجة الحالية: ${ui.customQueueScore} / ${list.length}</span>`;
-      }
+    if (ui.view === "custom_queue" && ui.customQueueMode === "ai_quiz") {
+      challengeBadgeHtml = `<span class="badge-ok mono">🎯 النتيجة الحالية: ${ui.customQueueScore} / ${list.length}</span>`;
     }
 
     return `
@@ -2109,17 +2042,11 @@
     updateTopbar();
 
     const main = document.getElementById("appMain");
+    if (ui.view === "reels" || ui.view === "lab") {
+      ui.view = "dashboard";
+    }
     if (ui.view === "dashboard") {
       main.innerHTML = renderDashboard();
-    } else if (ui.view === "reels" && MODES) {
-      main.innerHTML = MODES.renderReelsViewHtml({
-        state,
-        chapters: CHAPTERS,
-        conciseChapters: CONCISE_CHAPTERS,
-        formatChemHtml: (txt) => formatChemHtml(txt, ui.m1GlossEnabled)
-      });
-    } else if (ui.view === "lab" && MODES) {
-      main.innerHTML = MODES.renderLabAndCardsViewHtml(state, QUESTION_MAP);
     } else if (ui.view === "analytics" && ANALYTICS) {
       main.innerHTML = ANALYTICS.renderAnalyticsViewHtml(state, CHAPTERS, CONCISE_CHAPTERS, QUESTION_MAP);
     } else if (ui.view === "mock") {
@@ -2199,31 +2126,6 @@
   }
 
   function bindViewEvents() {
-    // Sub-module view bindings
-    if (ui.view === "reels" && MODES) {
-      MODES.bindReelsEvents({
-        state,
-        chapters: CHAPTERS,
-        conciseChapters: CONCISE_CHAPTERS,
-        questionMap: QUESTION_MAP,
-        formatChemHtml: (txt) => formatChemHtml(txt, ui.m1GlossEnabled),
-        onAnswerRecorded: handleQuestionGraded,
-        onOpenQuestionInRunner: openSingleQuestionWithWhiteboard,
-        onStartFriendChallengeShare: copyFriendChallengeLink,
-        onRerender: render,
-        persistState,
-        showToast
-      });
-    }
-    if (ui.view === "lab" && MODES) {
-      MODES.bindLabEvents({
-        state,
-        questionMap: QUESTION_MAP,
-        onRerender: render,
-        onStartCustomQueue: startCustomQueueSession
-      });
-    }
-
     // Analytics view buttons
     const btnRescue = document.getElementById("btnExportRescueM5");
     if (btnRescue && WEAPONS) btnRescue.onclick = () => WEAPONS.openPersonalRescueSheet(state, QUESTION_MAP);
@@ -2231,15 +2133,6 @@
     if (btnMistakesRescue && WEAPONS) btnMistakesRescue.onclick = () => WEAPONS.openPersonalRescueSheet(state, QUESTION_MAP);
     const btnPrintAn = document.getElementById("btnPrintAnalytics");
     if (btnPrintAn) btnPrintAn.onclick = () => window.print();
-
-    // Challenge Hub opener on Dashboard
-    const btnChallengeHub = document.getElementById("btnOpenChallengeHub");
-    if (btnChallengeHub) {
-      btnChallengeHub.onclick = () => {
-        const m = document.getElementById("challengeHubModal");
-        if (m) m.classList.add("open");
-      };
-    }
 
     // Dashboard Bank Switcher
     document.querySelectorAll("[data-switch-bank]").forEach(btn => {
@@ -2488,18 +2381,6 @@
       };
     }
 
-    // #21/#25 Anki rating
-    document.querySelectorAll("[data-anki-rate]").forEach(btn => {
-      btn.onclick = () => {
-        if (!curQ || !WEAPONS) return;
-        const diff = btn.getAttribute("data-anki-rate");
-        const rec = WEAPONS.rateAnkiCard(state.anki, curQ.id, diff);
-        persistState();
-        showToast(`🧠 تمت جدولة السؤال في نظام Anki (المراجعة القادمة بعد ${rec.intervalDays < 1 ? "ساعة" : rec.intervalDays + " يوم"})`);
-        render();
-      };
-    });
-
     // M7 Unpin
     const btnUnpin = document.getElementById("btnUnpinM7");
     if (btnUnpin && curQ) {
@@ -2536,27 +2417,12 @@
         const masteryRes = handleQuestionGraded(q, ui.selectedOpt, isCorrect, elapsedSec);
         ui.lastMasteryStatus = masteryRes;
 
-        // Custom Challenge Modes scoring (#6 Sudden Death, #7 Blitz, #95 Friend Challenge)
+        // Heisenberg AI Quiz scoring
         if (ui.view === "custom_queue") {
-          if (ui.customQueueMode === "sudden_death") {
+          if (ui.customQueueMode === "ai_quiz") {
             if (isCorrect) {
               ui.customQueueScore++;
-              if (ui.customQueueScore > (state.gamification.bestSuddenDeath || 0)) {
-                state.gamification.bestSuddenDeath = ui.customQueueScore;
-                persistState();
-              }
             } else {
-              showToast(`💀 انتهت جولة النجاة! حققت سلسلة ${ui.customQueueScore} إجابات صحيحة.`);
-              ui.customQueueList = [q]; // Ends run after reviewing explanation
-            }
-          } else if (ui.customQueueMode === "blitz" || ui.customQueueMode === "friend_challenge" || ui.customQueueMode === "ai_quiz") {
-            if (isCorrect) {
-              ui.customQueueScore++;
-              if (ui.customQueueMode === "blitz" && ui.customQueueScore > (state.gamification.bestBlitz5m || 0)) {
-                state.gamification.bestBlitz5m = ui.customQueueScore;
-                persistState();
-              }
-            } else if (ui.customQueueMode === "ai_quiz") {
               if (!Array.isArray(ui.customQueueMistakes)) ui.customQueueMistakes = [];
               if (!ui.customQueueMistakes.some(m => m.id === q.id)) {
                 ui.customQueueMistakes.push(q);
@@ -2619,10 +2485,7 @@
         if (ui.qIndex + 1 < list.length) {
           advanceNormalQuiz(1);
         } else {
-          if (ui.view === "custom_queue" && ui.customQueueMode === "friend_challenge") {
-            if (FOCUS) FOCUS.fireConfetti();
-            showToast(`🏆 أنهيت تحدي الأصدقاء بنتيجة ${ui.customQueueScore} من ${list.length}!`);
-          } else if (ui.view === "custom_queue" && ui.customQueueMode === "ai_quiz") {
+          if (ui.view === "custom_queue" && ui.customQueueMode === "ai_quiz") {
             const finishedReport = {
               title: ui.customQueueTopicRaw || ui.customQueueTitle,
               score: ui.customQueueScore,
@@ -2837,10 +2700,6 @@
   }
 
   document.getElementById("btnHome").addEventListener("click", () => navigateToView("dashboard"));
-  const btnNavReels = document.getElementById("btnNavReels");
-  if (btnNavReels) btnNavReels.addEventListener("click", () => navigateToView("reels"));
-  const btnNavLab = document.getElementById("btnNavLab");
-  if (btnNavLab) btnNavLab.addEventListener("click", () => navigateToView("lab"));
   const btnNavAnalytics = document.getElementById("btnNavAnalytics");
   if (btnNavAnalytics) btnNavAnalytics.addEventListener("click", () => navigateToView("analytics"));
 
@@ -2891,29 +2750,6 @@
 
   const btnAdmin = document.getElementById("btnOpenAdminPanel");
   if (btnAdmin && ADMIN) btnAdmin.addEventListener("click", () => ADMIN.openAdminModal());
-
-  // Challenge Hub Modal listeners (#6, #7, #95)
-  const challengeHubModal = document.getElementById("challengeHubModal");
-  if (challengeHubModal) {
-    document.getElementById("btnCloseChallengeHub").onclick = () => challengeHubModal.classList.remove("open");
-    challengeHubModal.onclick = (e) => { if (e.target === challengeHubModal) challengeHubModal.classList.remove("open"); };
-
-    document.getElementById("cardStartSuddenDeath").onclick = () => {
-      challengeHubModal.classList.remove("open");
-      const pool = shuffleArray([...CONCISE_CHAPTERS.flatMap(c => c.questions), ...CHAPTERS.flatMap(c => c.questions)]);
-      startCustomQueueSession("💀 وضع النجاة (Sudden Death — خطأ واحد ينهي السلسلة)", pool, "sudden_death");
-    };
-
-    document.getElementById("cardStartBlitz5m").onclick = () => {
-      challengeHubModal.classList.remove("open");
-      const pool = shuffleArray([...CONCISE_CHAPTERS.flatMap(c => c.questions), ...CHAPTERS.flatMap(c => c.questions)]);
-      startCustomQueueSession("⚡ سباق الـ 5 دقائق (Blitz Challenge)", pool, "blitz");
-    };
-
-    document.getElementById("btnCreateFriendChallengeUrl").onclick = () => {
-      copyFriendChallengeLink();
-    };
-  }
 
   // Report Question Error Modal (#97)
   const repModal = document.getElementById("reportErrorModal");
@@ -3095,20 +2931,6 @@
       }
       if (fillEl) fillEl.style.width = pct + "%";
     }
-
-    // #7 Blitz 5m Live Countdown
-    if (ui.view === "custom_queue" && ui.customQueueMode === "blitz" && ui.blitzEndTimeMs > 0) {
-      const rem = Math.max(0, Math.ceil((ui.blitzEndTimeMs - Date.now()) / 1000));
-      const bBadge = document.getElementById("blitzTimerBadge");
-      if (bBadge) bBadge.textContent = `⚡ ${formatDurationClock(rem)} • نقاطك: ${ui.customQueueScore}`;
-      if (rem <= 0) {
-        ui.blitzEndTimeMs = 0;
-        if (FOCUS) FOCUS.fireConfetti();
-        showToast(`⏰ انتهت الـ 5 دقائق! أحرزت ${ui.customQueueScore} إجابات صحيحة ⚡`);
-        ui.view = "dashboard";
-        render();
-      }
-    }
   }
 
   setInterval(updateLiveClocksDom, 1000);
@@ -3119,14 +2941,6 @@
   if (AI) AI.ensureDrawerDom();
   applyTheme();
   updateTopbar();
-
-  // Check if URL contains a shared 15-Question Friend Challenge (?challenge=...) (#95)
-  const sharedChallengeQs = MODES ? MODES.decodeChallengeFromUrl(QUESTION_MAP) : null;
-  if (sharedChallengeQs && sharedChallengeQs.length > 0) {
-    startCustomQueueSession(`🏆 تحدي الأصدقاء المشترك (${sharedChallengeQs.length} سؤالاً)`, sharedChallengeQs, "friend_challenge");
-    showToast("🔥 تم فتح رابط تحدي الأصدقاء — بالتوفيق!");
-  } else {
-    render();
-  }
+  render();
   updateLiveClocksDom();
 })();
