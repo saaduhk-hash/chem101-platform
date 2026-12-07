@@ -675,6 +675,16 @@
 
   if (AI) {
     AI.setContextProvider(getActiveQuestionForAi);
+    AI.setBankQuestionsProvider(() => [
+      ...CONCISE_CHAPTERS.flatMap(c => c.questions),
+      ...CHAPTERS.flatMap(c => c.questions)
+    ]);
+    AI.onStartAiQuiz((topicTitle, quizQuestions) => {
+      ui.customQueueTopicRaw = topicTitle;
+      ui.customQueueMistakes = [];
+      startCustomQueueSession(`🎯 اختبار هايزنبيرج: ${topicTitle}`, quizQuestions, "ai_quiz");
+      showToast(`🎯 بدأ اختبار «${topicTitle}» (${quizQuestions.length} أسئلة) — بالتوفيق!`);
+    });
     AI.onToast(showToast);
     AI.onPinExplanation((qid, replyText) => {
       state.pinnedAiExplanations[qid] = replyText;
@@ -1724,9 +1734,12 @@
         <div class="hz-markdown">${m7BodyHtml}</div>
       </div>` : "";
 
-    const canAdvance = ui.pinnedQuestion ? list.length > 0 : ui.qIndex + 1 < list.length;
+    const pinnedIdxInList = ui.pinnedQuestion ? list.findIndex(item => item.id === ui.pinnedQuestion.id) : -1;
+    const canAdvance = ui.pinnedQuestion
+      ? (pinnedIdxInList >= 0 ? pinnedIdxInList + 1 < list.length : list.length > 0)
+      : (ui.qIndex + 1 < list.length);
 
-    // Special header badge for Sudden Death / Blitz / Friend Challenge
+    // Special header badge for Sudden Death / Blitz / Friend Challenge / AI Quiz
     let challengeBadgeHtml = "";
     if (ui.view === "custom_queue") {
       if (ui.customQueueMode === "sudden_death") {
@@ -1736,6 +1749,8 @@
         challengeBadgeHtml = `<span class="exam-timer-badge mono" id="blitzTimerBadge">⚡ ${formatDurationClock(remBlitz)} • نقاطك: ${ui.customQueueScore}</span>`;
       } else if (ui.customQueueMode === "friend_challenge") {
         challengeBadgeHtml = `<span class="badge-ok mono">🏆 تحدي الأصدقاء: ${ui.customQueueScore} / ${list.length}</span>`;
+      } else if (ui.customQueueMode === "ai_quiz") {
+        challengeBadgeHtml = `<span class="badge-ok mono">🎯 النتيجة الحالية: ${ui.customQueueScore} / ${list.length}</span>`;
       }
     }
 
@@ -1790,7 +1805,7 @@
                 <button type="button" class="btn btn-hint ${ui.hintOpen ? "active" : ""}" id="btnToggleHint">تلميح 💡</button>
               `
               : `
-                <button type="button" class="btn btn-primary" id="btnNextQ">${canAdvance ? "السؤال التالي ←" : "إنهاء والعودة للرئيسية"}</button>
+                <button type="button" class="btn btn-primary" id="btnNextQ">${canAdvance ? "السؤال التالي ←" : (ui.view === "custom_queue" && ui.customQueueMode === "ai_quiz" ? "إنهاء وإرسال النتيجة لهايزنبيرج 🤖 ←" : "إنهاء والعودة للرئيسية")}</button>
                 <button type="button" class="btn" id="btnRetryQ">${(ui.lastMasteryStatus && ui.lastMasteryStatus.status === "progress") ? "اختبر الإتقان (المحاولة 2/2) ↻" : "إعادة المحاولة ↻"}</button>
               `}
           </div>
@@ -2534,12 +2549,17 @@
               showToast(`💀 انتهت جولة النجاة! حققت سلسلة ${ui.customQueueScore} إجابات صحيحة.`);
               ui.customQueueList = [q]; // Ends run after reviewing explanation
             }
-          } else if (ui.customQueueMode === "blitz" || ui.customQueueMode === "friend_challenge") {
+          } else if (ui.customQueueMode === "blitz" || ui.customQueueMode === "friend_challenge" || ui.customQueueMode === "ai_quiz") {
             if (isCorrect) {
               ui.customQueueScore++;
               if (ui.customQueueMode === "blitz" && ui.customQueueScore > (state.gamification.bestBlitz5m || 0)) {
                 state.gamification.bestBlitz5m = ui.customQueueScore;
                 persistState();
+              }
+            } else if (ui.customQueueMode === "ai_quiz") {
+              if (!Array.isArray(ui.customQueueMistakes)) ui.customQueueMistakes = [];
+              if (!ui.customQueueMistakes.some(m => m.id === q.id)) {
+                ui.customQueueMistakes.push(q);
               }
             }
           }
@@ -2602,6 +2622,22 @@
           if (ui.view === "custom_queue" && ui.customQueueMode === "friend_challenge") {
             if (FOCUS) FOCUS.fireConfetti();
             showToast(`🏆 أنهيت تحدي الأصدقاء بنتيجة ${ui.customQueueScore} من ${list.length}!`);
+          } else if (ui.view === "custom_queue" && ui.customQueueMode === "ai_quiz") {
+            const finishedReport = {
+              title: ui.customQueueTopicRaw || ui.customQueueTitle,
+              score: ui.customQueueScore,
+              total: list.length,
+              mistakes: ui.customQueueMistakes || []
+            };
+            if (FOCUS && finishedReport.score >= Math.ceil(finishedReport.total * 0.6)) FOCUS.fireConfetti();
+            resetQuestionTransientState();
+            ui.wbOpen = false;
+            ui.view = "dashboard";
+            render();
+            if (AI && typeof AI.reportCompletedAiQuiz === "function") {
+              AI.reportCompletedAiQuiz(finishedReport);
+            }
+            return;
           }
           resetQuestionTransientState();
           ui.wbOpen = false;

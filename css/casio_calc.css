@@ -1,0 +1,395 @@
+/* ==========================================================================
+   CASIO fx-991EX CLASSWIZ / ROCO RQ-CLS592 SCIENTIFIC CALCULATOR + LIQUID GLASS
+   ========================================================================== */
+.casio-calc-window {
+  position: fixed;
+  bottom: 84px;
+  left: 20px;
+  width: 344px;
+  max-width: calc(100vw - 16px);
+  z-index: 96;
+  display: none;
+  flex-direction: column;
+  border-radius: 24px;
+  padding: 12px 12px 14px;
+  backdrop-filter: blur(26px) saturate(185%);
+  -webkit-backdrop-filter: blur(26px) saturate(185%);
+  background: linear-gradient(165deg, rgba(24, 27, 36, 0.94), rgba(14, 16, 22, 0.96));
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  box-shadow:
+    inset 1.5px 1.5px 1px rgba(255, 255, 255, 0.35),
+    inset -1px -1px 1px rgba(255, 255, 255, 0.12),
+    0 22px 55px rgba(0, 0, 0, 0.62);
+  user-select: none;
+  direction: ltr;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+html[data-theme="light"] .casio-calc-window {
+  background: linear-gradient(165deg, rgba(34, 40, 52, 0.95), rgba(20, 24, 33, 0.97));
+  border-color: rgba(255, 255, 255, 0.45);
+  box-shadow:
+    inset 1.5px 1.5px 1px rgba(255, 255, 255, 0.45),
+    0 20px 50px rgba(15, 23, 42, 0.35);
+}
+
+.casio-calc-window.open {
+  display: flex;
+  animation: fadeSlideIn 0.18s ease;
+}
+
+.casio-calc-window.minimized {
+  width: 245px;
+  padding: 9px 12px;
+}
+.casio-calc-window.minimized .casio-body {
+  display: none;
+}
+
+@media (max-width: 520px) {
+  .casio-calc-window {
+    left: 8px;
+    bottom: 84px;
+    width: calc(100vw - 16px);
+    max-width: 356px;
+    padding: 10px;
+  }
+}
+
+/* Brand Header & Solar Strip */
+.casio-top-bezel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 2px 4px 8px;
+  cursor: grab;
+  touch-action: none;
+}
+.casio-top-bezel:active { cursor: grabbing; }
+
+.casio-brand-col {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+.casio-brand-name {
+  font-weight: 800;
+  font-size: 13px;
+  letter-spacing: 0.8px;
+  color: #f8fafc;
+}
+.casio-model-sub {
+  font-size: 10px;
+  font-weight: 600;
+  color: #38bdf8;
+  font-style: italic;
+}
+
+.casio-solar-cell {
+  width: 56px;
+  height: 16px;
+  border-radius: 4px;
+  background: repeating-linear-gradient(
+    90deg,
+    #2a1b18 0px,
+    #2a1b18 13px,
+    #47312b 13px,
+    #47312b 14px
+  );
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.8);
+}
+
+.casio-win-btns {
+  display: flex;
+  gap: 5px;
+}
+.casio-win-btn {
+  width: 25px;
+  height: 25px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.08);
+  color: #e2e8f0;
+  font-size: 12px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+.casio-win-btn:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+/* Natural Textbook LCD Screen */
+.casio-lcd-frame {
+  background: linear-gradient(180deg, #cad8c8 0%, #dce6da 100%);
+  border: 2px solid #0f172a;
+  border-radius: 11px;
+  padding: 6px 9px 7px;
+  margin-bottom: 8px;
+  color: #0b130e;
+  box-shadow:
+    inset 0 2px 5px rgba(0, 0, 0, 0.22),
+    0 1px 0 rgba(255, 255, 255, 0.18);
+  min-height: 86px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+}
+
+.casio-lcd-status {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 9.5px;
+  font-weight: 700;
+  color: #1e293b;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.12);
+  padding-bottom: 2px;
+  margin-bottom: 3px;
+}
+.casio-ind-group {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+.casio-ind {
+  padding: 0 4px;
+  border-radius: 3px;
+  opacity: 0.22;
+}
+.casio-ind.on {
+  opacity: 1;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+.casio-ind.shift-on {
+  opacity: 1;
+  background: #b45309;
+  color: #fff;
+}
+.casio-ind.alpha-on {
+  opacity: 1;
+  background: #be185d;
+  color: #fff;
+}
+
+.casio-lcd-expr {
+  min-height: 31px;
+  max-height: 48px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  display: flex;
+  align-items: center;
+  font-size: 15px;
+  color: #09110c;
+  scrollbar-width: none;
+  white-space: nowrap;
+}
+.casio-lcd-expr::-webkit-scrollbar { display: none; }
+.casio-lcd-expr .katex { font-size: 1.06em !important; color: #09110c !important; }
+
+.casio-cursor {
+  display: inline-block;
+  width: 2px;
+  height: 16px;
+  background: #0f172a;
+  margin: 0 1px;
+  vertical-align: middle;
+  animation: casioBlink 1s steps(2, start) infinite;
+}
+@keyframes casioBlink {
+  to { visibility: hidden; }
+}
+
+.casio-lcd-result {
+  min-height: 25px;
+  text-align: right;
+  display: flex;
+  align-items: baseline;
+  justify-content: flex-end;
+  gap: 6px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 16.5px;
+  font-weight: 700;
+  color: #050a07;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.casio-lcd-result::-webkit-scrollbar { display: none; }
+.casio-lcd-result .katex { font-size: 1.08em !important; color: #050a07 !important; }
+.casio-lcd-subnote {
+  font-size: 10px;
+  color: #334155;
+  font-weight: 600;
+}
+
+/* Popup Overlay Menu inside Calculator (CONST / CONV / MODE / CALC X?) */
+.casio-popup-menu {
+  position: absolute;
+  inset: 4px;
+  background: rgba(15, 23, 42, 0.96);
+  color: #f8fafc;
+  border-radius: 9px;
+  padding: 6px 8px;
+  z-index: 12;
+  display: none;
+  flex-direction: column;
+  gap: 4px;
+  overflow-y: auto;
+  font-size: 11.5px;
+}
+.casio-popup-menu.open {
+  display: flex;
+}
+.casio-menu-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 4px 7px;
+  border-radius: 5px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.05);
+  color: #f1f5f9;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  cursor: pointer;
+  text-align: left;
+}
+.casio-menu-item:hover {
+  background: rgba(56, 189, 248, 0.22);
+  border-color: #38bdf8;
+}
+
+/* Modifier & Replay D-Pad Top Row */
+.casio-ctrl-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.65fr 1fr 1fr;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 7px;
+}
+
+.casio-mod-btn {
+  height: 30px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: linear-gradient(180deg, #334155, #1e293b);
+  color: #f8fafc;
+  font-size: 10px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.45);
+}
+.casio-mod-btn.shift { color: #fbbf24; border-color: rgba(251, 191, 36, 0.4); }
+.casio-mod-btn.alpha { color: #f472b6; border-color: rgba(244, 114, 182, 0.4); }
+.casio-mod-btn:active { transform: scale(0.94); }
+
+.casio-dpad {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 22px);
+  gap: 2px;
+  background: #0f172a;
+  padding: 3px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+.casio-dpad button {
+  border: none;
+  border-radius: 6px;
+  background: #273244;
+  color: #cbd5e1;
+  font-size: 10px;
+  cursor: pointer;
+  padding: 0;
+}
+.casio-dpad button:hover { background: #38bdf8; color: #090d16; }
+
+/* Scientific 6-Column Grid */
+.casio-sci-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 5px 4px;
+  margin-bottom: 8px;
+}
+
+.casio-key-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.casio-sub-lbls {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+  font-size: 8.6px;
+  font-weight: 700;
+  line-height: 1.1;
+  min-height: 10px;
+  margin-bottom: 1px;
+  white-space: nowrap;
+}
+.sub-s { color: #fbbf24; }
+.sub-a { color: #f472b6; }
+
+.casio-fn-key {
+  width: 100%;
+  height: 27px;
+  border-radius: 7px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: linear-gradient(180deg, #283142 0%, #1a202c 100%);
+  color: #f8fafc;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0 2px;
+  box-shadow: 0 2px 3px rgba(0, 0, 0, 0.4);
+  transition: transform 120ms ease, background 120ms ease;
+}
+.casio-fn-key:hover { border-color: rgba(56, 189, 248, 0.55); }
+.casio-fn-key:active { transform: scale(0.94); }
+.casio-fn-key.solve-highlight {
+  border-color: rgba(251, 191, 36, 0.55);
+}
+
+/* Main 5-Column Numeric & Operator Pad */
+.casio-num-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 6px 5px;
+}
+
+.casio-num-key {
+  width: 100%;
+  height: 34px;
+  border-radius: 9px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: linear-gradient(180deg, #f1f5f9 0%, #cbd5e1 100%);
+  color: #0f172a;
+  font-size: 14.5px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.35);
+  transition: transform 120ms ease;
+}
+.casio-num-key:active { transform: scale(0.94); }
+
+.casio-num-key.op-key {
+  background: linear-gradient(180deg, #3b475c 0%, #263040 100%);
+  color: #f8fafc;
+  font-size: 15px;
+}
+.casio-num-key.del-ac-key {
+  background: linear-gradient(180deg, #ef4444 0%, #b91c1c 100%);
+  color: #ffffff;
+  border-color: rgba(254, 202, 202, 0.45);
+  font-size: 12.5px;
+}
+.casio-num-key.eq-key {
+  background: linear-gradient(135deg, #0284c7 0%, #2563eb 100%);
+  color: #ffffff;
+  border-color: rgba(186, 230, 253, 0.5);
+}
