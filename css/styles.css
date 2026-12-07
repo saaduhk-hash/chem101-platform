@@ -1002,15 +1002,46 @@ html[data-theme="light"] .btn-wb.active {
   height: 5px;
 }
 
+.wb-viewport {
+  position: relative;
+}
+.wb-viewport.wb-open {
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 0 0 2px var(--accent-border);
+  margin: -10px -10px 8px -10px;
+  background: var(--bg-card);
+  touch-action: none;
+}
 .wb-stage {
   position: relative;
   border-radius: 12px;
   transition: box-shadow 0.18s ease;
 }
 .wb-stage.wb-open {
-  box-shadow: 0 0 0 2px var(--accent-border);
   padding: 10px;
-  margin: -10px -10px 8px -10px;
+  transform-origin: 0 0;
+  will-change: transform;
+}
+.wb-zoom-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 2px;
+  border-radius: 9px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+}
+.wb-zoom-pill .wb-icon-btn {
+  height: 28px;
+  min-width: 28px;
+  border: none;
+  background: transparent;
+  padding: 0 6px;
+  font-size: 12px;
+}
+.wb-zoom-pill .wb-icon-btn:hover {
+  background: var(--bg-card-hover);
 }
 .wb-underlay {
   position: relative;

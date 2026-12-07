@@ -1019,17 +1019,19 @@
 
     return `
       ${ui.wbOpen && WB ? WB.renderToolbarHtml(q.id) : ""}
-      <div class="wb-stage ${ui.wbOpen ? "wb-open" : ""}" id="wbStage" data-wb-qid="${q.id}">
-        <div class="wb-underlay">
-          <div class="q-text">${formatChemHtml(q.question, applyGloss)}</div>
-          <div class="options-list">${optsHtml}</div>
-          <div class="wb-extra-space"></div>
-        </div>
-        ${showCanvasOverlay ? `
-          <div class="wb-overlay ${ui.wbOpen ? "interactive" : "peek"}" id="wbOverlay">
-            <canvas class="wb-canvas" id="wbCanvas"></canvas>
+      <div class="wb-viewport ${ui.wbOpen ? "wb-open" : ""}" id="wbViewport">
+        <div class="wb-stage ${ui.wbOpen ? "wb-open" : ""}" id="wbStage" data-wb-qid="${q.id}">
+          <div class="wb-underlay">
+            <div class="q-text">${formatChemHtml(q.question, applyGloss)}</div>
+            <div class="options-list">${optsHtml}</div>
+            <div class="wb-extra-space"></div>
           </div>
-        ` : ""}
+          ${showCanvasOverlay ? `
+            <div class="wb-overlay ${ui.wbOpen ? "interactive" : "peek"}" id="wbOverlay">
+              <canvas class="wb-canvas" id="wbCanvas"></canvas>
+            </div>
+          ` : ""}
+        </div>
       </div>
     `;
   }

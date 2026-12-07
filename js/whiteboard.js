@@ -385,7 +385,11 @@
             style="border-color:rgba(99,102,241,0.45);color:var(--purple);">
             ${eyeIco} <span>صحّح خطي بالـ AI</span>
           </button>
-          <button type="button" class="wb-icon-btn" id="wbBtnResetZoom" title="إعادة التكبير إلى 100%" style="display:none;">100%</button>
+          <div class="wb-zoom-pill" title="تكبير أو تصغير السبورة (أو باعد/قارب إصبعين على السبورة)">
+            <button type="button" class="wb-icon-btn" id="wbBtnZoomOut" title="تصغير السبورة">−</button>
+            <button type="button" class="wb-icon-btn mono" id="wbBtnResetZoom" title="إعادة الحجم إلى 100%">100%</button>
+            <button type="button" class="wb-icon-btn" id="wbBtnZoomIn" title="تكبير السبورة">+</button>
+          </div>
           <button type="button" class="wb-icon-btn" id="wbBtnUndo" title="تراجع (Undo)" ${canUndo ? "" : "disabled"}>${undoIco}</button>
           <button type="button" class="wb-icon-btn" id="wbBtnRedo" title="إعادة (Redo)" ${canRedo ? "" : "disabled"}>${redoIco}</button>
           <button type="button" class="wb-icon-btn" id="wbBtnExpand" title="إضافة مساحة حل إضافية أسفل السؤال">+ مساحة</button>
@@ -419,9 +423,16 @@
     if (!redoStacks[qid]) redoStacks[qid] = [];
 
     const ctx = canvasEl.getContext("2d");
+    const viewportEl = (stageEl.parentElement && stageEl.parentElement.classList.contains("wb-viewport"))
+      ? stageEl.parentElement
+      : stageEl;
     let logicalW = 0;
     let logicalH = 0;
     let dpr = Math.max(1, window.devicePixelRatio || 1);
+    let effDpr = dpr;
+    let zoomScale = 1;
+    let panX = 0;
+    let panY = 0;
 
     function applyBackdropStyle() {
       if (!overlayEl) return;
@@ -447,14 +458,18 @@
 
     function resizeAndRedraw() {
       syncStageExtraHeight();
-      const rect = stageEl.getBoundingClientRect();
-      const w = Math.max(200, Math.round(rect.width));
-      const h = Math.max(180, Math.round(stageEl.scrollHeight || rect.height));
+      const unscaledW = stageEl.offsetWidth || viewportEl.clientWidth || Math.round(stageEl.getBoundingClientRect().width / Math.max(0.5, zoomScale));
+      const unscaledH = stageEl.scrollHeight || stageEl.offsetHeight || Math.round(stageEl.getBoundingClientRect().height / Math.max(0.5, zoomScale));
+      const w = Math.max(200, Math.round(unscaledW));
+      const h = Math.max(180, Math.round(unscaledH));
       dpr = Math.max(1, window.devicePixelRatio || 1);
+      effDpr = Math.min(3.5, dpr * Math.max(1, zoomScale));
 
-      if (canvasEl.width !== Math.round(w * dpr) || canvasEl.height !== Math.round(h * dpr)) {
-        canvasEl.width = Math.round(w * dpr);
-        canvasEl.height = Math.round(h * dpr);
+      const targetPxW = Math.round(w * effDpr);
+      const targetPxH = Math.round(h * effDpr);
+      if (canvasEl.width !== targetPxW || canvasEl.height !== targetPxH) {
+        canvasEl.width = targetPxW;
+        canvasEl.height = targetPxH;
         canvasEl.style.width = `${w}px`;
         canvasEl.style.height = `${h}px`;
       }
@@ -464,7 +479,7 @@
     }
 
     function redrawAll(inProgressStroke) {
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.setTransform(effDpr, 0, 0, effDpr, 0, 0);
       ctx.clearRect(0, 0, logicalW, logicalH);
       const theme = document.documentElement.getAttribute("data-theme") || "dark";
       for (let i = 0; i < rec.strokes.length; i++) {
@@ -504,39 +519,87 @@
       return activeController;
     }
 
-    // Active Multi-Touch & Pointer Drawing State (GoodNotes Two-Finger Gesture Support)
+    // Active Multi-Touch & Pointer Drawing State (GoodNotes Two-Finger Zoom + Parallel Pan/Scroll)
     const activePointers = new Map(); // pointerId -> { x, y, type }
     let activePointerId = null;
     let currentStroke = null;
     let strokeStartedAt = 0;
     let gestureMode = false;
-    let lastGestureMidY = 0;
-    let startPinchDist = 0;
-    let zoomScale = 1;
-    let startZoomScale = 1;
+    let pinchUnlocked = false;
+    let initialPinchDist = 0;
+    let initialMidX = 0;
+    let initialMidY = 0;
+    let prevGestureMidX = 0;
+    let prevGestureMidY = 0;
+    let prevGestureDist = 0;
     let rafPending = false;
+    let gestureRafPending = false;
+
+    function clampPan(desX, desY, sc) {
+      const vpW = viewportEl.clientWidth || logicalW;
+      const vpH = viewportEl.clientHeight || logicalH;
+      const scaledW = logicalW * sc;
+      const scaledH = logicalH * sc;
+
+      let cx = 0;
+      if (scaledW <= vpW) {
+        cx = round1((vpW - scaledW) / 2);
+      } else {
+        cx = round1(Math.max(vpW - scaledW, Math.min(0, desX)));
+      }
+
+      let cy = 0;
+      if (scaledH <= vpH) {
+        cy = 0;
+      } else {
+        cy = round1(Math.max(vpH - scaledH, Math.min(0, desY)));
+      }
+      return { cx, cy };
+    }
 
     function applyZoomTransform() {
+      const clamped = clampPan(panX, panY, zoomScale);
+      panX = clamped.cx;
+      panY = clamped.cy;
+
       const btnZoom = document.getElementById("wbBtnResetZoom");
-      if (zoomScale > 1.02) {
-        stageEl.style.transform = `scale(${zoomScale.toFixed(3)})`;
-        stageEl.style.transformOrigin = "center top";
-        if (btnZoom) {
-          btnZoom.style.display = "inline-flex";
-          btnZoom.textContent = `${Math.round(zoomScale * 100)}%`;
-        }
+      if (btnZoom) {
+        btnZoom.textContent = `${Math.round(zoomScale * 100)}%`;
+      }
+
+      if (Math.abs(zoomScale - 1) > 0.005 || Math.abs(panX) > 0.5 || Math.abs(panY) > 0.5) {
+        stageEl.style.transformOrigin = "0 0";
+        stageEl.style.transform = `translate3d(${panX}px, ${panY}px, 0) scale(${zoomScale.toFixed(3)})`;
       } else {
         zoomScale = 1;
+        panX = 0;
+        panY = 0;
         stageEl.style.transform = "";
         stageEl.style.transformOrigin = "";
-        if (btnZoom) btnZoom.style.display = "none";
       }
+    }
+
+    function zoomAroundViewportPoint(targetScale, clientX, clientY) {
+      const nextScale = Math.max(0.70, Math.min(3.00, Number(targetScale) || 1));
+      const vpRect = viewportEl.getBoundingClientRect();
+      const focalX = (typeof clientX === "number") ? (clientX - vpRect.left) : (vpRect.width / 2);
+      const focalY = (typeof clientY === "number") ? (clientY - vpRect.top) : (vpRect.height / 2);
+      const worldX = (focalX - panX) / zoomScale;
+      const worldY = (focalY - panY) / zoomScale;
+      zoomScale = nextScale;
+      const clamped = clampPan(focalX - worldX * nextScale, focalY - worldY * nextScale, nextScale);
+      panX = clamped.cx;
+      panY = clamped.cy;
+      applyZoomTransform();
+      resizeAndRedraw();
     }
 
     function getCanvasPoint(ev) {
       const rect = canvasEl.getBoundingClientRect();
-      const x = round1((ev.clientX - rect.left) / zoomScale);
-      const y = round1((ev.clientY - rect.top) / zoomScale);
+      const scaleX = rect.width > 0 ? (logicalW / rect.width) : (1 / zoomScale);
+      const scaleY = rect.height > 0 ? (logicalH / rect.height) : (1 / zoomScale);
+      const x = round1((ev.clientX - rect.left) * scaleX);
+      const y = round1((ev.clientY - rect.top) * scaleY);
       let p = 0.5;
       if (ev.pointerType === "pen" && typeof ev.pressure === "number" && ev.pressure > 0) {
         p = round2(ev.pressure);
@@ -553,42 +616,112 @@
       return {
         midX: (p1.x + p2.x) / 2,
         midY: (p1.y + p2.y) / 2,
-        dist: Math.max(10, Math.hypot(p2.x - p1.x, p2.y - p1.y))
+        dist: Math.max(12, Math.hypot(p2.x - p1.x, p2.y - p1.y))
       };
+    }
+
+    function cancelAccidentalStrokeForGesture() {
+      if (activePointerId !== null) {
+        activePointerId = null;
+      }
+      if (currentStroke) {
+        const elapsed = performance.now() - strokeStartedAt;
+        if (currentStroke.points.length > 16 && elapsed > 420) {
+          currentStroke.points = currentStroke.points.slice(0, -2);
+          rec.strokes.push(currentStroke);
+          persistQuestionStrokes(qid);
+          updateToolbarButtons();
+        }
+        currentStroke = null;
+        redrawAll();
+      }
+    }
+
+    function startTwoFingerGesture(midX, midY, dist) {
+      gestureMode = true;
+      pinchUnlocked = false;
+      initialPinchDist = dist;
+      initialMidX = midX;
+      initialMidY = midY;
+      prevGestureMidX = midX;
+      prevGestureMidY = midY;
+      prevGestureDist = dist;
+      cancelAccidentalStrokeForGesture();
+    }
+
+    function updateTwoFingerGesture(midX, midY, dist) {
+      const totalDistChange = Math.abs(dist - initialPinchDist);
+      const totalMidTravel = Math.hypot(midX - initialMidX, midY - initialMidY);
+      if (!pinchUnlocked && totalDistChange > 11 && totalDistChange > totalMidTravel * 0.38) {
+        pinchUnlocked = true;
+      }
+
+      const frameDistDelta = dist - prevGestureDist;
+      const frameMidDeltaY = midY - prevGestureMidY;
+      const isPinchDominantFrame = pinchUnlocked && Math.abs(frameDistDelta) > Math.max(2.5, Math.abs(frameMidDeltaY) * 1.15);
+
+      let nextScale = zoomScale;
+      if (pinchUnlocked && prevGestureDist > 12) {
+        const ratio = dist / prevGestureDist;
+        nextScale = Math.max(0.70, Math.min(3.00, zoomScale * ratio));
+      }
+
+      const vpRect = viewportEl.getBoundingClientRect();
+      const prevLocalX = prevGestureMidX - vpRect.left;
+      const prevLocalY = prevGestureMidY - vpRect.top;
+      const curLocalX = midX - vpRect.left;
+      const curLocalY = midY - vpRect.top;
+
+      const worldX = (prevLocalX - panX) / zoomScale;
+      const worldY = (prevLocalY - panY) / zoomScale;
+
+      const desiredPanX = curLocalX - worldX * nextScale;
+      const desiredPanY = curLocalY - worldY * nextScale;
+      const clamped = clampPan(desiredPanX, desiredPanY, nextScale);
+
+      zoomScale = nextScale;
+      panX = clamped.cx;
+      panY = clamped.cy;
+      applyZoomTransform();
+
+      // Parallel two-finger drag (إصبعين جنب بعض ينزلون تحت / يرقون فوق):
+      // Any vertical motion not absorbed by stage panning smoothly scrolls the page!
+      const unabsorbedY = desiredPanY - clamped.cy;
+      if (!isPinchDominantFrame && Math.abs(unabsorbedY) > 0.4) {
+        window.scrollBy(0, -unabsorbedY);
+      }
+
+      prevGestureMidX = midX;
+      prevGestureMidY = midY;
+      prevGestureDist = dist;
+    }
+
+    function finalizeGestureState() {
+      gestureMode = false;
+      pinchUnlocked = false;
+      if (Math.abs(zoomScale - 1) < 0.02) {
+        zoomScale = 1;
+        panX = 0;
+        panY = 0;
+        applyZoomTransform();
+      }
+      const targetDpr = Math.min(3.5, Math.max(1, window.devicePixelRatio || 1) * Math.max(1, zoomScale));
+      if (Math.abs(effDpr - targetDpr) > 0.12) {
+        resizeAndRedraw();
+      }
     }
 
     function onPointerDown(e) {
       if (e.button !== undefined && e.button !== 0 && e.pointerType === "mouse") return;
       activePointers.set(e.pointerId, { x: e.clientX, y: e.clientY, type: e.pointerType });
+      try { canvasEl.setPointerCapture(e.pointerId); } catch (err) {}
 
       // TWO-FINGER GESTURE (activePointers.size >= 2):
-      // Immediately halt drawing, cancel stray accidental touch stroke, enable Pan/Scroll & Pinch-to-Zoom!
+      // Spread apart = Zoom IN, Pinch together = Zoom OUT, Parallel move = Pan/Scroll!
       if (activePointers.size >= 2) {
         e.preventDefault();
-        gestureMode = true;
-        if (activePointerId !== null) {
-          try { canvasEl.releasePointerCapture(activePointerId); } catch (err) {}
-          activePointerId = null;
-        }
-        if (currentStroke) {
-          const elapsed = performance.now() - strokeStartedAt;
-          if (currentStroke.points.length > 16 && elapsed > 420) {
-            // Long deliberate stroke before 2nd finger touched: trim last 2 jitter points & save
-            currentStroke.points = currentStroke.points.slice(0, -2);
-            rec.strokes.push(currentStroke);
-            persistQuestionStrokes(qid);
-            updateToolbarButtons();
-          }
-          // Otherwise discard completely so zero stray dot/scribble appears!
-          currentStroke = null;
-          redrawAll();
-        }
         const m = getTwoFingerMetrics();
-        if (m) {
-          lastGestureMidY = m.midY;
-          startPinchDist = m.dist;
-          startZoomScale = zoomScale;
-        }
+        if (m) startTwoFingerGesture(m.midX, m.midY, m.dist);
         return;
       }
 
@@ -603,13 +736,12 @@
       e.preventDefault();
       activePointerId = e.pointerId;
       strokeStartedAt = performance.now();
-      try { canvasEl.setPointerCapture(e.pointerId); } catch (err) {}
 
       const pt = getCanvasPoint(e);
       currentStroke = {
         tool: prefs.tool,
         color: prefs.color,
-        width: prefs.penWidth,
+        width: round2(prefs.penWidth / Math.max(1, zoomScale)),
         opacity: prefs.tool === "highlighter" ? 0.32 : 1,
         cw: logicalW,
         points: [pt]
@@ -622,25 +754,18 @@
         activePointers.set(e.pointerId, { x: e.clientX, y: e.clientY, type: e.pointerType });
       }
 
-      // Handle Two-Finger Pan/Scroll + Pinch-to-Zoom smoothly
       if (activePointers.size >= 2 || gestureMode) {
         if (activePointers.size >= 2) {
           e.preventDefault();
-          const m = getTwoFingerMetrics();
-          if (m) {
-            const deltaY = lastGestureMidY - m.midY;
-            if (Math.abs(deltaY) > 0.5) {
-              window.scrollBy(0, deltaY);
-            }
-            lastGestureMidY = m.midY;
-
-            if (startPinchDist > 20) {
-              const ratio = m.dist / startPinchDist;
-              if (Math.abs(ratio - 1) > 0.06) {
-                zoomScale = Math.max(1, Math.min(2.4, startZoomScale * ratio));
-                applyZoomTransform();
+          if (!gestureRafPending) {
+            gestureRafPending = true;
+            queueMicrotask(() => {
+              gestureRafPending = false;
+              if (activePointers.size >= 2 && gestureMode) {
+                const m = getTwoFingerMetrics();
+                if (m) updateTwoFingerGesture(m.midX, m.midY, m.dist);
               }
-            }
+            });
           }
         }
         return;
@@ -660,7 +785,7 @@
         const prev = pts[pts.length - 1];
         const dx = pt[0] - prev[0];
         const dy = pt[1] - prev[1];
-        if (dx * dx + dy * dy >= 1.44) {
+        if (dx * dx + dy * dy >= 1.2 / Math.max(1, zoomScale)) {
           pts.push(pt);
         }
       }
@@ -675,12 +800,18 @@
     }
 
     function finishPointer(e) {
+      if (gestureRafPending && activePointers.size >= 2 && gestureMode) {
+        gestureRafPending = false;
+        const m = getTwoFingerMetrics();
+        if (m) updateTwoFingerGesture(m.midX, m.midY, m.dist);
+      }
       activePointers.delete(e.pointerId);
-      if (activePointers.size === 0) {
-        gestureMode = false;
+      try { canvasEl.releasePointerCapture(e.pointerId); } catch (err) {}
+
+      if (activePointers.size === 0 && gestureMode) {
+        finalizeGestureState();
       }
       if (activePointerId === null || e.pointerId !== activePointerId) return;
-      try { canvasEl.releasePointerCapture(e.pointerId); } catch (err) {}
       activePointerId = null;
 
       if (currentStroke && currentStroke.points.length > 0 && !gestureMode) {
@@ -698,17 +829,74 @@
 
     function onPointerCancel(e) {
       activePointers.delete(e.pointerId);
-      if (activePointers.size === 0) gestureMode = false;
+      if (activePointers.size === 0 && gestureMode) {
+        finalizeGestureState();
+      }
       if (activePointerId === null || e.pointerId !== activePointerId) return;
       activePointerId = null;
       currentStroke = null;
       redrawAll();
     }
 
+    // Native Touch & Safari Gesture Fallback + Browser Pinch Hijack Blocker
+    function onTouchStart(e) {
+      if (e.touches && e.touches.length >= 2) {
+        e.preventDefault();
+        if (activePointers.size < 2) {
+          const t1 = e.touches[0], t2 = e.touches[1];
+          const midX = (t1.clientX + t2.clientX) / 2;
+          const midY = (t1.clientY + t2.clientY) / 2;
+          const dist = Math.max(12, Math.hypot(t2.clientX - t1.clientX, t2.clientY - t1.clientY));
+          startTwoFingerGesture(midX, midY, dist);
+        }
+      }
+    }
+
+    function onTouchMove(e) {
+      if (e.touches && e.touches.length >= 2) {
+        e.preventDefault();
+        if (activePointers.size < 2) {
+          const t1 = e.touches[0], t2 = e.touches[1];
+          const midX = (t1.clientX + t2.clientX) / 2;
+          const midY = (t1.clientY + t2.clientY) / 2;
+          const dist = Math.max(12, Math.hypot(t2.clientX - t1.clientX, t2.clientY - t1.clientY));
+          if (!gestureMode) startTwoFingerGesture(midX, midY, dist);
+          else updateTwoFingerGesture(midX, midY, dist);
+        }
+      }
+    }
+
+    function onTouchEndWindow(e) {
+      if (e.touches && e.touches.length === 0) {
+        if (activePointers.size > 0) activePointers.clear();
+        if (gestureMode) finalizeGestureState();
+        activePointerId = null;
+      }
+    }
+
+    function onSafariGesturePrevent(e) {
+      e.preventDefault();
+    }
+
+    function onWheelZoom(e) {
+      if (e.ctrlKey || e.metaKey) {
+        e.preventDefault();
+        const factor = e.deltaY < 0 ? 1.12 : 0.89;
+        zoomAroundViewportPoint(zoomScale * factor, e.clientX, e.clientY);
+      }
+    }
+
     canvasEl.addEventListener("pointerdown", onPointerDown);
     canvasEl.addEventListener("pointermove", onPointerMove);
     canvasEl.addEventListener("pointerup", finishPointer);
     canvasEl.addEventListener("pointercancel", onPointerCancel);
+    canvasEl.addEventListener("touchstart", onTouchStart, { passive: false });
+    canvasEl.addEventListener("touchmove", onTouchMove, { passive: false });
+    canvasEl.addEventListener("gesturestart", onSafariGesturePrevent, { passive: false });
+    canvasEl.addEventListener("gesturechange", onSafariGesturePrevent, { passive: false });
+    viewportEl.addEventListener("wheel", onWheelZoom, { passive: false });
+    window.addEventListener("touchend", onTouchEndWindow, { passive: true });
+    window.addEventListener("touchcancel", onTouchEndWindow, { passive: true });
 
     // Wire Toolbar Controls
     const toolbarEl = document.getElementById("wbToolbar");
@@ -838,17 +1026,30 @@
       if (btnClose) {
         btnClose.addEventListener("click", () => {
           zoomScale = 1;
+          panX = 0;
+          panY = 0;
           stageEl.style.transform = "";
           if (typeof onClose === "function") onClose();
         });
       }
 
-      // Reset Zoom button
+      // Zoom Out / Reset 100% / Zoom In buttons
+      const btnZoomOut = document.getElementById("wbBtnZoomOut");
+      if (btnZoomOut) {
+        btnZoomOut.addEventListener("click", () => zoomAroundViewportPoint(zoomScale - 0.25));
+      }
+      const btnZoomIn = document.getElementById("wbBtnZoomIn");
+      if (btnZoomIn) {
+        btnZoomIn.addEventListener("click", () => zoomAroundViewportPoint(zoomScale + 0.25));
+      }
       const btnResetZoom = document.getElementById("wbBtnResetZoom");
       if (btnResetZoom) {
         btnResetZoom.addEventListener("click", () => {
           zoomScale = 1;
+          panX = 0;
+          panY = 0;
           applyZoomTransform();
+          resizeAndRedraw();
         });
       }
 
@@ -897,13 +1098,21 @@
         applyBackdropStyle();
         redrawAll();
       },
+      getZoomState: () => ({ zoomScale: round2(zoomScale), panX, panY }),
       destroy: () => {
         if (ro) ro.disconnect();
         window.removeEventListener("keydown", onKeyDown);
+        window.removeEventListener("touchend", onTouchEndWindow);
+        window.removeEventListener("touchcancel", onTouchEndWindow);
         canvasEl.removeEventListener("pointerdown", onPointerDown);
         canvasEl.removeEventListener("pointermove", onPointerMove);
         canvasEl.removeEventListener("pointerup", finishPointer);
         canvasEl.removeEventListener("pointercancel", onPointerCancel);
+        canvasEl.removeEventListener("touchstart", onTouchStart);
+        canvasEl.removeEventListener("touchmove", onTouchMove);
+        canvasEl.removeEventListener("gesturestart", onSafariGesturePrevent);
+        canvasEl.removeEventListener("gesturechange", onSafariGesturePrevent);
+        viewportEl.removeEventListener("wheel", onWheelZoom);
       }
     };
     return activeController;
@@ -1008,6 +1217,7 @@
     renderToolbarHtml,
     mount,
     unmountActive,
+    getZoomState: () => (activeController && typeof activeController.getZoomState === "function") ? activeController.getZoomState() : null,
     captureVisionSnapshotBase64,
     refreshTheme: () => {
       if (activeController && typeof activeController.redraw === "function") {
