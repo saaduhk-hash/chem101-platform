@@ -1,0 +1,3643 @@
+[
+  {
+    "id": 1,
+    "chapter": 3,
+    "qnum": 1,
+    "question": "When the following equation is balanced, the coefficient from left to rightare_ ss: CgHig + O2 → CO, + HO",
+    "options": [
+      "2,3,4,4",
+      "2, 25, 16, 18",
+      "1,4, 8,9",
+      "4, 4, 32, 36"
+    ],
+    "answer": 1,
+    "explanation_ar": "نوازن المعادلة الكيميائية بضمان تساوي عدد ذرات كل عنصر في طرفي المتفاعلات والنواتج (قانون حفظ الكتلة) باستخدام أصغر أعداد صحيحة ممكنة، وبعد موازنة الذرات تتابعاً نجد أن الإجابة الصحيحة هي (2, 25, 16, 18).",
+    "original_id": "ch3_q001",
+    "bank": "shatha"
+  },
+  {
+    "id": 2,
+    "chapter": 3,
+    "qnum": 2,
+    "question": "The percent composition by mass of chlorine (Cl) in chloroform (CHCIs) is:",
+    "options": [
+      "98.10",
+      "19.08",
+      "80.19",
+      "89.10"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق قانون النسبة المئوية بالكتلة: % العنصر = (عدد ذرات العنصر × كتلته الذرية ÷ الكتلة المولية للمركب) × 100%. بحساب الكتلة المولية من الجدول الدوري والتعويض المباشر نصل إلى (89.10).",
+    "original_id": "ch3_q002",
+    "bank": "shatha"
+  },
+  {
+    "id": 3,
+    "chapter": 3,
+    "qnum": 3,
+    "question": "Consider the following reaction: 2Al + 31, → 2All; How many grams of All; can form when 1.188 g Al reacts with 2.411 g Io?",
+    "options": [
+      "3.15",
+      "2.57",
+      "6.30",
+      "1.18"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (2.57).",
+    "original_id": "ch3_q003",
+    "bank": "shatha"
+  },
+  {
+    "id": 4,
+    "chapter": 3,
+    "qnum": 4,
+    "question": "When the chemical equation below is balanced with the smallest integer coefficients, what is the coefficient of Cl,? __ CH, +__ Cl, __ CCl, +__ HCl",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 3,
+    "explanation_ar": "نوازن المعادلة الكيميائية بضمان تساوي عدد ذرات كل عنصر في طرفي المتفاعلات والنواتج (قانون حفظ الكتلة) باستخدام أصغر أعداد صحيحة ممكنة، وبعد موازنة الذرات تتابعاً نجد أن الإجابة الصحيحة هي (4).",
+    "original_id": "ch3_q004",
+    "bank": "shatha"
+  },
+  {
+    "id": 5,
+    "chapter": 3,
+    "qnum": 5,
+    "question": "Given the following equation: C,H, + 50, → 4CO, + 2H,0 If 0.3618 moles of C,H, are allowed to react with 1.818 moles of O., the mass of water (in g) that could be produced is:",
+    "options": [
+      "11.021",
+      "13.20",
+      "19.64",
+      "13.02"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (13.02).",
+    "original_id": "ch3_q005",
+    "bank": "shatha"
+  },
+  {
+    "id": 6,
+    "chapter": 3,
+    "qnum": 8,
+    "question": "Number of hydrogen atoms in 48.13 g of methane, (CH,) equals",
+    "options": [
+      "27.73 x 10%",
+      "3.27 x 107",
+      "7.23 x 10%",
+      "2.37 x 10%"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم عدد أفوجادرو (N_A = 6.022 × 10²³): نحوّل الكتلة إلى مولات عبر n = m / Mwt، ثم نضرب المولات في عدد أفوجادرو (وفي عدد الذرات داخل الجزيء إن طُلبت ذرات عنصر محدد)، فنحصل على (7.23 x 10%).",
+    "original_id": "ch3_q008",
+    "bank": "shatha"
+  },
+  {
+    "id": 7,
+    "chapter": 3,
+    "qnum": 10,
+    "question": "According to the following question: 2NaClI + Pb(NO,), → 2NaNO, + PbCl, If the original masses are 15.3 g of NaCl and 60.8 g Pb(NOs)2 mass, in grams, of PbCl, produced is: (Mnaci = 58.44 g/mol, Mpyiwosy2 = 331.21 g/mol, Mpoc2 = 278.1 g/mol)",
+    "options": [
+      "33.4",
+      "36.4",
+      "64.3",
+      "43.6"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (36.4).",
+    "original_id": "ch3_q010",
+    "bank": "shatha"
+  },
+  {
+    "id": 8,
+    "chapter": 3,
+    "qnum": 11,
+    "question": "A 28.56 g sample of octane (CgH;e) contains . . . . . moles of carbon atoms.",
+    "options": [
+      "8.00",
+      "0.25",
+      "2.00",
+      "0.03"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم عدد أفوجادرو (N_A = 6.022 × 10²³): نحوّل الكتلة إلى مولات عبر n = m / Mwt، ثم نضرب المولات في عدد أفوجادرو (وفي عدد الذرات داخل الجزيء إن طُلبت ذرات عنصر محدد)، فنحصل على (2.00).",
+    "original_id": "ch3_q011",
+    "bank": "shatha"
+  },
+  {
+    "id": 9,
+    "chapter": 3,
+    "qnum": 12,
+    "question": "the percent composition by mass of a compound is 76.0% C, 12.7% H, and 11.3% O. What is the empirical formula of the compound?",
+    "options": [
+      "CigH,O",
+      "C2H,O",
+      "C,H;O",
+      "CsH;,0"
+    ],
+    "answer": 3,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (CsH;,0).",
+    "original_id": "ch3_q012",
+    "bank": "shatha"
+  },
+  {
+    "id": 10,
+    "chapter": 3,
+    "qnum": 13,
+    "question": "when the following equation is balanced aCH, + bCl, - cCCl, + dHCI the coefficient b =",
+    "options": [
+      "10",
+      "4",
+      "6",
+      "12"
+    ],
+    "answer": 1,
+    "explanation_ar": "نوازن المعادلة الكيميائية بضمان تساوي عدد ذرات كل عنصر في طرفي المتفاعلات والنواتج (قانون حفظ الكتلة) باستخدام أصغر أعداد صحيحة ممكنة، وبعد موازنة الذرات تتابعاً نجد أن الإجابة الصحيحة هي (4).",
+    "original_id": "ch3_q013",
+    "bank": "shatha"
+  },
+  {
+    "id": 11,
+    "chapter": 3,
+    "qnum": 15,
+    "question": "When 18.1 g of \"NH,\" and 90.4 g of \"CuO\" were allowed to react according to: 2NH,(g) + 3CuO(s) - 3Cu(s) + N2(g) +3H,O(g) The mass of \"Cu\" (in g), is:",
+    "options": [
+      "48.7",
+      "83.6",
+      "58.8",
+      "71.8"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (71.8).",
+    "original_id": "ch3_q015",
+    "bank": "shatha"
+  },
+  {
+    "id": 12,
+    "chapter": 3,
+    "qnum": 16,
+    "question": "How many hydrogen atoms are present in 18.016 g of water?",
+    "options": [
+      "1.24 x 10%",
+      "8.561 x 10%",
+      "4.283 x 107",
+      "6.022 x 107"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم عدد أفوجادرو (N_A = 6.022 × 10²³): نحوّل الكتلة إلى مولات عبر n = m / Mwt، ثم نضرب المولات في عدد أفوجادرو (وفي عدد الذرات داخل الجزيء إن طُلبت ذرات عنصر محدد)، فنحصل على (1.24 x 10%).",
+    "original_id": "ch3_q016",
+    "bank": "shatha"
+  },
+  {
+    "id": 13,
+    "chapter": 3,
+    "qnum": 17,
+    "question": "How many water molecules are there in a 9.0 g sample of water?",
+    "options": [
+      "3.011 x 107",
+      "6.022 x 10%",
+      "2.021 x 10",
+      "1.506 x 10"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم عدد أفوجادرو (N_A = 6.022 × 10²³): نحوّل الكتلة إلى مولات عبر n = m / Mwt، ثم نضرب المولات في عدد أفوجادرو (وفي عدد الذرات داخل الجزيء إن طُلبت ذرات عنصر محدد)، فنحصل على (3.011 x 107).",
+    "original_id": "ch3_q017",
+    "bank": "shatha"
+  },
+  {
+    "id": 14,
+    "chapter": 3,
+    "qnum": 18,
+    "question": "A sample of compound contains 38.75 g of Pb, 17.97 g of C, and 3.77 g of H. What is the empirical formula of the compound?",
+    "options": [
+      "PbC3Hoo",
+      "PbCH",
+      "PbCH,",
+      "PbC;Hio"
+    ],
+    "answer": 0,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (PbC3Hoo).",
+    "original_id": "ch3_q018",
+    "bank": "shatha"
+  },
+  {
+    "id": 15,
+    "chapter": 3,
+    "qnum": 20,
+    "question": "From this equation: 2Al + Cr,0; - Al,O; + 2Cr If 35.0 g of \"Al\" react with 44.2 g of \"Cr.0,\", the mass (in g) of \"Cr\" is:",
+    "options": [
+      "20.3",
+      "10.7",
+      "30.2",
+      "17.9",
+      "27.8"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (30.2).",
+    "original_id": "ch3_q020",
+    "bank": "shatha"
+  },
+  {
+    "id": 16,
+    "chapter": 3,
+    "qnum": 21,
+    "question": "What is the mass (in g) of oxygen in 46 g of CH₄O?",
+    "options": [
+      "28",
+      "16",
+      "23",
+      "32"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (23).",
+    "original_id": "ch3_q021",
+    "bank": "shatha"
+  },
+  {
+    "id": 17,
+    "chapter": 3,
+    "qnum": 22,
+    "question": "Magnetite is a binary compound containing only iron and oxygen. The iron percentage is 72.360%. What is the empirical formula of magnetite?",
+    "options": [
+      "FeO",
+      "FeO,",
+      "Fe,0,",
+      "Fe,0,"
+    ],
+    "answer": 2,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (Fe,0,).",
+    "original_id": "ch3_q022",
+    "bank": "shatha"
+  },
+  {
+    "id": 18,
+    "chapter": 3,
+    "qnum": 25,
+    "question": "The mass (in g) of \"K\" present in 5.0 g of \"K2Cr,0,\" (My. = 294.18 g mol\") is:",
+    "options": [
+      "1.9",
+      "1.3",
+      "0.5",
+      "2.4",
+      "29"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (1.3).",
+    "original_id": "ch3_q025",
+    "bank": "shatha"
+  },
+  {
+    "id": 19,
+    "chapter": 3,
+    "qnum": 26,
+    "question": "A method used to determining the concentration of ozone in air is to pass the air sample through bubbler containing sodium iodide which remove s the ozone according to the following reaction: 0,(g) + 2Nal(aq) + H₂O(I) - 0.(g) + 1s) + 2NaOH(aq) How many grams of Nal are needed to remove 1.3 x 10° g of 03?",
+    "options": [
+      "5.41x 10g",
+      "8.12 x 10%g",
+      "2.17 x 10% g",
+      "4.06 x 10° g"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (8.12 x 10%g).",
+    "original_id": "ch3_q026",
+    "bank": "shatha"
+  },
+  {
+    "id": 20,
+    "chapter": 3,
+    "qnum": 27,
+    "question": "According to this balanced chemical equation: 2AgNO,+ Na,S - Ag,S + 2NaNO, When 35.5 g of AgNO, is reacted with 35.5 g of Na,S, which of the following statements is true?",
+    "options": [
+      "Na,S is the limiting reactant",
+      "All answers are correct",
+      "28.6 g of Ag,S is produced",
+      "AgNO, is the excess reactant"
+    ],
+    "answer": 2,
+    "explanation_ar": "نوازن المعادلة الكيميائية بضمان تساوي عدد ذرات كل عنصر في طرفي المتفاعلات والنواتج (قانون حفظ الكتلة) باستخدام أصغر أعداد صحيحة ممكنة، وبعد موازنة الذرات تتابعاً نجد أن الإجابة الصحيحة هي (28.6 g of Ag,S is produced).",
+    "original_id": "ch3_q027",
+    "bank": "shatha"
+  },
+  {
+    "id": 21,
+    "chapter": 3,
+    "qnum": 28,
+    "question": "Given the following reaction: CeH1205 + 60, → 6CO, + 6H,0 How many grams of CO, are formed when 25 g of CsH,20, react with 40 g of 0,7",
+    "options": [
+      "55.01 g",
+      "87.25 g",
+      "36.64 g",
+      "75.00 g"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (36.64 g).",
+    "original_id": "ch3_q028",
+    "bank": "shatha"
+  },
+  {
+    "id": 22,
+    "chapter": 3,
+    "qnum": 29,
+    "question": "Aluminum hydroxide reacts with sulfuric acid as follow: 3H,SO, + 2AI(OH); - Al,(SO,); + 6H,O Which is the limiting reactant when 0.5 mol H₂SO4 and 0.5 mol Al(OH), are allowed to react?",
+    "options": [
+      "H2SO4",
+      "Al(OH),",
+      "Al,(SOx)s",
+      "Both ofa &b"
+    ],
+    "answer": 0,
+    "explanation_ar": "لتحديد المادة المحددة للتفاعل (Limiting Reactant) أو كمية الناتج/الفائض، نحول كتل المتفاعلات إلى مولات ثم نقسم كل مول على معامله في المعادلة الموزونة؛ القيمة الأصغر تحدد المتفاعل المحدد الذي يُبنى عليه الحساب، والنتيجة الدقيقة هي (H2SO4).",
+    "original_id": "ch3_q029",
+    "bank": "shatha"
+  },
+  {
+    "id": 23,
+    "chapter": 3,
+    "qnum": 30,
+    "question": "The number of O atoms in 32 g of O, is the same as the number of O atoms in",
+    "options": [
+      "8gH,O",
+      "9gH,O",
+      "17g H₂0,",
+      "34g H₂0,"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم عدد أفوجادرو (N_A = 6.022 × 10²³): نحوّل الكتلة إلى مولات عبر n = m / Mwt، ثم نضرب المولات في عدد أفوجادرو (وفي عدد الذرات داخل الجزيء إن طُلبت ذرات عنصر محدد)، فنحصل على (34g H₂0,).",
+    "original_id": "ch3_q030",
+    "bank": "shatha"
+  },
+  {
+    "id": 24,
+    "chapter": 3,
+    "qnum": 31,
+    "question": "15 g of magnesium (Mg) was reacted with 40 g of HCl to form magnesium chloride (MgCl,) and hydrogen gas as in the following reaction: Mg(s) + 2HCI(aq) - MgCl,(aq) + H,(g) Calculate the mass in gram (g) of MgCl, formed. [Mwt(MigCi2) = 95.21 g/mol - Mwt(HCl) = 36.46 g/mol - Mwt(H2) = 2.02 g/mol]",
+    "options": [
+      "25.7",
+      "104.8",
+      "30.7",
+      "52.2"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (52.2).",
+    "original_id": "ch3_q031",
+    "bank": "shatha"
+  },
+  {
+    "id": 25,
+    "chapter": 3,
+    "qnum": 32,
+    "question": "A sample of Freon was found to contain 0.423 g \"C\", 2.50 g \"Cl\", and 1.34 g \"F\". What is the empirical formula of this compound?",
+    "options": [
+      "C,CIF",
+      "CCI,F,",
+      "CCI,F",
+      "CCIF,"
+    ],
+    "answer": 1,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (CCI,F,).",
+    "original_id": "ch3_q032",
+    "bank": "shatha"
+  },
+  {
+    "id": 26,
+    "chapter": 3,
+    "qnum": 33,
+    "question": "When the following equation is balanced: __ CuO +__NH;->__ Cu+__N,+__H,0 The coefficient of \"N2\" , is:",
+    "options": [
+      "3",
+      "2",
+      "1",
+      "4"
+    ],
+    "answer": 2,
+    "explanation_ar": "نوازن المعادلة الكيميائية بضمان تساوي عدد ذرات كل عنصر في طرفي المتفاعلات والنواتج (قانون حفظ الكتلة) باستخدام أصغر أعداد صحيحة ممكنة، وبعد موازنة الذرات تتابعاً نجد أن الإجابة الصحيحة هي (1).",
+    "original_id": "ch3_q033",
+    "bank": "shatha"
+  },
+  {
+    "id": 27,
+    "chapter": 3,
+    "qnum": 34,
+    "question": "How many molecules of carbon dioxide (CO,) are in 154.0 g of carbon dioxide?",
+    "options": [
+      "2.108 x 10%",
+      "4.214 x 10%",
+      "9.274 x 107",
+      "4.081 x 10”"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم عدد أفوجادرو (N_A = 6.022 × 10²³): نحوّل الكتلة إلى مولات عبر n = m / Mwt، ثم نضرب المولات في عدد أفوجادرو (وفي عدد الذرات داخل الجزيء إن طُلبت ذرات عنصر محدد)، فنحصل على (2.108 x 10%).",
+    "original_id": "ch3_q034",
+    "bank": "shatha"
+  },
+  {
+    "id": 28,
+    "chapter": 3,
+    "qnum": 35,
+    "question": "How many atoms of nitrogen are in 10 g of NH₃NO3? [Mwt(NHANO3) = 80.04 gimo]",
+    "options": [
+      "1.510%",
+      "2.1x102",
+      "3.510%",
+      "3.0x10%"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم عدد أفوجادرو (N_A = 6.022 × 10²³): نحوّل الكتلة إلى مولات عبر n = m / Mwt، ثم نضرب المولات في عدد أفوجادرو (وفي عدد الذرات داخل الجزيء إن طُلبت ذرات عنصر محدد)، فنحصل على (1.510%).",
+    "original_id": "ch3_q035",
+    "bank": "shatha"
+  },
+  {
+    "id": 29,
+    "chapter": 3,
+    "qnum": 36,
+    "question": "What is the percentage yield of CO2, when alcohol combusted in an abundant excess of oxygen as in the equation. 2CH;OH + 30, - 2CO, + 4H,0 knowing that 6.12 g of CO, was obtained, when 6.40 g of CH;0H was mixed with 10.2 g of O, and ignited.",
+    "options": [
+      "72.7%",
+      "95.6%",
+      "76.5%",
+      "69.5%"
+    ],
+    "answer": 3,
+    "explanation_ar": "لتحديد المادة المحددة للتفاعل (Limiting Reactant) أو كمية الناتج/الفائض، نحول كتل المتفاعلات إلى مولات ثم نقسم كل مول على معامله في المعادلة الموزونة؛ القيمة الأصغر تحدد المتفاعل المحدد الذي يُبنى عليه الحساب، والنتيجة الدقيقة هي (69.5%).",
+    "original_id": "ch3_q036",
+    "bank": "shatha"
+  },
+  {
+    "id": 30,
+    "chapter": 3,
+    "qnum": 38,
+    "question": "Number of molecules in 154 g of carbon dioxide \"CO,\" is: [Mwt(C02) = 44.01 g/mol]",
+    "options": [
+      "3.5",
+      "4.21 x 10%",
+      "9.27 x 10%",
+      "2.11 x 10%"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم عدد أفوجادرو (N_A = 6.022 × 10²³): نحوّل الكتلة إلى مولات عبر n = m / Mwt، ثم نضرب المولات في عدد أفوجادرو (وفي عدد الذرات داخل الجزيء إن طُلبت ذرات عنصر محدد)، فنحصل على (2.11 x 10%).",
+    "original_id": "ch3_q038",
+    "bank": "shatha"
+  },
+  {
+    "id": 31,
+    "chapter": 3,
+    "qnum": 39,
+    "question": "What is the molecular formula of the substance which has a molar mass of 62.1 g/mol and is composed of 38.7%C, 9.7%H, and the rest of O?",
+    "options": [
+      "CoH-O2",
+      "CH₄O",
+      "C,H₂O2",
+      "C,H₂O,"
+    ],
+    "answer": 2,
+    "explanation_ar": "لإيجاد الصيغة الجزيئية نحسب أولاً الصيغة الأولية وكتلتها المولية، ثم نجد معامل التكرار n = (الكتلة المولية للمركب ÷ الكتلة المولية للصيغة الأولية)، وبضرب ذرات الصيغة الأولية في n نحصل على (C,H₂O2).",
+    "original_id": "ch3_q039",
+    "bank": "shatha"
+  },
+  {
+    "id": 32,
+    "chapter": 3,
+    "qnum": 40,
+    "question": "The mass percentage of \"C\" in \"CsH,.0,Pt\" (My. = 371.08 g mol\") is:",
+    "options": [
+      "33.2",
+      "21.8",
+      "61.89",
+      "19.4",
+      "52.6"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق قانون النسبة المئوية بالكتلة: % العنصر = (عدد ذرات العنصر × كتلته الذرية ÷ الكتلة المولية للمركب) × 100%. بحساب الكتلة المولية من الجدول الدوري والتعويض المباشر نصل إلى (19.4).",
+    "original_id": "ch3_q040",
+    "bank": "shatha"
+  },
+  {
+    "id": 33,
+    "chapter": 3,
+    "qnum": 41,
+    "question": "The percentage by mass % of Nitrogen in (NH;).CO is: O41 |",
+    "options": [
+      "20.1",
+      "46.7",
+      "6.70",
+      "75.3"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (46.7).",
+    "original_id": "ch3_q041",
+    "bank": "shatha"
+  },
+  {
+    "id": 34,
+    "chapter": 3,
+    "qnum": 42,
+    "question": "The octane in gasoline burns according to the following equation. 2C;Hi, + 250, → 16CO,+ 18H,0 How many moles of O, are needed to react fully with 6 moles of octane?",
+    "options": [
+      "6",
+      "7.5",
+      "50",
+      "75"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (75).",
+    "original_id": "ch3_q042",
+    "bank": "shatha"
+  },
+  {
+    "id": 35,
+    "chapter": 3,
+    "qnum": 43,
+    "question": "The mass of Cl in 100 g HCl is:",
+    "options": [
+      "20.00",
+      "55.25",
+      "97.26",
+      "99.01"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (97.26).",
+    "original_id": "ch3_q043",
+    "bank": "shatha"
+  },
+  {
+    "id": 36,
+    "chapter": 3,
+    "qnum": 45,
+    "question": "What is the empirical formula of a compound composed of 43.7%P and 56.3%0? [Mwt(P205) = 141.94 g/mol - Murt(P203) = 109.95 g/mol - Mwt{P204) = 125.94 g/mol - Mat(P4010) = 283,89 g/mol]",
+    "options": [
+      "P2Os",
+      "P2Os",
+      "P20,",
+      "PsOr0"
+    ],
+    "answer": 0,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (P2Os).",
+    "original_id": "ch3_q045",
+    "bank": "shatha"
+  },
+  {
+    "id": 37,
+    "chapter": 3,
+    "qnum": 46,
+    "question": "The maximum mass (in g) of PH;(g) that can be formed when 6.2 g of P,(g) react with 4.0 g of H,(g), is: P,(g) + 6H,(g) - 4PH,(g) [Muwt(PH3) = 34 g/mol - Mwt(P4) = 123.9 g/mol - Mwt(H2) = 2.02 g/mol]",
+    "options": [
+      "6.8",
+      "4.3",
+      "27.0",
+      "45.0"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (6.8).",
+    "original_id": "ch3_q046",
+    "bank": "shatha"
+  },
+  {
+    "id": 38,
+    "chapter": 3,
+    "qnum": 48,
+    "question": "How many moles of SO, are required to completely react with 6.8 g of HS according to the following reaction? 2H,S + SO;> 3S + 2H,0 [Mwt(S02) = 64.06 g/mol - Mwt(H2S) = 34.08 g/mol - Mwt(S) = 32.06 g/mol - Mwt(H20) = 18.02 g/mol]",
+    "options": [
+      "0.50",
+      "0.20",
+      "0.40",
+      "0.11"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (0.11).",
+    "original_id": "ch3_q048",
+    "bank": "shatha"
+  },
+  {
+    "id": 39,
+    "chapter": 3,
+    "qnum": 49,
+    "question": "A compound contains 63.68% C, 12.38% N, 9.80% H and 14.14% O by mass. The empirical formula of this compound is:",
+    "options": [
+      "CgH,sNO",
+      "CsH;NO",
+      "C7H,,NO,",
+      "CgHigN203,",
+      "C,HsN2O"
+    ],
+    "answer": 1,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (CsH;NO).",
+    "original_id": "ch3_q049",
+    "bank": "shatha"
+  },
+  {
+    "id": 40,
+    "chapter": 3,
+    "qnum": 50,
+    "question": "Valproic acid is used to treat seizures and anxiety disorder, has empirical formula of C,H₂O. If valproic acid has a molar mass of 144 g/mol, what is its molecular formula?",
+    "options": [
+      "C.H₂O",
+      "CsHygO2",
+      "C4H gO,",
+      "CgH,g0."
+    ],
+    "answer": 1,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (CsHygO2).",
+    "original_id": "ch3_q050",
+    "bank": "shatha"
+  },
+  {
+    "id": 41,
+    "chapter": 3,
+    "qnum": 51,
+    "question": "How many Cl atoms are in 0.0728 g of PbCl,?",
+    "options": [
+      "4.18 = 107° Cl atoms",
+      "1.32 x 10” Cl atoms",
+      "3.19 x 107° Cl atoms",
+      "9.58 x 10” Cl atoms"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم عدد أفوجادرو (N_A = 6.022 × 10²³): نحوّل الكتلة إلى مولات عبر n = m / Mwt، ثم نضرب المولات في عدد أفوجادرو (وفي عدد الذرات داخل الجزيء إن طُلبت ذرات عنصر محدد)، فنحصل على (4.18 = 107° Cl atoms).",
+    "original_id": "ch3_q051",
+    "bank": "shatha"
+  },
+  {
+    "id": 42,
+    "chapter": 3,
+    "qnum": 52,
+    "question": "What is the mass, in grams, of one copper Cu atom?",
+    "options": [
+      "1.055 x 10° g",
+      "63.55 g",
+      "1.66 x 10% g",
+      "9.476 x 107g"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (1.055 x 10° g).",
+    "original_id": "ch3_q052",
+    "bank": "shatha"
+  },
+  {
+    "id": 43,
+    "chapter": 3,
+    "qnum": 53,
+    "question": "The coefficients of carbon and iron in the balanced equation, respectively, are: Fe,0; + C> Fe + CO,",
+    "options": [
+      "1,4",
+      "3,4",
+      "3,3",
+      "2,3"
+    ],
+    "answer": 1,
+    "explanation_ar": "نوازن المعادلة الكيميائية بضمان تساوي عدد ذرات كل عنصر في طرفي المتفاعلات والنواتج (قانون حفظ الكتلة) باستخدام أصغر أعداد صحيحة ممكنة، وبعد موازنة الذرات تتابعاً نجد أن الإجابة الصحيحة هي (3,4).",
+    "original_id": "ch3_q053",
+    "bank": "shatha"
+  },
+  {
+    "id": 44,
+    "chapter": 3,
+    "qnum": 55,
+    "question": "In the following reaction: Mg + 2HCI - MgCl, + H; How many grams of magnesium \"Mg\" are needed to produce 10 grams of hydrogen gas \"H,\"?",
+    "options": [
+      "226.3",
+      "10.0",
+      "12.1",
+      "121.5"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (121.5).",
+    "original_id": "ch3_q055",
+    "bank": "shatha"
+  },
+  {
+    "id": 45,
+    "chapter": 3,
+    "qnum": 56,
+    "question": "How many moles of Al are needed to react completely with 1.2 mol of Fe,03? 2Al(s) + 3Fe,0;(s) - 3Fe(s) + Al,0;(s)",
+    "options": [
+      "1.6",
+      "1.2",
+      "2.4",
+      "0.8"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (0.8).",
+    "original_id": "ch3_q056",
+    "bank": "shatha"
+  },
+  {
+    "id": 46,
+    "chapter": 3,
+    "qnum": 57,
+    "question": "How many moles of NH; are there in 77.5 g of NH3?",
+    "options": [
+      "0.220 mol",
+      "4.55 mol",
+      "14.0 mol",
+      "1.31 x 10° mol"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (4.55 mol).",
+    "original_id": "ch3_q057",
+    "bank": "shatha"
+  },
+  {
+    "id": 47,
+    "chapter": 3,
+    "qnum": 59,
+    "question": "In a chemical reaction, CsH, + O2 CO, + H₂O, when the equation is balanced the sum of the coefficients of the reactants and products should be: [Mwt(C3H8) = 44.1 glo - Mwt(02) = 32 g/mol - Mwt(CO2) = 44.01 g/mol - Mwt(H20) = 18.02 g/mol]",
+    "options": [
+      "7",
+      "9",
+      "11",
+      "13"
+    ],
+    "answer": 3,
+    "explanation_ar": "نوازن المعادلة الكيميائية بضمان تساوي عدد ذرات كل عنصر في طرفي المتفاعلات والنواتج (قانون حفظ الكتلة) باستخدام أصغر أعداد صحيحة ممكنة، وبعد موازنة الذرات تتابعاً نجد أن الإجابة الصحيحة هي (13).",
+    "original_id": "ch3_q059",
+    "bank": "shatha"
+  },
+  {
+    "id": 48,
+    "chapter": 3,
+    "qnum": 60,
+    "question": "What is the mass (in kg) of O, that can be produced from 1.0 kg of KCIO;, according to: 2KCIO,(s) - 2KCI(s) + 30,(g)",
+    "options": [
+      "0.39 kg",
+      "0.71 kg",
+      "1.2 kg",
+      "1.5 kg"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (0.39 kg).",
+    "original_id": "ch3_q060",
+    "bank": "shatha"
+  },
+  {
+    "id": 49,
+    "chapter": 3,
+    "qnum": 61,
+    "question": "The empirical formula for an oxide of nitrogen that is 30.4% by mass nitrogen is: [Must(N20) = 44.01 g/mol - Mwt(NO2) = 46.01 g/mol - Mwt(NO4) = 78 g/mol]",
+    "options": [
+      "NO",
+      "N₂O",
+      "NO,",
+      "NO,"
+    ],
+    "answer": 2,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (NO,).",
+    "original_id": "ch3_q061",
+    "bank": "shatha"
+  },
+  {
+    "id": 50,
+    "chapter": 3,
+    "qnum": 62,
+    "question": "What is the empirical formula of a compound that has the following percent composition by mass: 40.27% potassium (K), 26.77% chromium (Cr), and 32.96% oxygen (O)?",
+    "options": [
+      "KCrO,",
+      "K,CrO,",
+      "K,CrO,",
+      "KCrO,"
+    ],
+    "answer": 1,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (K,CrO,).",
+    "original_id": "ch3_q062",
+    "bank": "shatha"
+  },
+  {
+    "id": 51,
+    "chapter": 3,
+    "qnum": 63,
+    "question": "For the reaction represented by the equation: SO; + H₂O - H₂SO, Calculate the percentage % yield if 500 g of sulfur trioxide reacts with excess water to produce 575 g of sulfuric acid.",
+    "options": [
+      "91.2",
+      "93.9",
+      "82.7",
+      "88.3"
+    ],
+    "answer": 1,
+    "explanation_ar": "لتحديد المادة المحددة للتفاعل (Limiting Reactant) أو كمية الناتج/الفائض، نحول كتل المتفاعلات إلى مولات ثم نقسم كل مول على معامله في المعادلة الموزونة؛ القيمة الأصغر تحدد المتفاعل المحدد الذي يُبنى عليه الحساب، والنتيجة الدقيقة هي (93.9).",
+    "original_id": "ch3_q063",
+    "bank": "shatha"
+  },
+  {
+    "id": 52,
+    "chapter": 3,
+    "qnum": 64,
+    "question": "How many H atoms are in 100 g of Phosphoric acid (H3PO,)?",
+    "options": [
+      "1.84 = 10%",
+      "3.82 x 10%",
+      "6.46 x 10%",
+      "8.49 x 10\""
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم عدد أفوجادرو (N_A = 6.022 × 10²³): نحوّل الكتلة إلى مولات عبر n = m / Mwt، ثم نضرب المولات في عدد أفوجادرو (وفي عدد الذرات داخل الجزيء إن طُلبت ذرات عنصر محدد)، فنحصل على (1.84 = 10%).",
+    "original_id": "ch3_q064",
+    "bank": "shatha"
+  },
+  {
+    "id": 53,
+    "chapter": 3,
+    "qnum": 65,
+    "question": "How many moles of chloride ions are present in a 66.7 g sample of AICI;?",
+    "options": [
+      "1.0 mol",
+      "1.5 mol",
+      "1.33 mol",
+      "2.0 mol"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم عدد أفوجادرو (N_A = 6.022 × 10²³): نحوّل الكتلة إلى مولات عبر n = m / Mwt، ثم نضرب المولات في عدد أفوجادرو (وفي عدد الذرات داخل الجزيء إن طُلبت ذرات عنصر محدد)، فنحصل على (1.5 mol).",
+    "original_id": "ch3_q065",
+    "bank": "shatha"
+  },
+  {
+    "id": 54,
+    "chapter": 3,
+    "qnum": 66,
+    "question": "The atomic mass of isotopes of an element X is given below: [224.8 amu: 22.0%, 220.9 amu: 45.0%, 220.0 amu: 33.0%]. The average atomic mass of this element is:",
+    "options": [
+      "222.5",
+      "222.96",
+      "223.93",
+      "221.46"
+    ],
+    "answer": 3,
+    "explanation_ar": "نحسب متوسط الكتلة الذرية بضرب كتلة كل نظير في نسبته المئوية (كسر عشري) ثم الجمع: (224.8 × 0.220) + (220.9 × 0.450) + (220.0 × 0.330) = 49.456 + 99.405 + 72.600 = 221.461 ≈ 221.46 amu.",
+    "original_id": "ch3_q066",
+    "bank": "shatha"
+  },
+  {
+    "id": 55,
+    "chapter": 3,
+    "qnum": 67,
+    "question": "What is the percent composition by mass of chromium in K,CrO,?",
+    "options": [
+      "26.777%",
+      "31.763%",
+      "42.241%",
+      "51.996%"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قانون النسبة المئوية بالكتلة: % العنصر = (عدد ذرات العنصر × كتلته الذرية ÷ الكتلة المولية للمركب) × 100%. بحساب الكتلة المولية من الجدول الدوري والتعويض المباشر نصل إلى (26.777%).",
+    "original_id": "ch3_q067",
+    "bank": "shatha"
+  },
+  {
+    "id": 56,
+    "chapter": 3,
+    "qnum": 69,
+    "question": "The combustion of methyl! alcohol in an abundant excess of oxygen follows the equation: 2CH;OH(I) + 30,(g) → 2CO,(g) + 4H,0(g) When 6.40 g of \"CH₄OH\" was mixed with \"O,\" and ignited, 6.12 g of \"CO,\" was obtained. What was the percentage yield of \"CO,\"?",
+    "options": [
+      "65.4",
+      "63.5",
+      "61.2",
+      "69.5"
+    ],
+    "answer": 3,
+    "explanation_ar": "لتحديد المادة المحددة للتفاعل (Limiting Reactant) أو كمية الناتج/الفائض، نحول كتل المتفاعلات إلى مولات ثم نقسم كل مول على معامله في المعادلة الموزونة؛ القيمة الأصغر تحدد المتفاعل المحدد الذي يُبنى عليه الحساب، والنتيجة الدقيقة هي (69.5).",
+    "original_id": "ch3_q069",
+    "bank": "shatha"
+  },
+  {
+    "id": 57,
+    "chapter": 3,
+    "qnum": 70,
+    "question": "If 803 g of vanadium metal (V) are actually obtained when 1.54 x 10° g of V,O; reacted with an excess amount of calcium metal according to the following chemical equation: 5Ca + V0; 5CaO + 2V What is the percent yield of V?",
+    "options": [
+      "54%",
+      "93%",
+      "52%",
+      "100%"
+    ],
+    "answer": 1,
+    "explanation_ar": "لتحديد المادة المحددة للتفاعل (Limiting Reactant) أو كمية الناتج/الفائض، نحول كتل المتفاعلات إلى مولات ثم نقسم كل مول على معامله في المعادلة الموزونة؛ القيمة الأصغر تحدد المتفاعل المحدد الذي يُبنى عليه الحساب، والنتيجة الدقيقة هي (93%).",
+    "original_id": "ch3_q070",
+    "bank": "shatha"
+  },
+  {
+    "id": 58,
+    "chapter": 3,
+    "qnum": 71,
+    "question": "The empirical formula of cyclohexane CgH,2 is: [Mwt(C5H12) = 64.16 glmol- Mwt(CH2) = 14.03 glmol - Mwt(C3H7) = 43.09 glmol- Mwt(C2H) = 25.03 g/mol]",
+    "options": [
+      "CH,",
+      "C3H,",
+      "C2H",
+      "None of them"
+    ],
+    "answer": 0,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (CH,).",
+    "original_id": "ch3_q071",
+    "bank": "shatha"
+  },
+  {
+    "id": 59,
+    "chapter": 3,
+    "qnum": 72,
+    "question": "The reaction of 44.1 g of Cr.03 with 35.0 g of Al produced 25.6 g of Cr. What is the percent yield for this reaction? 2Al + Cr,0; - Al,O; + 2Cr",
+    "options": [
+      "37.9%",
+      "58.0%",
+      "73.1%",
+      "84.9%"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق قانون المردود المئوي: % Yield = (المردود الفعلي Actual ÷ المردود النظري Theoretical) × 100%. نحسب المردود النظري أولاً من المعادلة الموزونة والمولات ثم نعوّض للحصول على (84.9%).",
+    "original_id": "ch3_q072",
+    "bank": "shatha"
+  },
+  {
+    "id": 60,
+    "chapter": 3,
+    "qnum": 73,
+    "question": "Guandin, HNC(NH2),, is a fertilizer. What is the percent by mass of nitrogen (N) in this fertilizer?",
+    "options": [
+      "45.2%",
+      "49.4%",
+      "71.1%",
+      "65.1%"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (71.1%).",
+    "original_id": "ch3_q073",
+    "bank": "shatha"
+  },
+  {
+    "id": 61,
+    "chapter": 3,
+    "qnum": 74,
+    "question": "How many oxygen atoms are there in 22.0 g of CO, ?",
+    "options": [
+      "1.42x10% atoms",
+      "1.20x10% atoms",
+      "6.02x 107 atoms",
+      "5.09x 105 atoms"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم عدد أفوجادرو (N_A = 6.022 × 10²³): نحوّل الكتلة إلى مولات عبر n = m / Mwt، ثم نضرب المولات في عدد أفوجادرو (وفي عدد الذرات داخل الجزيء إن طُلبت ذرات عنصر محدد)، فنحصل على (6.02x 107 atoms).",
+    "original_id": "ch3_q074",
+    "bank": "shatha"
+  },
+  {
+    "id": 62,
+    "chapter": 3,
+    "qnum": 75,
+    "question": "The molecular formula of aspirin is CsHgO,. How many aspirin molecules are present in one 500 mg tablet?",
+    "options": [
+      "2.77",
+      "2.77 x 10°",
+      "1.67 x 10%",
+      "1.67 x 107\""
+    ],
+    "answer": 3,
+    "explanation_ar": "لإيجاد الصيغة الجزيئية نحسب أولاً الصيغة الأولية وكتلتها المولية، ثم نجد معامل التكرار n = (الكتلة المولية للمركب ÷ الكتلة المولية للصيغة الأولية)، وبضرب ذرات الصيغة الأولية في n نحصل على (1.67 x 107\").",
+    "original_id": "ch3_q075",
+    "bank": "shatha"
+  },
+  {
+    "id": 63,
+    "chapter": 3,
+    "qnum": 76,
+    "question": "The empirical formula of a compound that contains 57.14% C, 6.16% H, 9.52% N and 27.18% O by mass, is: [‘Mwt(C7HENO2) = 139.15 glmol - Mwt(C7HEN2O3) = 169.16 glmol - Mwt(G14H18N205) = 294.31 g/mol- MuA(C14H18N5O2) = 288.33 g/mol]",
+    "options": [
+      "C7;HeNO2",
+      "C;HeN2O3",
+      "CisHsN2O5",
+      "CisHsNsO2"
+    ],
+    "answer": 2,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (CisHsN2O5).",
+    "original_id": "ch3_q076",
+    "bank": "shatha"
+  },
+  {
+    "id": 64,
+    "chapter": 3,
+    "qnum": 77,
+    "question": "According to the following equation: 16H,S(g) + 8SO,(g) → 3S,(s) + 16H,O(g) What is the amount of Sulphur (Sg) produced (in g) if 9.20 g of H₂S reacts with 7.82 g of SO,?",
+    "options": [
+      "11.7",
+      "7.2",
+      "32.4",
+      "12.8"
+    ],
+    "answer": 0,
+    "explanation_ar": "بتطبيق مبادئ الحسابات الكيميائية (المول والكتلة المولية وقانون حفظ الكتلة والنسب المولية في المعادلة الموزونة)، يتضح بعد التعويض أن الإجابة الصحيحة هي (11.7).",
+    "original_id": "ch3_q077",
+    "bank": "shatha"
+  },
+  {
+    "id": 65,
+    "chapter": 3,
+    "qnum": 80,
+    "question": "When 11.2 g of CaCO; reacts with an excess of hydrochloric acid, as below, 4.61 g of CO, is produced. What is the percent yield of CO,? CaCO,(s) + 2HCI(aq) → CO,(g) + CaCl,(aq) + H₂O(I)",
+    "options": [
+      "90.5%",
+      "93.6%",
+      "88.9%",
+      "87.7%"
+    ],
+    "answer": 1,
+    "explanation_ar": "لتحديد المادة المحددة للتفاعل (Limiting Reactant) أو كمية الناتج/الفائض، نحول كتل المتفاعلات إلى مولات ثم نقسم كل مول على معامله في المعادلة الموزونة؛ القيمة الأصغر تحدد المتفاعل المحدد الذي يُبنى عليه الحساب، والنتيجة الدقيقة هي (93.6%).",
+    "original_id": "ch3_q080",
+    "bank": "shatha"
+  },
+  {
+    "id": 66,
+    "chapter": 3,
+    "qnum": 81,
+    "question": "A compound with an empirical formula of C,H₂Br has a molar mass of 215.90 g/mol. What is the molecular formula?",
+    "options": [
+      "C,H₂Br.",
+      "C,H₂Br",
+      "CHBr",
+      "C.H,.Br3"
+    ],
+    "answer": 0,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (C,H₂Br.).",
+    "original_id": "ch3_q081",
+    "bank": "shatha"
+  },
+  {
+    "id": 67,
+    "chapter": 3,
+    "qnum": 83,
+    "question": "The mass (in g) of \"O\" present in 5.0 g of \"C3H3N3O,F,\" (molar mass = 263 g/mol), is:",
+    "options": [
+      "2.74",
+      "0.06",
+      "0.68",
+      "0.80"
+    ],
+    "answer": 0,
+    "explanation_ar": "نحسب الكتلة المولية بجمع الكتل الذرية لجميع الذرات في الصيغة الكيميائية من الجدول الدوري (أو من العلاقة Mwt = m / n عند إعطاء الكتلة والمولات)، والنتيجة هي (2.74).",
+    "original_id": "ch3_q083",
+    "bank": "shatha"
+  },
+  {
+    "id": 68,
+    "chapter": 3,
+    "qnum": 84,
+    "question": "Calculate the mass percent composition of Fe2(SO,)3 [Mwa(Fe2) = 11.69 g/mol - Mw('SO4) = 96.08 g/mol]",
+    "options": [
+      "%Fe = 16.2%, %S = 27.9%, %O = 55.8%",
+      "%Fe = 27.9%, %S = 24.1%, % O = 48.0%",
+      "%Fe = 33.2%, %S = 9.5%, %O = 57.2%",
+      "%Fe = 25.1%, %S = 21.6%, %O = 53.2%"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق قانون النسبة المئوية بالكتلة: % العنصر = (عدد ذرات العنصر × كتلته الذرية ÷ الكتلة المولية للمركب) × 100%. بحساب الكتلة المولية من الجدول الدوري والتعويض المباشر نصل إلى (%Fe = 27.9%, %S = 24.1%, % O = 48.0%).",
+    "original_id": "ch3_q084",
+    "bank": "shatha"
+  },
+  {
+    "id": 69,
+    "chapter": 3,
+    "qnum": 85,
+    "question": "What is the empirical formula that contains 49.4% K, 20.3% S and 30.3% O by mass? [Mur(K2803) = 158.25 g/mol- Mw) = 117.29 glmo - Mwt(SO3) = 60.06 g/mol - Mwt(K2S04) = 174.25 glmol - Mwt(SO4) = 96.06 g/mol]",
+    "options": [
+      "K,SO;",
+      "Ks(SOs)2",
+      "K,SO,",
+      "Ks(SO4)2"
+    ],
+    "answer": 0,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (K,SO;).",
+    "original_id": "ch3_q085",
+    "bank": "shatha"
+  },
+  {
+    "id": 70,
+    "chapter": 3,
+    "qnum": 86,
+    "question": "Consider the following reaction: 2Al,0; - 4Al + 30, How many grams of Al can be formed by decomposing 9.79 g of Al,O;?",
+    "options": [
+      "0.19",
+      "5.18",
+      "3.51",
+      "1.80"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (5.18).",
+    "original_id": "ch3_q086",
+    "bank": "shatha"
+  },
+  {
+    "id": 71,
+    "chapter": 3,
+    "qnum": 87,
+    "question": "How many grams of hydrogen atoms are in 46 g of CH₄O?",
+    "options": [
+      "2.80",
+      "0.38",
+      "1.50",
+      "5.75"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم عدد أفوجادرو (N_A = 6.022 × 10²³): نحوّل الكتلة إلى مولات عبر n = m / Mwt، ثم نضرب المولات في عدد أفوجادرو (وفي عدد الذرات داخل الجزيء إن طُلبت ذرات عنصر محدد)، فنحصل على (5.75).",
+    "original_id": "ch3_q087",
+    "bank": "shatha"
+  },
+  {
+    "id": 72,
+    "chapter": 3,
+    "qnum": 88,
+    "question": "The theoretical calculation shows that 9.85 x 10° g of Cu can be obtained during a certain industrial operation. However, only 7.95 x 10°g are actually obtained. What is the percent yield of Cu in this operation?",
+    "options": [
+      "19.29%",
+      "65.20%",
+      "23.90%",
+      "80.71%"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق قانون المردود المئوي: % Yield = (المردود الفعلي Actual ÷ المردود النظري Theoretical) × 100%. نحسب المردود النظري أولاً من المعادلة الموزونة والمولات ثم نعوّض للحصول على (80.71%).",
+    "original_id": "ch3_q088",
+    "bank": "shatha"
+  },
+  {
+    "id": 73,
+    "chapter": 3,
+    "qnum": 89,
+    "question": "The mass (in g) of Pt that contains 4x10*' \"Pt’ atoms, is:",
+    "options": [
+      "1.3",
+      "13.9",
+      "1.8",
+      "16.3"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم عدد أفوجادرو (N_A = 6.022 × 10²³): نحوّل الكتلة إلى مولات عبر n = m / Mwt، ثم نضرب المولات في عدد أفوجادرو (وفي عدد الذرات داخل الجزيء إن طُلبت ذرات عنصر محدد)، فنحصل على (1.3).",
+    "original_id": "ch3_q089",
+    "bank": "shatha"
+  },
+  {
+    "id": 74,
+    "chapter": 3,
+    "qnum": 90,
+    "question": "The number of hydrogen atoms in 7.50 g of H2S gas is: [Mwt(H2S) = 34.08 g/mol]",
+    "options": [
+      "2.66 x 10%",
+      "1.33 x 107",
+      "5.46 x 10%",
+      "2.73 x 10%"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم عدد أفوجادرو (N_A = 6.022 × 10²³): نحوّل الكتلة إلى مولات عبر n = m / Mwt، ثم نضرب المولات في عدد أفوجادرو (وفي عدد الذرات داخل الجزيء إن طُلبت ذرات عنصر محدد)، فنحصل على (2.66 x 10%).",
+    "original_id": "ch3_q090",
+    "bank": "shatha"
+  },
+  {
+    "id": 75,
+    "chapter": 3,
+    "qnum": 91,
+    "question": "How many grams of lead(II) chloride are produced from the reaction of 15.3 g NaCl and 60.8 g Pb(NO3).? ol 2NaCl + Pb(NO,), → 2NaNO, + PbCl,",
+    "options": [
+      "51.4",
+      "43.4",
+      "36.4g",
+      "21.5"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (36.4g).",
+    "original_id": "ch3_q091",
+    "bank": "shatha"
+  },
+  {
+    "id": 76,
+    "chapter": 3,
+    "qnum": 92,
+    "question": "Determine the empirical formula of iron oxide that has 69.9% of iron?",
+    "options": [
+      "FeO",
+      "FeO,",
+      "Fe,0;",
+      "Fe,0,"
+    ],
+    "answer": 2,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (Fe,0;).",
+    "original_id": "ch3_q092",
+    "bank": "shatha"
+  },
+  {
+    "id": 77,
+    "chapter": 3,
+    "qnum": 93,
+    "question": "64.23 amu (26.0%), and one with mass = 65.32 amu?",
+    "options": [
+      "64.05",
+      "64.09",
+      "65.04",
+      "65.09"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (65.04).",
+    "original_id": "ch3_q093",
+    "bank": "shatha"
+  },
+  {
+    "id": 78,
+    "chapter": 3,
+    "qnum": 94,
+    "question": "What is the mass of \"KI\" (My = 166 g/mol) is needed to produce 72.8 g of K,SO, (Mu = 174.3 g/mol)? 8KI + 4H,SO, - 4K,SO, + 8HI",
+    "options": [
+      "251.7",
+      "138.8",
+      "331.3",
+      "115.5"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (138.8).",
+    "original_id": "ch3_q094",
+    "bank": "shatha"
+  },
+  {
+    "id": 79,
+    "chapter": 3,
+    "qnum": 95,
+    "question": "How many molecules of CO, are present in 13.4 g of CO,? [Mwt(C02) = 44.01 g/mol]",
+    "options": [
+      "5.06 x 107",
+      "9.79 x 10%",
+      "1.83 x 10%",
+      "3.55 x 10%"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم عدد أفوجادرو (N_A = 6.022 × 10²³): نحوّل الكتلة إلى مولات عبر n = m / Mwt، ثم نضرب المولات في عدد أفوجادرو (وفي عدد الذرات داخل الجزيء إن طُلبت ذرات عنصر محدد)، فنحصل على (1.83 x 10%).",
+    "original_id": "ch3_q095",
+    "bank": "shatha"
+  },
+  {
+    "id": 80,
+    "chapter": 3,
+    "qnum": 96,
+    "question": "Using the following balanced equation: 2Fe(s) + 3Cl,(g) → 2FeCl,(s) How many grams of FeCl, are obtained when 701 g of Fe reacts with 515 g of Cl,? [Muwt(Fe) = 55.85 g/mol - Mt(Cl2) = 70.9 g/mol - Mwt(FeCI3) = 162.2 g/mol]",
+    "options": [
+      "2035.8",
+      "4712.7",
+      "785.4",
+      "4071.7"
+    ],
+    "answer": 2,
+    "explanation_ar": "نوازن المعادلة الكيميائية بضمان تساوي عدد ذرات كل عنصر في طرفي المتفاعلات والنواتج (قانون حفظ الكتلة) باستخدام أصغر أعداد صحيحة ممكنة، وبعد موازنة الذرات تتابعاً نجد أن الإجابة الصحيحة هي (785.4).",
+    "original_id": "ch3_q096",
+    "bank": "shatha"
+  },
+  {
+    "id": 81,
+    "chapter": 3,
+    "qnum": 97,
+    "question": "What is the percent composition by mass of carbon in a compound whose molecular formula is CgHgO, ?",
+    "options": [
+      "20.00%",
+      "60.00%",
+      "15.00%",
+      "1.67%"
+    ],
+    "answer": 1,
+    "explanation_ar": "لإيجاد الصيغة الجزيئية نحسب أولاً الصيغة الأولية وكتلتها المولية، ثم نجد معامل التكرار n = (الكتلة المولية للمركب ÷ الكتلة المولية للصيغة الأولية)، وبضرب ذرات الصيغة الأولية في n نحصل على (60.00%).",
+    "original_id": "ch3_q097",
+    "bank": "shatha"
+  },
+  {
+    "id": 82,
+    "chapter": 3,
+    "qnum": 98,
+    "question": "Determine the empirical formula of the compound with the following composition by mass: 50.71% C, 4.25% H and 45.04% O.",
+    "options": [
+      "C,H;0,",
+      "CH₄O",
+      "C,H₂O",
+      "C,H₂O5"
+    ],
+    "answer": 0,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (C,H;0,).",
+    "original_id": "ch3_q098",
+    "bank": "shatha"
+  },
+  {
+    "id": 83,
+    "chapter": 3,
+    "qnum": 99,
+    "question": "How many grams of hydrogen atoms are in 46 g of C,H₂0?",
+    "options": [
+      "2.00",
+      "6.00",
+      "5.00",
+      "3.00"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم عدد أفوجادرو (N_A = 6.022 × 10²³): نحوّل الكتلة إلى مولات عبر n = m / Mwt، ثم نضرب المولات في عدد أفوجادرو (وفي عدد الذرات داخل الجزيء إن طُلبت ذرات عنصر محدد)، فنحصل على (6.00).",
+    "original_id": "ch3_q099",
+    "bank": "shatha"
+  },
+  {
+    "id": 84,
+    "chapter": 3,
+    "qnum": 100,
+    "question": "What is the correct balanced equation for the following reaction? __ Al+__HCI- __ AICI, +__H,",
+    "options": [
+      "Al + 2HCI → AICI, + H,",
+      "Al + 3HCI - AICI, + Hp",
+      "2Al + 9HCI → 3AICI, + 6H.",
+      "2Al + 6HCI - 2AICI; + 3H2"
+    ],
+    "answer": 3,
+    "explanation_ar": "نوازن المعادلة الكيميائية بضمان تساوي عدد ذرات كل عنصر في طرفي المتفاعلات والنواتج (قانون حفظ الكتلة) باستخدام أصغر أعداد صحيحة ممكنة، وبعد موازنة الذرات تتابعاً نجد أن الإجابة الصحيحة هي (2Al + 6HCI - 2AICI; + 3H2).",
+    "original_id": "ch3_q100",
+    "bank": "shatha"
+  },
+  {
+    "id": 85,
+    "chapter": 3,
+    "qnum": 101,
+    "question": "What is the mass of \"Cl,\" (in g) needed to react completely with 67.5 g of \"S,\"? S,(I) + 4C1(g) → 48,Cl,(I)",
+    "options": [
+      "99.68",
+      "24.96",
+      "49.92",
+      "74.88"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (74.88).",
+    "original_id": "ch3_q101",
+    "bank": "shatha"
+  },
+  {
+    "id": 86,
+    "chapter": 3,
+    "qnum": 102,
+    "question": "Which of the following is not an empirical formula? [Mwt(}#20) = 18.02 glmol - Mua{CO2) = 44.01 gio - Mwt(NH) = 17.03 g/mol - Mwt(C2H6) = 30.07 g/mol]",
+    "options": [
+      "H₂0",
+      "CO,",
+      "NH,",
+      "C2He"
+    ],
+    "answer": 3,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (C2He).",
+    "original_id": "ch3_q102",
+    "bank": "shatha"
+  },
+  {
+    "id": 87,
+    "chapter": 3,
+    "qnum": 103,
+    "question": "as _f 0103] A compound has the empirical formula C,H;N₂O. If the molar mass of this compound is 194.20 g, what is the molecular formula of the compound?",
+    "options": [
+      "CeHioN,O2",
+      "C,H25NO,.5",
+      "C,HsNZO",
+      "CHNO"
+    ],
+    "answer": 0,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (CeHioN,O2).",
+    "original_id": "ch3_q103",
+    "bank": "shatha"
+  },
+  {
+    "id": 88,
+    "chapter": 3,
+    "qnum": 104,
+    "question": "Consider the following reaction: 2S(s) + 30,(g) - 2S0;(g) The reaction of 1.0 g S with 1.0 g O, produced 1.0 g of SO;. The %yield in this experiment is:",
+    "options": [
+      "29.6",
+      "60.0",
+      "31.0",
+      "48.7"
+    ],
+    "answer": 1,
+    "explanation_ar": "بتطبيق مبادئ الحسابات الكيميائية (المول والكتلة المولية وقانون حفظ الكتلة والنسب المولية في المعادلة الموزونة)، يتضح بعد التعويض أن الإجابة الصحيحة هي (60.0).",
+    "original_id": "ch3_q104",
+    "bank": "shatha"
+  },
+  {
+    "id": 89,
+    "chapter": 3,
+    "qnum": 105,
+    "question": "The correct balanced equation for the reaction is: TiC, + H₂O - TiO, + HCl",
+    "options": [
+      "TiCl, + 2H,O - TiO. + 2HCI",
+      "2TiCl, + HO - 2TiO2 + HCl",
+      "TiCl, + 2H,O - TiO, + 4HCI",
+      "TiCl, + 4H,O - TiO, + 4HCI"
+    ],
+    "answer": 2,
+    "explanation_ar": "نوازن المعادلة الكيميائية بضمان تساوي عدد ذرات كل عنصر في طرفي المتفاعلات والنواتج (قانون حفظ الكتلة) باستخدام أصغر أعداد صحيحة ممكنة، وبعد موازنة الذرات تتابعاً نجد أن الإجابة الصحيحة هي (TiCl, + 2H,O - TiO, + 4HCI).",
+    "original_id": "ch3_q105",
+    "bank": "shatha"
+  },
+  {
+    "id": 90,
+    "chapter": 3,
+    "qnum": 107,
+    "question": "sa _-- _f0107] According to the following equation: CaC,(s) + 2H,0(g) - Ca(OH)2(s) + C2H2(g) The amount of HO (in g) requires to produce 13 g of C,H,, is:",
+    "options": [
+      "4.5",
+      "9.0",
+      "13.5",
+      "18.0"
+    ],
+    "answer": 3,
+    "explanation_ar": "بتطبيق مبادئ الحسابات الكيميائية (المول والكتلة المولية وقانون حفظ الكتلة والنسب المولية في المعادلة الموزونة)، يتضح بعد التعويض أن الإجابة الصحيحة هي (18.0).",
+    "original_id": "ch3_q107",
+    "bank": "shatha"
+  },
+  {
+    "id": 91,
+    "chapter": 3,
+    "qnum": 108,
+    "question": "as _farto ] When copper metal is heated with an excess of sulfur, CuzS is formed. How many grams of Cu,S could be produced if 20.0 g of copper metal is heated with 10.0 g of sulfur? 2Cu + S → Cu,S",
+    "options": [
+      "25.19",
+      "30.0g",
+      "1.6g",
+      "50.1"
+    ],
+    "answer": 0,
+    "explanation_ar": "لتحديد المادة المحددة للتفاعل (Limiting Reactant) أو كمية الناتج/الفائض، نحول كتل المتفاعلات إلى مولات ثم نقسم كل مول على معامله في المعادلة الموزونة؛ القيمة الأصغر تحدد المتفاعل المحدد الذي يُبنى عليه الحساب، والنتيجة الدقيقة هي (25.19).",
+    "original_id": "ch3_q108",
+    "bank": "shatha"
+  },
+  {
+    "id": 92,
+    "chapter": 3,
+    "qnum": 109,
+    "question": "A compound contains 52.2% C, 13.1% H, and 34.7% O by mass. What is the empirical formula of the compound? [Mwt(C2H5O) = 45.06 g/mol - Mwt(C3H8O) = 58.08 glo - Mat(C2H6O) = 46.07 g/mol - Mwt(C2H40) = 44.05 g/mol]",
+    "options": [
+      "C,H;O",
+      "C3;H₂O",
+      "C,H₂0",
+      "C,H₂O"
+    ],
+    "answer": 2,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (C,H₂0).",
+    "original_id": "ch3_q109",
+    "bank": "shatha"
+  },
+  {
+    "id": 93,
+    "chapter": 3,
+    "qnum": 110,
+    "question": "How many H atoms are in 15 g of C;H₂0?",
+    "options": [
+      "2.800 x 10% atoms",
+      "1.704 x 10% atoms",
+      "2.050 x 10% atoms",
+      "1.204 x 10% atoms"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم عدد أفوجادرو (N_A = 6.022 × 10²³): نحوّل الكتلة إلى مولات عبر n = m / Mwt، ثم نضرب المولات في عدد أفوجادرو (وفي عدد الذرات داخل الجزيء إن طُلبت ذرات عنصر محدد)، فنحصل على (1.204 x 10% atoms).",
+    "original_id": "ch3_q110",
+    "bank": "shatha"
+  },
+  {
+    "id": 94,
+    "chapter": 3,
+    "qnum": 111,
+    "question": "When balanced with the smallest set of whole numbers, the coefficient of O, in the following equation is: _ C,H, +__O,- __CO,+__H,0",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "explanation_ar": "نوازن المعادلة الكيميائية بضمان تساوي عدد ذرات كل عنصر في طرفي المتفاعلات والنواتج (قانون حفظ الكتلة) باستخدام أصغر أعداد صحيحة ممكنة، وبعد موازنة الذرات تتابعاً نجد أن الإجابة الصحيحة هي (3).",
+    "original_id": "ch3_q111",
+    "bank": "shatha"
+  },
+  {
+    "id": 95,
+    "chapter": 3,
+    "qnum": 112,
+    "question": "naturally occurring chlorine is 78.78% *°CI has an atomic mass of 34.969 amu and 21.22% *’Cl and has an atomic mass of 36.966, then the atomic mass of chlorine is:",
+    "options": [
+      "35.55",
+      "35.95",
+      "36.60",
+      "35.39"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (35.39).",
+    "original_id": "ch3_q112",
+    "bank": "shatha"
+  },
+  {
+    "id": 96,
+    "chapter": 3,
+    "qnum": 113,
+    "question": "The percentage by mass of \"Pt\" in CsH,2N,O₂Pt, is:",
+    "options": [
+      "21.78%",
+      "61.89%",
+      "15.44%",
+      "52.55%",
+      "33.24%"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (52.55%).",
+    "original_id": "ch3_q113",
+    "bank": "shatha"
+  },
+  {
+    "id": 97,
+    "chapter": 3,
+    "qnum": 114,
+    "question": "Which of the following are the correct coefficients (from left to right) when the following equation is balanced? - CoHy,0,+ __ O02, ___CO,+__H,0",
+    "options": [
+      "1,1,6,7",
+      "2, 7.5, 12, 14",
+      "1, 15,6,7",
+      "2, 15, 12, 14"
+    ],
+    "answer": 3,
+    "explanation_ar": "نوازن المعادلة الكيميائية بضمان تساوي عدد ذرات كل عنصر في طرفي المتفاعلات والنواتج (قانون حفظ الكتلة) باستخدام أصغر أعداد صحيحة ممكنة، وبعد موازنة الذرات تتابعاً نجد أن الإجابة الصحيحة هي (2, 15, 12, 14).",
+    "original_id": "ch3_q114",
+    "bank": "shatha"
+  },
+  {
+    "id": 98,
+    "chapter": 3,
+    "qnum": 115,
+    "question": "How many moles of carbon dioxide are produced when 0.45 moles of propane (C3Hg) is combusted according to this equation? CH, + 502 3CO, + 4H,0",
+    "options": [
+      "1.45",
+      "0.15",
+      "0.45",
+      "1.35"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (1.35).",
+    "original_id": "ch3_q115",
+    "bank": "shatha"
+  },
+  {
+    "id": 99,
+    "chapter": 3,
+    "qnum": 118,
+    "question": "Which of the following are the correct coefficients (from left to right) when the following equation is balanced? __NH;+__O,- __N,+__H,0",
+    "options": [
+      "2,1,1,1",
+      "2,3, 1,3",
+      "3,4, 6,1",
+      "4,3,2,6"
+    ],
+    "answer": 3,
+    "explanation_ar": "نوازن المعادلة الكيميائية بضمان تساوي عدد ذرات كل عنصر في طرفي المتفاعلات والنواتج (قانون حفظ الكتلة) باستخدام أصغر أعداد صحيحة ممكنة، وبعد موازنة الذرات تتابعاً نجد أن الإجابة الصحيحة هي (4,3,2,6).",
+    "original_id": "ch3_q118",
+    "bank": "shatha"
+  },
+  {
+    "id": 100,
+    "chapter": 3,
+    "qnum": 119,
+    "question": "The mineral hausmannite is a compound of *°Mn and \"°O. If 72% of the mass of hausmannite is due to manganese, what is the empirical formula of hausmannite?",
+    "options": [
+      "MnO",
+      "Mn,O",
+      "Mn,0,",
+      "Mn,O;"
+    ],
+    "answer": 2,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (Mn,0,).",
+    "original_id": "ch3_q119",
+    "bank": "shatha"
+  },
+  {
+    "id": 101,
+    "chapter": 3,
+    "qnum": 120,
+    "question": "What is the mass of ammonia (NHs) in (g) that can be obtained from the reaction of 10.0 g of H, and excess N2? N, + 3H, - 2NH;",
+    "options": [
+      "58.4g",
+      "48.6 g",
+      "56.3g",
+      "60.0g"
+    ],
+    "answer": 2,
+    "explanation_ar": "لتحديد المادة المحددة للتفاعل (Limiting Reactant) أو كمية الناتج/الفائض، نحول كتل المتفاعلات إلى مولات ثم نقسم كل مول على معامله في المعادلة الموزونة؛ القيمة الأصغر تحدد المتفاعل المحدد الذي يُبنى عليه الحساب، والنتيجة الدقيقة هي (56.3g).",
+    "original_id": "ch3_q120",
+    "bank": "shatha"
+  },
+  {
+    "id": 102,
+    "chapter": 3,
+    "qnum": 122,
+    "question": "How many moles in 4.66 g of C;3HisN202?",
+    "options": [
+      "121.02",
+      "49.79",
+      "0.02",
+      "1081.25"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (0.02).",
+    "original_id": "ch3_q122",
+    "bank": "shatha"
+  },
+  {
+    "id": 103,
+    "chapter": 3,
+    "qnum": 123,
+    "question": "Sa _f 0123] How many grams of nitrogen are there in 7.5 g of Ca(NO3),?",
+    "options": [
+      "1.30",
+      "0.64 g",
+      "0.15g",
+      "1.05 g"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (1.30).",
+    "original_id": "ch3_q123",
+    "bank": "shatha"
+  },
+  {
+    "id": 104,
+    "chapter": 3,
+    "qnum": 124,
+    "question": "Zircon is a mineral with the formula ZrSiO,. What mass of oxygen is present in 23.9 g of Zircon?",
+    "options": [
+      "6.80 g",
+      "8.34 g",
+      "67.979",
+      "88.40 g"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (8.34 g).",
+    "original_id": "ch3_q124",
+    "bank": "shatha"
+  },
+  {
+    "id": 105,
+    "chapter": 3,
+    "qnum": 125,
+    "question": "What is the percentage of Fe in Fe,(SO,)3?",
+    "options": [
+      "54.8",
+      "13.9",
+      "45.2",
+      "27.9"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق قانون النسبة المئوية بالكتلة: % العنصر = (عدد ذرات العنصر × كتلته الذرية ÷ الكتلة المولية للمركب) × 100%. بحساب الكتلة المولية من الجدول الدوري والتعويض المباشر نصل إلى (27.9).",
+    "original_id": "ch3_q125",
+    "bank": "shatha"
+  },
+  {
+    "id": 106,
+    "chapter": 3,
+    "qnum": 126,
+    "question": "A sample of compound contains 0.04470 g carbon, 0.01875 g hydrogen and 0.05215 g nitrogen. Its molar mass is 62.11 g/mol, what is the molecular formula? [‘Mwt(CH10N2) = 50.11 g/mol- Mwt(CHSN) = 31.06 glmol - Mwt(C2H10N2) = 62.12 g/mol - Mwt(C3HT5N3) = 93.17 g/mol]",
+    "options": [
+      "CHioN2",
+      "CH.N",
+      "CoHioNo",
+      "CsHisNs"
+    ],
+    "answer": 2,
+    "explanation_ar": "لإيجاد الصيغة الجزيئية نحسب أولاً الصيغة الأولية وكتلتها المولية، ثم نجد معامل التكرار n = (الكتلة المولية للمركب ÷ الكتلة المولية للصيغة الأولية)، وبضرب ذرات الصيغة الأولية في n نحصل على (CoHioNo).",
+    "original_id": "ch3_q126",
+    "bank": "shatha"
+  },
+  {
+    "id": 107,
+    "chapter": 3,
+    "qnum": 127,
+    "question": "a f 0127] A compound contains 50.48% Cr, 2.93% H, and 46.59% O by mass. The empirical formula of this compound is:",
+    "options": [
+      "Cr;0H",
+      "Cr,OH",
+      "CrOH",
+      "Cr,0;H,",
+      "CrO3Hs"
+    ],
+    "answer": 4,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (CrO3Hs).",
+    "original_id": "ch3_q127",
+    "bank": "shatha"
+  },
+  {
+    "id": 108,
+    "chapter": 3,
+    "qnum": 128,
+    "question": "Consider the following reaction: 28(s) + 30, → 2S0,(g) The reaction of 1.0 g S with 1.0 g O, produced 0.80 g of SO;. The %Yield in this experiment is:",
+    "options": [
+      "21",
+      "48",
+      "31",
+      "29"
+    ],
+    "answer": 1,
+    "explanation_ar": "بتطبيق مبادئ الحسابات الكيميائية (المول والكتلة المولية وقانون حفظ الكتلة والنسب المولية في المعادلة الموزونة)، يتضح بعد التعويض أن الإجابة الصحيحة هي (48).",
+    "original_id": "ch3_q128",
+    "bank": "shatha"
+  },
+  {
+    "id": 109,
+    "chapter": 3,
+    "qnum": 129,
+    "question": "Calculate the average atomic mass of silver in (amu) using the following data: a ee 51.84% 106.9051 amu 48.16% 108.9048 amu",
+    "options": [
+      "106.91",
+      "108.00",
+      "106.20",
+      "107.87"
+    ],
+    "answer": 3,
+    "explanation_ar": "نحسب متوسط الكتلة الذرية من القانون: Average Atomic Mass = Σ(كتلة النظير × نسبته المئوية / 100). بتعويض كتل ونسب النظائر المعطاة في السؤال وجمعها نحصل على النتيجة (107.87).",
+    "original_id": "ch3_q129",
+    "bank": "shatha"
+  },
+  {
+    "id": 110,
+    "chapter": 3,
+    "qnum": 131,
+    "question": "A compound contains 38.7% K, 13.9% N, and 47.4% O by mass. What is the empirical formula of the compound?",
+    "options": [
+      "KNO,",
+      "KNO,",
+      "K,N₂O5",
+      "K,NO;"
+    ],
+    "answer": 0,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (KNO,).",
+    "original_id": "ch3_q131",
+    "bank": "shatha"
+  },
+  {
+    "id": 111,
+    "chapter": 3,
+    "qnum": 133,
+    "question": "a _f0133] Balance this equation: wee Ci + ....0, → ....CO,+....H20 the coefficient of O, is:",
+    "options": [
+      "12",
+      "13",
+      "11",
+      "10",
+      "3"
+    ],
+    "answer": 1,
+    "explanation_ar": "نوازن المعادلة الكيميائية بضمان تساوي عدد ذرات كل عنصر في طرفي المتفاعلات والنواتج (قانون حفظ الكتلة) باستخدام أصغر أعداد صحيحة ممكنة، وبعد موازنة الذرات تتابعاً نجد أن الإجابة الصحيحة هي (13).",
+    "original_id": "ch3_q133",
+    "bank": "shatha"
+  },
+  {
+    "id": 112,
+    "chapter": 3,
+    "qnum": 134,
+    "question": "A compound has the following percentage composition by mass: C = 55.6%, H = 4.38%, Cl = 30.8% and O = 9.26%. What is the empirical formula? [Mwt(C16H15CI303) = 361.64 g/mol - Mwt(C15H15CI303) = 349.63 g/mol - Mwt(C20H20C1202) = 363.28 g/mol - Mwt(C16H15CI302) = 345.64 g/mol]",
+    "options": [
+      "CisHssClOs,",
+      "CysHisClsOz",
+      "CapH2oCl2O2",
+      "CyeHisClO2"
+    ],
+    "answer": 3,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (CyeHisClO2).",
+    "original_id": "ch3_q134",
+    "bank": "shatha"
+  },
+  {
+    "id": 113,
+    "chapter": 3,
+    "qnum": 135,
+    "question": "Determine the percentage yield of SO, when 17.0 g of H2S react with excess O, to produce 6.4 g of SO,. 2H,S + 30, - 2H,0 + 2SO, [Mwa(S02) = 64.06 glmol - Mua(H2S) = 34.08 imal - Muv(02) = 32 gImol - Mwt(H20) = 18.02 g/mol]",
+    "options": [
+      "35%",
+      "20%",
+      "50%",
+      "90%"
+    ],
+    "answer": 1,
+    "explanation_ar": "لتحديد المادة المحددة للتفاعل (Limiting Reactant) أو كمية الناتج/الفائض، نحول كتل المتفاعلات إلى مولات ثم نقسم كل مول على معامله في المعادلة الموزونة؛ القيمة الأصغر تحدد المتفاعل المحدد الذي يُبنى عليه الحساب، والنتيجة الدقيقة هي (20%).",
+    "original_id": "ch3_q135",
+    "bank": "shatha"
+  },
+  {
+    "id": 114,
+    "chapter": 3,
+    "qnum": 136,
+    "question": "The formula weight of Ammonium Sulfate (NH,),SO, is amu.",
+    "options": [
+      "100",
+      "118",
+      "132",
+      "114"
+    ],
+    "answer": 2,
+    "explanation_ar": "بتطبيق مبادئ الحسابات الكيميائية (المول والكتلة المولية وقانون حفظ الكتلة والنسب المولية في المعادلة الموزونة)، يتضح بعد التعويض أن الإجابة الصحيحة هي (132).",
+    "original_id": "ch3_q136",
+    "bank": "shatha"
+  },
+  {
+    "id": 115,
+    "chapter": 3,
+    "qnum": 137,
+    "question": "0137] 37 The empirical formula of a compound with molecules containing 12 carbon atoms, 14 hydrogen atoms, and 6 oxygen atomsis............. [Mwt(C12H1408) = 254.24 g/mol - Mwt(CHZ0) = 30.03 g/mol- Ma(CBH703) = 127.12 g/mol]",
+    "options": [
+      "Ci2H 405",
+      "CHO",
+      "CH₄O",
+      "C.H₂O;"
+    ],
+    "answer": 3,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (C.H₂O;).",
+    "original_id": "ch3_q137",
+    "bank": "shatha"
+  },
+  {
+    "id": 116,
+    "chapter": 3,
+    "qnum": 138,
+    "question": "Calculate the percent composition by mass of sodium in Na,CO3.",
+    "options": [
+      "55.4%",
+      "49.4%",
+      "43.4%",
+      "39.4%"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون النسبة المئوية بالكتلة: % العنصر = (عدد ذرات العنصر × كتلته الذرية ÷ الكتلة المولية للمركب) × 100%. بحساب الكتلة المولية من الجدول الدوري والتعويض المباشر نصل إلى (43.4%).",
+    "original_id": "ch3_q138",
+    "bank": "shatha"
+  },
+  {
+    "id": 117,
+    "chapter": 3,
+    "qnum": 139,
+    "question": "What is the percent composition by mass of O element in CaCO3?",
+    "options": [
+      "40.04%",
+      "12.00%",
+      "47.96%",
+      "15.99%"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون النسبة المئوية بالكتلة: % العنصر = (عدد ذرات العنصر × كتلته الذرية ÷ الكتلة المولية للمركب) × 100%. بحساب الكتلة المولية من الجدول الدوري والتعويض المباشر نصل إلى (47.96%).",
+    "original_id": "ch3_q139",
+    "bank": "shatha"
+  },
+  {
+    "id": 118,
+    "chapter": 3,
+    "qnum": 140,
+    "question": "Calculate the percent composition by mass of oxygen in Na,CO3.",
+    "options": [
+      "45.3%",
+      "12.3%",
+      "13.3%",
+      "14.3%"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قانون النسبة المئوية بالكتلة: % العنصر = (عدد ذرات العنصر × كتلته الذرية ÷ الكتلة المولية للمركب) × 100%. بحساب الكتلة المولية من الجدول الدوري والتعويض المباشر نصل إلى (45.3%).",
+    "original_id": "ch3_q140",
+    "bank": "shatha"
+  },
+  {
+    "id": 119,
+    "chapter": 3,
+    "qnum": 141,
+    "question": "An oxide of lead contains 90.65% Pb, by weight. The empirical formula is",
+    "options": [
+      "Pb",
+      "PbO",
+      "Pb,O,",
+      "Pb,0;"
+    ],
+    "answer": 2,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (Pb,O,).",
+    "original_id": "ch3_q141",
+    "bank": "shatha"
+  },
+  {
+    "id": 120,
+    "chapter": 3,
+    "qnum": 142,
+    "question": "What is the quantity in grams of a sample that has 2.71 x 10% atoms of manganese?",
+    "options": [
+      "0.0806 g",
+      "247.23 g",
+      "182.72",
+      "12.410g"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم عدد أفوجادرو (N_A = 6.022 × 10²³): نحوّل الكتلة إلى مولات عبر n = m / Mwt، ثم نضرب المولات في عدد أفوجادرو (وفي عدد الذرات داخل الجزيء إن طُلبت ذرات عنصر محدد)، فنحصل على (247.23 g).",
+    "original_id": "ch3_q142",
+    "bank": "shatha"
+  },
+  {
+    "id": 121,
+    "chapter": 3,
+    "qnum": 143,
+    "question": "as _ fa] If 0.142 moles of chromium and 0.180 moles of chlorine molecules react according to the equation: 2Cr + 3Cl, - 2CrCl, How many grams of chromium(III) chloride will form?",
+    "options": [
+      "22.5",
+      "28.5",
+      "19.0",
+      "15.8"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم عدد أفوجادرو (N_A = 6.022 × 10²³): نحوّل الكتلة إلى مولات عبر n = m / Mwt، ثم نضرب المولات في عدد أفوجادرو (وفي عدد الذرات داخل الجزيء إن طُلبت ذرات عنصر محدد)، فنحصل على (19.0).",
+    "original_id": "ch3_q143",
+    "bank": "shatha"
+  },
+  {
+    "id": 122,
+    "chapter": 3,
+    "qnum": 144,
+    "question": "What is the average atomic weight of an element that has two isotopes, one with mass of 64.23 amu (26.0%), and one with mass of 65.32 amu?",
+    "options": [
+      "65.3 amu",
+      "64.4 amu",
+      "64.9 amu",
+      "65.0 amu"
+    ],
+    "answer": 3,
+    "explanation_ar": "نحسب متوسط الكتلة الذرية من القانون: Average Atomic Mass = Σ(كتلة النظير × نسبته المئوية / 100). بتعويض كتل ونسب النظائر المعطاة في السؤال وجمعها نحصل على النتيجة (65.0 amu).",
+    "original_id": "ch3_q144",
+    "bank": "shatha"
+  },
+  {
+    "id": 123,
+    "chapter": 3,
+    "qnum": 146,
+    "question": "When the following equation is balanced: CuO + NH; → Cu +N, + H₂0 The coefficient of \"NH\" is:",
+    "options": [
+      "3",
+      "5",
+      "2",
+      "4"
+    ],
+    "answer": 2,
+    "explanation_ar": "نوازن المعادلة الكيميائية بضمان تساوي عدد ذرات كل عنصر في طرفي المتفاعلات والنواتج (قانون حفظ الكتلة) باستخدام أصغر أعداد صحيحة ممكنة، وبعد موازنة الذرات تتابعاً نجد أن الإجابة الصحيحة هي (2).",
+    "original_id": "ch3_q146",
+    "bank": "shatha"
+  },
+  {
+    "id": 124,
+    "chapter": 3,
+    "qnum": 147,
+    "question": "fate] Sample contains 21.96% S and 78.04% F, by weight. The empirical formula of sample is:",
+    "options": [
+      "SFe",
+      "SF",
+      "SF,",
+      "SF"
+    ],
+    "answer": 0,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (SFe).",
+    "original_id": "ch3_q147",
+    "bank": "shatha"
+  },
+  {
+    "id": 125,
+    "chapter": 3,
+    "qnum": 148,
+    "question": "A sample of Freon was found to contain 0.423 g C, 2.50 g Cl, and 1.34 g F. What is the empirical formula of this compound? [Mwt(CCI2F) = 101.91 glmol - Mwt(CCI2F2) = 120.91 g/mol - Mwt(CCIF2) = 85.46 glmol - Mut{C2CIF) = 78.47 g/mol]",
+    "options": [
+      "CCI.F",
+      "CCI,F,",
+      "CCIF,",
+      "C,CIF"
+    ],
+    "answer": 1,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (CCI,F,).",
+    "original_id": "ch3_q148",
+    "bank": "shatha"
+  },
+  {
+    "id": 126,
+    "chapter": 3,
+    "qnum": 149,
+    "question": "The percent, by mass, of chromium \"Cr\" in K,CrO, is:",
+    "options": [
+      "31.8",
+      "26.8",
+      "40.3",
+      "42.2"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (26.8).",
+    "original_id": "ch3_q149",
+    "bank": "shatha"
+  },
+  {
+    "id": 127,
+    "chapter": 3,
+    "qnum": 151,
+    "question": "For the following reaction: 4NH,(g) + 50,(g) → 4NO(g) + 6H,O(g) How many moles of NO can be produced, when 3.80 mol NH, reacts with 5.15 mol O,?",
+    "options": [
+      "3.80",
+      "4.12",
+      "5.15",
+      "6.44"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (3.80).",
+    "original_id": "ch3_q151",
+    "bank": "shatha"
+  },
+  {
+    "id": 128,
+    "chapter": 3,
+    "qnum": 153,
+    "question": "a _f 0153] Consider the balanced equation: 2Ag20(s) - 4Ag(s) + 0.(9) What is the mass (in g) of Ag2O(s) required to produce 25 g of Ag(s)?",
+    "options": [
+      "26.85",
+      "53.71",
+      "13.43",
+      "107.42"
+    ],
+    "answer": 0,
+    "explanation_ar": "نوازن المعادلة الكيميائية بضمان تساوي عدد ذرات كل عنصر في طرفي المتفاعلات والنواتج (قانون حفظ الكتلة) باستخدام أصغر أعداد صحيحة ممكنة، وبعد موازنة الذرات تتابعاً نجد أن الإجابة الصحيحة هي (26.85).",
+    "original_id": "ch3_q153",
+    "bank": "shatha"
+  },
+  {
+    "id": 129,
+    "chapter": 3,
+    "qnum": 154,
+    "question": "The simplest empirical formula of a compound is CH. If the molar mass of this compound is about 78 g/mol, what is its molecular formula?",
+    "options": [
+      "CeHe",
+      "C2H.5",
+      "CoH,",
+      "C,H,"
+    ],
+    "answer": 0,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (CeHe).",
+    "original_id": "ch3_q154",
+    "bank": "shatha"
+  },
+  {
+    "id": 130,
+    "chapter": 3,
+    "qnum": 157,
+    "question": "as _f 0187] When 1 mol of H, reacts with 1 mol of O 2H,(g) + O.(g) - 2H,0(g) the final gas mixture will be",
+    "options": [
+      "H2, H20 and O2",
+      "only H, and H₂O",
+      "only O2 and HO",
+      "only H, and O,"
+    ],
+    "answer": 2,
+    "explanation_ar": "بتطبيق مبادئ الحسابات الكيميائية (المول والكتلة المولية وقانون حفظ الكتلة والنسب المولية في المعادلة الموزونة)، يتضح بعد التعويض أن الإجابة الصحيحة هي (only O2 and HO).",
+    "original_id": "ch3_q157",
+    "bank": "shatha"
+  },
+  {
+    "id": 131,
+    "chapter": 3,
+    "qnum": 158,
+    "question": "A sample of \"C;HsN30,\" has a mass of 7.81 g, the mass (in g) of oxygen atoms \"O\" in this sample is: [Mwt(CTHEN3O4) = 195.13 g/mol]",
+    "options": [
+      "3.12",
+      "1.75",
+      "2.56",
+      "6.4"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم عدد أفوجادرو (N_A = 6.022 × 10²³): نحوّل الكتلة إلى مولات عبر n = m / Mwt، ثم نضرب المولات في عدد أفوجادرو (وفي عدد الذرات داخل الجزيء إن طُلبت ذرات عنصر محدد)، فنحصل على (2.56).",
+    "original_id": "ch3_q158",
+    "bank": "shatha"
+  },
+  {
+    "id": 132,
+    "chapter": 3,
+    "qnum": 159,
+    "question": "A 98.485 g of pure gold contains. ............ gold atoms.",
+    "options": [
+      "3.011 x 107",
+      "6.022 x 10%",
+      "2.007 x 107",
+      "1.506 x 10"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم عدد أفوجادرو (N_A = 6.022 × 10²³): نحوّل الكتلة إلى مولات عبر n = m / Mwt، ثم نضرب المولات في عدد أفوجادرو (وفي عدد الذرات داخل الجزيء إن طُلبت ذرات عنصر محدد)، فنحصل على (3.011 x 107).",
+    "original_id": "ch3_q159",
+    "bank": "shatha"
+  },
+  {
+    "id": 133,
+    "chapter": 3,
+    "qnum": 160,
+    "question": "{q} In the commercial production of the element arsenic (As), the compound As,O; is heated with carbon according to the following reaction: 2As,0; + 3C - 3CO, + 4As What is the theoretical yield of As if 2.03 g was actually produced from a reaction that has a 70% yield?",
+    "options": [
+      "2.2g",
+      "2.9g",
+      "14g",
+      "29g"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق قانون المردود المئوي: % Yield = (المردود الفعلي Actual ÷ المردود النظري Theoretical) × 100%. نحسب المردود النظري أولاً من المعادلة الموزونة والمولات ثم نعوّض للحصول على (2.9g).",
+    "original_id": "ch3_q160",
+    "bank": "shatha"
+  },
+  {
+    "id": 134,
+    "chapter": 3,
+    "qnum": 161,
+    "question": "When balanced the coefficient of O, in the following equation is __ C,H,+__ O,- __CO,+__H,0",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "explanation_ar": "نوازن المعادلة الكيميائية بضمان تساوي عدد ذرات كل عنصر في طرفي المتفاعلات والنواتج (قانون حفظ الكتلة) باستخدام أصغر أعداد صحيحة ممكنة، وبعد موازنة الذرات تتابعاً نجد أن الإجابة الصحيحة هي (3).",
+    "original_id": "ch3_q161",
+    "bank": "shatha"
+  },
+  {
+    "id": 135,
+    "chapter": 3,
+    "qnum": 163,
+    "question": "ST _f 0863] Number of moles of calcium (Ca) atoms in 77.4 g of Ca equals:",
+    "options": [
+      "9.31",
+      "1.93",
+      "3.19",
+      "3.91"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم عدد أفوجادرو (N_A = 6.022 × 10²³): نحوّل الكتلة إلى مولات عبر n = m / Mwt، ثم نضرب المولات في عدد أفوجادرو (وفي عدد الذرات داخل الجزيء إن طُلبت ذرات عنصر محدد)، فنحصل على (1.93).",
+    "original_id": "ch3_q163",
+    "bank": "shatha"
+  },
+  {
+    "id": 136,
+    "chapter": 3,
+    "qnum": 164,
+    "question": "According to the following balanced chemical equation: CuSO,(aq) + Zn(s) - Cu(s) + ZnSO,(aq) when 2.6 grams of CuSO, are reacted with an excess amount of zinc metal, 0.392 g copper metal was obtained. What is the percent yield of this reaction?",
+    "options": [
+      "55.4%",
+      "77.3%",
+      "12.3%",
+      "37.9%"
+    ],
+    "answer": 3,
+    "explanation_ar": "نوازن المعادلة الكيميائية بضمان تساوي عدد ذرات كل عنصر في طرفي المتفاعلات والنواتج (قانون حفظ الكتلة) باستخدام أصغر أعداد صحيحة ممكنة، وبعد موازنة الذرات تتابعاً نجد أن الإجابة الصحيحة هي (37.9%).",
+    "original_id": "ch3_q164",
+    "bank": "shatha"
+  },
+  {
+    "id": 137,
+    "chapter": 3,
+    "qnum": 165,
+    "question": "How many C atoms are in 15.0 g of C;H₂0? [Mwt(C3H80) = 60.1 g/mol]",
+    "options": [
+      "NA",
+      "0.5NA",
+      "0.75 NA",
+      "2NA"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم عدد أفوجادرو (N_A = 6.022 × 10²³): نحوّل الكتلة إلى مولات عبر n = m / Mwt، ثم نضرب المولات في عدد أفوجادرو (وفي عدد الذرات داخل الجزيء إن طُلبت ذرات عنصر محدد)، فنحصل على (0.75 NA).",
+    "original_id": "ch3_q165",
+    "bank": "shatha"
+  },
+  {
+    "id": 138,
+    "chapter": 3,
+    "qnum": 166,
+    "question": "Nylon contains 63.68% C, 12.38% N, 9.80% H, and 14.14% O by mass. The empirical formula for Nylon, is:",
+    "options": [
+      "CeH1;NO",
+      "CsHi;N₂0",
+      "CyH,,NO",
+      "C;H₂NO"
+    ],
+    "answer": 2,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (CyH,,NO).",
+    "original_id": "ch3_q166",
+    "bank": "shatha"
+  },
+  {
+    "id": 139,
+    "chapter": 3,
+    "qnum": 167,
+    "question": "a _f arte] What is the empirical formula of a compound whose molecular formula is CsH;g03?",
+    "options": [
+      "CoH,",
+      "CH;0;5",
+      "CHO",
+      "CgH,g03"
+    ],
+    "answer": 0,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (CoH,).",
+    "original_id": "ch3_q167",
+    "bank": "shatha"
+  },
+  {
+    "id": 140,
+    "chapter": 3,
+    "qnum": 168,
+    "question": "the percent (%) by mass of oxygen in SO, is:",
+    "options": [
+      "66",
+      "20",
+      "60",
+      "75"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (60).",
+    "original_id": "ch3_q168",
+    "bank": "shatha"
+  },
+  {
+    "id": 141,
+    "chapter": 3,
+    "qnum": 169,
+    "question": "How many atoms of nitrogen are in 8.0 g of NH₃NO3? [Mwt(NHANO3) = 80.04 gimo]",
+    "options": [
+      "3.0 x 10",
+      "2.1 x 107",
+      "1.2 x 108",
+      "3.5 x 10%"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم عدد أفوجادرو (N_A = 6.022 × 10²³): نحوّل الكتلة إلى مولات عبر n = m / Mwt، ثم نضرب المولات في عدد أفوجادرو (وفي عدد الذرات داخل الجزيء إن طُلبت ذرات عنصر محدد)، فنحصل على (1.2 x 108).",
+    "original_id": "ch3_q169",
+    "bank": "shatha"
+  },
+  {
+    "id": 142,
+    "chapter": 3,
+    "qnum": 170,
+    "question": "J 70] 70 A compound composed of 43.3% phosphorus and 56.7% oxygen by mass. What is the empirical formula of this compound? [Mwt(P40 10) = 283.89 g/mol - Mwt(PO2) = 62.97 g/mol - Mwt(P205) = 141.94 g/mol]",
+    "options": [
+      "PO",
+      "PsO10",
+      "PO2s",
+      "P2Os"
+    ],
+    "answer": 3,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (P2Os).",
+    "original_id": "ch3_q170",
+    "bank": "shatha"
+  },
+  {
+    "id": 143,
+    "chapter": 3,
+    "qnum": 172,
+    "question": "The molar mass (in g/mol) of magnesium nitride (Mg3Nz) is:",
+    "options": [
+      "100.929",
+      "129.009",
+      "192.090",
+      "200.199"
+    ],
+    "answer": 0,
+    "explanation_ar": "نحسب الكتلة المولية بجمع الكتل الذرية لجميع الذرات في الصيغة الكيميائية من الجدول الدوري (أو من العلاقة Mwt = m / n عند إعطاء الكتلة والمولات)، والنتيجة هي (100.929).",
+    "original_id": "ch3_q172",
+    "bank": "shatha"
+  },
+  {
+    "id": 144,
+    "chapter": 3,
+    "qnum": 173,
+    "question": "J 0173] 73 How many moles of carbon are in a sample of 25.125 x 10?’ carbon atoms?",
+    "options": [
+      "4.17 * 10*",
+      "1.50 x 10*",
+      "4.17 x 10°",
+      "1.50 x 10°"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم عدد أفوجادرو (N_A = 6.022 × 10²³): نحوّل الكتلة إلى مولات عبر n = m / Mwt، ثم نضرب المولات في عدد أفوجادرو (وفي عدد الذرات داخل الجزيء إن طُلبت ذرات عنصر محدد)، فنحصل على (4.17 * 10*).",
+    "original_id": "ch3_q173",
+    "bank": "shatha"
+  },
+  {
+    "id": 145,
+    "chapter": 3,
+    "qnum": 174,
+    "question": "as faa] How many sulfur atoms are present in 25.6 g of Ala(S203)3?",
+    "options": [
+      "0.393",
+      "3.95 x 10%",
+      "7.90 x 10%",
+      "2.37 x 10%"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم عدد أفوجادرو (N_A = 6.022 × 10²³): نحوّل الكتلة إلى مولات عبر n = m / Mwt، ثم نضرب المولات في عدد أفوجادرو (وفي عدد الذرات داخل الجزيء إن طُلبت ذرات عنصر محدد)، فنحصل على (2.37 x 10%).",
+    "original_id": "ch3_q174",
+    "bank": "shatha"
+  },
+  {
+    "id": 146,
+    "chapter": 3,
+    "qnum": 175,
+    "question": "SI _-_ faz] Methanol (CH;OH) is prepared by the reaction: 2H-(g) + CO(g) → CH;OH(I) In one process, 8.60 x 10° g H,(g) are treated with an excess of CO(g). If 3.57 x 10* g CH;OH is actually obtained, what is the percent yield of methanol?",
+    "options": [
+      "48.0%",
+      "88.4%",
+      "52.2%",
+      "93.1%"
+    ],
+    "answer": 2,
+    "explanation_ar": "لتحديد المادة المحددة للتفاعل (Limiting Reactant) أو كمية الناتج/الفائض، نحول كتل المتفاعلات إلى مولات ثم نقسم كل مول على معامله في المعادلة الموزونة؛ القيمة الأصغر تحدد المتفاعل المحدد الذي يُبنى عليه الحساب، والنتيجة الدقيقة هي (52.2%).",
+    "original_id": "ch3_q175",
+    "bank": "shatha"
+  },
+  {
+    "id": 147,
+    "chapter": 3,
+    "qnum": 176,
+    "question": "5.0 g of H, react with 5.0 g of CO to give 5.5 g of CH₄OH. 2H, + CO - CH;0H What is the percent yield of the product?",
+    "options": [
+      "11.11%",
+      "79.45%",
+      "24.62%",
+      "96.24%"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق قانون المردود المئوي: % Yield = (المردود الفعلي Actual ÷ المردود النظري Theoretical) × 100%. نحسب المردود النظري أولاً من المعادلة الموزونة والمولات ثم نعوّض للحصول على (96.24%).",
+    "original_id": "ch3_q176",
+    "bank": "shatha"
+  },
+  {
+    "id": 148,
+    "chapter": 3,
+    "qnum": 177,
+    "question": "a _faaz7] A compound has an empirical formula of C2H,O. An independent analysis gave a value of 132 g/mol for its molar mass. What is the molecular formula of the compound?",
+    "options": [
+      "C4H,O5",
+      "CsH1203",
+      "CyoHi2",
+      "C,03"
+    ],
+    "answer": 1,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (CsH1203).",
+    "original_id": "ch3_q177",
+    "bank": "shatha"
+  },
+  {
+    "id": 149,
+    "chapter": 3,
+    "qnum": 178,
+    "question": "According to the following reaction: 2Al(s) + 3Cu(NO,), (aq) → 2Al(NO,); (aq) + 3Cu(s) Determine the percent yield of Cu for 0.5 g of Al reactant. if 1.53 g of cu was actually produced.",
+    "options": [
+      "87.72",
+      "77.3",
+      "86.67",
+      "84.1"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون المردود المئوي: % Yield = (المردود الفعلي Actual ÷ المردود النظري Theoretical) × 100%. نحسب المردود النظري أولاً من المعادلة الموزونة والمولات ثم نعوّض للحصول على (86.67).",
+    "original_id": "ch3_q178",
+    "bank": "shatha"
+  },
+  {
+    "id": 150,
+    "chapter": 3,
+    "qnum": 179,
+    "question": "ST _-_-_fartz] The percent composition by mass of a compound is 76.0% C, 12.8% H and 11.2% O. What is the empirical formula of the compound?",
+    "options": [
+      "CgH,gO",
+      "C2H,O",
+      "C,H;O",
+      "CyoH,O"
+    ],
+    "answer": 0,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (CgH,gO).",
+    "original_id": "ch3_q179",
+    "bank": "shatha"
+  },
+  {
+    "id": 151,
+    "chapter": 3,
+    "qnum": 180,
+    "question": "The empirical formula of a compound containing 19.36% Ca, 34.26%, 46.38% O, by mass is:",
+    "options": [
+      "CaCl,O;",
+      "CaCl,0,",
+      "CaCl,O,",
+      "CaCl,0,"
+    ],
+    "answer": 1,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (CaCl,0,).",
+    "original_id": "ch3_q180",
+    "bank": "shatha"
+  },
+  {
+    "id": 152,
+    "chapter": 3,
+    "qnum": 181,
+    "question": "According to the equation: CH, + 202 - CO, + 2H,0 How many moles of \"CH,\" will react with 7.0 moles of \"O.\"?",
+    "options": [
+      "1.0",
+      "3.5",
+      "7.0",
+      "14"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (3.5).",
+    "original_id": "ch3_q181",
+    "bank": "shatha"
+  },
+  {
+    "id": 153,
+    "chapter": 3,
+    "qnum": 182,
+    "question": "What is the percent composition by mass of O element in Ca(OH)?",
+    "options": [
+      "27.5%",
+      "21.5%",
+      "55.8%",
+      "43.2%"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق قانون النسبة المئوية بالكتلة: % العنصر = (عدد ذرات العنصر × كتلته الذرية ÷ الكتلة المولية للمركب) × 100%. بحساب الكتلة المولية من الجدول الدوري والتعويض المباشر نصل إلى (43.2%).",
+    "original_id": "ch3_q182",
+    "bank": "shatha"
+  },
+  {
+    "id": 154,
+    "chapter": 3,
+    "qnum": 183,
+    "question": "ST _f 0183] When the following equation is balanced, the coefficient from to right are: - CyHi + __ 0, ___CO,+__H,0",
+    "options": [
+      "4, 4, 32, 36",
+      "2, 13, 8, 10",
+      "1,4, 8,9",
+      "2, 3,4,4"
+    ],
+    "answer": 1,
+    "explanation_ar": "نوازن المعادلة الكيميائية بضمان تساوي عدد ذرات كل عنصر في طرفي المتفاعلات والنواتج (قانون حفظ الكتلة) باستخدام أصغر أعداد صحيحة ممكنة، وبعد موازنة الذرات تتابعاً نجد أن الإجابة الصحيحة هي (2, 13, 8, 10).",
+    "original_id": "ch3_q183",
+    "bank": "shatha"
+  },
+  {
+    "id": 155,
+    "chapter": 3,
+    "qnum": 184,
+    "question": "SS fat] What is the theoretical yield of vanadium, in moles, that can be produced by the reaction of 2.0 mole of V0; with 6.0 mole of calcium based on the following chemical equation? V,0,(s) + 5Ca(I) → 2V(I) + 5CaO(s)",
+    "options": [
+      "1.0 mol",
+      "1.6 mol",
+      "2.0 mol",
+      "2.4 mol"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق قانون المردود المئوي: % Yield = (المردود الفعلي Actual ÷ المردود النظري Theoretical) × 100%. نحسب المردود النظري أولاً من المعادلة الموزونة والمولات ثم نعوّض للحصول على (2.4 mol).",
+    "original_id": "ch3_q184",
+    "bank": "shatha"
+  },
+  {
+    "id": 156,
+    "chapter": 3,
+    "qnum": 185,
+    "question": "Asample of Freon was found to contain 0.423 g C, 2.50 g Cl, and 1.34 g F. What is the Empirical formula of this compound?",
+    "options": [
+      "CCIF",
+      "C,CIF",
+      "CCI,F",
+      "CCI,F,"
+    ],
+    "answer": 3,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (CCI,F,).",
+    "original_id": "ch3_q185",
+    "bank": "shatha"
+  },
+  {
+    "id": 157,
+    "chapter": 3,
+    "qnum": 186,
+    "question": "ST -_f artes] How many grams (g) of HCl were formed in the following reaction, when 0.360 mol of PCI; was slowly added to 2.88 mol of water? PCI, + 4H,0 - H;PO, + 5HCI",
+    "options": [
+      "104.98",
+      "83.98",
+      "0.19",
+      "65.7"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (65.7).",
+    "original_id": "ch3_q186",
+    "bank": "shatha"
+  },
+  {
+    "id": 158,
+    "chapter": 3,
+    "qnum": 187,
+    "question": "a _--_f 087] Calculate the number of moles of Si;N, produced from 0.62 moles of N. and 0.75 moles of Si? 3Si + 2N, - Si;Ny",
+    "options": [
+      "0.31",
+      "0.25",
+      "0.40",
+      "0.20"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (0.25).",
+    "original_id": "ch3_q187",
+    "bank": "shatha"
+  },
+  {
+    "id": 159,
+    "chapter": 3,
+    "qnum": 189,
+    "question": "2189] 89 The number of phosphorus atoms \"P\" present in 0.5 g of \"Ca,P,0;\" (Mu = 254.1 g mol\") is:",
+    "options": [
+      "3.79 x 10%",
+      "2.37 x 107",
+      "3.11 x 107",
+      "4.26 x 102\""
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم عدد أفوجادرو (N_A = 6.022 × 10²³): نحوّل الكتلة إلى مولات عبر n = m / Mwt، ثم نضرب المولات في عدد أفوجادرو (وفي عدد الذرات داخل الجزيء إن طُلبت ذرات عنصر محدد)، فنحصل على (2.37 x 107).",
+    "original_id": "ch3_q189",
+    "bank": "shatha"
+  },
+  {
+    "id": 160,
+    "chapter": 3,
+    "qnum": 190,
+    "question": "A compound has an empirical formula \"CHO\". If the molar mass of this compound is 150.13 g/mol, then the correct molecular formula, is: [‘Mwt(CH20) = 30.03 g/mol - Mwt(CSH1005) = 150.13 g/mol - Mwt(C6H1206) = 180.16 g/mol - Mwt(C4H804) = 120.1 g/mol - Mwt(C3H603) = 90.08 g/mol]",
+    "options": [
+      "CsH100s",
+      "CgH,206",
+      "C,HO4",
+      "C,H₂O3"
+    ],
+    "answer": 0,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (CsH100s).",
+    "original_id": "ch3_q190",
+    "bank": "shatha"
+  },
+  {
+    "id": 161,
+    "chapter": 3,
+    "qnum": 191,
+    "question": "How many lithium atoms are present in 0.10 g of Li.CO,?",
+    "options": [
+      "1.0107",
+      "1.6«107!",
+      "8.0x102",
+      "1.610”"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم عدد أفوجادرو (N_A = 6.022 × 10²³): نحوّل الكتلة إلى مولات عبر n = m / Mwt، ثم نضرب المولات في عدد أفوجادرو (وفي عدد الذرات داخل الجزيء إن طُلبت ذرات عنصر محدد)، فنحصل على (1.6«107!).",
+    "original_id": "ch3_q191",
+    "bank": "shatha"
+  },
+  {
+    "id": 162,
+    "chapter": 3,
+    "qnum": 193,
+    "question": "What is the molecular formula of a compound that contains 75.7% As, 24.3% O by mass, if it has a molar mass of 197.8 g/mole?",
+    "options": [
+      "AsO,",
+      "AsO,",
+      "As;O,",
+      "AsO;"
+    ],
+    "answer": 3,
+    "explanation_ar": "لإيجاد الصيغة الجزيئية نحسب أولاً الصيغة الأولية وكتلتها المولية، ثم نجد معامل التكرار n = (الكتلة المولية للمركب ÷ الكتلة المولية للصيغة الأولية)، وبضرب ذرات الصيغة الأولية في n نحصل على (AsO;).",
+    "original_id": "ch3_q193",
+    "bank": "shatha"
+  },
+  {
+    "id": 163,
+    "chapter": 3,
+    "qnum": 194,
+    "question": "The percent composition by mass of a compound is 76.0% C, 12.7% H, and 11.3% O. The molar mass of this compound is 284.5 g/mol. What is the molecular formula of the compound?",
+    "options": [
+      "CigH,O",
+      "CoH;,0",
+      "CysH2gO4",
+      "CysH3602"
+    ],
+    "answer": 3,
+    "explanation_ar": "لإيجاد الصيغة الجزيئية نحسب أولاً الصيغة الأولية وكتلتها المولية، ثم نجد معامل التكرار n = (الكتلة المولية للمركب ÷ الكتلة المولية للصيغة الأولية)، وبضرب ذرات الصيغة الأولية في n نحصل على (CysH3602).",
+    "original_id": "ch3_q194",
+    "bank": "shatha"
+  },
+  {
+    "id": 164,
+    "chapter": 3,
+    "qnum": 195,
+    "question": "When the following equation is balanced: __ Fe,0,;+__H,- __Fe+__H,0 the coefficient of \"H,\" is:",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "1",
+      "5"
+    ],
+    "answer": 1,
+    "explanation_ar": "نوازن المعادلة الكيميائية بضمان تساوي عدد ذرات كل عنصر في طرفي المتفاعلات والنواتج (قانون حفظ الكتلة) باستخدام أصغر أعداد صحيحة ممكنة، وبعد موازنة الذرات تتابعاً نجد أن الإجابة الصحيحة هي (3).",
+    "original_id": "ch3_q195",
+    "bank": "shatha"
+  },
+  {
+    "id": 165,
+    "chapter": 3,
+    "qnum": 196,
+    "question": "When the following equation is balanced L196] aCaCO, + bFePO, - cCa,(PO,), + dFe,(CO,); The sum of (a+b +c +d) is:",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": 2,
+    "explanation_ar": "نوازن المعادلة الكيميائية بضمان تساوي عدد ذرات كل عنصر في طرفي المتفاعلات والنواتج (قانون حفظ الكتلة) باستخدام أصغر أعداد صحيحة ممكنة، وبعد موازنة الذرات تتابعاً نجد أن الإجابة الصحيحة هي (7).",
+    "original_id": "ch3_q196",
+    "bank": "shatha"
+  },
+  {
+    "id": 166,
+    "chapter": 3,
+    "qnum": 197,
+    "question": "ss _--_f0197] A sample of a compound of mercury and bromine with a total mass of 3.89 g was found to contain only 1.11 g of bromine. Its molecular mass was found to be 561 g/mol. What is its molecular formula?",
+    "options": [
+      "Hg2Br2",
+      "HgBr",
+      "HgBr,",
+      "Hg,Br"
+    ],
+    "answer": 0,
+    "explanation_ar": "لإيجاد الصيغة الجزيئية نحسب أولاً الصيغة الأولية وكتلتها المولية، ثم نجد معامل التكرار n = (الكتلة المولية للمركب ÷ الكتلة المولية للصيغة الأولية)، وبضرب ذرات الصيغة الأولية في n نحصل على (Hg2Br2).",
+    "original_id": "ch3_q197",
+    "bank": "shatha"
+  },
+  {
+    "id": 167,
+    "chapter": 3,
+    "qnum": 198,
+    "question": "> farsa] How many atoms are in one mole of CH;0H?",
+    "options": [
+      "6",
+      "6.0 x 107",
+      "12.0 x 10%",
+      "3.6 x 10%"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم عدد أفوجادرو (N_A = 6.022 × 10²³): نحوّل الكتلة إلى مولات عبر n = m / Mwt، ثم نضرب المولات في عدد أفوجادرو (وفي عدد الذرات داخل الجزيء إن طُلبت ذرات عنصر محدد)، فنحصل على (3.6 x 10%).",
+    "original_id": "ch3_q198",
+    "bank": "shatha"
+  },
+  {
+    "id": 168,
+    "chapter": 3,
+    "qnum": 200,
+    "question": "Consider the following reaction: 3A + 2B → A;B2 Which of the following is a correct interpretation of this equation? I. 3 grams of A react with 2 grams of B to form 1 gram of A;Bo. Il. 3 atoms of A react with 2 atoms of B to form 1 molecule of A;B. ML. 3 moles of A react with 2 moles of B to form 1 mole of A;B2.",
+    "options": [
+      "Ill only",
+      "Il only",
+      "Il and Ill",
+      "| only"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم عدد أفوجادرو (N_A = 6.022 × 10²³): نحوّل الكتلة إلى مولات عبر n = m / Mwt، ثم نضرب المولات في عدد أفوجادرو (وفي عدد الذرات داخل الجزيء إن طُلبت ذرات عنصر محدد)، فنحصل على (Il and Ill).",
+    "original_id": "ch3_q200",
+    "bank": "shatha"
+  },
+  {
+    "id": 169,
+    "chapter": 3,
+    "qnum": 201,
+    "question": "A compound composed of 82.67% carbon and 17.33% hydrogen by mass. The molar mass of this compound is 58.12 g/mol. What is the molecular formula of the compound?",
+    "options": [
+      "CHos5",
+      "CyHio",
+      "C,Hs",
+      "CHs"
+    ],
+    "answer": 1,
+    "explanation_ar": "لإيجاد الصيغة الجزيئية نحسب أولاً الصيغة الأولية وكتلتها المولية، ثم نجد معامل التكرار n = (الكتلة المولية للمركب ÷ الكتلة المولية للصيغة الأولية)، وبضرب ذرات الصيغة الأولية في n نحصل على (CyHio).",
+    "original_id": "ch3_q201",
+    "bank": "shatha"
+  },
+  {
+    "id": 170,
+    "chapter": 3,
+    "qnum": 202,
+    "question": "Oxygen gas can be produced in the laboratory by decomposition of hydrogen peroxide (H2O,): 2H,0,(aq) - 2H,O(I) + O2(g) How many kilograms of O, can be produced from 1.0 kg of H₂O.?",
+    "options": [
+      "0.47 kg",
+      "0.75 kg",
+      "0.98 kg",
+      "2kg"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (0.47 kg).",
+    "original_id": "ch3_q202",
+    "bank": "shatha"
+  },
+  {
+    "id": 171,
+    "chapter": 3,
+    "qnum": 203,
+    "question": "How many grams of Na,O, can be produced from the reaction of 10.0 g of Na with an excess amount of O, gas, if the percent yield of the reaction is 55%? 2Na + O2 - Na,0,",
+    "options": [
+      "9.3.",
+      "6.8",
+      "16.9",
+      "5.8"
+    ],
+    "answer": 0,
+    "explanation_ar": "لتحديد المادة المحددة للتفاعل (Limiting Reactant) أو كمية الناتج/الفائض، نحول كتل المتفاعلات إلى مولات ثم نقسم كل مول على معامله في المعادلة الموزونة؛ القيمة الأصغر تحدد المتفاعل المحدد الذي يُبنى عليه الحساب، والنتيجة الدقيقة هي (9.3.).",
+    "original_id": "ch3_q203",
+    "bank": "shatha"
+  },
+  {
+    "id": 172,
+    "chapter": 3,
+    "qnum": 205,
+    "question": "Which of the following contains the largest mass of carbon atoms? [Mua(C4H7F3) = 112.09 gmol - Mwt(C3H5F3) = 98.07 g/mol- Mwt(C4HBF2) = 94.1 g/mol- Mwt(C3HEF2) = 80.08 g/mol]",
+    "options": [
+      "1.1 moles C,H;F3",
+      "1.5 moles C3HsF3",
+      "3.0 moles C,HaF2",
+      "3.5 moles C3H,F,"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم عدد أفوجادرو (N_A = 6.022 × 10²³): نحوّل الكتلة إلى مولات عبر n = m / Mwt، ثم نضرب المولات في عدد أفوجادرو (وفي عدد الذرات داخل الجزيء إن طُلبت ذرات عنصر محدد)، فنحصل على (3.0 moles C,HaF2).",
+    "original_id": "ch3_q205",
+    "bank": "shatha"
+  },
+  {
+    "id": 173,
+    "chapter": 3,
+    "qnum": 206,
+    "question": "The atomic mass of an element X is 221.11 amu. Find the mass of the third isotope using given information below:",
+    "options": [
+      "221.0",
+      "222.9",
+      "223.9",
+      "224.8"
+    ],
+    "answer": 1,
+    "explanation_ar": "نحسب متوسط الكتلة الذرية من القانون: Average Atomic Mass = Σ(كتلة النظير × نسبته المئوية / 100). بتعويض كتل ونسب النظائر المعطاة في السؤال وجمعها نحصل على النتيجة (222.9).",
+    "original_id": "ch3_q206",
+    "bank": "shatha"
+  },
+  {
+    "id": 174,
+    "chapter": 3,
+    "qnum": 207,
+    "question": "What is the simple coefficient needed to balance AIPO, in the following equation? __ Fe,(SO,); +__ AIPO, → __ FePO,+__ Al,(SO,);",
+    "options": [
+      "1",
+      "4",
+      "2",
+      "6"
+    ],
+    "answer": 2,
+    "explanation_ar": "نوازن المعادلة الكيميائية بضمان تساوي عدد ذرات كل عنصر في طرفي المتفاعلات والنواتج (قانون حفظ الكتلة) باستخدام أصغر أعداد صحيحة ممكنة، وبعد موازنة الذرات تتابعاً نجد أن الإجابة الصحيحة هي (2).",
+    "original_id": "ch3_q207",
+    "bank": "shatha"
+  },
+  {
+    "id": 175,
+    "chapter": 3,
+    "qnum": 209,
+    "question": "A compound has a percent composition of 75.95 %C, 17.72 %N, and 6.33 %H by mass. Determine its molecular formula if its molar mass is 237.3 g/mol.",
+    "options": [
+      "CsN2Hs",
+      "CyoNsHio",
+      "CrsNaHis",
+      "CisNisHs"
+    ],
+    "answer": 2,
+    "explanation_ar": "لإيجاد الصيغة الجزيئية نحسب أولاً الصيغة الأولية وكتلتها المولية، ثم نجد معامل التكرار n = (الكتلة المولية للمركب ÷ الكتلة المولية للصيغة الأولية)، وبضرب ذرات الصيغة الأولية في n نحصل على (CrsNaHis).",
+    "original_id": "ch3_q209",
+    "bank": "shatha"
+  },
+  {
+    "id": 176,
+    "chapter": 3,
+    "qnum": 210,
+    "question": "SI ft] When the following equation is balanced aTiCl, + bH,O0 -> c TiO, + d HCl The sum of (at+b+ce+d)=",
+    "options": [
+      "4",
+      "8",
+      "6",
+      "12"
+    ],
+    "answer": 1,
+    "explanation_ar": "نوازن المعادلة الكيميائية بضمان تساوي عدد ذرات كل عنصر في طرفي المتفاعلات والنواتج (قانون حفظ الكتلة) باستخدام أصغر أعداد صحيحة ممكنة، وبعد موازنة الذرات تتابعاً نجد أن الإجابة الصحيحة هي (8).",
+    "original_id": "ch3_q210",
+    "bank": "shatha"
+  },
+  {
+    "id": 177,
+    "chapter": 3,
+    "qnum": 211,
+    "question": "According to the following equation: GeH, + 3GeF, → 4GeF,H If the reaction yield is 82.5%, what is the mass (in g) of GeF, needed to experimentally produce 8.0 mol of GeF3;H?",
+    "options": [
+      "2.15 x 10°",
+      "7.27",
+      "2.87 x 10°",
+      "1.1 « 10°"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (1.1 « 10°).",
+    "original_id": "ch3_q211",
+    "bank": "shatha"
+  },
+  {
+    "id": 178,
+    "chapter": 3,
+    "qnum": 212,
+    "question": "A compound's molar mass is 289.9 g/mol, it is composed of 49.67% carbon, 48.92% chlorine, and 1.39% hydrogen. What is the molecular formula of this compound? [Muwt(C3HC!) = 175.95 g/mol - Mwt(C12H4Ci4) = 289.96 g/mol - Mwt(C6H2CI2) = 144.98 g/mol]",
+    "options": [
+      "C,HCl",
+      "CygH,Cl,",
+      "C,H₂Cl,",
+      "none of the above"
+    ],
+    "answer": 1,
+    "explanation_ar": "لإيجاد الصيغة الجزيئية نحسب أولاً الصيغة الأولية وكتلتها المولية، ثم نجد معامل التكرار n = (الكتلة المولية للمركب ÷ الكتلة المولية للصيغة الأولية)، وبضرب ذرات الصيغة الأولية في n نحصل على (CygH,Cl,).",
+    "original_id": "ch3_q212",
+    "bank": "shatha"
+  },
+  {
+    "id": 179,
+    "chapter": 3,
+    "qnum": 213,
+    "question": "How many grams of Na,O, can be produced from the reaction of 10.0 g of Na with an excess amount of O, gas, if the percent yield of the reaction is 55%? 2Na + O, → Na,0,",
+    "options": [
+      "5.8",
+      "9.3",
+      "6.8",
+      "16.9"
+    ],
+    "answer": 1,
+    "explanation_ar": "لتحديد المادة المحددة للتفاعل (Limiting Reactant) أو كمية الناتج/الفائض، نحول كتل المتفاعلات إلى مولات ثم نقسم كل مول على معامله في المعادلة الموزونة؛ القيمة الأصغر تحدد المتفاعل المحدد الذي يُبنى عليه الحساب، والنتيجة الدقيقة هي (9.3).",
+    "original_id": "ch3_q213",
+    "bank": "shatha"
+  },
+  {
+    "id": 180,
+    "chapter": 3,
+    "qnum": 214,
+    "question": "A 0.8715 g of a compound is burned completely in oxygen to give 2.053 g of \"CO,\" and 0.5601 g of \"HO\" . The empirical formula of this compound is: [Mua(02) = 44.01 g/mol - Mwt(H20) = 18.02 g/mol - Mwt(CBHEO2) = 112.13 glmol - Mwt(C3H1203) = 168.19 glmol - Mus(C3H40) = 56.06 gmat - Mwt(C4H1002) = 90.12 g/mol]",
+    "options": [
+      "CeHgO2",
+      "CoH,203",
+      "C3;H₂O",
+      "C4H 1002"
+    ],
+    "answer": 2,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (C3;H₂O).",
+    "original_id": "ch3_q214",
+    "bank": "shatha"
+  },
+  {
+    "id": 181,
+    "chapter": 3,
+    "qnum": 216,
+    "question": "Sf art] A compound is composed of only C, H, and O. The combustion of a 0.519 g sample of this compound yields 1.24 g of CO, and 0.255 g of HO. The empirical formula of the compound is:",
+    "options": [
+      "CoHsO",
+      "C;H₂0",
+      "C;H₂O5",
+      "CzH,O."
+    ],
+    "answer": 1,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (C;H₂0).",
+    "original_id": "ch3_q216",
+    "bank": "shatha"
+  },
+  {
+    "id": 182,
+    "chapter": 3,
+    "qnum": 217,
+    "question": "The percent composition by mass of tartaric acid is: 32.01% C, 4.03% H, and 63.96% O. Given that the molecular mass of pen cald 150 amu, determine its molecular formula.",
+    "options": [
+      "C,H₂O5",
+      "C3H;O,",
+      "C5H,O5",
+      "C,H₂O;"
+    ],
+    "answer": 0,
+    "explanation_ar": "لإيجاد الصيغة الجزيئية نحسب أولاً الصيغة الأولية وكتلتها المولية، ثم نجد معامل التكرار n = (الكتلة المولية للمركب ÷ الكتلة المولية للصيغة الأولية)، وبضرب ذرات الصيغة الأولية في n نحصل على (C,H₂O5).",
+    "original_id": "ch3_q217",
+    "bank": "shatha"
+  },
+  {
+    "id": 183,
+    "chapter": 3,
+    "qnum": 219,
+    "question": "How many chlorine atoms are there in 5.01 g of chlorine gas Cl?",
+    "options": [
+      "1.7 « 10?\" atoms",
+      "8.51 x 10” atoms",
+      "8.51 x 10? atoms",
+      "1.7 x 10% atoms"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم عدد أفوجادرو (N_A = 6.022 × 10²³): نحوّل الكتلة إلى مولات عبر n = m / Mwt، ثم نضرب المولات في عدد أفوجادرو (وفي عدد الذرات داخل الجزيء إن طُلبت ذرات عنصر محدد)، فنحصل على (8.51 x 10” atoms).",
+    "original_id": "ch3_q219",
+    "bank": "shatha"
+  },
+  {
+    "id": 184,
+    "chapter": 3,
+    "qnum": 220,
+    "question": "A compound consists of 52.17% carbon, 13.04% hydrogen, and 34.78% oxygen. Find the molecular formula if the given molecular weight of the compound is 46 g/mol. [Mwt(C2HSOH) = 46.07 g/mol - Mwt(C2H6O6) = 126.06 glmol - Mwt(C6H1206) = 180.16 g/mol - Mwt(CH30) = 31.03 g/mol]",
+    "options": [
+      "C,H;OH",
+      "C,H.O«",
+      "CeH120¢",
+      "CH₄O"
+    ],
+    "answer": 0,
+    "explanation_ar": "لإيجاد الصيغة الجزيئية نحسب أولاً الصيغة الأولية وكتلتها المولية، ثم نجد معامل التكرار n = (الكتلة المولية للمركب ÷ الكتلة المولية للصيغة الأولية)، وبضرب ذرات الصيغة الأولية في n نحصل على (C,H;OH).",
+    "original_id": "ch3_q220",
+    "bank": "shatha"
+  },
+  {
+    "id": 185,
+    "chapter": 3,
+    "qnum": 221,
+    "question": "The empirical formula of a compound with a composition of 87.5% N and 12.5% H?",
+    "options": [
+      "N2H",
+      "NoHe",
+      "NH",
+      "NH,"
+    ],
+    "answer": 3,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (NH,).",
+    "original_id": "ch3_q221",
+    "bank": "shatha"
+  },
+  {
+    "id": 186,
+    "chapter": 3,
+    "qnum": 222,
+    "question": "how many F atoms are in 5.54 g of F,?",
+    "options": [
+      "3.52 x 107",
+      "3.52 x 10",
+      "1.76 x 10%",
+      "8.78 x 10%"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم عدد أفوجادرو (N_A = 6.022 × 10²³): نحوّل الكتلة إلى مولات عبر n = m / Mwt، ثم نضرب المولات في عدد أفوجادرو (وفي عدد الذرات داخل الجزيء إن طُلبت ذرات عنصر محدد)، فنحصل على (1.76 x 10%).",
+    "original_id": "ch3_q222",
+    "bank": "shatha"
+  },
+  {
+    "id": 187,
+    "chapter": 3,
+    "qnum": 223,
+    "question": "SI -_--_f 0223] The mass of one water molecule is ..... .",
+    "options": [
+      "18.016 g",
+      "18.016 amu",
+      "18.016 mg",
+      "18.016 kg"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (18.016 amu).",
+    "original_id": "ch3_q223",
+    "bank": "shatha"
+  },
+  {
+    "id": 188,
+    "chapter": 3,
+    "qnum": 225,
+    "question": "At a high temperature, silicon nitride (SisN,) is produced by reacting silicon (Si) with nitrogen gas (N,). If you know that the yield is 95% and 125 grams of silicon nitride are obtained, what is the amount of silicon (in grams) needed to react with an excess of nitrogen?",
+    "options": [
+      "89g",
+      "75g",
+      "79g",
+      "91g"
+    ],
+    "answer": 2,
+    "explanation_ar": "لتحديد المادة المحددة للتفاعل (Limiting Reactant) أو كمية الناتج/الفائض، نحول كتل المتفاعلات إلى مولات ثم نقسم كل مول على معامله في المعادلة الموزونة؛ القيمة الأصغر تحدد المتفاعل المحدد الذي يُبنى عليه الحساب، والنتيجة الدقيقة هي (79g).",
+    "original_id": "ch3_q225",
+    "bank": "shatha"
+  },
+  {
+    "id": 189,
+    "chapter": 3,
+    "qnum": 227,
+    "question": "sf 0227] What is the value of the coefficient of CO when the following equation is balanced? -}0s(g) + _CO(g) - __CO,(g) + __I(9)",
+    "options": [
+      "4",
+      "6",
+      "5",
+      "1"
+    ],
+    "answer": 2,
+    "explanation_ar": "نوازن المعادلة الكيميائية بضمان تساوي عدد ذرات كل عنصر في طرفي المتفاعلات والنواتج (قانون حفظ الكتلة) باستخدام أصغر أعداد صحيحة ممكنة، وبعد موازنة الذرات تتابعاً نجد أن الإجابة الصحيحة هي (5).",
+    "original_id": "ch3_q227",
+    "bank": "shatha"
+  },
+  {
+    "id": 190,
+    "chapter": 3,
+    "qnum": 228,
+    "question": "Suppose you have a 50-gram sample of each of the following compounds. Which sample contains the smallest number of moles of compound?",
+    "options": [
+      "NH₃OH",
+      "H;PO,",
+      "Hg2Cl.",
+      "CrBr,"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (Hg2Cl.).",
+    "original_id": "ch3_q228",
+    "bank": "shatha"
+  },
+  {
+    "id": 191,
+    "chapter": 3,
+    "qnum": 230,
+    "question": "Consider the chemical reaction: Al(OH); + HNO; - Al(NO,); + H₂O the number of HNO, molecules required for a balanced equation will be:",
+    "options": [
+      "3",
+      "6",
+      "5",
+      "2"
+    ],
+    "answer": 0,
+    "explanation_ar": "نوازن المعادلة الكيميائية بضمان تساوي عدد ذرات كل عنصر في طرفي المتفاعلات والنواتج (قانون حفظ الكتلة) باستخدام أصغر أعداد صحيحة ممكنة، وبعد موازنة الذرات تتابعاً نجد أن الإجابة الصحيحة هي (3).",
+    "original_id": "ch3_q230",
+    "bank": "shatha"
+  },
+  {
+    "id": 192,
+    "chapter": 3,
+    "qnum": 231,
+    "question": "A compound has an empirical formula of CH₄Cl. its molar mass is between 194 and 198 g. The molecular formula of the compound is: [Muat(CH2C}) = 49.48 glmol - Mwt(C4HECIA) = 197.91 g/mol - Mwt(C4HECI4) = 195 89 g/mol- Mt(C4HSCH) = 194.88 glmol - Mwt(C4HACIA) = 193.88 g/mol]",
+    "options": [
+      "CaHeCl,",
+      "CyHeCly",
+      "C4HsCly",
+      "C,H₂Cl,"
+    ],
+    "answer": 0,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (CaHeCl,).",
+    "original_id": "ch3_q231",
+    "bank": "shatha"
+  },
+  {
+    "id": 193,
+    "chapter": 3,
+    "qnum": 233,
+    "question": "ST _f 0233] A compound has the molecular formula C,3;H¢Cl₂O2 (molar mass= 407 g mol”). How many moles of chlorine atoms are in 5.0 g this compound?",
+    "options": [
+      "0.012",
+      "0.073",
+      "0.360",
+      "0.460"
+    ],
+    "answer": 1,
+    "explanation_ar": "لإيجاد الصيغة الجزيئية نحسب أولاً الصيغة الأولية وكتلتها المولية، ثم نجد معامل التكرار n = (الكتلة المولية للمركب ÷ الكتلة المولية للصيغة الأولية)، وبضرب ذرات الصيغة الأولية في n نحصل على (0.073).",
+    "original_id": "ch3_q233",
+    "bank": "shatha"
+  },
+  {
+    "id": 194,
+    "chapter": 3,
+    "qnum": 234,
+    "question": "The mass of H, produced by reaction of 1.60 g Fe and 2.00 g HCl is 0.0505 g. What is the approximate percent yield? Fe + 2HCI - FeCl, + H,",
+    "options": [
+      "94.1",
+      "91.8",
+      "90.1",
+      "87.9"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق قانون المردود المئوي: % Yield = (المردود الفعلي Actual ÷ المردود النظري Theoretical) × 100%. نحسب المردود النظري أولاً من المعادلة الموزونة والمولات ثم نعوّض للحصول على (91.8).",
+    "original_id": "ch3_q234",
+    "bank": "shatha"
+  },
+  {
+    "id": 195,
+    "chapter": 3,
+    "qnum": 235,
+    "question": "A compound was discovered whose composition by mass is 85.6%C and 14.4%H. Which of these choices could be the molecular formula of this compound? [IMwt(CH4) = 16.04 g/mol- Mwt(C2H4) = 28.05 g/mol - Mwt(C3H4) = 40.07 g/mol - Mwt(C2H6) = 30.07 g/mol]",
+    "options": [
+      "CH,",
+      "C,H,",
+      "CH,",
+      "C,H,"
+    ],
+    "answer": 1,
+    "explanation_ar": "لإيجاد الصيغة الجزيئية نحسب أولاً الصيغة الأولية وكتلتها المولية، ثم نجد معامل التكرار n = (الكتلة المولية للمركب ÷ الكتلة المولية للصيغة الأولية)، وبضرب ذرات الصيغة الأولية في n نحصل على (C,H,).",
+    "original_id": "ch3_q235",
+    "bank": "shatha"
+  },
+  {
+    "id": 196,
+    "chapter": 3,
+    "qnum": 236,
+    "question": "Which of the following is an incorrect interpretation for the following chemical equation? 4Al + 30, - 2Al,0; [Mua(Al) = 26.98 glmol - Mwt(02) = 32 g/mol - Mwt(AI203) = 101.96 g/mol]",
+    "options": [
+      "4 atoms of Al + 3 molecules of O, produces 2 formula units of Al,O;,",
+      "4 grams of Al + 3 grams of O, produce 2 grams of Al,03.",
+      "4 moles of Al + 3 moles of O, produces 2 moles of Al,03.",
+      "107.92 grams of Al + 96 grams of Al,O; produce 203.92 grams of Al,O;"
+    ],
+    "answer": 1,
+    "explanation_ar": "بتطبيق مبادئ الحسابات الكيميائية (المول والكتلة المولية وقانون حفظ الكتلة والنسب المولية في المعادلة الموزونة)، يتضح بعد التعويض أن الإجابة الصحيحة هي (4 grams of Al + 3 grams of O, produce 2 grams of Al,03.).",
+    "original_id": "ch3_q236",
+    "bank": "shatha"
+  },
+  {
+    "id": 197,
+    "chapter": 3,
+    "qnum": 238,
+    "question": "Given the following reaction: 3H,(g) + N.(g) - 2NH;(g) If the reaction has an 88.7% yield, then the mass (in g) of H, needed to produce 120 g of NH; is:",
+    "options": [
+      "18.09",
+      "13.67",
+      "27.42",
+      "36.78",
+      "24.01"
+    ],
+    "answer": 4,
+    "explanation_ar": "نطبق قانون المردود المئوي: % Yield = (المردود الفعلي Actual ÷ المردود النظري Theoretical) × 100%. نحسب المردود النظري أولاً من المعادلة الموزونة والمولات ثم نعوّض للحصول على (24.01).",
+    "original_id": "ch3_q238",
+    "bank": "shatha"
+  },
+  {
+    "id": 198,
+    "chapter": 3,
+    "qnum": 242,
+    "question": "According to the following equation: GeH, + 3GeF, → 4GeF,H If the reaction yield is 92.6%, how many moles of GeF, are needed to experimentally produce 8.0 mol of GeF3H ?",
+    "options": [
+      "5.56",
+      "3.24",
+      "6.48",
+      "2.16"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (6.48).",
+    "original_id": "ch3_q242",
+    "bank": "shatha"
+  },
+  {
+    "id": 199,
+    "chapter": 3,
+    "qnum": 243,
+    "question": "So _f 0243] 48.9 mol of Ca and 8.467 mol of V0; reaction gives 14.339 mol of CaO according to the following equation (5Ca + V,0; - 5CaO + 2V), the %yield is:",
+    "options": [
+      "66.8",
+      "77.3",
+      "88.3",
+      "33.8"
+    ],
+    "answer": 3,
+    "explanation_ar": "بتطبيق مبادئ الحسابات الكيميائية (المول والكتلة المولية وقانون حفظ الكتلة والنسب المولية في المعادلة الموزونة)، يتضح بعد التعويض أن الإجابة الصحيحة هي (33.8).",
+    "original_id": "ch3_q243",
+    "bank": "shatha"
+  },
+  {
+    "id": 200,
+    "chapter": 3,
+    "qnum": 244,
+    "question": "A compound has the weight percent C = 57.1%, H = 6.17%, N = 9.52% and O = 27.18%. The approximate molecular weight is 295. What is the molecular formula?",
+    "options": [
+      "CysHigN2O4",
+      "CigHisN2Os,",
+      "CysHigN20,",
+      "C,2H,;gN205"
+    ],
+    "answer": 1,
+    "explanation_ar": "لإيجاد الصيغة الجزيئية نحسب أولاً الصيغة الأولية وكتلتها المولية، ثم نجد معامل التكرار n = (الكتلة المولية للمركب ÷ الكتلة المولية للصيغة الأولية)، وبضرب ذرات الصيغة الأولية في n نحصل على (CigHisN2Os,).",
+    "original_id": "ch3_q244",
+    "bank": "shatha"
+  },
+  {
+    "id": 201,
+    "chapter": 3,
+    "qnum": 246,
+    "question": "After balancing the following equation: __ Fe,0,+__CO-__Fe+__ CO, the coefficient of CO will be .",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "6"
+    ],
+    "answer": 2,
+    "explanation_ar": "نوازن المعادلة الكيميائية بضمان تساوي عدد ذرات كل عنصر في طرفي المتفاعلات والنواتج (قانون حفظ الكتلة) باستخدام أصغر أعداد صحيحة ممكنة، وبعد موازنة الذرات تتابعاً نجد أن الإجابة الصحيحة هي (3).",
+    "original_id": "ch3_q246",
+    "bank": "shatha"
+  },
+  {
+    "id": 202,
+    "chapter": 3,
+    "qnum": 247,
+    "question": "af 0247] How many phosphate ions are present in 3.01*10?° formula units of Cu3(PO,),",
+    "options": [
+      "2 ions",
+      "3 ions",
+      "1.2 x 10” ions",
+      "6.02 x 10” ions"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم عدد أفوجادرو (N_A = 6.022 × 10²³): نحوّل الكتلة إلى مولات عبر n = m / Mwt، ثم نضرب المولات في عدد أفوجادرو (وفي عدد الذرات داخل الجزيء إن طُلبت ذرات عنصر محدد)، فنحصل على (6.02 x 10” ions).",
+    "original_id": "ch3_q247",
+    "bank": "shatha"
+  },
+  {
+    "id": 203,
+    "chapter": 3,
+    "qnum": 248,
+    "question": "A metal \"M\" reacts with oxygen to give M,O, metal oxide. If 9.6 g of oxygen combines with 10.8 g of this metal, the atomic mass (in amu of this metal is:",
+    "options": [
+      "27",
+      "45",
+      "51",
+      "55"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (27).",
+    "original_id": "ch3_q248",
+    "bank": "shatha"
+  },
+  {
+    "id": 204,
+    "chapter": 3,
+    "qnum": 249,
+    "question": "~The percent composition by mass of a compound is 40.0% C, 6.7% H, and 53.3% O. If the molar mass of the compound is 180.0 g/mol, what is the molecular formula of the compound?",
+    "options": [
+      "CoHgOx",
+      "CgHi20¢",
+      "CH₄O",
+      "CHO,"
+    ],
+    "answer": 1,
+    "explanation_ar": "لإيجاد الصيغة الجزيئية نحسب أولاً الصيغة الأولية وكتلتها المولية، ثم نجد معامل التكرار n = (الكتلة المولية للمركب ÷ الكتلة المولية للصيغة الأولية)، وبضرب ذرات الصيغة الأولية في n نحصل على (CgHi20¢).",
+    "original_id": "ch3_q249",
+    "bank": "shatha"
+  },
+  {
+    "id": 205,
+    "chapter": 3,
+    "qnum": 250,
+    "question": "Which statement is false for the balanced equation given below? 2C,H,; + 70, - 4CO, + 6H,0",
+    "options": [
+      "the reaction of 30 g of C2H, will produce three moles of HO",
+      "the reaction of 56 g of O, will produce 44 g of CO,",
+      "two molecules of C,H, requires seven molecules of O,",
+      "one mole of C2H, will produce four moles of CO,"
+    ],
+    "answer": 3,
+    "explanation_ar": "نوازن المعادلة الكيميائية بضمان تساوي عدد ذرات كل عنصر في طرفي المتفاعلات والنواتج (قانون حفظ الكتلة) باستخدام أصغر أعداد صحيحة ممكنة، وبعد موازنة الذرات تتابعاً نجد أن الإجابة الصحيحة هي (one mole of C2H, will produce four moles of CO,).",
+    "original_id": "ch3_q250",
+    "bank": "shatha"
+  },
+  {
+    "id": 206,
+    "chapter": 3,
+    "qnum": 251,
+    "question": "The amount of NH, will remain after the reaction of 15.0 g of NH; with 60.0 g of CuO is: L254 | 2NH; + 3CuO → 3Cu + N,+ 3H,O",
+    "options": [
+      "0.00 g",
+      "6.44 g",
+      "8.56g",
+      "15.0g"
+    ],
+    "answer": 1,
+    "explanation_ar": "بتطبيق مبادئ الحسابات الكيميائية (المول والكتلة المولية وقانون حفظ الكتلة والنسب المولية في المعادلة الموزونة)، يتضح بعد التعويض أن الإجابة الصحيحة هي (6.44 g).",
+    "original_id": "ch3_q251",
+    "bank": "shatha"
+  },
+  {
+    "id": 207,
+    "chapter": 3,
+    "qnum": 252,
+    "question": "5.0 g of an organic compound was burned completely in oxygen where 7.3 g of CO, was produced. What is the percent by mass t carbon in this compound? [Mwt(C02) = 44.01 g/mol]",
+    "options": [
+      "39.8%",
+      "32.6%",
+      "49.7%",
+      "54.3%"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (39.8%).",
+    "original_id": "ch3_q252",
+    "bank": "shatha"
+  },
+  {
+    "id": 208,
+    "chapter": 3,
+    "qnum": 253,
+    "question": "22853] For the following reaction: MCO3(s) + heat - MO(s) + CO,(g) 1.056 g of MCOs, containing an unknown metal M, is heated to give the metal oxide and 0.376 g of CO). The identity of the metal M is [Mwt(C02) = 44.01 g/mol]",
+    "options": [
+      "Ni",
+      "Cu",
+      "Zn",
+      "Ba"
+    ],
+    "answer": 1,
+    "explanation_ar": "بتطبيق مبادئ الحسابات الكيميائية (المول والكتلة المولية وقانون حفظ الكتلة والنسب المولية في المعادلة الموزونة)، يتضح بعد التعويض أن الإجابة الصحيحة هي (Cu).",
+    "original_id": "ch3_q253",
+    "bank": "shatha"
+  },
+  {
+    "id": 209,
+    "chapter": 3,
+    "qnum": 254,
+    "question": "An element “X” combines with oxygen to form XOz. If 13.4 g of this element combines with 7.8 g of O, , therefore the molar mass of X is [Mwt(O2) = 32 g/mol]",
+    "options": [
+      "54.9 g/mol",
+      "83.5 g/mol",
+      "47.2 g/mol",
+      "37.5 g/mol"
+    ],
+    "answer": 0,
+    "explanation_ar": "نحسب الكتلة المولية بجمع الكتل الذرية لجميع الذرات في الصيغة الكيميائية من الجدول الدوري (أو من العلاقة Mwt = m / n عند إعطاء الكتلة والمولات)، والنتيجة هي (54.9 g/mol).",
+    "original_id": "ch3_q254",
+    "bank": "shatha"
+  },
+  {
+    "id": 210,
+    "chapter": 3,
+    "qnum": 255,
+    "question": "Europium (atomic weight 151.96 g/mole) has two naturally-occurring isotopes with isotopic weights of 150.9196 and 152.9209. What is the percentage abundance of the lighter isotope?",
+    "options": [
+      "46.44%",
+      "42.73%",
+      "48.01%",
+      "51.99%"
+    ],
+    "answer": 2,
+    "explanation_ar": "نحسب متوسط الكتلة الذرية من القانون: Average Atomic Mass = Σ(كتلة النظير × نسبته المئوية / 100). بتعويض كتل ونسب النظائر المعطاة في السؤال وجمعها نحصل على النتيجة (48.01%).",
+    "original_id": "ch3_q255",
+    "bank": "shatha"
+  },
+  {
+    "id": 211,
+    "chapter": 3,
+    "qnum": 256,
+    "question": "According to this reaction: S,(s) + 24F,(g) → 8SFe(g) If you need of 2.50 moles of SF, , you will need to use:",
+    "options": [
+      "0.313 moles of S, and 3.00 moles of F2.",
+      "0.125 moles of S, and 7.50 moles of F,",
+      "0.313 moles of S; and 7.50 moles of F, .",
+      "0.125 moles of S, and 3.00 moles of F2."
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (0.313 moles of S; and 7.50 moles of F, .).",
+    "original_id": "ch3_q256",
+    "bank": "shatha"
+  },
+  {
+    "id": 212,
+    "chapter": 3,
+    "qnum": 257,
+    "question": "2257] A solid sphere of iron (density = 7.86 g/cm*) has a diameter of 1.60 cm. How many atoms of Fe are in the sphere? The volume of a sphere is (4 1 r°)/3 where r is the radius.",
+    "options": [
+      "1.81 x 10%",
+      "1.45 x 10%",
+      "2.90 x 10%",
+      "4.50 x 107"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم عدد أفوجادرو (N_A = 6.022 × 10²³): نحوّل الكتلة إلى مولات عبر n = m / Mwt، ثم نضرب المولات في عدد أفوجادرو (وفي عدد الذرات داخل الجزيء إن طُلبت ذرات عنصر محدد)، فنحصل على (1.81 x 10%).",
+    "original_id": "ch3_q257",
+    "bank": "shatha"
+  },
+  {
+    "id": 213,
+    "chapter": 3,
+    "qnum": 258,
+    "question": "When 5.80 g of \"CoSO, * xH,0\" were heated until all of the water \"xH,O\" was driven off and 3.95 g of \"CoSO,\" were left over. The value of x is: CoSO, * xH,0 - CoSO, + xH,0",
+    "options": [
+      "5",
+      "4",
+      "7",
+      "6"
+    ],
+    "answer": 1,
+    "explanation_ar": "بتطبيق مبادئ الحسابات الكيميائية (المول والكتلة المولية وقانون حفظ الكتلة والنسب المولية في المعادلة الموزونة)، يتضح بعد التعويض أن الإجابة الصحيحة هي (4).",
+    "original_id": "ch3_q258",
+    "bank": "shatha"
+  },
+  {
+    "id": 214,
+    "chapter": 3,
+    "qnum": 259,
+    "question": "The molar mass (in g/mol) of the compound that contains 42.45% by mass of potassium is 368.4 g/mol. Calculate the number or [2259 | potassium \"K\" atoms per molecule in this compound:",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق قانون النسبة المئوية بالكتلة: % العنصر = (عدد ذرات العنصر × كتلته الذرية ÷ الكتلة المولية للمركب) × 100%. بحساب الكتلة المولية من الجدول الدوري والتعويض المباشر نصل إلى (4).",
+    "original_id": "ch3_q259",
+    "bank": "shatha"
+  },
+  {
+    "id": 215,
+    "chapter": 3,
+    "qnum": 260,
+    "question": "When 5.14 g of the hydrated magnesium sulfate MgSO, * xH,O is heated till all its water of crystallization is driven off 2.51 g of 7 o260] anhydrous MgSO, is obtained. Calculate the value of x",
+    "options": [
+      "7",
+      "5",
+      "3",
+      "10"
+    ],
+    "answer": 0,
+    "explanation_ar": "بتطبيق مبادئ الحسابات الكيميائية (المول والكتلة المولية وقانون حفظ الكتلة والنسب المولية في المعادلة الموزونة)، يتضح بعد التعويض أن الإجابة الصحيحة هي (7).",
+    "original_id": "ch3_q260",
+    "bank": "shatha"
+  },
+  {
+    "id": 216,
+    "chapter": 3,
+    "qnum": 261,
+    "question": "A 18.2 g of NiBr. * x HO are heated till all its water is driven off, 14.6 g of the anhydrous NiBr, are obtained. What is the value of x? [Muwt(NiBr2) = 218.5 g/mol - Mwt(H20) = 18.02 g/mol]",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "explanation_ar": "بتطبيق مبادئ الحسابات الكيميائية (المول والكتلة المولية وقانون حفظ الكتلة والنسب المولية في المعادلة الموزونة)، يتضح بعد التعويض أن الإجابة الصحيحة هي (3).",
+    "original_id": "ch3_q261",
+    "bank": "shatha"
+  },
+  {
+    "id": 217,
+    "chapter": 3,
+    "qnum": 263,
+    "question": "90.0 g FeCl, reacts with 52.0 g of H₂S, then the remaining mass (in g) of the excess compound is: 2FeCl, + 3H,S → 6HCI + Fe,S, [Mwt(FeCi3) = 162.2 g/mol - Mwt(H2S) = 34.08 g/mol - Mwt(HCl = 139,92 g/mol - Mwt(Fe2S3) = 207.87 g/mol]",
+    "options": [
+      "0.00 g",
+      "12.5g",
+      "23.7g",
+      "35.0g"
+    ],
+    "answer": 2,
+    "explanation_ar": "لتحديد المادة المحددة للتفاعل (Limiting Reactant) أو كمية الناتج/الفائض، نحول كتل المتفاعلات إلى مولات ثم نقسم كل مول على معامله في المعادلة الموزونة؛ القيمة الأصغر تحدد المتفاعل المحدد الذي يُبنى عليه الحساب، والنتيجة الدقيقة هي (23.7g).",
+    "original_id": "ch3_q263",
+    "bank": "shatha"
+  },
+  {
+    "id": 218,
+    "chapter": 3,
+    "qnum": 264,
+    "question": "Copper and sulfur react to form CuS. A 3.0 g sample of copper is reacted with 2.0 g of sulfur. Calculate unreacted mass of excess reactant.",
+    "options": [
+      "0.96 g Cu",
+      "0.12gS",
+      "0.52g Cu",
+      "0.49gS"
+    ],
+    "answer": 3,
+    "explanation_ar": "لتحديد المادة المحددة للتفاعل (Limiting Reactant) أو كمية الناتج/الفائض، نحول كتل المتفاعلات إلى مولات ثم نقسم كل مول على معامله في المعادلة الموزونة؛ القيمة الأصغر تحدد المتفاعل المحدد الذي يُبنى عليه الحساب، والنتيجة الدقيقة هي (0.49gS).",
+    "original_id": "ch3_q264",
+    "bank": "shatha"
+  },
+  {
+    "id": 219,
+    "chapter": 3,
+    "qnum": 265,
+    "question": "Calculate the mass of excess reagent remaining at the end of the reaction in which 90 g of SO, are mixed with 100 g of O,, for the following reaction: 2S0, + O2 - 2803",
+    "options": [
+      "11.5",
+      "22.5",
+      "67.5",
+      "77.5"
+    ],
+    "answer": 2,
+    "explanation_ar": "لتحديد المادة المحددة للتفاعل (Limiting Reactant) أو كمية الناتج/الفائض، نحول كتل المتفاعلات إلى مولات ثم نقسم كل مول على معامله في المعادلة الموزونة؛ القيمة الأصغر تحدد المتفاعل المحدد الذي يُبنى عليه الحساب، والنتيجة الدقيقة هي (67.5).",
+    "original_id": "ch3_q265",
+    "bank": "shatha"
+  },
+  {
+    "id": 220,
+    "chapter": 3,
+    "qnum": 267,
+    "question": "Sf 0267] According to the chemical equation below: PCI, + 4H,O - 5HCI + H;PO, How many total moles of acids are formed when starting with 4.5 g of PCI; and excess HO?",
+    "options": [
+      "0.027 moles",
+      "0.13 moles",
+      "0.17 moles",
+      "27 moles"
+    ],
+    "answer": 1,
+    "explanation_ar": "لتحديد المادة المحددة للتفاعل (Limiting Reactant) أو كمية الناتج/الفائض، نحول كتل المتفاعلات إلى مولات ثم نقسم كل مول على معامله في المعادلة الموزونة؛ القيمة الأصغر تحدد المتفاعل المحدد الذي يُبنى عليه الحساب، والنتيجة الدقيقة هي (0.13 moles).",
+    "original_id": "ch3_q267",
+    "bank": "shatha"
+  },
+  {
+    "id": 221,
+    "chapter": 3,
+    "qnum": 268,
+    "question": "2268] After balancing the following equation, the coefficient of H₂O is: wee AlyCy + «2. H2O → ... AK(OH); + ... CH,",
+    "options": [
+      "1",
+      "2",
+      "12",
+      "6"
+    ],
+    "answer": 2,
+    "explanation_ar": "نوازن المعادلة الكيميائية بضمان تساوي عدد ذرات كل عنصر في طرفي المتفاعلات والنواتج (قانون حفظ الكتلة) باستخدام أصغر أعداد صحيحة ممكنة، وبعد موازنة الذرات تتابعاً نجد أن الإجابة الصحيحة هي (12).",
+    "original_id": "ch3_q268",
+    "bank": "shatha"
+  },
+  {
+    "id": 222,
+    "chapter": 3,
+    "qnum": 269,
+    "question": "The aluminium sulfate hydrate [ Al,(SO,)3 - xH,O ] contains 8.10 percent aluminum by mass. What is the value of x?",
+    "options": [
+      "10",
+      "2",
+      "5",
+      "18"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (18).",
+    "original_id": "ch3_q269",
+    "bank": "shatha"
+  },
+  {
+    "id": 223,
+    "chapter": 3,
+    "qnum": 270,
+    "question": "$f 0270] Unknown compound is 36.84% percent by mass nitrogen. If a sample of this compound contains 128.94 g nitrogen, the mass of the sample is:",
+    "options": [
+      "128.94",
+      "185.41",
+      "229.51",
+      "348.21"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم العلاقات المولية: n = m / Mwt، ونربط بين المواد عبر النسبة المولية من المعادلة الموزونة (أو الصيغة الكيميائية)، ثم نحوّل المولات إلى الكتلة المطلوبة بضربها في الكتلة المولية، لتكون الإجابة (348.21).",
+    "original_id": "ch3_q270",
+    "bank": "shatha"
+  },
+  {
+    "id": 224,
+    "chapter": 3,
+    "qnum": 271,
+    "question": "A compound is found to contain 56.50% carbon, 7.11% hydrogen, and 36.40% phosphorus. What is the empirical formula for the compound?",
+    "options": [
+      "CHP",
+      "CsH;P,",
+      "CyHeP",
+      "C2H;Po5"
+    ],
+    "answer": 2,
+    "explanation_ar": "لإيجاد الصيغة الأولية (Empirical Formula) نحوّل النسب المئوية أو الكتل إلى مولات بالقسمة على الكتلة الذرية لكل عنصر، ثم نقسم جميع المولات على أصغر قيمة مولية للحصول على أبسط نسبة عددية صحيحة، فتكون الصيغة الصحيحة هي (CyHeP).",
+    "original_id": "ch3_q271",
+    "bank": "shatha"
+  },
+  {
+    "id": 225,
+    "chapter": 3,
+    "qnum": 273,
+    "question": "An element X combines with oxygen to form a compound with formula X,Os. If 10.02 g of this element combines with 8.91 g of oxygen, what is the element X?",
+    "options": [
+      "Gold",
+      "Iron",
+      "Aluminum",
+      "Silver"
+    ],
+    "answer": 2,
+    "explanation_ar": "بتطبيق مبادئ الحسابات الكيميائية (المول والكتلة المولية وقانون حفظ الكتلة والنسب المولية في المعادلة الموزونة)، يتضح بعد التعويض أن الإجابة الصحيحة هي (Aluminum).",
+    "original_id": "ch3_q273",
+    "bank": "shatha"
+  },
+  {
+    "id": 226,
+    "chapter": 3,
+    "qnum": 274,
+    "question": "ST frre] Which statement is not correct for the balanced equation given below? 2NO + O, → 2NO,",
+    "options": [
+      "One mole of NO will produce 46 g NO3.",
+      "The reaction of 32 g of O2will produce 2 moles of NO>.",
+      "30 g of NO will react with 32 g of O2.",
+      "One mole of O, will produce two moles of NO, ."
+    ],
+    "answer": 2,
+    "explanation_ar": "نوازن المعادلة الكيميائية بضمان تساوي عدد ذرات كل عنصر في طرفي المتفاعلات والنواتج (قانون حفظ الكتلة) باستخدام أصغر أعداد صحيحة ممكنة، وبعد موازنة الذرات تتابعاً نجد أن الإجابة الصحيحة هي (30 g of NO will react with 32 g of O2.).",
+    "original_id": "ch3_q274",
+    "bank": "shatha"
+  },
+  {
+    "id": 227,
+    "chapter": 3,
+    "qnum": 275,
+    "question": "ST -___f 0275] How many atoms are present in two moles of CCl,?",
+    "options": [
+      "6.02 x 10%",
+      "1.20 x 10%",
+      "6.02 x 10%",
+      "7.23 x 10%"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم عدد أفوجادرو (N_A = 6.022 × 10²³): نحوّل الكتلة إلى مولات عبر n = m / Mwt، ثم نضرب المولات في عدد أفوجادرو (وفي عدد الذرات داخل الجزيء إن طُلبت ذرات عنصر محدد)، فنحصل على (6.02 x 10%).",
+    "original_id": "ch3_q275",
+    "bank": "shatha"
+  }
+]

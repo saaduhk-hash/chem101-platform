@@ -1931,11 +1931,11 @@ html[data-theme="light"] .mastery-seg-btn.active {
 }
 .bank-switcher-tabs {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 8px;
   width: 100%;
 }
-@media (max-width: 680px) {
+@media (max-width: 900px) {
   .bank-switcher-tabs {
     grid-template-columns: 1fr;
   }
@@ -1972,6 +1972,12 @@ html[data-theme="light"] .mastery-seg-btn.active {
   background: color-mix(in srgb, var(--amber-bg) 75%, var(--bg));
   color: var(--text);
   box-shadow: 0 0 0 2px var(--amber-bg);
+}
+.bank-switch-btn.active-shatha {
+  border-color: var(--purple);
+  background: color-mix(in srgb, var(--purple-bg) 75%, var(--bg));
+  color: var(--text);
+  box-shadow: 0 0 0 2px var(--purple-bg);
 }
 .bank-switch-title {
   display: flex;
@@ -2012,6 +2018,37 @@ html[data-theme="light"] .bank-switch-btn.active-main .bank-count-pill {
 }
 html[data-theme="light"] .bank-switch-btn.active-concise .bank-count-pill {
   color: #ffffff;
+}
+.bank-switch-btn.active-shatha .bank-count-pill {
+  background: var(--purple);
+  color: #ffffff;
+  border-color: transparent;
+}
+
+/* Shatha Chapter Card Accents ("بنوك شذى 🌸") */
+.section-card.shatha-card {
+  border-color: color-mix(in srgb, var(--purple) 45%, var(--border));
+  background: linear-gradient(155deg, var(--bg-card) 65%, color-mix(in srgb, var(--purple-bg) 48%, var(--bg-card)));
+}
+.section-card.shatha-card:hover {
+  border-color: var(--purple);
+  transform: translateY(-2px);
+}
+.section-card.shatha-card .progress-fill {
+  background: linear-gradient(90deg, #a855f7, #ec4899);
+}
+.badge-shatha {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 700;
+  background: var(--purple-bg);
+  color: var(--purple);
+  border: 1px solid color-mix(in srgb, var(--purple) 45%, transparent);
+  white-space: nowrap;
 }
 
 /* Concise Chapter Card Accents */

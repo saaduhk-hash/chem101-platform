@@ -1,0 +1,1220 @@
+[
+  {
+    "id": 1,
+    "chapter": 4,
+    "qnum": 17,
+    "question": "When aqueous solution of HCl reacts with Mg to produce MgCl, and H, gas. What is/are the spectator ions?",
+    "options": [
+      "Mg” and Cl-",
+      "cr",
+      "H* and Cl",
+      "Mg?*, H* and Cr"
+    ],
+    "answer": 1,
+    "explanation_ar": "لكتابة المعادلة الأيونية الصافية نفكك فقط الإلكتروليتات القوية الذائبة إلى أيونات ونُبقي الرواسب والماء والأحماض الضعيفة كما هي، ثم نحذف الأيونات المتفرجة المتكررة في الطرفين، فتكون النتيجة (cr).",
+    "original_id": "ch4_q017",
+    "bank": "shatha"
+  },
+  {
+    "id": 2,
+    "chapter": 4,
+    "qnum": 19,
+    "question": "Determine the oxidation number of nitrogen in HNO,",
+    "options": [
+      "+3",
+      "+5",
+      "+1",
+      "-3"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق قواعد أعداد التأكسد (مجموع أعداد التأكسد = 0 للمركب المتعادل أو يساوي شحنة الأيون، مع O = −2 و H = +1 والفلزات القلوية +1). بحل المعادلة البسيطة للعنصر المطلوب نجد أن عدد تأكسده هو (+5).",
+    "original_id": "ch4_q019",
+    "bank": "shatha"
+  },
+  {
+    "id": 3,
+    "chapter": 4,
+    "qnum": 38,
+    "question": "Determine the oxidation number of manganese in KMnO,",
+    "options": [
+      "+4",
+      "+6",
+      "+7",
+      "+2"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قواعد أعداد التأكسد (مجموع أعداد التأكسد = 0 للمركب المتعادل أو يساوي شحنة الأيون، مع O = −2 و H = +1 والفلزات القلوية +1). بحل المعادلة البسيطة للعنصر المطلوب نجد أن عدد تأكسده هو (+7).",
+    "original_id": "ch4_q038",
+    "bank": "shatha"
+  },
+  {
+    "id": 4,
+    "chapter": 4,
+    "qnum": 42,
+    "question": "Determine the oxidation number of chromium in Cr,0;-",
+    "options": [
+      "+3",
+      "+6",
+      "+2",
+      "+4"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق قواعد أعداد التأكسد (مجموع أعداد التأكسد = 0 للمركب المتعادل أو يساوي شحنة الأيون، مع O = −2 و H = +1 والفلزات القلوية +1). بحل المعادلة البسيطة للعنصر المطلوب نجد أن عدد تأكسده هو (+6).",
+    "original_id": "ch4_q042",
+    "bank": "shatha"
+  },
+  {
+    "id": 5,
+    "chapter": 4,
+    "qnum": 45,
+    "question": "Determine the oxidation number of carbon in CO,",
+    "options": [
+      "+4",
+      "+2",
+      "o",
+      "-4"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قواعد أعداد التأكسد (مجموع أعداد التأكسد = 0 للمركب المتعادل أو يساوي شحنة الأيون، مع O = −2 و H = +1 والفلزات القلوية +1). بحل المعادلة البسيطة للعنصر المطلوب نجد أن عدد تأكسده هو (+4).",
+    "original_id": "ch4_q045",
+    "bank": "shatha"
+  },
+  {
+    "id": 6,
+    "chapter": 4,
+    "qnum": 47,
+    "question": "Determine the oxidation number of phosphorus in H3;PO,",
+    "options": [
+      "+5",
+      "+3",
+      "+1",
+      "-3"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قواعد أعداد التأكسد (مجموع أعداد التأكسد = 0 للمركب المتعادل أو يساوي شحنة الأيون، مع O = −2 و H = +1 والفلزات القلوية +1). بحل المعادلة البسيطة للعنصر المطلوب نجد أن عدد تأكسده هو (+5).",
+    "original_id": "ch4_q047",
+    "bank": "shatha"
+  },
+  {
+    "id": 7,
+    "chapter": 4,
+    "qnum": 48,
+    "question": "Which one of the following is likely to be a Bronsted acid?",
+    "options": [
+      "CH₄COO-",
+      "SO,2",
+      "OH\"",
+      "Ss?",
+      "HCO;"
+    ],
+    "answer": 4,
+    "explanation_ar": "استناداً إلى قواعد التفاعلات في المحاليل المائية (الذوبانية، الإلكتروليتات، الأحماض والقواعد، والأكسدة والاختزال)، فإن الإجابة الصحيحة هي (HCO;).",
+    "original_id": "ch4_q048",
+    "bank": "shatha"
+  },
+  {
+    "id": 8,
+    "chapter": 4,
+    "qnum": 49,
+    "question": "Chlorine gas is passed in an aqueous potassium bromide solution to form potassium chloride solution and bromine. Identify the type of the reaction. CI,(g) +2KBr(aq) → 2KCl(aq) + Br,(1)",
+    "options": [
+      "Decomposition reaction",
+      "Halogen displacement reaction",
+      "Metal displacement reaction",
+      "Combination reaction"
+    ],
+    "answer": 1,
+    "explanation_ar": "استناداً إلى قواعد التفاعلات في المحاليل المائية (الذوبانية، الإلكتروليتات، الأحماض والقواعد، والأكسدة والاختزال)، فإن الإجابة الصحيحة هي (Halogen displacement reaction).",
+    "original_id": "ch4_q049",
+    "bank": "shatha"
+  },
+  {
+    "id": 9,
+    "chapter": 4,
+    "qnum": 50,
+    "question": "What is the net ionic equation for the reaction between aqueous barium chloride and sodium sulfate?",
+    "options": [
+      "BaCl,(aq) + Na,SO,(aq) → BaSO,(s) + 2NaCl(aq)",
+      "Na*(aq) + Cl\"(aq) → NaCl(s)",
+      "Ba?*(aq) + 2CI\"(aq) + 2Na*(aq) + SO,7-(aq) + BaSO,(s) + 2Na*(aq) + 2CI'(aq)",
+      "Na,SO,(aq) + BaCl,(aq) + NaCl(s) + BaSO,(aq)",
+      "Ba**(aq) + SO,?-(aq) - BaSO,(s)"
+    ],
+    "answer": 4,
+    "explanation_ar": "لكتابة المعادلة الأيونية الصافية نفكك فقط الإلكتروليتات القوية الذائبة إلى أيونات ونُبقي الرواسب والماء والأحماض الضعيفة كما هي، ثم نحذف الأيونات المتفرجة المتكررة في الطرفين، فتكون النتيجة (Ba**(aq) + SO,?-(aq) - BaSO,(s)).",
+    "original_id": "ch4_q050",
+    "bank": "shatha"
+  },
+  {
+    "id": 10,
+    "chapter": 4,
+    "qnum": 58,
+    "question": "A 0.521 g sample of an ionic compound containing I ions is dissolved in water and treated with excess AgNOs. If 0.704 g of Agl precipitate forms, what is the percent by mass of iodine in the original ionic compound?",
+    "options": [
+      "46%",
+      "54%",
+      "73%",
+      "27%",
+      "24%"
+    ],
+    "answer": 2,
+    "explanation_ar": "بالرجوع إلى قواعد الذوبانية في الماء (أملاح المجموعة الأولى و NH₄⁺ و NO₃⁻ ذائبة دائماً، بينما أملاح مثل AgCl و BaSO₄ و PbCl₂ و CaCO₃ رواسب غير ذائبة)، تكون الإجابة الصحيحة هي (73%).",
+    "original_id": "ch4_q058",
+    "bank": "shatha"
+  },
+  {
+    "id": 11,
+    "chapter": 4,
+    "qnum": 60,
+    "question": "What is the oxidation-number of C in C,0,7-?",
+    "options": [
+      "-3",
+      "-6",
+      "+3",
+      "+6"
+    ],
+    "answer": 2,
+    "explanation_ar": "استناداً إلى قواعد التفاعلات في المحاليل المائية (الذوبانية، الإلكتروليتات، الأحماض والقواعد، والأكسدة والاختزال)، فإن الإجابة الصحيحة هي (+3).",
+    "original_id": "ch4_q060",
+    "bank": "shatha"
+  },
+  {
+    "id": 12,
+    "chapter": 4,
+    "qnum": 62,
+    "question": "According the net ionic equation: Cr,0,7\" + 6Fe** + 14H* - 2Cr** + 6Fe** + 7H,O What is the concentration of Fe?*(in M) if it takes 21.0 mL of 0.025 M Cr,0,* to titrate 17.0 mL of a solution containing Fe**?",
+    "options": [
+      "0.005",
+      "0.031",
+      "0.150",
+      "0.185"
+    ],
+    "answer": 3,
+    "explanation_ar": "لكتابة المعادلة الأيونية الصافية نفكك فقط الإلكتروليتات القوية الذائبة إلى أيونات ونُبقي الرواسب والماء والأحماض الضعيفة كما هي، ثم نحذف الأيونات المتفرجة المتكررة في الطرفين، فتكون النتيجة (0.185).",
+    "original_id": "ch4_q062",
+    "bank": "shatha"
+  },
+  {
+    "id": 13,
+    "chapter": 4,
+    "qnum": 63,
+    "question": "What is the net ionic equation for the reaction between aqueous silver nitrate (AgNO3) and zinc chloride (ZnCl,)?",
+    "options": [
+      "AgNO,(aq) + ZnCl,(aq) → Zn(NO;),(aq) + AgCl(aq)",
+      "2Ag*(aq) + 2CI\"(aq) + 2AgCl(s)",
+      "2Ag\"(aq) + Zn**(aq) - Ag,Zn(s)",
+      "Zn? + NOs” - Zn(NO3)>"
+    ],
+    "answer": 1,
+    "explanation_ar": "لكتابة المعادلة الأيونية الصافية نفكك فقط الإلكتروليتات القوية الذائبة إلى أيونات ونُبقي الرواسب والماء والأحماض الضعيفة كما هي، ثم نحذف الأيونات المتفرجة المتكررة في الطرفين، فتكون النتيجة (2Ag*(aq) + 2CI\"(aq) + 2AgCl(s)).",
+    "original_id": "ch4_q063",
+    "bank": "shatha"
+  },
+  {
+    "id": 14,
+    "chapter": 4,
+    "qnum": 64,
+    "question": "What volume (in mL) of a 1.27 M H2SO, solution is needed to neutralize 88.6 mL of a 0.43 M KOH solution? H₂SO,(aq) + 2KOH(aq) → K2SO,(aq) + 2H20(!)",
+    "options": [
+      "43",
+      "30",
+      "15",
+      "60"
+    ],
+    "answer": 2,
+    "explanation_ar": "في تفاعلات المعايرة والتعادل نحسب مولات المادة المعلومة n = M × V(L)، ثم نستخدم النسبة المولية من المعادلة الموزونة لإيجاد مولات المادة الأخرى ومنها التركيز أو الحجم أو الكتلة المطلوبة، فنجد (15).",
+    "original_id": "ch4_q064",
+    "bank": "shatha"
+  },
+  {
+    "id": 15,
+    "chapter": 4,
+    "qnum": 68,
+    "question": "8] What is the net ionic equation for this reaction? Mn(NOs).(aq) + Z2NaQH(aq) → ?",
+    "options": [
+      "Mn(NO,),(aq) + 2NaOH(aq) - Mn(OH),(s) + 2NaNO,(s)",
+      "Mn(aq) + OH(aq) → MnOH(aq)",
+      "Mn**(aq) + 20H\"(aq) → Mn(OH),(s)",
+      "Na(aq) + NO,(aq) → NaNO,(s)",
+      "Na*(aq) + NO;(aq) + NaNO,(s)"
+    ],
+    "answer": 2,
+    "explanation_ar": "لكتابة المعادلة الأيونية الصافية نفكك فقط الإلكتروليتات القوية الذائبة إلى أيونات ونُبقي الرواسب والماء والأحماض الضعيفة كما هي، ثم نحذف الأيونات المتفرجة المتكررة في الطرفين، فتكون النتيجة (Mn**(aq) + 20H\"(aq) → Mn(OH),(s)).",
+    "original_id": "ch4_q068",
+    "bank": "shatha"
+  },
+  {
+    "id": 16,
+    "chapter": 4,
+    "qnum": 80,
+    "question": "A 0.4264 g sample of an unknown compound containing Ba** ion is dissolved in water and treated with an excess of Na,SO,. If the mass of the BaSO, precipitate formed is 0.2718 g, what is the percent by mass of Ba (in %) in the original unknown compound?",
+    "options": [
+      "16.0",
+      "37.5",
+      "58.8",
+      "63.7"
+    ],
+    "answer": 1,
+    "explanation_ar": "بالرجوع إلى قواعد الذوبانية في الماء (أملاح المجموعة الأولى و NH₄⁺ و NO₃⁻ ذائبة دائماً، بينما أملاح مثل AgCl و BaSO₄ و PbCl₂ و CaCO₃ رواسب غير ذائبة)، تكون الإجابة الصحيحة هي (37.5).",
+    "original_id": "ch4_q080",
+    "bank": "shatha"
+  },
+  {
+    "id": 17,
+    "chapter": 4,
+    "qnum": 83,
+    "question": "For the reaction: BaCl,(aq) + K,SO,(aq) + BaSO,(s) + 2KCl(aq) Which pair represents the spectator ions?",
+    "options": [
+      "Ba®* and Cr",
+      "K* and SO,2",
+      "K* and Cr",
+      "Ba** and SO,?-"
+    ],
+    "answer": 2,
+    "explanation_ar": "لكتابة المعادلة الأيونية الصافية نفكك فقط الإلكتروليتات القوية الذائبة إلى أيونات ونُبقي الرواسب والماء والأحماض الضعيفة كما هي، ثم نحذف الأيونات المتفرجة المتكررة في الطرفين، فتكون النتيجة (K* and Cr).",
+    "original_id": "ch4_q083",
+    "bank": "shatha"
+  },
+  {
+    "id": 18,
+    "chapter": 4,
+    "qnum": 86,
+    "question": "Which one of the following is a triprotic acid?",
+    "options": [
+      "nitric acid",
+      "chloric acid",
+      "phosphoric acid",
+      "hydrofluoric acid",
+      "sulfuric acid"
+    ],
+    "answer": 2,
+    "explanation_ar": "استناداً إلى قواعد التفاعلات في المحاليل المائية (الذوبانية، الإلكتروليتات، الأحماض والقواعد، والأكسدة والاختزال)، فإن الإجابة الصحيحة هي (phosphoric acid).",
+    "original_id": "ch4_q086",
+    "bank": "shatha"
+  },
+  {
+    "id": 19,
+    "chapter": 4,
+    "qnum": 88,
+    "question": "8] Which of the following are combustion reactions? 1) CH,(g) + O.(g) → CO,(g) + HO(!) 2) CaO(s) + CO,(g) + CaCO,(s) 3) PbCO,(s) → PbO(s) + CO,(g) 4) CH₄OH(!) + O,(g) → CO,(g) + H2O0(!)",
+    "options": [
+      "1 and 4",
+      "1, 2, 3, and 4",
+      "1, 3, and 4",
+      "2,3, and4",
+      "3 and4"
+    ],
+    "answer": 0,
+    "explanation_ar": "استناداً إلى قواعد التفاعلات في المحاليل المائية (الذوبانية، الإلكتروليتات، الأحماض والقواعد، والأكسدة والاختزال)، فإن الإجابة الصحيحة هي (1 and 4).",
+    "original_id": "ch4_q088",
+    "bank": "shatha"
+  },
+  {
+    "id": 20,
+    "chapter": 4,
+    "qnum": 89,
+    "question": "Identify the correct net ionic equation for the reaction that takes place between aqueous hydrocyanic acid and sodium hydroxide.",
+    "options": [
+      "HCN(aq) + OH (aq) = CN“(aq) + H2O(I)",
+      "HCN(aq) + NaOH(aq) = NaCN(aq) + H₂0(!)",
+      "H*(aq) + OH\"(aq) = H₂0(1)",
+      "H*(aq) + CN-(aq) - HCN(aq)"
+    ],
+    "answer": 0,
+    "explanation_ar": "حمض الهيدروسيانيك HCN حمض ضعيف يُكتب كما هو دون تفكيك، و NaOH قاعدة قوية تتفكك. بحذف الأيون المتفرج Na⁺ نحصل على: HCN(aq) + OH⁻(aq) → CN⁻(aq) + H₂O(l).",
+    "original_id": "ch4_q089",
+    "bank": "shatha"
+  },
+  {
+    "id": 21,
+    "chapter": 4,
+    "qnum": 91,
+    "question": "The balanced net ionic equation for precipitation of CaCO, when aqueous solutions of Na,CO; and CaCl, are mixedis...........:",
+    "options": [
+      "2Na’(aq) + CO;*(aq) + Na,CO,(aq)",
+      "2Na*(aq) + 2CI-(aq) → 2NaCl(aq)",
+      "Na*(aq) + Cl'(aq) - NaCl(aq)",
+      "Ca?*(aq) + CO,? (aq) + CaCO,(s)",
+      "Na,CO,(aq) + CaCl,(aq) + 2NaCl(aq) + CaCO,(s)"
+    ],
+    "answer": 3,
+    "explanation_ar": "لكتابة المعادلة الأيونية الصافية نفكك فقط الإلكتروليتات القوية الذائبة إلى أيونات ونُبقي الرواسب والماء والأحماض الضعيفة كما هي، ثم نحذف الأيونات المتفرجة المتكررة في الطرفين، فتكون النتيجة (Ca?*(aq) + CO,? (aq) + CaCO,(s)).",
+    "original_id": "ch4_q091",
+    "bank": "shatha"
+  },
+  {
+    "id": 22,
+    "chapter": 4,
+    "qnum": 92,
+    "question": "What is the net ionic equation for the reaction of aqueous perchloric acid and aqueous potassium hydroxide?",
+    "options": [
+      "HCIO,(aq) + OH™(aq) → H20(!) + ClO, (aq)",
+      "ClO, (aq) + K\"(aq) → KCIO,(s)",
+      "HCIO,(aq) + KOH(aq) - KCIO,(aq) + Hz0(()",
+      "ClO, (aq) + K*(aq) → KCIO,(aq)",
+      "H*(aq) + OH\"(aq) → H₂O(|)"
+    ],
+    "answer": 4,
+    "explanation_ar": "كل من حمض البيركلوريك HClO₄ وهيدروكسيد البوتاسيوم KOH إلكتروليتات قوية تتأين كلياً، فتُلغى الأيونات المتفرجة K⁺ و ClO₄⁻ وتبقى المعادلة الأيونية الصافية للتعادل: H⁺(aq) + OH⁻(aq) → H₂O(l).",
+    "original_id": "ch4_q092",
+    "bank": "shatha"
+  },
+  {
+    "id": 23,
+    "chapter": 4,
+    "qnum": 93,
+    "question": "ST _fa093] Of the reactions below, which one is a decomposition reaction?",
+    "options": [
+      "NH₃Cl → NH, + HCl",
+      "2Mg + O, + 2MgO",
+      "2N, + 3H, → 2NH,",
+      "2CH, +40, - 2CO, + 4H,O",
+      "Cd(NO,), + Na,S + CdS + 2NaNO,"
+    ],
+    "answer": 0,
+    "explanation_ar": "في تفاعلات الأكسدة والاختزال: المادة التي يزداد عدد تأكسدها تتأكسد (تفقد إلكترونات) وتُعد عاملاً مختزلاً، والمادة التي ينقص عدد تأكسدها تُختزل (تكتسب إلكترونات) وتُعد عاملاً مؤكسداً؛ وعليه فالإجابة الصحيحة هي (NH₃Cl → NH, + HCl).",
+    "original_id": "ch4_q093",
+    "bank": "shatha"
+  },
+  {
+    "id": 24,
+    "chapter": 4,
+    "qnum": 94,
+    "question": "What is the net ionic equation for the reaction between acetic acid (CH;COOH) and sodium hydroxide (NaOH)?",
+    "options": [
+      "CH₄COOH(aq) + NaOH(aq) → CH;COONa(aq) + H₂0(!)",
+      "CH,;COO (aq) + Na*(aq) - CH;COONa(aq)",
+      "CH₄COOH(aq) + OH\"(aq) → CH₄COO\"(aq) + H;0(1)",
+      "H*(aq) + OH (aq) → H₂0(1)"
+    ],
+    "answer": 2,
+    "explanation_ar": "لكتابة المعادلة الأيونية الصافية نفكك فقط الإلكتروليتات القوية الذائبة إلى أيونات ونُبقي الرواسب والماء والأحماض الضعيفة كما هي، ثم نحذف الأيونات المتفرجة المتكررة في الطرفين، فتكون النتيجة (CH₄COOH(aq) + OH\"(aq) → CH₄COO\"(aq) + H;0(1)).",
+    "original_id": "ch4_q094",
+    "bank": "shatha"
+  },
+  {
+    "id": 25,
+    "chapter": 4,
+    "qnum": 95,
+    "question": "How many grams of H3PO, are in 175 mL of a 3.5 M solution of H3PO,?",
+    "options": [
+      "0.61",
+      "60",
+      "20",
+      "4.9",
+      "612"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم قانون المولارية M = n / V(L) وعلاقة المولات n = m / Mwt (مع تحويل الحجم من mL إلى L بالقسمة على 1000). بالتعويض المباشر بالقيم المعطاة نصل إلى (60).",
+    "original_id": "ch4_q095",
+    "bank": "shatha"
+  },
+  {
+    "id": 26,
+    "chapter": 4,
+    "qnum": 96,
+    "question": "When aqueous solutions of AgNO; and KI are mixed, Agl precipitates. The balanced net ionic equation is............:",
+    "options": [
+      "Ag‘(aq) + (aq) → Agl(s)",
+      "Ag'(aq) + NO; (aq) → AgNO;(s)",
+      "Ag‘(aq) + NO; (aq) → AgNO;(aq)",
+      "AgNO.(aq) + KI(aq) → Agl(s) + KNO,(aq)",
+      "AgNO,(aq) + KI(aq) → Agl(s) + KNO,(s)"
+    ],
+    "answer": 0,
+    "explanation_ar": "بالرجوع إلى قواعد الذوبانية في الماء (أملاح المجموعة الأولى و NH₄⁺ و NO₃⁻ ذائبة دائماً، بينما أملاح مثل AgCl و BaSO₄ و PbCl₂ و CaCO₃ رواسب غير ذائبة)، تكون الإجابة الصحيحة هي (Ag‘(aq) + (aq) → Agl(s)).",
+    "original_id": "ch4_q096",
+    "bank": "shatha"
+  },
+  {
+    "id": 27,
+    "chapter": 4,
+    "qnum": 97,
+    "question": "ST _-_-_fa397] A strong electrolyte is one that.............. completely in solution.",
+    "options": [
+      "reacts",
+      "decomposes",
+      "disappears",
+      "ionizes"
+    ],
+    "answer": 3,
+    "explanation_ar": "الإلكتروليتات القوية تتأين كلياً في الماء (الأحماض القوية، القواعد القوية، والأملاح الذائبة)، والإلكتروليتات الضعيفة تتأين جزئياً (كالأحماض الضعيفة و NH₃)، واللاإلكتروليتات لا تتأين (كالسكريات والكحولات)؛ لذا الخيار الصحيح هو (ionizes).",
+    "original_id": "ch4_q097",
+    "bank": "shatha"
+  },
+  {
+    "id": 28,
+    "chapter": 4,
+    "qnum": 99,
+    "question": "A substance that is capable of acting as both an acid and as a base is",
+    "options": [
+      "autosomal",
+      "conjugated",
+      "amphoteric",
+      "saturated",
+      "miscible"
+    ],
+    "answer": 2,
+    "explanation_ar": "استناداً إلى قواعد التفاعلات في المحاليل المائية (الذوبانية، الإلكتروليتات، الأحماض والقواعد، والأكسدة والاختزال)، فإن الإجابة الصحيحة هي (amphoteric).",
+    "original_id": "ch4_q099",
+    "bank": "shatha"
+  },
+  {
+    "id": 29,
+    "chapter": 4,
+    "qnum": 100,
+    "question": "The point in a titration at which the indicator changes is called the",
+    "options": [
+      "equivalence point",
+      "indicator point",
+      "standard point",
+      "endpoint",
+      "volumetric point"
+    ],
+    "answer": 3,
+    "explanation_ar": "في تفاعلات المعايرة والتعادل نحسب مولات المادة المعلومة n = M × V(L)، ثم نستخدم النسبة المولية من المعادلة الموزونة لإيجاد مولات المادة الأخرى ومنها التركيز أو الحجم أو الكتلة المطلوبة، فنجد (endpoint).",
+    "original_id": "ch4_q100",
+    "bank": "shatha"
+  },
+  {
+    "id": 30,
+    "chapter": 4,
+    "qnum": 101,
+    "question": "The spectator ions in the reaction between aqueous perchloric acid and aqueous barium hydroxide are.............:",
+    "options": [
+      "OH and ClO,",
+      "H', OH\", ClO, , and Ba**",
+      "H' and OH\"",
+      "H’ and Ba**",
+      "ClO, and Ba*"
+    ],
+    "answer": 4,
+    "explanation_ar": "لكتابة المعادلة الأيونية الصافية نفكك فقط الإلكتروليتات القوية الذائبة إلى أيونات ونُبقي الرواسب والماء والأحماض الضعيفة كما هي، ثم نحذف الأيونات المتفرجة المتكررة في الطرفين، فتكون النتيجة (ClO, and Ba*).",
+    "original_id": "ch4_q101",
+    "bank": "shatha"
+  },
+  {
+    "id": 31,
+    "chapter": 4,
+    "qnum": 102,
+    "question": "Which of the following are strong acids? HI, HNO;, HF , HBr",
+    "options": [
+      "HF , HBr",
+      "HI, HNO,, HF , HBr",
+      "HI, HF, HBr",
+      "HNO;, HF , HBr",
+      "Hl, HNO;, HBr"
+    ],
+    "answer": 4,
+    "explanation_ar": "استناداً إلى قواعد التفاعلات في المحاليل المائية (الذوبانية، الإلكتروليتات، الأحماض والقواعد، والأكسدة والاختزال)، فإن الإجابة الصحيحة هي (Hl, HNO;, HBr).",
+    "original_id": "ch4_q102",
+    "bank": "shatha"
+  },
+  {
+    "id": 32,
+    "chapter": 4,
+    "qnum": 103,
+    "question": "A 50.0 mL sample of 0.436 M NH₃NO; is diluted with water to a total volume of 250.0 mL. What is the ammonium nitrate concentration in the resulting solution?",
+    "options": [
+      "21.8M",
+      "0.459 M",
+      "2.18 x 107M",
+      "8.72 x 102M"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق قانون التخفيف M₁V₁ = M₂V₂ (مع توحيد وحدات الحجم باللتر أو المليلتر). وبالتعويض بالتركيز والحجم المعطيين وحل المعادلة للمجهول نحصل على (8.72 x 102M).",
+    "original_id": "ch4_q103",
+    "bank": "shatha"
+  },
+  {
+    "id": 33,
+    "chapter": 4,
+    "qnum": 104,
+    "question": "Which of the following are strong electrolytes?",
+    "options": [
+      "HCl, KCI",
+      "HCl, NH; , KCI",
+      "HCl, HC2H302, NHs , KCI",
+      "HC,H;0,, KCI"
+    ],
+    "answer": 0,
+    "explanation_ar": "الإلكتروليتات القوية تتأين كلياً في الماء (الأحماض القوية، القواعد القوية، والأملاح الذائبة)، والإلكتروليتات الضعيفة تتأين جزئياً (كالأحماض الضعيفة و NH₃)، واللاإلكتروليتات لا تتأين (كالسكريات والكحولات)؛ لذا الخيار الصحيح هو (HCl, KCI).",
+    "original_id": "ch4_q104",
+    "bank": "shatha"
+  },
+  {
+    "id": 34,
+    "chapter": 4,
+    "qnum": 105,
+    "question": "Based on the solubility rules, which one of these compounds should be insoluble in water?",
+    "options": [
+      "NaCl",
+      "MgBr,",
+      "FeCl,",
+      "AgBr",
+      "ZnCl,"
+    ],
+    "answer": 3,
+    "explanation_ar": "بالرجوع إلى قواعد الذوبانية في الماء (أملاح المجموعة الأولى و NH₄⁺ و NO₃⁻ ذائبة دائماً، بينما أملاح مثل AgCl و BaSO₄ و PbCl₂ و CaCO₃ رواسب غير ذائبة)، تكون الإجابة الصحيحة هي (AgBr).",
+    "original_id": "ch4_q105",
+    "bank": "shatha"
+  },
+  {
+    "id": 35,
+    "chapter": 4,
+    "qnum": 106,
+    "question": "Which of the following are decomposition reactions? [2106 | 1) CH,(g) + 0.(g) → CO2(g) + H₂O(!) 2) CaO(s) + CO,(g) + CaCO,(s) 3) Mg (s) + 02 (g) → MgO(s) 4) PbCO;(s) → PbO(s) + CO,(g)",
+    "options": [
+      "1,2, and3",
+      "4 only",
+      "1, 2, 3, and 4",
+      "2and3",
+      "2,3, and4"
+    ],
+    "answer": 1,
+    "explanation_ar": "في تفاعلات الأكسدة والاختزال: المادة التي يزداد عدد تأكسدها تتأكسد (تفقد إلكترونات) وتُعد عاملاً مختزلاً، والمادة التي ينقص عدد تأكسدها تُختزل (تكتسب إلكترونات) وتُعد عاملاً مؤكسداً؛ وعليه فالإجابة الصحيحة هي (4 only).",
+    "original_id": "ch4_q106",
+    "bank": "shatha"
+  },
+  {
+    "id": 36,
+    "chapter": 4,
+    "qnum": 107,
+    "question": "F107] 07 Which of these chemical equations describes a disproportionation reaction?",
+    "options": [
+      "2C,H,(g) + 70.(g) → 4C0,(g) + 6H,0(|)",
+      "2KBr(aq) + Cl,(g) → 2KCl(aq) + Br.(I)",
+      "2H,0,(aq) → 2H,O(|) + 0.(9)",
+      "CaBr,(aq) + H₂SO,(aq) + CaSO,(s) + 2HBr(g)",
+      "2Al(s) + 3H2SO,(aq) - Ala(SO,)s(aq) + 3H2(g)"
+    ],
+    "answer": 2,
+    "explanation_ar": "في تفاعلات الأكسدة والاختزال: المادة التي يزداد عدد تأكسدها تتأكسد (تفقد إلكترونات) وتُعد عاملاً مختزلاً، والمادة التي ينقص عدد تأكسدها تُختزل (تكتسب إلكترونات) وتُعد عاملاً مؤكسداً؛ وعليه فالإجابة الصحيحة هي (2H,0,(aq) → 2H,O(|) + 0.(9)).",
+    "original_id": "ch4_q107",
+    "bank": "shatha"
+  },
+  {
+    "id": 37,
+    "chapter": 4,
+    "qnum": 108,
+    "question": "Jf nt08] 08 Which one of the following is a monoprotic acid?",
+    "options": [
+      "hydrochloric acid (HCl)",
+      "nitric acid (HNO)",
+      "acetic acid (CH;COOH)",
+      "all above"
+    ],
+    "answer": 3,
+    "explanation_ar": "استناداً إلى قواعد التفاعلات في المحاليل المائية (الذوبانية، الإلكتروليتات، الأحماض والقواعد، والأكسدة والاختزال)، فإن الإجابة الصحيحة هي (all above).",
+    "original_id": "ch4_q108",
+    "bank": "shatha"
+  },
+  {
+    "id": 38,
+    "chapter": 4,
+    "qnum": 109,
+    "question": "Based on the solubility rules, which one of these compounds should be soluble in water?",
+    "options": [
+      "Hg,Cl,",
+      "Na,S",
+      "Ag,CO;",
+      "Ag.S",
+      "BaSO,"
+    ],
+    "answer": 1,
+    "explanation_ar": "بالرجوع إلى قواعد الذوبانية في الماء (أملاح المجموعة الأولى و NH₄⁺ و NO₃⁻ ذائبة دائماً، بينما أملاح مثل AgCl و BaSO₄ و PbCl₂ و CaCO₃ رواسب غير ذائبة)، تكون الإجابة الصحيحة هي (Na,S).",
+    "original_id": "ch4_q109",
+    "bank": "shatha"
+  },
+  {
+    "id": 39,
+    "chapter": 4,
+    "qnum": 110,
+    "question": "as -_faatt] Of the reactions below, which one is not a combination reaction?",
+    "options": [
+      "C+0,->CO,",
+      "2Mg + O, + 2MgO",
+      "2N, + 3H, → 2NH,",
+      "CaO + H₂0 - Ca(Oh),",
+      "2CH, + 40, - 2CO, + 4H,0"
+    ],
+    "answer": 4,
+    "explanation_ar": "في تفاعلات الأكسدة والاختزال: المادة التي يزداد عدد تأكسدها تتأكسد (تفقد إلكترونات) وتُعد عاملاً مختزلاً، والمادة التي ينقص عدد تأكسدها تُختزل (تكتسب إلكترونات) وتُعد عاملاً مؤكسداً؛ وعليه فالإجابة الصحيحة هي (2CH, + 40, - 2CO, + 4H,0).",
+    "original_id": "ch4_q110",
+    "bank": "shatha"
+  },
+  {
+    "id": 40,
+    "chapter": 4,
+    "qnum": 111,
+    "question": "A 0.6760-g sample of an unknown compound containing barium ions (Ba?*) is dissolved in water and treated with an excess of Na,SO,. If 0.4105 g of BaSO, precipitate forms, what is the percent by mass of Ba in the original unknown compound? The molar mass of BaSO, is 233.4 g.",
+    "options": [
+      "64.27%",
+      "35.73%",
+      "24.15%",
+      "58.83%"
+    ],
+    "answer": 1,
+    "explanation_ar": "بالرجوع إلى قواعد الذوبانية في الماء (أملاح المجموعة الأولى و NH₄⁺ و NO₃⁻ ذائبة دائماً، بينما أملاح مثل AgCl و BaSO₄ و PbCl₂ و CaCO₃ رواسب غير ذائبة)، تكون الإجابة الصحيحة هي (35.73%).",
+    "original_id": "ch4_q111",
+    "bank": "shatha"
+  },
+  {
+    "id": 41,
+    "chapter": 4,
+    "qnum": 112,
+    "question": "The net ionic equation for all reactions of strong acids with strong bases that form salt and water is:",
+    "options": [
+      "H⁺(aq) + OH⁻(aq) → H₂O(l)",
+      "H⁺(l) + OH⁻(l) → H₂O(l)",
+      "H⁻(aq) + OH⁺(aq) → H₂O(l)",
+      "All are correct."
+    ],
+    "answer": 0,
+    "explanation_ar": "في جميع تفاعلات تعادل الأحماض القوية مع القواعد القوية في المحاليل المائية، تُحذف الأيونات المتفرجة وتبقى المعادلة الأيونية الصافية الموحدة: H⁺(aq) + OH⁻(aq) → H₂O(l).",
+    "original_id": "ch4_q112",
+    "bank": "shatha"
+  },
+  {
+    "id": 42,
+    "chapter": 4,
+    "qnum": 113,
+    "question": "A 0.735-g sample of an ionic compound containing the iodide ions (I\") and unknown metal is dissolved in water and treated with an excess of Pb(NOs),. If 1.025 g of Pbl2 precipitate is formed, what is the percent by mass of (I) in the original compound?",
+    "options": [
+      "40.46%",
+      "20.74%",
+      "76.78%",
+      "55.05%"
+    ],
+    "answer": 2,
+    "explanation_ar": "بالرجوع إلى قواعد الذوبانية في الماء (أملاح المجموعة الأولى و NH₄⁺ و NO₃⁻ ذائبة دائماً، بينما أملاح مثل AgCl و BaSO₄ و PbCl₂ و CaCO₃ رواسب غير ذائبة)، تكون الإجابة الصحيحة هي (76.78%).",
+    "original_id": "ch4_q113",
+    "bank": "shatha"
+  },
+  {
+    "id": 43,
+    "chapter": 4,
+    "qnum": 114,
+    "question": "The oxidation number of S in K,SO, is:",
+    "options": [
+      "+6",
+      "+4",
+      "+2",
+      "-1",
+      "none of these"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قواعد أعداد التأكسد (مجموع أعداد التأكسد = 0 للمركب المتعادل أو يساوي شحنة الأيون، مع O = −2 و H = +1 والفلزات القلوية +1). بحل المعادلة البسيطة للعنصر المطلوب نجد أن عدد تأكسده هو (+6).",
+    "original_id": "ch4_q114",
+    "bank": "shatha"
+  },
+  {
+    "id": 44,
+    "chapter": 4,
+    "qnum": 115,
+    "question": "A neutralization reaction between an acid and a metal hydroxide produces................:",
+    "options": [
+      "water and a salt",
+      "hydrogen gas",
+      "oxygen gas",
+      "sodium hydroxide",
+      "ammonia"
+    ],
+    "answer": 0,
+    "explanation_ar": "في تفاعلات المعايرة والتعادل نحسب مولات المادة المعلومة n = M × V(L)، ثم نستخدم النسبة المولية من المعادلة الموزونة لإيجاد مولات المادة الأخرى ومنها التركيز أو الحجم أو الكتلة المطلوبة، فنجد (water and a salt).",
+    "original_id": "ch4_q115",
+    "bank": "shatha"
+  },
+  {
+    "id": 45,
+    "chapter": 4,
+    "qnum": 116,
+    "question": "A substance that is capable of acting as both an acid and as a base (amphoteric) is:",
+    "options": [
+      "H₂SO,",
+      "NH,",
+      "H₂O",
+      "NaCl"
+    ],
+    "answer": 2,
+    "explanation_ar": "استناداً إلى قواعد التفاعلات في المحاليل المائية (الذوبانية، الإلكتروليتات، الأحماض والقواعد، والأكسدة والاختزال)، فإن الإجابة الصحيحة هي (H₂O).",
+    "original_id": "ch4_q116",
+    "bank": "shatha"
+  },
+  {
+    "id": 46,
+    "chapter": 4,
+    "qnum": 118,
+    "question": "ss -_fart ] The oxidation number of Mn in KMnO, is:",
+    "options": [
+      "+8",
+      "+7",
+      "+5",
+      "-7",
+      "-8"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق قواعد أعداد التأكسد (مجموع أعداد التأكسد = 0 للمركب المتعادل أو يساوي شحنة الأيون، مع O = −2 و H = +1 والفلزات القلوية +1). بحل المعادلة البسيطة للعنصر المطلوب نجد أن عدد تأكسده هو (+7).",
+    "original_id": "ch4_q118",
+    "bank": "shatha"
+  },
+  {
+    "id": 47,
+    "chapter": 4,
+    "qnum": 120,
+    "question": "Which is the correct net ionic equation for the reaction of AgNO; and CaCl,?",
+    "options": [
+      "Ca**(aq) + 2CI'(aq) → CaCl(s)",
+      "Ag*(aq) + C'(aq) - AgC\\(s)",
+      "Ag + Cl AgCl",
+      "Ag’ + Ca** Ag,Ca(s)"
+    ],
+    "answer": 1,
+    "explanation_ar": "يتفاعل أيون الفضة Ag⁺ مع أيون الكلوريد Cl⁻ لتكوين راسب كلوريد الفضة الأبيض AgCl(s)، بينما Ca²⁺ و NO₃⁻ أيونات متفرجة؛ لذا المعادلة الصافية: Ag⁺(aq) + Cl⁻(aq) → AgCl(s).",
+    "original_id": "ch4_q120",
+    "bank": "shatha"
+  },
+  {
+    "id": 48,
+    "chapter": 4,
+    "qnum": 121,
+    "question": "Which one of the following compounds is insoluble in water?",
+    "options": [
+      "Na,CO,",
+      "K,SO,",
+      "Fe(NOs)3",
+      "ZnS",
+      "AgNO,"
+    ],
+    "answer": 3,
+    "explanation_ar": "بالرجوع إلى قواعد الذوبانية في الماء (أملاح المجموعة الأولى و NH₄⁺ و NO₃⁻ ذائبة دائماً، بينما أملاح مثل AgCl و BaSO₄ و PbCl₂ و CaCO₃ رواسب غير ذائبة)، تكون الإجابة الصحيحة هي (ZnS).",
+    "original_id": "ch4_q121",
+    "bank": "shatha"
+  },
+  {
+    "id": 49,
+    "chapter": 4,
+    "qnum": 122,
+    "question": "In a titration of 35.00 mL of 0.737 MH,SO,,............. mL of a 0.827 M KOH solution is required for neutralization.",
+    "options": [
+      "35.0",
+      "1.12",
+      "25.8",
+      "62.4",
+      "39.3"
+    ],
+    "answer": 3,
+    "explanation_ar": "في تفاعلات المعايرة والتعادل نحسب مولات المادة المعلومة n = M × V(L)، ثم نستخدم النسبة المولية من المعادلة الموزونة لإيجاد مولات المادة الأخرى ومنها التركيز أو الحجم أو الكتلة المطلوبة، فنجد (62.4).",
+    "original_id": "ch4_q122",
+    "bank": "shatha"
+  },
+  {
+    "id": 50,
+    "chapter": 4,
+    "qnum": 123,
+    "question": "2123] 23 What is the net ionic equation for the reaction between aqueous silver nitrate and sodium chloride?",
+    "options": [
+      "AgNO,(aq) + NaCl(aq) → AgNa(s) + NOCI(aq)",
+      "Ag\"(aq) + Cl'(aq) - AgCl(s)",
+      "AgNO,(aq) + NaCl(aq) + NaNO,(aq) + AgCl(aq)",
+      "Na*(aq) + NO, (aq) + NaNO,(s)"
+    ],
+    "answer": 1,
+    "explanation_ar": "لكتابة المعادلة الأيونية الصافية نفكك فقط الإلكتروليتات القوية الذائبة إلى أيونات ونُبقي الرواسب والماء والأحماض الضعيفة كما هي، ثم نحذف الأيونات المتفرجة المتكررة في الطرفين، فتكون النتيجة (Ag\"(aq) + Cl'(aq) - AgCl(s)).",
+    "original_id": "ch4_q123",
+    "bank": "shatha"
+  },
+  {
+    "id": 51,
+    "chapter": 4,
+    "qnum": 124,
+    "question": "How many grams of LiOH are there in 750.0 mL of a 0.0158 M LiOH solution?",
+    "options": [
+      "2.11 x 10°",
+      "11.3",
+      "0.284",
+      "3.50"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم قانون المولارية M = n / V(L) وعلاقة المولات n = m / Mwt (مع تحويل الحجم من mL إلى L بالقسمة على 1000). بالتعويض المباشر بالقيم المعطاة نصل إلى (0.284).",
+    "original_id": "ch4_q124",
+    "bank": "shatha"
+  },
+  {
+    "id": 52,
+    "chapter": 4,
+    "qnum": 125,
+    "question": "Which of the following is an Arrhenius-base?",
+    "options": [
+      "NH,",
+      "KOH",
+      "NaOH",
+      "Band Cc",
+      "All above"
+    ],
+    "answer": 3,
+    "explanation_ar": "استناداً إلى قواعد التفاعلات في المحاليل المائية (الذوبانية، الإلكتروليتات، الأحماض والقواعد، والأكسدة والاختزال)، فإن الإجابة الصحيحة هي (Band Cc).",
+    "original_id": "ch4_q125",
+    "bank": "shatha"
+  },
+  {
+    "id": 53,
+    "chapter": 4,
+    "qnum": 126,
+    "question": "Which of the following is soluble in water at 25°C?",
+    "options": [
+      "Fe3(PO,)2",
+      "Fe(OH),",
+      "Fe(NO3),",
+      "FeCO;",
+      "FeS"
+    ],
+    "answer": 2,
+    "explanation_ar": "بالرجوع إلى قواعد الذوبانية في الماء (أملاح المجموعة الأولى و NH₄⁺ و NO₃⁻ ذائبة دائماً، بينما أملاح مثل AgCl و BaSO₄ و PbCl₂ و CaCO₃ رواسب غير ذائبة)، تكون الإجابة الصحيحة هي (Fe(NO3),).",
+    "original_id": "ch4_q126",
+    "bank": "shatha"
+  },
+  {
+    "id": 54,
+    "chapter": 4,
+    "qnum": 127,
+    "question": "According to the Arrhenius concept, an acid is a substance that",
+    "options": [
+      "is capable of donating one or more H*",
+      "causes an increase in the concentration of H* in aqueous solutions",
+      "can accept a pair of electrons to form a coordinate covalent bond",
+      "reacts with the solvent to form the cation formed by autoionization of that solvent"
+    ],
+    "answer": 1,
+    "explanation_ar": "استناداً إلى قواعد التفاعلات في المحاليل المائية (الذوبانية، الإلكتروليتات، الأحماض والقواعد، والأكسدة والاختزال)، فإن الإجابة الصحيحة هي (causes an increase in the concentration of H* in aqueous solutions).",
+    "original_id": "ch4_q127",
+    "bank": "shatha"
+  },
+  {
+    "id": 55,
+    "chapter": 4,
+    "qnum": 128,
+    "question": "A 3.682 g sample of potassium chlorate KCIO; is dissolved in enough water to give 375 mL of solution. What is the chlorate ion concentration in this solution?",
+    "options": [
+      "3.00 M",
+      "4.41 x 10?M",
+      "0.118M",
+      "8.01 x 107M"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم قانون المولارية M = n / V(L) وعلاقة المولات n = m / Mwt (مع تحويل الحجم من mL إلى L بالقسمة على 1000). بالتعويض المباشر بالقيم المعطاة نصل إلى (8.01 x 107M).",
+    "original_id": "ch4_q128",
+    "bank": "shatha"
+  },
+  {
+    "id": 56,
+    "chapter": 4,
+    "qnum": 129,
+    "question": "How many milliliters would you need to prepare 60.0 mL of 0.200 M HNO; from a stock solution of 4.00 M HNO;?",
+    "options": [
+      "3 mL",
+      "240 mL",
+      "24mL",
+      "1000 mL"
+    ],
+    "answer": 0,
+    "explanation_ar": "استناداً إلى قواعد التفاعلات في المحاليل المائية (الذوبانية، الإلكتروليتات، الأحماض والقواعد، والأكسدة والاختزال)، فإن الإجابة الصحيحة هي (3 mL).",
+    "original_id": "ch4_q129",
+    "bank": "shatha"
+  },
+  {
+    "id": 57,
+    "chapter": 4,
+    "qnum": 130,
+    "question": "Which of the following are weak electrolytes?",
+    "options": [
+      "HCl, KCI",
+      "HCl, NH3, KCI",
+      "HCl, HC2H302, NH3, KCI",
+      "NH, H₂O",
+      "HC;H;0,, KCl"
+    ],
+    "answer": 3,
+    "explanation_ar": "الإلكتروليتات القوية تتأين كلياً في الماء (الأحماض القوية، القواعد القوية، والأملاح الذائبة)، والإلكتروليتات الضعيفة تتأين جزئياً (كالأحماض الضعيفة و NH₃)، واللاإلكتروليتات لا تتأين (كالسكريات والكحولات)؛ لذا الخيار الصحيح هو (NH, H₂O).",
+    "original_id": "ch4_q130",
+    "bank": "shatha"
+  },
+  {
+    "id": 58,
+    "chapter": 4,
+    "qnum": 131,
+    "question": "Identify the reducing agent in the chemical reaction 5Fe**(aq) + MnO, -(aq) + 8H*(aq) → 5Fe**(aq) + Mn2*(aq) + 4H,O(I)",
+    "options": [
+      "Fe",
+      "MnO,”",
+      "H*",
+      "Mn?\""
+    ],
+    "answer": 0,
+    "explanation_ar": "في تفاعلات الأكسدة والاختزال: المادة التي يزداد عدد تأكسدها تتأكسد (تفقد إلكترونات) وتُعد عاملاً مختزلاً، والمادة التي ينقص عدد تأكسدها تُختزل (تكتسب إلكترونات) وتُعد عاملاً مؤكسداً؛ وعليه فالإجابة الصحيحة هي (Fe).",
+    "original_id": "ch4_q131",
+    "bank": "shatha"
+  },
+  {
+    "id": 59,
+    "chapter": 4,
+    "qnum": 133,
+    "question": "a _f0133] What are the spectator ions in the reaction between KOH(aq) and HNO.(aq)?",
+    "options": [
+      "K’ and H’",
+      "H* and OH\"",
+      "K* and NO;",
+      "H* and NO;",
+      "OH only"
+    ],
+    "answer": 2,
+    "explanation_ar": "لكتابة المعادلة الأيونية الصافية نفكك فقط الإلكتروليتات القوية الذائبة إلى أيونات ونُبقي الرواسب والماء والأحماض الضعيفة كما هي، ثم نحذف الأيونات المتفرجة المتكررة في الطرفين، فتكون النتيجة (K* and NO;).",
+    "original_id": "ch4_q133",
+    "bank": "shatha"
+  },
+  {
+    "id": 60,
+    "chapter": 4,
+    "qnum": 134,
+    "question": "If 40 ml of 7.2 M of H3PO, is required to titrate with 130 ml of NaOH , what is the molarity of NaOH? GE",
+    "options": [
+      "6.7 mol/L",
+      "4.5 mol/L",
+      "1.3 mol/L",
+      "0.74 mol/L"
+    ],
+    "answer": 0,
+    "explanation_ar": "في تفاعلات المعايرة والتعادل نحسب مولات المادة المعلومة n = M × V(L)، ثم نستخدم النسبة المولية من المعادلة الموزونة لإيجاد مولات المادة الأخرى ومنها التركيز أو الحجم أو الكتلة المطلوبة، فنجد (6.7 mol/L).",
+    "original_id": "ch4_q134",
+    "bank": "shatha"
+  },
+  {
+    "id": 61,
+    "chapter": 4,
+    "qnum": 135,
+    "question": "Which of these chemical equations describes a metal displacement reaction?",
+    "options": [
+      "2NaN,(s) → 2Na(s) + 3N,(g)",
+      "Fe,0,(s) + 2Al(s) → 2Fe(s) + Al,O,(s)",
+      "3NO,(g) + H₂O(I) + 2HNO;(aq) + NO(g)",
+      "2P(s) + 3C1,(g) → 2PCI3(g)"
+    ],
+    "answer": 1,
+    "explanation_ar": "في تفاعلات الأكسدة والاختزال: المادة التي يزداد عدد تأكسدها تتأكسد (تفقد إلكترونات) وتُعد عاملاً مختزلاً، والمادة التي ينقص عدد تأكسدها تُختزل (تكتسب إلكترونات) وتُعد عاملاً مؤكسداً؛ وعليه فالإجابة الصحيحة هي (Fe,0,(s) + 2Al(s) → 2Fe(s) + Al,O,(s)).",
+    "original_id": "ch4_q135",
+    "bank": "shatha"
+  },
+  {
+    "id": 62,
+    "chapter": 4,
+    "qnum": 136,
+    "question": "In the chemical reaction 5H,O, + 2MnO, + 6H* → 2Mn** + 8H,O + 50, the oxidizing agent is:",
+    "options": [
+      "H₂0,",
+      "Mno*",
+      "H*",
+      "Mn2*",
+      "0,"
+    ],
+    "answer": 1,
+    "explanation_ar": "في تفاعلات الأكسدة والاختزال: المادة التي يزداد عدد تأكسدها تتأكسد (تفقد إلكترونات) وتُعد عاملاً مختزلاً، والمادة التي ينقص عدد تأكسدها تُختزل (تكتسب إلكترونات) وتُعد عاملاً مؤكسداً؛ وعليه فالإجابة الصحيحة هي (Mno*).",
+    "original_id": "ch4_q136",
+    "bank": "shatha"
+  },
+  {
+    "id": 63,
+    "chapter": 4,
+    "qnum": 137,
+    "question": "J 0137] 37 A weak electrolyte in solution will exist predominantly as:",
+    "options": [
+      "atoms",
+      "ions",
+      "molecules",
+      "electrons",
+      "isotopes"
+    ],
+    "answer": 2,
+    "explanation_ar": "الإلكتروليتات القوية تتأين كلياً في الماء (الأحماض القوية، القواعد القوية، والأملاح الذائبة)، والإلكتروليتات الضعيفة تتأين جزئياً (كالأحماض الضعيفة و NH₃)، واللاإلكتروليتات لا تتأين (كالسكريات والكحولات)؛ لذا الخيار الصحيح هو (molecules).",
+    "original_id": "ch4_q137",
+    "bank": "shatha"
+  },
+  {
+    "id": 64,
+    "chapter": 4,
+    "qnum": 138,
+    "question": "Which one of the following is a diprotic acid?",
+    "options": [
+      "nitric acid",
+      "chloric acid",
+      "phosphoric acid",
+      "hydrofluoric acid",
+      "sulfuric acid"
+    ],
+    "answer": 4,
+    "explanation_ar": "استناداً إلى قواعد التفاعلات في المحاليل المائية (الذوبانية، الإلكتروليتات، الأحماض والقواعد، والأكسدة والاختزال)، فإن الإجابة الصحيحة هي (sulfuric acid).",
+    "original_id": "ch4_q138",
+    "bank": "shatha"
+  },
+  {
+    "id": 65,
+    "chapter": 4,
+    "qnum": 139,
+    "question": "2 g of an ionic compound containing iodide ion (I) and an unknown metal dissolved in water and treated with an extra amount of Pb(NO)). if 1.693 g of Pbl,(s) is obtained, what is the percent by mass of iodide in the original compound?",
+    "options": [
+      "65.0%",
+      "30.0%",
+      "55.4%",
+      "46.6%"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم قانون المولارية M = n / V(L) وعلاقة المولات n = m / Mwt (مع تحويل الحجم من mL إلى L بالقسمة على 1000). بالتعويض المباشر بالقيم المعطاة نصل إلى (46.6%).",
+    "original_id": "ch4_q139",
+    "bank": "shatha"
+  },
+  {
+    "id": 66,
+    "chapter": 4,
+    "qnum": 141,
+    "question": "What is the concentration (M) of a Na,SO, solution prepared by dissolving 5.35 g of Na,SO, in sufficient water to give 330 mL of sol a14",
+    "options": [
+      "1.14 x 102",
+      "0.016",
+      "61.7",
+      "0.114"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم قانون المولارية M = n / V(L) وعلاقة المولات n = m / Mwt (مع تحويل الحجم من mL إلى L بالقسمة على 1000). بالتعويض المباشر بالقيم المعطاة نصل إلى (0.114).",
+    "original_id": "ch4_q141",
+    "bank": "shatha"
+  },
+  {
+    "id": 67,
+    "chapter": 4,
+    "qnum": 142,
+    "question": "What element is oxidized in the following chemical reaction NiO, + Cd + 2H,O - Ni(OH), + Cd(OH),",
+    "options": [
+      "Ni",
+      "O",
+      "Cd",
+      "H"
+    ],
+    "answer": 2,
+    "explanation_ar": "في تفاعلات الأكسدة والاختزال: المادة التي يزداد عدد تأكسدها تتأكسد (تفقد إلكترونات) وتُعد عاملاً مختزلاً، والمادة التي ينقص عدد تأكسدها تُختزل (تكتسب إلكترونات) وتُعد عاملاً مؤكسداً؛ وعليه فالإجابة الصحيحة هي (Cd).",
+    "original_id": "ch4_q142",
+    "bank": "shatha"
+  },
+  {
+    "id": 68,
+    "chapter": 4,
+    "qnum": 143,
+    "question": "A 50.0 mL sample of 0.436 M NH₃NO;is diluted with water to a total volume of 250.0 mL. What is the ammonium nitrate oe bO43 the resulting solution?",
+    "options": [
+      "21.8M",
+      "0.459 M",
+      "2.18 x 107M",
+      "8.72 x 102M"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق قانون التخفيف M₁V₁ = M₂V₂ (مع توحيد وحدات الحجم باللتر أو المليلتر). وبالتعويض بالتركيز والحجم المعطيين وحل المعادلة للمجهول نحصل على (8.72 x 102M).",
+    "original_id": "ch4_q143",
+    "bank": "shatha"
+  },
+  {
+    "id": 69,
+    "chapter": 4,
+    "qnum": 144,
+    "question": "Which one of the following is a monoprotic acid?",
+    "options": [
+      "carbonic acid",
+      "nitric acid",
+      "phosphoric acid",
+      "sulfuric acid"
+    ],
+    "answer": 1,
+    "explanation_ar": "استناداً إلى قواعد التفاعلات في المحاليل المائية (الذوبانية، الإلكتروليتات، الأحماض والقواعد، والأكسدة والاختزال)، فإن الإجابة الصحيحة هي (nitric acid).",
+    "original_id": "ch4_q144",
+    "bank": "shatha"
+  },
+  {
+    "id": 70,
+    "chapter": 4,
+    "qnum": 148,
+    "question": "What is the concentration (M) of CH3OH in a solution prepared by dissolving 11.7 g of CH;OH in sufficient water to give exactly 230 mL o1 solution?",
+    "options": [
+      "11.7",
+      "2.30 x 10",
+      "0.0841",
+      "1.59"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم قانون المولارية M = n / V(L) وعلاقة المولات n = m / Mwt (مع تحويل الحجم من mL إلى L بالقسمة على 1000). بالتعويض المباشر بالقيم المعطاة نصل إلى (1.59).",
+    "original_id": "ch4_q148",
+    "bank": "shatha"
+  },
+  {
+    "id": 71,
+    "chapter": 4,
+    "qnum": 149,
+    "question": "A Bronsted-Lowry base is defined as a substance that",
+    "options": [
+      "increases [H]* when placed in H₂O",
+      "decreases [H]* when placed in HO",
+      "increases [OH] when placed in H₂O",
+      "acts as a proton acceptor",
+      "acts as a proton donor"
+    ],
+    "answer": 3,
+    "explanation_ar": "استناداً إلى قواعد التفاعلات في المحاليل المائية (الذوبانية، الإلكتروليتات، الأحماض والقواعد، والأكسدة والاختزال)، فإن الإجابة الصحيحة هي (acts as a proton acceptor).",
+    "original_id": "ch4_q149",
+    "bank": "shatha"
+  },
+  {
+    "id": 72,
+    "chapter": 4,
+    "qnum": 150,
+    "question": "Which of the following are combination reactions? 1) CH,(g) + O.(g) → CO2(g) + H-O(I) 2) CaO(s) + CO,(g) + CaCO,(s) 3) Mg(s) + O2(g) → MgO(s) 4) PbCO,(s) + PbO (s) + CO,(g)",
+    "options": [
+      "1,2, and3",
+      "2 and3",
+      "1, 2, 3, and 4",
+      "4 only",
+      "2,3, and 4"
+    ],
+    "answer": 1,
+    "explanation_ar": "في تفاعلات الأكسدة والاختزال: المادة التي يزداد عدد تأكسدها تتأكسد (تفقد إلكترونات) وتُعد عاملاً مختزلاً، والمادة التي ينقص عدد تأكسدها تُختزل (تكتسب إلكترونات) وتُعد عاملاً مؤكسداً؛ وعليه فالإجابة الصحيحة هي (2 and3).",
+    "original_id": "ch4_q150",
+    "bank": "shatha"
+  },
+  {
+    "id": 73,
+    "chapter": 4,
+    "qnum": 151,
+    "question": "How many grams of H3PO, are in 35.1 mL of a 2.75 M solution of H;PO,?",
+    "options": [
+      "0.61",
+      "9.46",
+      "20",
+      "4.9"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم قانون المولارية M = n / V(L) وعلاقة المولات n = m / Mwt (مع تحويل الحجم من mL إلى L بالقسمة على 1000). بالتعويض المباشر بالقيم المعطاة نصل إلى (9.46).",
+    "original_id": "ch4_q151",
+    "bank": "shatha"
+  },
+  {
+    "id": 74,
+    "chapter": 4,
+    "qnum": 152,
+    "question": "What is the net ionic equation for the reaction between solid magnesium (Mg) and hydrochloric acid (HCl)?",
+    "options": [
+      "Mg**(aq) + 2CI'(aq) → MgCl,(aq)",
+      "Mg(s) + 2H\"(aq) → Mg**(aq) + (9)",
+      "Mg(s) + HCl(aq) - MgCl,(s) + H2(g)",
+      "Mg*(aq) + H(aq) → MgH(s)"
+    ],
+    "answer": 1,
+    "explanation_ar": "لكتابة المعادلة الأيونية الصافية نفكك فقط الإلكتروليتات القوية الذائبة إلى أيونات ونُبقي الرواسب والماء والأحماض الضعيفة كما هي، ثم نحذف الأيونات المتفرجة المتكررة في الطرفين، فتكون النتيجة (Mg(s) + 2H\"(aq) → Mg**(aq) + (9)).",
+    "original_id": "ch4_q152",
+    "bank": "shatha"
+  }
+]

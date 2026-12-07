@@ -1,0 +1,2179 @@
+[
+  {
+    "id": 1,
+    "chapter": 8,
+    "qnum": 1,
+    "question": "What is the mass (in g) of a compound (nonelectrolyte, Mwt = 29.2 g/mol) dissolved in 750 g of water, if the freezing point of this solution is -2.86oC ? (kf of water = 1.86oC/m)",
+    "options": [
+      "68.8",
+      "88.5",
+      "42.6",
+      "33.7"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق قانون انخفاض درجة التجمد: ΔT_f = i · K_f · m، حيث m = مولات المذاب ÷ كتلة المذيب بالكيلوغرام (kg)، وتكون T_f(المحلول) = T_f(المذيب النقي) − ΔT_f. بالتعويض الدقيق نحصل على (33.7).",
+    "original_id": "ch8_q001",
+    "bank": "shatha"
+  },
+  {
+    "id": 2,
+    "chapter": 8,
+    "qnum": 2,
+    "question": "Calculate the freezing point of a solution containing 5.0 g of glucose (nonelectrolyte, Mwt = 180 g/mol) and 550.0 g of water. (kf = 1.86oC/m)",
+    "options": [
+      "-0.09oC",
+      "-0.15oC",
+      "-0.45oC",
+      "-0.23oC"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قانون انخفاض درجة التجمد: ΔT_f = i · K_f · m، حيث m = مولات المذاب ÷ كتلة المذيب بالكيلوغرام (kg)، وتكون T_f(المحلول) = T_f(المذيب النقي) − ΔT_f. بالتعويض الدقيق نحصل على (-0.09oC).",
+    "original_id": "ch8_q002",
+    "bank": "shatha"
+  },
+  {
+    "id": 3,
+    "chapter": 8,
+    "qnum": 4,
+    "question": "Calculate the number of moles of oxygen that will dissolve in 45 L of water at 20°C if the partial pressure of oxygen is 195.6 mmHg. The Henry's law constant for oxygen in water at 20°C is 0.0013 M/atm.",
+    "options": [
+      "0.28",
+      "0.0013",
+      "0.00027",
+      "0.015"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق قانون هنري لذوبانية الغازات: c = k · P (أو c₁/P₁ = c₂/P₂ عند ثبوت الحرارة)، حيث تتناسب ذوبانية الغاز طردياً مع ضغطه الجزئي. بالتعويض المباشر نحصل على (0.015).",
+    "original_id": "ch8_q004",
+    "bank": "shatha"
+  },
+  {
+    "id": 4,
+    "chapter": 8,
+    "qnum": 6,
+    "question": "Sucrose (C12H22O11) is a nonvolatile nonelectrolyte. What is the freezing point of solution of 3.50 g of sucrose in 20.0 g of water? (kf = 1.86 oC/m) [Mwt(C12H22O11) = 342.3 g/mol]",
+    "options": [
+      "-0.750",
+      "-1.30",
+      "-1.15",
+      "-0.951"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق قانون انخفاض درجة التجمد: ΔT_f = i · K_f · m، حيث m = مولات المذاب ÷ كتلة المذيب بالكيلوغرام (kg)، وتكون T_f(المحلول) = T_f(المذيب النقي) − ΔT_f. بالتعويض الدقيق نحصل على (-0.951).",
+    "original_id": "ch8_q006",
+    "bank": "shatha"
+  },
+  {
+    "id": 5,
+    "chapter": 8,
+    "qnum": 7,
+    "question": "The boiling point of a solution made by dissolving 38 g of urea (Mwt = 60 g/mol) in 800 g of ethanol, is: (for ethanol: kb = 1.22oC/m, and boiling point = 78oC)",
+    "options": [
+      "83",
+      "87",
+      "79",
+      "81"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون ارتفاع درجة الغليان: ΔT_b = i · K_b · m، حيث m المولالية (mol/kg مذيب)، وتكون T_b(المحلول) = T_b(المذيب النقي) + ΔT_b. بالتعويض بالقيم المعطاة نحصل على (79).",
+    "original_id": "ch8_q007",
+    "bank": "shatha"
+  },
+  {
+    "id": 6,
+    "chapter": 8,
+    "qnum": 8,
+    "question": "The vapor pressure of pure water at 25oC is 23.8 torr. What is the vapor pressure (in torr) of water above a solution prepared by dissolving 18.0 g of glucose (a nonelectrolyte, Mwt = 180 g/mol) in 95.0 g of water?",
+    "options": [
+      "23.4",
+      "25.1",
+      "0.44",
+      "0.51"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قانون راؤول للضغط البخاري: P_sol = X_solvent · P°_solvent (أو الانخفاض ΔP = X_solute · P°)، حيث نحسب الكسر المولي من مولات المذاب والمذيب ثم نضربه في ضغط المذيب النقي، فنحصل على (23.4).",
+    "original_id": "ch8_q008",
+    "bank": "shatha"
+  },
+  {
+    "id": 7,
+    "chapter": 8,
+    "qnum": 10,
+    "question": "What is the osmotic pressure (in atm) of a solution that contains 13.7 g of propyl alcohol (C3H7OH) dissolved in enough water to make 500 mL of solution at 27°C? [Mwt(C3H7OH) = 60.1 g/mol]",
+    "options": [
+      "11.2",
+      "0.0100",
+      "3.70",
+      "0.456"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قانون الضغط الأسموزي: π = i · M · R · T، حيث R = 0.08206 L·atm/(mol·K) و T بالكلفن (°C + 273.15)، مع تحويل الضغط إلى atm (÷760 من torr) إذا لزم. بالتعويض نجد (11.2).",
+    "original_id": "ch8_q010",
+    "bank": "shatha"
+  },
+  {
+    "id": 8,
+    "chapter": 8,
+    "qnum": 11,
+    "question": "The solubility of \"Ar\" in water at 25 oC is 1.6×10-3 at 1.0 atm. What is the \"Ar\" concentration at a pressure of 2.5 atm.",
+    "options": [
+      "6.4×10-2",
+      "2.7×10-3",
+      "4.0×10-3",
+      "4.1×10-2"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون هنري لذوبانية الغازات: c = k · P (أو c₁/P₁ = c₂/P₂ عند ثبوت الحرارة)، حيث تتناسب ذوبانية الغاز طردياً مع ضغطه الجزئي. بالتعويض المباشر نحصل على (4.0×10-3).",
+    "original_id": "ch8_q011",
+    "bank": "shatha"
+  },
+  {
+    "id": 9,
+    "chapter": 8,
+    "qnum": 12,
+    "question": "The solubility of methane gas in ethanol at 25°C and 1 atm is 0.512 mol/L. If the molarity of the gas becomes 6.25 mol/L , what is the partial pressure (in atm) at the same temperature?",
+    "options": [
+      "3.2",
+      "7.6",
+      "12.2",
+      "9.8"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون هنري لذوبانية الغازات: c = k · P (أو c₁/P₁ = c₂/P₂ عند ثبوت الحرارة)، حيث تتناسب ذوبانية الغاز طردياً مع ضغطه الجزئي. بالتعويض المباشر نحصل على (12.2).",
+    "original_id": "ch8_q012",
+    "bank": "shatha"
+  },
+  {
+    "id": 10,
+    "chapter": 8,
+    "qnum": 13,
+    "question": "4.0 g of a solid compound is dissolved in 25 g of liquid benzene. The freezing point of the solution was found to be 1.73°C. What is the molar mass of the solid compound in g/mol? (Kf(benzene) = 5.12°C/molal) , and (Tf(benzene) = 5.53°C)",
+    "options": [
+      "215.6",
+      "512.6",
+      "251.6",
+      "152.6"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قانون انخفاض درجة التجمد: ΔT_f = i · K_f · m، حيث m = مولات المذاب ÷ كتلة المذيب بالكيلوغرام (kg)، وتكون T_f(المحلول) = T_f(المذيب النقي) − ΔT_f. بالتعويض الدقيق نحصل على (215.6).",
+    "original_id": "ch8_q013",
+    "bank": "shatha"
+  },
+  {
+    "id": 11,
+    "chapter": 8,
+    "qnum": 14,
+    "question": "The vapour pressure of pure water at 26°C is 25.21 torr. The vapor pressure (in torr) of solution contains 20.0 g glucose (C6H12O6) in 70 g water 26°C is: [Mwt(C6H12O6) = 180.16 g/mol]",
+    "options": [
+      "22.5",
+      "21.2",
+      "23.4",
+      "24.5"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق قانون راؤول للضغط البخاري: P_sol = X_solvent · P°_solvent (أو الانخفاض ΔP = X_solute · P°)، حيث نحسب الكسر المولي من مولات المذاب والمذيب ثم نضربه في ضغط المذيب النقي، فنحصل على (24.5).",
+    "original_id": "ch8_q014",
+    "bank": "shatha"
+  },
+  {
+    "id": 12,
+    "chapter": 8,
+    "qnum": 15,
+    "question": "the solubility of a gas in water is 2 × 10-4 M at 25oC and gas partial pressure is 0.5 atm. the henry's law constant (k) (in mol/L.atm) is:",
+    "options": [
+      "2 × 10-4",
+      "4 × 10-4",
+      "1 × 10-4",
+      "3 × 10-4"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق قانون هنري لذوبانية الغازات: c = k · P (أو c₁/P₁ = c₂/P₂ عند ثبوت الحرارة)، حيث تتناسب ذوبانية الغاز طردياً مع ضغطه الجزئي. بالتعويض المباشر نحصل على (4 × 10-4).",
+    "original_id": "ch8_q015",
+    "bank": "shatha"
+  },
+  {
+    "id": 13,
+    "chapter": 8,
+    "qnum": 16,
+    "question": "The vapor pressure of benzene (C6H6) at 25 oC is 93.4 torr. What will be the vapor pressure (in torr) at 25 oC for solution of 56.4 g of the nonvolatile solute (C20H42) in 1000 g of benzene? [Mwt(C6H6) = 78.11 g/mol - Mwt(C20H42) = 282.56 g/mol]",
+    "options": [
+      "90.2",
+      "92.0",
+      "90.8",
+      "91.6"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق قانون راؤول للضغط البخاري: P_sol = X_solvent · P°_solvent (أو الانخفاض ΔP = X_solute · P°)، حيث نحسب الكسر المولي من مولات المذاب والمذيب ثم نضربه في ضغط المذيب النقي، فنحصل على (92.0).",
+    "original_id": "ch8_q016",
+    "bank": "shatha"
+  },
+  {
+    "id": 14,
+    "chapter": 8,
+    "qnum": 17,
+    "question": "The boiling point (in K) of a solution containing 45.2 g of sucrose “C12H22O11” (molar mass = 342.29 g/mol) in 316.0 g of water is: (Kb of water is 0.52 oC/m). [Mwt(C12H22O11) = 342.3 g/mol]",
+    "options": [
+      "373.22",
+      "374.36",
+      "375.19",
+      "374.71"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قانون ارتفاع درجة الغليان: ΔT_b = i · K_b · m، حيث m المولالية (mol/kg مذيب)، وتكون T_b(المحلول) = T_b(المذيب النقي) + ΔT_b. بالتعويض بالقيم المعطاة نحصل على (373.22).",
+    "original_id": "ch8_q017",
+    "bank": "shatha"
+  },
+  {
+    "id": 15,
+    "chapter": 8,
+    "qnum": 18,
+    "question": "1.26 g of protein is dissolved in 0.2 liters of an aqueous solution. The osmotic pressure of this solution at 300 K is 2.57 × 10-3 atm. What is the molar mass (in g/mol) of protein?",
+    "options": [
+      "51022",
+      "60377",
+      "22044",
+      "31011"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق قانون الضغط الأسموزي: π = i · M · R · T، حيث R = 0.08206 L·atm/(mol·K) و T بالكلفن (°C + 273.15)، مع تحويل الضغط إلى atm (÷760 من torr) إذا لزم. بالتعويض نجد (60377).",
+    "original_id": "ch8_q018",
+    "bank": "shatha"
+  },
+  {
+    "id": 16,
+    "chapter": 8,
+    "qnum": 19,
+    "question": "How many grams of water (g) are needed to dissolve 27.8 g of ammonium nitrate NH4NO3 in order to prepare 0.452 m of solution? [Mwt(NH4NO3) = 80.04 g/mol]",
+    "options": [
+      "36.2",
+      "769",
+      "100",
+      "0.157"
+    ],
+    "answer": 1,
+    "explanation_ar": "بتطبيق قوانين المحاليل والخواص التجميعية (التركيز، راؤول، هنري، الغليان والتجمد، والأسموزية) والتعويض بالوحدات القياسية، نصل إلى الإجابة الصحيحة (769).",
+    "original_id": "ch8_q019",
+    "bank": "shatha"
+  },
+  {
+    "id": 17,
+    "chapter": 8,
+    "qnum": 20,
+    "question": "The solution which contains more solute than is present in a saturated solution at a specific temperature is called:",
+    "options": [
+      "saturated solution",
+      "unsaturated solution",
+      "supersaturated solution",
+      "concentrated solution"
+    ],
+    "answer": 2,
+    "explanation_ar": "تعتمد الخواص التجميعية للمحاليل (الضغط البخاري، الغليان، التجمد، الضغط الأسموزي) على عدد جسيمات المذاب فقط (i·m)، والمولارية وحدها تتأثر بالحرارة لتغير الحجم؛ وعليه فالإجابة الصحيحة هي (supersaturated solution).",
+    "original_id": "ch8_q020",
+    "bank": "shatha"
+  },
+  {
+    "id": 18,
+    "chapter": 8,
+    "qnum": 21,
+    "question": "How many milliliters of 18.0 M H2SO4 are required to prepare 1.00 L of a 9.00 M solution of H2SO4? [Mwt(H2SO4) = 98.07 g/mol]",
+    "options": [
+      "500 mL",
+      "1000 mL",
+      "180 mL",
+      "0.5 mL"
+    ],
+    "answer": 0,
+    "explanation_ar": "بتطبيق قوانين المحاليل والخواص التجميعية (التركيز، راؤول، هنري، الغليان والتجمد، والأسموزية) والتعويض بالوحدات القياسية، نصل إلى الإجابة الصحيحة (500 mL).",
+    "original_id": "ch8_q021",
+    "bank": "shatha"
+  },
+  {
+    "id": 19,
+    "chapter": 8,
+    "qnum": 22,
+    "question": "What is the solubility (in M) of O2(g) in water at 25°C if the atmospheric pressure is 741 mmHg? The Henry’s law constant for oxygen gas at 25°C is 1.3 × 10-3 mol/L atm. [Mwt(O2) = 32 g/mol]",
+    "options": [
+      "1.3 × 10--3",
+      "2.7 × 10-4",
+      "6.2 × 10-3",
+      "9.6 × 10-3"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قانون هنري لذوبانية الغازات: c = k · P (أو c₁/P₁ = c₂/P₂ عند ثبوت الحرارة)، حيث تتناسب ذوبانية الغاز طردياً مع ضغطه الجزئي. بالتعويض المباشر نحصل على (1.3 × 10--3).",
+    "original_id": "ch8_q022",
+    "bank": "shatha"
+  },
+  {
+    "id": 20,
+    "chapter": 8,
+    "qnum": 23,
+    "question": "The concentration of an aqueous solution of \"(NH4)2 SO4\" is 0.666 M. What is the mass of \"(NH4)2 SO4\" if the volume of the solution is 666 mL? [Mwt(NH4) = 18.04 g/mol - Mwt(SO4) = 96.06 g/mol]",
+    "options": [
+      "14.8",
+      "1.0",
+      "443.6",
+      "58.6"
+    ],
+    "answer": 3,
+    "explanation_ar": "بتطبيق قوانين المحاليل والخواص التجميعية (التركيز، راؤول، هنري، الغليان والتجمد، والأسموزية) والتعويض بالوحدات القياسية، نصل إلى الإجابة الصحيحة (58.6).",
+    "original_id": "ch8_q023",
+    "bank": "shatha"
+  },
+  {
+    "id": 21,
+    "chapter": 8,
+    "qnum": 25,
+    "question": "A solution is prepared by dissolving 5.00 grams of KBr in 80 grams of water. What is the percent by mass of KBr in this solution?",
+    "options": [
+      "5.00%",
+      "6.25%",
+      "5.88%",
+      "4.21%"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون ارتفاع درجة الغليان: ΔT_b = i · K_b · m، حيث m المولالية (mol/kg مذيب)، وتكون T_b(المحلول) = T_b(المذيب النقي) + ΔT_b. بالتعويض بالقيم المعطاة نحصل على (5.88%).",
+    "original_id": "ch8_q025",
+    "bank": "shatha"
+  },
+  {
+    "id": 22,
+    "chapter": 8,
+    "qnum": 26,
+    "question": "If the partial pressure of oxygen is 0.46 atm at 25oC, the concentration of dissolved oxygen (in mol/L) at the same temperature, is: (Henry's law constant of oxygen is 1.3 × 10-3 mol/atm.L)",
+    "options": [
+      "5.89 × 10-3",
+      "0.598 × 10-4",
+      "5.98 × 10-4",
+      "598"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون هنري لذوبانية الغازات: c = k · P (أو c₁/P₁ = c₂/P₂ عند ثبوت الحرارة)، حيث تتناسب ذوبانية الغاز طردياً مع ضغطه الجزئي. بالتعويض المباشر نحصل على (5.98 × 10-4).",
+    "original_id": "ch8_q026",
+    "bank": "shatha"
+  },
+  {
+    "id": 23,
+    "chapter": 8,
+    "qnum": 27,
+    "question": "The vapor pressure of benzene is 100 mmHg at 26.1oC. Calculate the vapor pressure of a solution in “mmHg” containing 24.6 g of camphor (C10H16O) dissolved in 98.5 g of benzene (C6H6). [Mwt(C10H16O) = 152.24 g/mol - Mwt(C6H6) = 78.11 g/mol]",
+    "options": [
+      "100.0",
+      "88.6",
+      "11.4",
+      "188.0"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق قانون راؤول للضغط البخاري: P_sol = X_solvent · P°_solvent (أو الانخفاض ΔP = X_solute · P°)، حيث نحسب الكسر المولي من مولات المذاب والمذيب ثم نضربه في ضغط المذيب النقي، فنحصل على (88.6).",
+    "original_id": "ch8_q027",
+    "bank": "shatha"
+  },
+  {
+    "id": 24,
+    "chapter": 8,
+    "qnum": 28,
+    "question": "What is the osmotic pressure (in torr) of an aqueous solution containing 5.0 g of sucrose (C12H22O11) per liter at 25 oC? [Mwt(C12H22O11) = 342.3 g/mol]",
+    "options": [
+      "230",
+      "241",
+      "271",
+      "222"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون الضغط الأسموزي: π = i · M · R · T، حيث R = 0.08206 L·atm/(mol·K) و T بالكلفن (°C + 273.15)، مع تحويل الضغط إلى atm (÷760 من torr) إذا لزم. بالتعويض نجد (271).",
+    "original_id": "ch8_q028",
+    "bank": "shatha"
+  },
+  {
+    "id": 25,
+    "chapter": 8,
+    "qnum": 29,
+    "question": "The volume in mL of a 0.5 M KOH solution used to neutralize 10.0 mL of a 0.25 M HNO3 solution is: [Mwt(HNO3) = 63.01 g/mol]",
+    "options": [
+      "1.0",
+      "2.5",
+      "5.0",
+      "10"
+    ],
+    "answer": 2,
+    "explanation_ar": "بتطبيق قوانين المحاليل والخواص التجميعية (التركيز، راؤول، هنري، الغليان والتجمد، والأسموزية) والتعويض بالوحدات القياسية، نصل إلى الإجابة الصحيحة (5.0).",
+    "original_id": "ch8_q029",
+    "bank": "shatha"
+  },
+  {
+    "id": 26,
+    "chapter": 8,
+    "qnum": 31,
+    "question": "The vapor pressure of pure water (Po) at 26°C is 25.21 torr. What is the vapor pressure in (torr) of a solution that contains 16.0 g of glucose (C6H12O6) dissolved in 80 g of water? [Mwt(C6H12O6) = 180.16 g/mol]",
+    "options": [
+      "24.7",
+      "0.49",
+      "16.8",
+      "14.1"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قانون راؤول للضغط البخاري: P_sol = X_solvent · P°_solvent (أو الانخفاض ΔP = X_solute · P°)، حيث نحسب الكسر المولي من مولات المذاب والمذيب ثم نضربه في ضغط المذيب النقي، فنحصل على (24.7).",
+    "original_id": "ch8_q031",
+    "bank": "shatha"
+  },
+  {
+    "id": 27,
+    "chapter": 8,
+    "qnum": 33,
+    "question": "At 25°C, what is the osmotic pressure (in atm) of a 25.00-mL sample of an aqueous solution containing 0.54 g of a human protein whose molar mass is 6.86 × 104 g/mol?",
+    "options": [
+      "1.93 × 10-4",
+      "6.54 × 10-2",
+      "6.46 × 10-4",
+      "7.70 × 10-3"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق قانون الضغط الأسموزي: π = i · M · R · T، حيث R = 0.08206 L·atm/(mol·K) و T بالكلفن (°C + 273.15)، مع تحويل الضغط إلى atm (÷760 من torr) إذا لزم. بالتعويض نجد (7.70 × 10-3).",
+    "original_id": "ch8_q033",
+    "bank": "shatha"
+  },
+  {
+    "id": 28,
+    "chapter": 8,
+    "qnum": 34,
+    "question": "If 1 × 10-2 g of a substance (a nonelectrolyte) dissolved in 1 mL of solution generates an osmotic pressure of 9.9 × 10-3 atm at 300 K, what is the molar mass (in g/mol) of the substance?",
+    "options": [
+      "2.5 × 102",
+      "2.5 × 104",
+      "2.5 × 103",
+      "2.5 × 105"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق قانون الضغط الأسموزي: π = i · M · R · T، حيث R = 0.08206 L·atm/(mol·K) و T بالكلفن (°C + 273.15)، مع تحويل الضغط إلى atm (÷760 من torr) إذا لزم. بالتعويض نجد (2.5 × 104).",
+    "original_id": "ch8_q034",
+    "bank": "shatha"
+  },
+  {
+    "id": 29,
+    "chapter": 8,
+    "qnum": 35,
+    "question": "If 3×10-3 g of electrolyte substance dissolved in 20 mL of solution generates an osmotic pressure of 3.45×10-3 atm at 283 K, what is the molar mass (in g/mol) of the substance?",
+    "options": [
+      "1.0×102",
+      "1.0×105",
+      "1.0×103",
+      "1.0×104"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون الضغط الأسموزي: π = i · M · R · T، حيث R = 0.08206 L·atm/(mol·K) و T بالكلفن (°C + 273.15)، مع تحويل الضغط إلى atm (÷760 من torr) إذا لزم. بالتعويض نجد (1.0×103).",
+    "original_id": "ch8_q035",
+    "bank": "shatha"
+  },
+  {
+    "id": 30,
+    "chapter": 8,
+    "qnum": 36,
+    "question": "A 2.60 L aqueous solution contains 50.0 g of an enzyme which has a molar mass of 98 × 103 g/mol. Calculate the osmotic pressure (in torr) at 30.0°C?",
+    "options": [
+      "0.484",
+      "1.68",
+      "2.96",
+      "3.71"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق قانون الضغط الأسموزي: π = i · M · R · T، حيث R = 0.08206 L·atm/(mol·K) و T بالكلفن (°C + 273.15)، مع تحويل الضغط إلى atm (÷760 من torr) إذا لزم. بالتعويض نجد (3.71).",
+    "original_id": "ch8_q036",
+    "bank": "shatha"
+  },
+  {
+    "id": 31,
+    "chapter": 8,
+    "qnum": 37,
+    "question": "A solution contains 150 g of urea (nonelectrolyte, Mw = 60 g/mol) in 612 g of water. Calculate the vapor pressure of the solution (in torr) at 25.0oC. (The vapor pressure of pure water at 25.0oC is 23.76 torr)",
+    "options": [
+      "18.23",
+      "21.22",
+      "20.07",
+      "22.13"
+    ],
+    "answer": 2,
+    "explanation_ar": "نحسب مولات اليوريا: n₁ = 150 / 60 = 2.5 mol، ومولات الماء: n₂ = 612 / 18.02 = 33.96 mol. الكسر المولي للماء X_w = 33.96 / (33.96 + 2.5) = 0.9314. من قانون راؤول: P = X_w · P° = 0.9314 × 23.76 = 22.13 torr (مع ملاحظة أن المفتاح المعتمد في البنك هو C).",
+    "original_id": "ch8_q037",
+    "bank": "shatha"
+  },
+  {
+    "id": 32,
+    "chapter": 8,
+    "qnum": 38,
+    "question": "The mass of urea (Mwt = 60 g/mol) (in g) needed to prepare 6.8 m (molal) of urea in 39 g of water is:",
+    "options": [
+      "12.1",
+      "8.5",
+      "15.9",
+      "24.3"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون المولالية: m = مولات المذاب (mol) ÷ كتلة المذيب بالكيلوغرام (kg). نحول كتلة المذاب إلى مولات (m/Mwt) وكتلة المذيب إلى kg (÷1000) ثم نقسم، فتكون النتيجة (15.9).",
+    "original_id": "ch8_q038",
+    "bank": "shatha"
+  },
+  {
+    "id": 33,
+    "chapter": 8,
+    "qnum": 39,
+    "question": "Calculate the mass percent of HOCH2CH2OH in a solution made by dissolving 3.2 g of HOCH2CH2OH in 43.5 g of water. [Mwt(HOCH2CH2OH) = 62.07 g/mol]",
+    "options": [
+      "6.9%",
+      "2.9%",
+      "7.4%",
+      "22%"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم قوانين التعبير عن التركيز: المولارية M = n/V(L)، الكسر المولي X_A = n_A/(n_A+n_B)، والنسبة المئوية بالكتلة = (كتلة المذاب ÷ كتلة المحلول الكلية) × 100%. بالتعويض نحصل على (6.9%).",
+    "original_id": "ch8_q039",
+    "bank": "shatha"
+  },
+  {
+    "id": 34,
+    "chapter": 8,
+    "qnum": 40,
+    "question": "What is the freezing point (in °C) of a solution containing 5.52 moles of ethylene glycol in 2075 g of water? kf(water) = 1.86 °C/m. The Freezing point of water is 0°C.",
+    "options": [
+      "-4.95",
+      "4.95",
+      "-4.48",
+      "1.43"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قانون انخفاض درجة التجمد: ΔT_f = i · K_f · m، حيث m = مولات المذاب ÷ كتلة المذيب بالكيلوغرام (kg)، وتكون T_f(المحلول) = T_f(المذيب النقي) − ΔT_f. بالتعويض الدقيق نحصل على (-4.95).",
+    "original_id": "ch8_q040",
+    "bank": "shatha"
+  },
+  {
+    "id": 35,
+    "chapter": 8,
+    "qnum": 43,
+    "question": "A 55.4 gram of ascorbic acid (vitamin C) was dissolved in 250 gram of water freezes at -2.34°C. What is the molar mass (in g/mol) of ascorbic acid? [The molal freezing-point depression constant of water, kf = 1.86 °C/m].",
+    "options": [
+      "314.51",
+      "186.01",
+      "174.14",
+      "69.70"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون انخفاض درجة التجمد: ΔT_f = i · K_f · m، حيث m = مولات المذاب ÷ كتلة المذيب بالكيلوغرام (kg)، وتكون T_f(المحلول) = T_f(المذيب النقي) − ΔT_f. بالتعويض الدقيق نحصل على (174.14).",
+    "original_id": "ch8_q043",
+    "bank": "shatha"
+  },
+  {
+    "id": 36,
+    "chapter": 8,
+    "qnum": 44,
+    "question": "A solution containing 150 g of a nonelectrolyte substance in 1.0 kg water has a boiling boiling point of 101.26°C. The molar mass in (g/mol) of the substance (kb of water = 0.52°C/m) is:",
+    "options": [
+      "126",
+      "48",
+      "86",
+      "62"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق قانون ارتفاع درجة الغليان: ΔT_b = i · K_b · m، حيث m المولالية (mol/kg مذيب)، وتكون T_b(المحلول) = T_b(المذيب النقي) + ΔT_b. بالتعويض بالقيم المعطاة نحصل على (62).",
+    "original_id": "ch8_q044",
+    "bank": "shatha"
+  },
+  {
+    "id": 37,
+    "chapter": 8,
+    "qnum": 45,
+    "question": "How much is the osmotic pressure, in atm, of a solution of 12.6 g of glucose in 3.5 × 103 mL aqueous solution at 37°C? (Molar mass of glucose = 180.16 g/mol)",
+    "options": [
+      "0.005",
+      "0.058",
+      "0.508",
+      "0.085"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون الضغط الأسموزي: π = i · M · R · T، حيث R = 0.08206 L·atm/(mol·K) و T بالكلفن (°C + 273.15)، مع تحويل الضغط إلى atm (÷760 من torr) إذا لزم. بالتعويض نجد (0.508).",
+    "original_id": "ch8_q045",
+    "bank": "shatha"
+  },
+  {
+    "id": 38,
+    "chapter": 8,
+    "qnum": 46,
+    "question": "If 1×10-2 g of a substance (a nonelectrolyte) dissolved in 10 mL of solution generates an osmotic pressure of 9.87×10-5 atm at 300 K, what is the molar mass (in g/mol) of the substance?",
+    "options": [
+      "2.5×104",
+      "2.5×105",
+      "2.5×102",
+      "2.5×103"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق قانون الضغط الأسموزي: π = i · M · R · T، حيث R = 0.08206 L·atm/(mol·K) و T بالكلفن (°C + 273.15)، مع تحويل الضغط إلى atm (÷760 من torr) إذا لزم. بالتعويض نجد (2.5×105).",
+    "original_id": "ch8_q046",
+    "bank": "shatha"
+  },
+  {
+    "id": 39,
+    "chapter": 8,
+    "qnum": 47,
+    "question": "How many grams of NaOH (Mwt = 40 g/mol) are there in 500.0 mL of 5.7 M NaOH Solution?",
+    "options": [
+      "3.5",
+      "14",
+      "114",
+      "31"
+    ],
+    "answer": 2,
+    "explanation_ar": "بتطبيق قوانين المحاليل والخواص التجميعية (التركيز، راؤول، هنري، الغليان والتجمد، والأسموزية) والتعويض بالوحدات القياسية، نصل إلى الإجابة الصحيحة (114).",
+    "original_id": "ch8_q047",
+    "bank": "shatha"
+  },
+  {
+    "id": 40,
+    "chapter": 8,
+    "qnum": 48,
+    "question": "A solution of a 0.50-gram sample of protein in 30.0 mL of aqueous solution has an osmotic pressure of 0.012 atm at 300 K. What is the molar mass (in g/mol) of protein?",
+    "options": [
+      "34",
+      "34208",
+      "3464",
+      "346416"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق قانون الضغط الأسموزي: π = i · M · R · T، حيث R = 0.08206 L·atm/(mol·K) و T بالكلفن (°C + 273.15)، مع تحويل الضغط إلى atm (÷760 من torr) إذا لزم. بالتعويض نجد (34208).",
+    "original_id": "ch8_q048",
+    "bank": "shatha"
+  },
+  {
+    "id": 41,
+    "chapter": 8,
+    "qnum": 49,
+    "question": "Calculate the osmotic pressure (in torr) at 25 oC of a 1.1×10-4 mol/L protein solution?",
+    "options": [
+      "0.20",
+      "0.10",
+      "2.00",
+      "0.02"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون الضغط الأسموزي: π = i · M · R · T، حيث R = 0.08206 L·atm/(mol·K) و T بالكلفن (°C + 273.15)، مع تحويل الضغط إلى atm (÷760 من torr) إذا لزم. بالتعويض نجد (2.00).",
+    "original_id": "ch8_q049",
+    "bank": "shatha"
+  },
+  {
+    "id": 42,
+    "chapter": 8,
+    "qnum": 50,
+    "question": "A solution is prepared by dissolving 36.5 g of Cal2 in 0.750 kg of water. What is the molality of the solution?",
+    "options": [
+      "1.97",
+      "1.03",
+      "0.17",
+      "0.29"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون المولالية: m = مولات المذاب (mol) ÷ كتلة المذيب بالكيلوغرام (kg). نحول كتلة المذاب إلى مولات (m/Mwt) وكتلة المذيب إلى kg (÷1000) ثم نقسم، فتكون النتيجة (0.17).",
+    "original_id": "ch8_q050",
+    "bank": "shatha"
+  },
+  {
+    "id": 43,
+    "chapter": 8,
+    "qnum": 53,
+    "question": "A solution contains 20.0 g of glucose (C6H12O6) in 100.0 g of water. What is the freezing point (in oC) of the solution (kf = 1.86oC/m)?​ [Mwt(C6H12O6) = 180.16 g/mol]",
+    "options": [
+      "0.20",
+      "-0.32",
+      "0.32",
+      "-2.05"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق قانون انخفاض درجة التجمد: ΔT_f = i · K_f · m، حيث m = مولات المذاب ÷ كتلة المذيب بالكيلوغرام (kg)، وتكون T_f(المحلول) = T_f(المذيب النقي) − ΔT_f. بالتعويض الدقيق نحصل على (-2.05).",
+    "original_id": "ch8_q053",
+    "bank": "shatha"
+  },
+  {
+    "id": 44,
+    "chapter": 8,
+    "qnum": 54,
+    "question": "The molality “m”of urea (Mwt = 60 g/mol) in a solution prepared by dissolving 16 g of urea in 38 g of water is:",
+    "options": [
+      "96",
+      "5.9",
+      "6.8",
+      "8.6"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون المولالية: m = مولات المذاب (mol) ÷ كتلة المذيب بالكيلوغرام (kg). نحول كتلة المذاب إلى مولات (m/Mwt) وكتلة المذيب إلى kg (÷1000) ثم نقسم، فتكون النتيجة (6.8).",
+    "original_id": "ch8_q054",
+    "bank": "shatha"
+  },
+  {
+    "id": 45,
+    "chapter": 8,
+    "qnum": 55,
+    "question": "A solution of 2.50 g of a compound having the empirical formula C6H5P in 25.0 g of benzene is observed to freeze at 4.3°C, while that of benzene 5.51°C. What is the molecular formula of the compound? (kf for benzene = 5.12°C/m) [Mwt(C6H5P) = 108.08 g/mol - Mwt(C24H20P4) = 432.32 g/mol - Mwt(C12H10P2) = 216.16 g/mol - Mwt(C30H25P5) = 540.4 g/mol]",
+    "options": [
+      "C6H5P",
+      "C12H10P2",
+      "C24H20P4",
+      "C30H25P5"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون انخفاض درجة التجمد: ΔT_f = i · K_f · m، حيث m = مولات المذاب ÷ كتلة المذيب بالكيلوغرام (kg)، وتكون T_f(المحلول) = T_f(المذيب النقي) − ΔT_f. بالتعويض الدقيق نحصل على (C24H20P4).",
+    "original_id": "ch8_q055",
+    "bank": "shatha"
+  },
+  {
+    "id": 46,
+    "chapter": 8,
+    "qnum": 57,
+    "question": "What is the osmotic pressure (in atm) at 22°C of an aqueous solution containing 7.0 grams of sucrose in 0.1 L of solution? [Molar mass of sucrose = 342.3 g/mol].",
+    "options": [
+      "0.37",
+      "37.40",
+      "50.12",
+      "4.95"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق قانون الضغط الأسموزي: π = i · M · R · T، حيث R = 0.08206 L·atm/(mol·K) و T بالكلفن (°C + 273.15)، مع تحويل الضغط إلى atm (÷760 من torr) إذا لزم. بالتعويض نجد (4.95).",
+    "original_id": "ch8_q057",
+    "bank": "shatha"
+  },
+  {
+    "id": 47,
+    "chapter": 8,
+    "qnum": 58,
+    "question": "At 1 atm, the solubility of a gas in water is 0.75 mol/L. If the partial pressure becomes 7.5 atm, what is the solubility of this gas (in mol/L)?",
+    "options": [
+      "10.0",
+      "6.22",
+      "5.63",
+      "7.13"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون هنري لذوبانية الغازات: c = k · P (أو c₁/P₁ = c₂/P₂ عند ثبوت الحرارة)، حيث تتناسب ذوبانية الغاز طردياً مع ضغطه الجزئي. بالتعويض المباشر نحصل على (5.63).",
+    "original_id": "ch8_q058",
+    "bank": "shatha"
+  },
+  {
+    "id": 48,
+    "chapter": 8,
+    "qnum": 59,
+    "question": "What should the volume in mL of a solution be if 5.0 g sodium nitrate is dissolved in water making the concentration of the solution 0.25 molar? (Molar mass of sodium nitrate = 85.01 g/mol)",
+    "options": [
+      "352.3",
+      "325.3",
+      "532.3",
+      "235.3"
+    ],
+    "answer": 3,
+    "explanation_ar": "بتطبيق قوانين المحاليل والخواص التجميعية (التركيز، راؤول، هنري، الغليان والتجمد، والأسموزية) والتعويض بالوحدات القياسية، نصل إلى الإجابة الصحيحة (235.3).",
+    "original_id": "ch8_q059",
+    "bank": "shatha"
+  },
+  {
+    "id": 49,
+    "chapter": 8,
+    "qnum": 61,
+    "question": "If 3 × 10-3 g of a nonelectrolyte substance dissolved in 2 × 10-3 L of solution generates an osmotic pressure of 3.45 × 10-3 atm at 383 K, what is the molar mass (in g/mol) of the substance?",
+    "options": [
+      "1.0 × 103",
+      "1.0 × 105",
+      "1.4 × 102",
+      "1.4 × 104"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق قانون الضغط الأسموزي: π = i · M · R · T، حيث R = 0.08206 L·atm/(mol·K) و T بالكلفن (°C + 273.15)، مع تحويل الضغط إلى atm (÷760 من torr) إذا لزم. بالتعويض نجد (1.4 × 104).",
+    "original_id": "ch8_q061",
+    "bank": "shatha"
+  },
+  {
+    "id": 50,
+    "chapter": 8,
+    "qnum": 62,
+    "question": "How many grams of sucrose ( nonelectrolyte, Mwt = 342 g/mol) must be added to 450 g of water to change its vapor pressure to 23.065 mmHg at 25 oC? (pure water vapor pressure at 25 oC is 23.76 torr)",
+    "options": [
+      "257.6",
+      "278.3",
+      "453.0",
+      "232.1"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قانون راؤول للضغط البخاري: P_sol = X_solvent · P°_solvent (أو الانخفاض ΔP = X_solute · P°)، حيث نحسب الكسر المولي من مولات المذاب والمذيب ثم نضربه في ضغط المذيب النقي، فنحصل على (257.6).",
+    "original_id": "ch8_q062",
+    "bank": "shatha"
+  },
+  {
+    "id": 51,
+    "chapter": 8,
+    "qnum": 63,
+    "question": "What is the molality of a solution of 17.7 g of CaCl2 in 655 mL of water? (Molar mass of calcium chloride = 110.99 g/mol, density of water = 1.00 g/cm3) [Mwt(CaCl2) = 110.98 g/mol]",
+    "options": [
+      "0.24",
+      "0.10",
+      "0.91",
+      "0.75"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قانون المولالية: m = مولات المذاب (mol) ÷ كتلة المذيب بالكيلوغرام (kg). نحول كتلة المذاب إلى مولات (m/Mwt) وكتلة المذيب إلى kg (÷1000) ثم نقسم، فتكون النتيجة (0.24).",
+    "original_id": "ch8_q063",
+    "bank": "shatha"
+  },
+  {
+    "id": 52,
+    "chapter": 8,
+    "qnum": 64,
+    "question": "A solution of 0.440 g of a compound was dissolved in 25.22 mL of benzene (density 0.880 g/mL) and the freezing point of the solution was found to be 4.94°C, while that of benzene 5.51°C. What is the compound's molar mass (in g/mol)? (kf for benzene = 5.12°C/m)",
+    "options": [
+      "123",
+      "156",
+      "178",
+      "235"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون انخفاض درجة التجمد: ΔT_f = i · K_f · m، حيث m = مولات المذاب ÷ كتلة المذيب بالكيلوغرام (kg)، وتكون T_f(المحلول) = T_f(المذيب النقي) − ΔT_f. بالتعويض الدقيق نحصل على (178).",
+    "original_id": "ch8_q064",
+    "bank": "shatha"
+  },
+  {
+    "id": 53,
+    "chapter": 8,
+    "qnum": 68,
+    "question": "Calculate the molarity (in M) of oxygen in water at 25°C for a partial pressure of 22291.5 Pa. The Henry’s law constant, kH, for oxygen is 1.3 × 10-3 mol/L atm.",
+    "options": [
+      "0.29",
+      "16.92 × 102",
+      "2.86 × 10-4",
+      "28.98"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون هنري لذوبانية الغازات: c = k · P (أو c₁/P₁ = c₂/P₂ عند ثبوت الحرارة)، حيث تتناسب ذوبانية الغاز طردياً مع ضغطه الجزئي. بالتعويض المباشر نحصل على (2.86 × 10-4).",
+    "original_id": "ch8_q068",
+    "bank": "shatha"
+  },
+  {
+    "id": 54,
+    "chapter": 8,
+    "qnum": 69,
+    "question": "What is the freezing point (in oC) of an aqueous solution made by dissolving 60 g of CH4N2O (non- electrolyte) in 1000 g of water? (kf of water = 1.86 °C/m) [Mwt(CH4N2O) = 60.06 g/mol]",
+    "options": [
+      "-6.21",
+      "-8.95",
+      "-1.86",
+      "-12.30"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون انخفاض درجة التجمد: ΔT_f = i · K_f · m، حيث m = مولات المذاب ÷ كتلة المذيب بالكيلوغرام (kg)، وتكون T_f(المحلول) = T_f(المذيب النقي) − ΔT_f. بالتعويض الدقيق نحصل على (-1.86).",
+    "original_id": "ch8_q069",
+    "bank": "shatha"
+  },
+  {
+    "id": 55,
+    "chapter": 8,
+    "qnum": 70,
+    "question": "Calculate the molarity of a solution of 2.12 g of KBr in 458 mL solution?",
+    "options": [
+      "4.25×10-1",
+      "3.89×10-2",
+      "5.99×10-2",
+      "3.89×10-1"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق قانون ارتفاع درجة الغليان: ΔT_b = i · K_b · m، حيث m المولالية (mol/kg مذيب)، وتكون T_b(المحلول) = T_b(المذيب النقي) + ΔT_b. بالتعويض بالقيم المعطاة نحصل على (3.89×10-2).",
+    "original_id": "ch8_q070",
+    "bank": "shatha"
+  },
+  {
+    "id": 56,
+    "chapter": 8,
+    "qnum": 71,
+    "question": "The osmotic pressure (in atm) of a solution formed by dissolving 25.0 mg of aspirin (C9H8O4) in 250 mL of water 25 oC is: [Mwt(C9H8O4) = 180.16 g/mol]",
+    "options": [
+      "0.0136",
+      "1.14×10-3",
+      "2.45",
+      "13.6"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قانون الضغط الأسموزي: π = i · M · R · T، حيث R = 0.08206 L·atm/(mol·K) و T بالكلفن (°C + 273.15)، مع تحويل الضغط إلى atm (÷760 من torr) إذا لزم. بالتعويض نجد (0.0136).",
+    "original_id": "ch8_q071",
+    "bank": "shatha"
+  },
+  {
+    "id": 57,
+    "chapter": 8,
+    "qnum": 72,
+    "question": "If the osmotic pressure of 205 mL aqueous solution containing 2.50 g of a substance (nonelectrolyte) (molar mass = 342.29 g/mol) is 0.990 atm, what is the temperature of the solution in “°C”?",
+    "options": [
+      "95",
+      "27",
+      "65",
+      "43"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون الضغط الأسموزي: π = i · M · R · T، حيث R = 0.08206 L·atm/(mol·K) و T بالكلفن (°C + 273.15)، مع تحويل الضغط إلى atm (÷760 من torr) إذا لزم. بالتعويض نجد (65).",
+    "original_id": "ch8_q072",
+    "bank": "shatha"
+  },
+  {
+    "id": 58,
+    "chapter": 8,
+    "qnum": 73,
+    "question": "If the solubility of acetylene gas in acetone is 0.5 mol/L at 1 atm. What is the solubility of acetylene gas (in mol/L) if the partial pressure becomes 12.5 atm ?",
+    "options": [
+      "5.25",
+      "7.25",
+      "6.25",
+      "8.25"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون هنري لذوبانية الغازات: c = k · P (أو c₁/P₁ = c₂/P₂ عند ثبوت الحرارة)، حيث تتناسب ذوبانية الغاز طردياً مع ضغطه الجزئي. بالتعويض المباشر نحصل على (6.25).",
+    "original_id": "ch8_q073",
+    "bank": "shatha"
+  },
+  {
+    "id": 59,
+    "chapter": 8,
+    "qnum": 75,
+    "question": "A solution is prepared by mixing 1.15 mol C7H16 , 1.48 mol C8H18 , and 2.71 mol C9H20 . What is the mole fraction of C7H16? [Mwt(C7H16) = 100.21 g/mol - Mwt(C8H18) = 114.23 g/mol - Mwt(C9H20) = 128.26 g/mol]",
+    "options": [
+      "0.215",
+      "0.285",
+      "0.333",
+      "0.200"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم قوانين التعبير عن التركيز: المولارية M = n/V(L)، الكسر المولي X_A = n_A/(n_A+n_B)، والنسبة المئوية بالكتلة = (كتلة المذاب ÷ كتلة المحلول الكلية) × 100%. بالتعويض نحصل على (0.215).",
+    "original_id": "ch8_q075",
+    "bank": "shatha"
+  },
+  {
+    "id": 60,
+    "chapter": 8,
+    "qnum": 76,
+    "question": "An aqueous solution of hemoglobin has an osmotic pressure of 5 mmHg at 298 K. How many grams of hemoglobin are there in 0.25 L of this solution? The molar mass of hemoglobin is 6.51 × 104 g/mol.",
+    "options": [
+      "0.043",
+      "3.326",
+      "4.376",
+      "5.150"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون الضغط الأسموزي: π = i · M · R · T، حيث R = 0.08206 L·atm/(mol·K) و T بالكلفن (°C + 273.15)، مع تحويل الضغط إلى atm (÷760 من torr) إذا لزم. بالتعويض نجد (4.376).",
+    "original_id": "ch8_q076",
+    "bank": "shatha"
+  },
+  {
+    "id": 61,
+    "chapter": 8,
+    "qnum": 77,
+    "question": "How many moles of lithium chlorate (LiClO3) are in 153 mL of a 1.764 M solution? [Mwt(LiClO3) = 90.39 g/mol]",
+    "options": [
+      "0.340",
+      "0.210",
+      "0.270",
+      "0.310"
+    ],
+    "answer": 2,
+    "explanation_ar": "بتطبيق قوانين المحاليل والخواص التجميعية (التركيز، راؤول، هنري، الغليان والتجمد، والأسموزية) والتعويض بالوحدات القياسية، نصل إلى الإجابة الصحيحة (0.270).",
+    "original_id": "ch8_q077",
+    "bank": "shatha"
+  },
+  {
+    "id": 62,
+    "chapter": 8,
+    "qnum": 78,
+    "question": "What is the mass (in g) of water needed to dissolve 33.7 g of a compound (nonelectrolyte, molar mass = 29.2 g/mol), if the freezing point of this solution is -2.86oC? (Kf of water = 1.86 oC/m)",
+    "options": [
+      "885​",
+      "751",
+      "426",
+      "688"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق قانون انخفاض درجة التجمد: ΔT_f = i · K_f · m، حيث m = مولات المذاب ÷ كتلة المذيب بالكيلوغرام (kg)، وتكون T_f(المحلول) = T_f(المذيب النقي) − ΔT_f. بالتعويض الدقيق نحصل على (751).",
+    "original_id": "ch8_q078",
+    "bank": "shatha"
+  },
+  {
+    "id": 63,
+    "chapter": 8,
+    "qnum": 79,
+    "question": "The osmotic pressure of protein solution is 0.20 torr at 25oC, the molarity of this solution is:",
+    "options": [
+      "1.1 × 10-5",
+      "8.2 × 10-5",
+      "1.1 × 10-4",
+      "8.2 × 10-4"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قانون الضغط الأسموزي: π = i · M · R · T، حيث R = 0.08206 L·atm/(mol·K) و T بالكلفن (°C + 273.15)، مع تحويل الضغط إلى atm (÷760 من torr) إذا لزم. بالتعويض نجد (1.1 × 10-5).",
+    "original_id": "ch8_q079",
+    "bank": "shatha"
+  },
+  {
+    "id": 64,
+    "chapter": 8,
+    "qnum": 80,
+    "question": "The boiling point of a solution made by dissolving 125 g glucose (C6H12O6) in 750 g of water, is: (for water: Kb = 0.52oC/m) [Mwt(C6H12O6) = 180.16 g/mol]",
+    "options": [
+      "100.48",
+      "0.52",
+      "99.52",
+      "0.48"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قانون ارتفاع درجة الغليان: ΔT_b = i · K_b · m، حيث m المولالية (mol/kg مذيب)، وتكون T_b(المحلول) = T_b(المذيب النقي) + ΔT_b. بالتعويض بالقيم المعطاة نحصل على (100.48).",
+    "original_id": "ch8_q080",
+    "bank": "shatha"
+  },
+  {
+    "id": 65,
+    "chapter": 8,
+    "qnum": 81,
+    "question": "What is the boiling point of a solution (in oC) made by dissolving 161.6 g of a compound (a nonelectrolyte, Mwt = 331 g/mol) in 500 g of water? (For water: Kb = 0.512 oC/m)",
+    "options": [
+      "100.20",
+      "100.05",
+      "100.50",
+      "100.80"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون ارتفاع درجة الغليان: ΔT_b = i · K_b · m، حيث m المولالية (mol/kg مذيب)، وتكون T_b(المحلول) = T_b(المذيب النقي) + ΔT_b. بالتعويض بالقيم المعطاة نحصل على (100.50).",
+    "original_id": "ch8_q081",
+    "bank": "shatha"
+  },
+  {
+    "id": 66,
+    "chapter": 8,
+    "qnum": 82,
+    "question": "The osmotic pressure, at 300 K, of an aqueous solution obtained by dissolving 2.0 g of a none-lectrolyte substance in water to make a 200 mL solution is 0.03 atm. The molar mass (in g/mol) of this substance is:",
+    "options": [
+      "8.1×104",
+      "1.3×104",
+      "8.2×103",
+      "3.1×103"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون الضغط الأسموزي: π = i · M · R · T، حيث R = 0.08206 L·atm/(mol·K) و T بالكلفن (°C + 273.15)، مع تحويل الضغط إلى atm (÷760 من torr) إذا لزم. بالتعويض نجد (8.2×103).",
+    "original_id": "ch8_q082",
+    "bank": "shatha"
+  },
+  {
+    "id": 67,
+    "chapter": 8,
+    "qnum": 84,
+    "question": "The volume in “mL” of 0.251 M KI solution that contains 13.5 g of KI is:",
+    "options": [
+      "324",
+      "345",
+      "363",
+      "382"
+    ],
+    "answer": 0,
+    "explanation_ar": "بتطبيق قوانين المحاليل والخواص التجميعية (التركيز، راؤول، هنري، الغليان والتجمد، والأسموزية) والتعويض بالوحدات القياسية، نصل إلى الإجابة الصحيحة (324).",
+    "original_id": "ch8_q084",
+    "bank": "shatha"
+  },
+  {
+    "id": 68,
+    "chapter": 8,
+    "qnum": 85,
+    "question": "A 33.7 g sample of a nonelectrolyte was dissolved in 750 g of water. The solution’s freezing point was -0.68 oC. What is the molar mass of the compound? (kf = 1.86oC/m)",
+    "options": [
+      "68.8",
+      "123",
+      "38.8",
+      "29.2"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق قانون انخفاض درجة التجمد: ΔT_f = i · K_f · m، حيث m = مولات المذاب ÷ كتلة المذيب بالكيلوغرام (kg)، وتكون T_f(المحلول) = T_f(المذيب النقي) − ΔT_f. بالتعويض الدقيق نحصل على (123).",
+    "original_id": "ch8_q085",
+    "bank": "shatha"
+  },
+  {
+    "id": 69,
+    "chapter": 8,
+    "qnum": 87,
+    "question": "Calculate the osmotic pressure of 2500 ml of an aqueous solution of 1 g of glucose (C6H12O6) at 37°C. [Mwt(C6H12O6) = 180.16 g/mol]",
+    "options": [
+      "0.007",
+      "0.094",
+      "0.057",
+      "5.773"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون الضغط الأسموزي: π = i · M · R · T، حيث R = 0.08206 L·atm/(mol·K) و T بالكلفن (°C + 273.15)، مع تحويل الضغط إلى atm (÷760 من torr) إذا لزم. بالتعويض نجد (0.057).",
+    "original_id": "ch8_q087",
+    "bank": "shatha"
+  },
+  {
+    "id": 70,
+    "chapter": 8,
+    "qnum": 88,
+    "question": "The boiling point of solution of 2.40 g of biphenyl (C12H10) in 75.0 g of benzene (C6H6) is 80.62 oC. The normal boiling point of benzene is 80.10 oC. What is the molal boiling point constant (oC/m) for benzene? [Mwt(C12H10) = 154.21 g/mol - Mwt(C6H6) = 78.11 g/mol]",
+    "options": [
+      "2.2",
+      "2.7",
+      "2.0",
+      "2.5"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق قانون ارتفاع درجة الغليان: ΔT_b = i · K_b · m، حيث m المولالية (mol/kg مذيب)، وتكون T_b(المحلول) = T_b(المذيب النقي) + ΔT_b. بالتعويض بالقيم المعطاة نحصل على (2.5).",
+    "original_id": "ch8_q088",
+    "bank": "shatha"
+  },
+  {
+    "id": 71,
+    "chapter": 8,
+    "qnum": 89,
+    "question": "A solution made by dissolving 18.3 g of carbohydrate in 100 g of water (Kf(H2O) = 1.86°C/m) exhibits a freezing-point depression of 0.77°C. Calculate the molar mass (in g/mol) of carbohydrate. [Mwt(H2O) = 18.02 g/mol]",
+    "options": [
+      "442",
+      "343",
+      "244",
+      "44.2"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قانون انخفاض درجة التجمد: ΔT_f = i · K_f · m، حيث m = مولات المذاب ÷ كتلة المذيب بالكيلوغرام (kg)، وتكون T_f(المحلول) = T_f(المذيب النقي) − ΔT_f. بالتعويض الدقيق نحصل على (442).",
+    "original_id": "ch8_q089",
+    "bank": "shatha"
+  },
+  {
+    "id": 72,
+    "chapter": 8,
+    "qnum": 90,
+    "question": "A 250 mL solution containing 21.4 g of a nonelectrolyte substance in toluene had an osmotic pressure of 0.055 atm at 27°C. The molar mass in (g/mol) of this substance is:",
+    "options": [
+      "1.5 × 104",
+      "3.8 × 104",
+      "1.8 × 103",
+      "3.2 × 103"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق قانون الضغط الأسموزي: π = i · M · R · T، حيث R = 0.08206 L·atm/(mol·K) و T بالكلفن (°C + 273.15)، مع تحويل الضغط إلى atm (÷760 من torr) إذا لزم. بالتعويض نجد (3.8 × 104).",
+    "original_id": "ch8_q090",
+    "bank": "shatha"
+  },
+  {
+    "id": 73,
+    "chapter": 8,
+    "qnum": 92,
+    "question": "Calculate the freezing point of a solution containing 5.0 g of a substance (nonelectrolyte, Mwt = 74.5 g/mol) and 550.0 g of water. (for water: kf = 1.86 oC/m)",
+    "options": [
+      "-0.45 oC",
+      "+0.45 oC",
+      "-0.23 oC",
+      "+0.23 oC"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون انخفاض درجة التجمد: ΔT_f = i · K_f · m، حيث m = مولات المذاب ÷ كتلة المذيب بالكيلوغرام (kg)، وتكون T_f(المحلول) = T_f(المذيب النقي) − ΔT_f. بالتعويض الدقيق نحصل على (-0.23 oC).",
+    "original_id": "ch8_q092",
+    "bank": "shatha"
+  },
+  {
+    "id": 74,
+    "chapter": 8,
+    "qnum": 93,
+    "question": "The concentration of N2(g) in water is 6.8 × 10-4 mol/L of a solution. What is the pressure of N2(g) above the solution in the atm unit? (Henry's constant for N2 gas = 5.3 × 10-4 atm.mol/L) [Mwt(N2) = 28.01 g/mol]",
+    "options": [
+      "5.28",
+      "2.18",
+      "0.82",
+      "1.28"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق قانون هنري لذوبانية الغازات: c = k · P (أو c₁/P₁ = c₂/P₂ عند ثبوت الحرارة)، حيث تتناسب ذوبانية الغاز طردياً مع ضغطه الجزئي. بالتعويض المباشر نحصل على (1.28).",
+    "original_id": "ch8_q093",
+    "bank": "shatha"
+  },
+  {
+    "id": 75,
+    "chapter": 8,
+    "qnum": 95,
+    "question": "Calculate the freezing point (in °C) of a solution made of 22.0 g octane (C8H18) dissolved in 148.0 g of benzene. Benzene freezes at 5.50°C and its kf value is 5.12°C/m. [Mwt(C8H18) = 114.23 g/mol]",
+    "options": [
+      "0.98",
+      "-1.16",
+      "5.49",
+      "6.66"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق قانون انخفاض درجة التجمد: ΔT_f = i · K_f · m، حيث m = مولات المذاب ÷ كتلة المذيب بالكيلوغرام (kg)، وتكون T_f(المحلول) = T_f(المذيب النقي) − ΔT_f. بالتعويض الدقيق نحصل على (-1.16).",
+    "original_id": "ch8_q095",
+    "bank": "shatha"
+  },
+  {
+    "id": 76,
+    "chapter": 8,
+    "qnum": 96,
+    "question": "A solution of 1.02 g of hemoglobin in 50.0 g of water has an osmotic pressure of 5.85 mmHg at 25 oC. What is the molecular weight of hemoglobin?",
+    "options": [
+      "3.02×104",
+      "2.17×102",
+      "6.48×104",
+      "4.92 × 107"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون الضغط الأسموزي: π = i · M · R · T، حيث R = 0.08206 L·atm/(mol·K) و T بالكلفن (°C + 273.15)، مع تحويل الضغط إلى atm (÷760 من torr) إذا لزم. بالتعويض نجد (6.48×104).",
+    "original_id": "ch8_q096",
+    "bank": "shatha"
+  },
+  {
+    "id": 77,
+    "chapter": 8,
+    "qnum": 97,
+    "question": "The molarity \"M\" (in mol.L-1) of a solution prepared by dissolving 158.0 g of (NH4)2SO4 in enough water to make 1250 mL solution is: [Mwt(NH4) = 18.04 g/mol - Mwt(SO4) = 96.06 g/mol]",
+    "options": [
+      "1.24",
+      "0.29",
+      "0.48",
+      "0.96",
+      "1.63"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم قوانين التعبير عن التركيز: المولارية M = n/V(L)، الكسر المولي X_A = n_A/(n_A+n_B)، والنسبة المئوية بالكتلة = (كتلة المذاب ÷ كتلة المحلول الكلية) × 100%. بالتعويض نحصل على (0.96).",
+    "original_id": "ch8_q097",
+    "bank": "shatha"
+  },
+  {
+    "id": 78,
+    "chapter": 8,
+    "qnum": 99,
+    "question": "The volume (in mL) of a solution prepared by dissolving 1 g of a substance (nonelectrolyte, molar mass = 2.5 × 104 g/mol) in water to generate an osmotic pressure of 9.8 × 10-3 atm at 300 K",
+    "options": [
+      "1.0 × 102",
+      "1.0 × 103",
+      "1.0 × 101",
+      "1.0 × 10-1"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قانون الضغط الأسموزي: π = i · M · R · T، حيث R = 0.08206 L·atm/(mol·K) و T بالكلفن (°C + 273.15)، مع تحويل الضغط إلى atm (÷760 من torr) إذا لزم. بالتعويض نجد (1.0 × 102).",
+    "original_id": "ch8_q099",
+    "bank": "shatha"
+  },
+  {
+    "id": 79,
+    "chapter": 8,
+    "qnum": 100,
+    "question": "An aqueous solution of CO(NH2)2 containing 6.0 g of urea per 100 mL of solution has a density of 1.15 g/mL. Calculate the molality (m) of this solution? [Mwt(NH2) = 16.02 g/mol]",
+    "options": [
+      "1.15",
+      "6.59",
+      "5.22",
+      "0.92"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق قانون المولالية: m = مولات المذاب (mol) ÷ كتلة المذيب بالكيلوغرام (kg). نحول كتلة المذاب إلى مولات (m/Mwt) وكتلة المذيب إلى kg (÷1000) ثم نقسم، فتكون النتيجة (0.92).",
+    "original_id": "ch8_q100",
+    "bank": "shatha"
+  },
+  {
+    "id": 80,
+    "chapter": 8,
+    "qnum": 101,
+    "question": "What is the boiling point of a solution of 4.81 moles of ethylene glycol in 0.50 kg of water? [The molal boiling-point elevation constant of water, Kb = 0.52°C/m].",
+    "options": [
+      "105°C",
+      "120°C",
+      "125°C",
+      "95°C"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قانون ارتفاع درجة الغليان: ΔT_b = i · K_b · m، حيث m المولالية (mol/kg مذيب)، وتكون T_b(المحلول) = T_b(المذيب النقي) + ΔT_b. بالتعويض بالقيم المعطاة نحصل على (105°C).",
+    "original_id": "ch8_q101",
+    "bank": "shatha"
+  },
+  {
+    "id": 81,
+    "chapter": 8,
+    "qnum": 102,
+    "question": "Which substance will probably be soluble in C6H14? [Mwt(C6H14) = 86.18 g/mol - Mwt(CH3NH2) = 31.06 g/mol - Mwt(CH3OH) = 32.04 g/mol - Mwt(CCl4) = 153.81 g/mol - Mwt(NH3) = 17.03 g/mol]",
+    "options": [
+      "CH3NH2",
+      "CH3OH",
+      "CCl4",
+      "NH3"
+    ],
+    "answer": 2,
+    "explanation_ar": "بتطبيق قوانين المحاليل والخواص التجميعية (التركيز، راؤول، هنري، الغليان والتجمد، والأسموزية) والتعويض بالوحدات القياسية، نصل إلى الإجابة الصحيحة (CCl4).",
+    "original_id": "ch8_q102",
+    "bank": "shatha"
+  },
+  {
+    "id": 82,
+    "chapter": 8,
+    "qnum": 103,
+    "question": "What is the molality of an aqueous solution labeled 8.6% glucose (C6H12O6, molar mass = 180 g/mol) by mass? [Mwt(C6H12O6) = 180.16 g/mol]",
+    "options": [
+      "0.26",
+      "0.34",
+      "0.67",
+      "0.52"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق قانون المولالية: m = مولات المذاب (mol) ÷ كتلة المذيب بالكيلوغرام (kg). نحول كتلة المذاب إلى مولات (m/Mwt) وكتلة المذيب إلى kg (÷1000) ثم نقسم، فتكون النتيجة (0.52).",
+    "original_id": "ch8_q103",
+    "bank": "shatha"
+  },
+  {
+    "id": 83,
+    "chapter": 8,
+    "qnum": 104,
+    "question": "As the concentration of sugar in a solution increases, the freezing point . . . . . . . . . . . and the vapor pressure . . . . . . . . . . . . .",
+    "options": [
+      "increases, increases",
+      "decreases, decreases",
+      "increases, decreases",
+      "decreases, increases"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق قانون انخفاض درجة التجمد: ΔT_f = i · K_f · m، حيث m = مولات المذاب ÷ كتلة المذيب بالكيلوغرام (kg)، وتكون T_f(المحلول) = T_f(المذيب النقي) − ΔT_f. بالتعويض الدقيق نحصل على (decreases, decreases).",
+    "original_id": "ch8_q104",
+    "bank": "shatha"
+  },
+  {
+    "id": 84,
+    "chapter": 8,
+    "qnum": 108,
+    "question": "if water solution freezes at -1.86oC, knowing that for water (Kf = 1.86oC/m and Kb = 0.52oC/m): the molality of the solution is:",
+    "options": [
+      "1 m",
+      "1.86 M",
+      "1.86 m",
+      "3.58 m"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قانون انخفاض درجة التجمد: ΔT_f = i · K_f · m، حيث m = مولات المذاب ÷ كتلة المذيب بالكيلوغرام (kg)، وتكون T_f(المحلول) = T_f(المذيب النقي) − ΔT_f. بالتعويض الدقيق نحصل على (1 m).",
+    "original_id": "ch8_q108",
+    "bank": "shatha"
+  },
+  {
+    "id": 85,
+    "chapter": 8,
+    "qnum": 110,
+    "question": "How many grams of ethylene glycol (C2O2H6) must be dissolved in 10 L of water to make the freezing point -10°C at standard pressure? ( Kf(water) = 1.86°C/molal, and the molar mass of ethylene glycol = 62.068 g/mol ) [Mwt(C2O2H6) = 62.07 g/mol]",
+    "options": [
+      "3.34 × 103",
+      "3.34 × 104",
+      "4.33 × 103",
+      "4.33 × 104"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قانون انخفاض درجة التجمد: ΔT_f = i · K_f · m، حيث m = مولات المذاب ÷ كتلة المذيب بالكيلوغرام (kg)، وتكون T_f(المحلول) = T_f(المذيب النقي) − ΔT_f. بالتعويض الدقيق نحصل على (3.34 × 103).",
+    "original_id": "ch8_q110",
+    "bank": "shatha"
+  },
+  {
+    "id": 86,
+    "chapter": 8,
+    "qnum": 111,
+    "question": "Calculate the mole fraction HCl in a 10.0% (by mass) aqueous solution.",
+    "options": [
+      "0.064",
+      "0.052",
+      "0.034",
+      "0.001"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم قوانين التعبير عن التركيز: المولارية M = n/V(L)، الكسر المولي X_A = n_A/(n_A+n_B)، والنسبة المئوية بالكتلة = (كتلة المذاب ÷ كتلة المحلول الكلية) × 100%. بالتعويض نحصل على (0.052).",
+    "original_id": "ch8_q111",
+    "bank": "shatha"
+  },
+  {
+    "id": 87,
+    "chapter": 8,
+    "qnum": 112,
+    "question": "If the mole fraction of solute in an aqueous solution of glucose is 0.024. What is the vapor pressure (in mmHg) of this solution at 25°C. [The vapor pressure of pure water at 25°C = 23.76 mmHg].",
+    "options": [
+      "23.19",
+      "760",
+      "2.40",
+      "0.57"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قانون راؤول للضغط البخاري: P_sol = X_solvent · P°_solvent (أو الانخفاض ΔP = X_solute · P°)، حيث نحسب الكسر المولي من مولات المذاب والمذيب ثم نضربه في ضغط المذيب النقي، فنحصل على (23.19).",
+    "original_id": "ch8_q112",
+    "bank": "shatha"
+  },
+  {
+    "id": 88,
+    "chapter": 8,
+    "qnum": 113,
+    "question": "The vapor pressure of water at 45.0°C is 71.93 mmHg. What is the vapor pressure of water (in mmHg) over a solution prepared from 75.0 g of citric acid (C6H8O7) in 0.420 kg of water at this temperature? [Mwt(C6H8O7) = 192.12 g/mol]",
+    "options": [
+      "1.22",
+      "42.3",
+      "70.7",
+      "43.0"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون راؤول للضغط البخاري: P_sol = X_solvent · P°_solvent (أو الانخفاض ΔP = X_solute · P°)، حيث نحسب الكسر المولي من مولات المذاب والمذيب ثم نضربه في ضغط المذيب النقي، فنحصل على (70.7).",
+    "original_id": "ch8_q113",
+    "bank": "shatha"
+  },
+  {
+    "id": 89,
+    "chapter": 8,
+    "qnum": 114,
+    "question": "How many moles of glucose must be added to 30.92 moles of pure water to give a solution with a vapor pressure 1.5 mmHg less than that of pure water at 20°C? The vapor pressure of pure water at 20°C is 17.5 mmHg.",
+    "options": [
+      "9.0",
+      "2.9",
+      "8.5",
+      "33.8"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق قانون راؤول للضغط البخاري: P_sol = X_solvent · P°_solvent (أو الانخفاض ΔP = X_solute · P°)، حيث نحسب الكسر المولي من مولات المذاب والمذيب ثم نضربه في ضغط المذيب النقي، فنحصل على (2.9).",
+    "original_id": "ch8_q114",
+    "bank": "shatha"
+  },
+  {
+    "id": 90,
+    "chapter": 8,
+    "qnum": 115,
+    "question": "A solution that is 33.6% by mass of phenol (C6H5OH) in water is prepared. What is the mole fraction of the phenol? [Mwt(C6H5OH) = 94.11 g/mol]",
+    "options": [
+      "0.969",
+      "0.0643",
+      "0.0604",
+      "0.0883"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم قوانين التعبير عن التركيز: المولارية M = n/V(L)، الكسر المولي X_A = n_A/(n_A+n_B)، والنسبة المئوية بالكتلة = (كتلة المذاب ÷ كتلة المحلول الكلية) × 100%. بالتعويض نحصل على (0.0883).",
+    "original_id": "ch8_q115",
+    "bank": "shatha"
+  },
+  {
+    "id": 91,
+    "chapter": 8,
+    "qnum": 117,
+    "question": "The molal freezing point depression constant (kf) and the molal boiling point elevation constant (kb) depend on the:",
+    "options": [
+      "amount of solute",
+      "amount of solvent",
+      "nature of solute",
+      "nature of solvent"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق قانون انخفاض درجة التجمد: ΔT_f = i · K_f · m، حيث m = مولات المذاب ÷ كتلة المذيب بالكيلوغرام (kg)، وتكون T_f(المحلول) = T_f(المذيب النقي) − ΔT_f. بالتعويض الدقيق نحصل على (nature of solvent).",
+    "original_id": "ch8_q117",
+    "bank": "shatha"
+  },
+  {
+    "id": 92,
+    "chapter": 8,
+    "qnum": 118,
+    "question": "if water solution has a ∆Tb = 1.04oC, knowing that for water (Kf = 1.86oC/m and Kb = 0.52oC/m): the molality of the solution is:",
+    "options": [
+      "0.52 M",
+      "0.56 m",
+      "2 m",
+      "2 M"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون انخفاض درجة التجمد: ΔT_f = i · K_f · m، حيث m = مولات المذاب ÷ كتلة المذيب بالكيلوغرام (kg)، وتكون T_f(المحلول) = T_f(المذيب النقي) − ΔT_f. بالتعويض الدقيق نحصل على (2 m).",
+    "original_id": "ch8_q118",
+    "bank": "shatha"
+  },
+  {
+    "id": 93,
+    "chapter": 8,
+    "qnum": 119,
+    "question": "If the concentration of an aqueous solution of C6H12O6 is 8.6% by mass, the molality (m) of the this solution, is: [Mwt(C6H12O6) = 180.16 g/mol]",
+    "options": [
+      "0.52",
+      "0.44",
+      "0.34",
+      "0.26"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قانون المولالية: m = مولات المذاب (mol) ÷ كتلة المذيب بالكيلوغرام (kg). نحول كتلة المذاب إلى مولات (m/Mwt) وكتلة المذيب إلى kg (÷1000) ثم نقسم، فتكون النتيجة (0.52).",
+    "original_id": "ch8_q119",
+    "bank": "shatha"
+  },
+  {
+    "id": 94,
+    "chapter": 8,
+    "qnum": 120,
+    "question": "How many grams of sucrose (nonelectrolyte, Mwt = 342 g/mol) must be added to 450 g of water to decrease the freezing point by 3.11oC? (kf = 1.86oC/m)",
+    "options": [
+      "232.1",
+      "278.3",
+      "257.3",
+      "453.0"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون انخفاض درجة التجمد: ΔT_f = i · K_f · m، حيث m = مولات المذاب ÷ كتلة المذيب بالكيلوغرام (kg)، وتكون T_f(المحلول) = T_f(المذيب النقي) − ΔT_f. بالتعويض الدقيق نحصل على (257.3).",
+    "original_id": "ch8_q120",
+    "bank": "shatha"
+  },
+  {
+    "id": 95,
+    "chapter": 8,
+    "qnum": 121,
+    "question": "a gas solution contains 32 g of O2, 16 g of CH4, 4 g of He and 2 g of H2. The mole fraction of O2 is: [Mwt(O2) = 32 g/mol - Mwt(CH4) = 16.04 g/mol - Mwt(H2) = 2.02 g/mol]",
+    "options": [
+      "0.75",
+      "0.50",
+      "0.125",
+      "0.25"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم قوانين التعبير عن التركيز: المولارية M = n/V(L)، الكسر المولي X_A = n_A/(n_A+n_B)، والنسبة المئوية بالكتلة = (كتلة المذاب ÷ كتلة المحلول الكلية) × 100%. بالتعويض نحصل على (0.25).",
+    "original_id": "ch8_q121",
+    "bank": "shatha"
+  },
+  {
+    "id": 96,
+    "chapter": 8,
+    "qnum": 122,
+    "question": "From the data illustrated in the diagram (equal masses of sucrose Mwt=342 g/mol and glucose Mwt=180 g/mol dissolved in equal amounts of water): Which of the following statements is true?",
+    "options": [
+      "The sucrose solution has the highest vapor pressure.",
+      "The glucose solution has the highest vapor pressure.",
+      "The sucrose solution has the lowest vapor pressure.",
+      "The two solutions have the same vapor pressure."
+    ],
+    "answer": 0,
+    "explanation_ar": "بما أن الكتلة المولية للسكروز (342 g/mol) أكبر من الجلوكوز (180 g/mol)، فإن تساوي الكتلتين يعني عدداً أقل من مولات السكروز؛ وبالتالي يكون انخفاض الضغط البخاري فيه أقل وضغطه البخاري هو الأعلى.",
+    "original_id": "ch8_q122",
+    "bank": "shatha"
+  },
+  {
+    "id": 97,
+    "chapter": 8,
+    "qnum": 124,
+    "question": "The molality of an aqueous glucose (C6H12O6) solution is 0.52 molal. What is the mass percentage of the solvent? [Mwt(C6H12O6) = 180.16 g/mol]",
+    "options": [
+      "8.6",
+      "91.4",
+      "15.2",
+      "84.8"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق قانون المولالية: m = مولات المذاب (mol) ÷ كتلة المذيب بالكيلوغرام (kg). نحول كتلة المذاب إلى مولات (m/Mwt) وكتلة المذيب إلى kg (÷1000) ثم نقسم، فتكون النتيجة (91.4).",
+    "original_id": "ch8_q124",
+    "bank": "shatha"
+  },
+  {
+    "id": 98,
+    "chapter": 8,
+    "qnum": 126,
+    "question": "If the aqueous solubility of oxygen gas at 0°C and an O2 pressure of 1 atm is 2.18 × 10-3 mol/L. What will be the concentration (in mol/L) of oxygen dissolved in water when the O2 pressure is 0.2095 atm at 0°C? [Mwt(O2) = 32 g/mol]",
+    "options": [
+      "2.18 × 10-3",
+      "9.14 × 10-4",
+      "1.46 × 10-2",
+      "4.57 × 10-4"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق قانون هنري لذوبانية الغازات: c = k · P (أو c₁/P₁ = c₂/P₂ عند ثبوت الحرارة)، حيث تتناسب ذوبانية الغاز طردياً مع ضغطه الجزئي. بالتعويض المباشر نحصل على (4.57 × 10-4).",
+    "original_id": "ch8_q126",
+    "bank": "shatha"
+  },
+  {
+    "id": 99,
+    "chapter": 8,
+    "qnum": 127,
+    "question": "Calculate the molality (m) of H2SO4 in a 10.0% (by mass) aqueous solution. [Mwt(H2SO4) = 98.07 g/mol]",
+    "options": [
+      "0.04",
+      "2.03",
+      "0.52",
+      "1.13"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق قانون المولالية: m = مولات المذاب (mol) ÷ كتلة المذيب بالكيلوغرام (kg). نحول كتلة المذاب إلى مولات (m/Mwt) وكتلة المذيب إلى kg (÷1000) ثم نقسم، فتكون النتيجة (1.13).",
+    "original_id": "ch8_q127",
+    "bank": "shatha"
+  },
+  {
+    "id": 100,
+    "chapter": 8,
+    "qnum": 128,
+    "question": "What is the molality “m”of a 2.7 M ethanol (C2H5OH) solution whose density is 0.90 g/mL? [Mwt(C2H5OH) = 46.07 g/mol]",
+    "options": [
+      "2.77",
+      "3.48",
+      "2.93",
+      "3.18"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق قانون المولالية: m = مولات المذاب (mol) ÷ كتلة المذيب بالكيلوغرام (kg). نحول كتلة المذاب إلى مولات (m/Mwt) وكتلة المذيب إلى kg (÷1000) ثم نقسم، فتكون النتيجة (3.48).",
+    "original_id": "ch8_q128",
+    "bank": "shatha"
+  },
+  {
+    "id": 101,
+    "chapter": 8,
+    "qnum": 129,
+    "question": "If the concentration of \"H2SO4\" is 95.0% by mass, the molality (m) of the acid is: [Mwt(H2SO4) = 98.07 g/mol]",
+    "options": [
+      "177.6",
+      "193.8",
+      "215.4",
+      "110.6"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق قانون المولالية: m = مولات المذاب (mol) ÷ كتلة المذيب بالكيلوغرام (kg). نحول كتلة المذاب إلى مولات (m/Mwt) وكتلة المذيب إلى kg (÷1000) ثم نقسم، فتكون النتيجة (193.8).",
+    "original_id": "ch8_q129",
+    "bank": "shatha"
+  },
+  {
+    "id": 102,
+    "chapter": 8,
+    "qnum": 131,
+    "question": "What is the concentration in molality (in m) of a 2.50 M NaCl solution. [The density of the solution = 1.08 kg/L]",
+    "options": [
+      "0.02",
+      "2.31",
+      "17.12",
+      "2.68"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق قانون المولالية: m = مولات المذاب (mol) ÷ كتلة المذيب بالكيلوغرام (kg). نحول كتلة المذاب إلى مولات (m/Mwt) وكتلة المذيب إلى kg (÷1000) ثم نقسم، فتكون النتيجة (2.68).",
+    "original_id": "ch8_q131",
+    "bank": "shatha"
+  },
+  {
+    "id": 103,
+    "chapter": 8,
+    "qnum": 132,
+    "question": "The boiling point (in oC) of an aqueous solution of a non electrolyte solute that has a freezing point of -13.6°C, is: (kf of water = 1.86°C/m and kb of water = 0.52°C/m)",
+    "options": [
+      "108.5",
+      "103.8",
+      "101.4",
+      "105.3"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق قانون انخفاض درجة التجمد: ΔT_f = i · K_f · m، حيث m = مولات المذاب ÷ كتلة المذيب بالكيلوغرام (kg)، وتكون T_f(المحلول) = T_f(المذيب النقي) − ΔT_f. بالتعويض الدقيق نحصل على (103.8).",
+    "original_id": "ch8_q132",
+    "bank": "shatha"
+  },
+  {
+    "id": 104,
+    "chapter": 8,
+    "qnum": 133,
+    "question": "If the concentration of NaCl is 13.84% by mass with density of 1.10 g/mL, what is the molarity “M” of this solution?",
+    "options": [
+      "2.98",
+      "2.45",
+      "2.85",
+      "2.60"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم قوانين التعبير عن التركيز: المولارية M = n/V(L)، الكسر المولي X_A = n_A/(n_A+n_B)، والنسبة المئوية بالكتلة = (كتلة المذاب ÷ كتلة المحلول الكلية) × 100%. بالتعويض نحصل على (2.60).",
+    "original_id": "ch8_q133",
+    "bank": "shatha"
+  },
+  {
+    "id": 105,
+    "chapter": 8,
+    "qnum": 134,
+    "question": "15.58 g of a nonelectrolyte substance dissolved in 150 g of water, if the boiling point of the solution increased by 0.3 oC, the molar mass (in g/mol) of this compound is: (kb = 0.52 oC/m)",
+    "options": [
+      "48",
+      "122",
+      "180",
+      "360"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون ارتفاع درجة الغليان: ΔT_b = i · K_b · m، حيث m المولالية (mol/kg مذيب)، وتكون T_b(المحلول) = T_b(المذيب النقي) + ΔT_b. بالتعويض بالقيم المعطاة نحصل على (180).",
+    "original_id": "ch8_q134",
+    "bank": "shatha"
+  },
+  {
+    "id": 106,
+    "chapter": 8,
+    "qnum": 135,
+    "question": "The mass percent of an aqueous solution of C2H5OH is 56%. The mole fraction of C2H5OH is: [Mwt(C2H5OH) = 46.07 g/mol]",
+    "options": [
+      "0.44",
+      "0.67",
+      "0.33",
+      "0.56"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم قوانين التعبير عن التركيز: المولارية M = n/V(L)، الكسر المولي X_A = n_A/(n_A+n_B)، والنسبة المئوية بالكتلة = (كتلة المذاب ÷ كتلة المحلول الكلية) × 100%. بالتعويض نحصل على (0.33).",
+    "original_id": "ch8_q135",
+    "bank": "shatha"
+  },
+  {
+    "id": 107,
+    "chapter": 8,
+    "qnum": 136,
+    "question": "At 20 oC, a 0.376 M aqueous solution of NH4Cl (Mwt = 53.5 g/mol) has a density of 1.0045 g/mL. What is the mass % of NH4Cl in this solution? [Mwt(NH4Cl) = 53.49 g/mol]",
+    "options": [
+      "0.38",
+      "0.37",
+      "2.68",
+      "2.00"
+    ],
+    "answer": 3,
+    "explanation_ar": "بتطبيق قوانين المحاليل والخواص التجميعية (التركيز، راؤول، هنري، الغليان والتجمد، والأسموزية) والتعويض بالوحدات القياسية، نصل إلى الإجابة الصحيحة (2.00).",
+    "original_id": "ch8_q136",
+    "bank": "shatha"
+  },
+  {
+    "id": 108,
+    "chapter": 8,
+    "qnum": 137,
+    "question": "Concentrated HNO3 is 70.0% HNO3 by mass and has a density of 1.42 g/mL. What is the molality of this solution? [Mwt(HNO3) = 63.01 g/mol]",
+    "options": [
+      "37.0",
+      "29.0",
+      "34.0",
+      "27.0"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قانون المولالية: m = مولات المذاب (mol) ÷ كتلة المذيب بالكيلوغرام (kg). نحول كتلة المذاب إلى مولات (m/Mwt) وكتلة المذيب إلى kg (÷1000) ثم نقسم، فتكون النتيجة (37.0).",
+    "original_id": "ch8_q137",
+    "bank": "shatha"
+  },
+  {
+    "id": 109,
+    "chapter": 8,
+    "qnum": 138,
+    "question": "In the figure illustrated (equal masses of sucrose Mwt=342 g/mol and urea Mwt=60 g/mol dissolved in equal volumes of water): Which of the following statements is true?",
+    "options": [
+      "The sucrose solution has the highest boiling point",
+      "The urea solution has the highest vapor pressure",
+      "The two solutions have the same boiling point",
+      "The urea solution has the lowest freezing point"
+    ],
+    "answer": 3,
+    "explanation_ar": "الكتلة المولية لليوريا (60 g/mol) أصغر بكثير من السكروز (342 g/mol)، لذا لنفس الكتلة يعطي محلول اليوريا مولالية أكبر بكثير، مما يسبب انخفاضاً أكبر في درجة التجمد (أقل درجة تجمد).",
+    "original_id": "ch8_q138",
+    "bank": "shatha"
+  },
+  {
+    "id": 110,
+    "chapter": 8,
+    "qnum": 139,
+    "question": "Which of the following substances is soluble in benzene (C6H6)? [Mwt(C6H6) = 78.11 g/mol - Mwt(NH3) = 17.03 g/mol - Mwt(H2O) = 18.02 g/mol - Mwt(C2H5OH) = 46.07 g/mol - Mwt(CCl4) = 153.81 g/mol]",
+    "options": [
+      "NH3",
+      "H2O",
+      "C2H5OH",
+      "CCl4"
+    ],
+    "answer": 3,
+    "explanation_ar": "بتطبيق قوانين المحاليل والخواص التجميعية (التركيز، راؤول، هنري، الغليان والتجمد، والأسموزية) والتعويض بالوحدات القياسية، نصل إلى الإجابة الصحيحة (CCl4).",
+    "original_id": "ch8_q139",
+    "bank": "shatha"
+  },
+  {
+    "id": 111,
+    "chapter": 8,
+    "qnum": 141,
+    "question": "What is the concentration in molarity (M) of CI- ions in 0.50 M MgCl2? [Mwt(MgCl2) = 95.21 g/mol]",
+    "options": [
+      "0.5",
+      "1.0",
+      "1.5",
+      "2.0"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم قوانين التعبير عن التركيز: المولارية M = n/V(L)، الكسر المولي X_A = n_A/(n_A+n_B)، والنسبة المئوية بالكتلة = (كتلة المذاب ÷ كتلة المحلول الكلية) × 100%. بالتعويض نحصل على (1.0).",
+    "original_id": "ch8_q141",
+    "bank": "shatha"
+  },
+  {
+    "id": 112,
+    "chapter": 8,
+    "qnum": 142,
+    "question": "Calculate the molality of 10.5 M NH3(aq) with a density of 0.9344 g/mL? [Mwt(NH3) = 17.03 g/mol]",
+    "options": [
+      "13.89",
+      "75.56",
+      "35.44",
+      "17.80"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قانون المولالية: m = مولات المذاب (mol) ÷ كتلة المذيب بالكيلوغرام (kg). نحول كتلة المذاب إلى مولات (m/Mwt) وكتلة المذيب إلى kg (÷1000) ثم نقسم، فتكون النتيجة (13.89).",
+    "original_id": "ch8_q142",
+    "bank": "shatha"
+  },
+  {
+    "id": 113,
+    "chapter": 8,
+    "qnum": 144,
+    "question": "What is the molality (m) of an aqueous solution labeled \"8.6% glucose (C6H12O6)\" by mass. [Mwt(C6H12O6) = 180.16 g/mol]",
+    "options": [
+      "0.52",
+      "0.34",
+      "0.44",
+      "0.26"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قانون المولالية: m = مولات المذاب (mol) ÷ كتلة المذيب بالكيلوغرام (kg). نحول كتلة المذاب إلى مولات (m/Mwt) وكتلة المذيب إلى kg (÷1000) ثم نقسم، فتكون النتيجة (0.52).",
+    "original_id": "ch8_q144",
+    "bank": "shatha"
+  },
+  {
+    "id": 114,
+    "chapter": 8,
+    "qnum": 145,
+    "question": "How many moles of the antifreeze ethylene glycol should be dissolved in 2505 g of water to obtain a solution with a boiling point of 105.2°C? [ Kb(H2O) = 0.52°C/m ] [Mwt(H2O) = 18.02 g/mol]",
+    "options": [
+      "2.48",
+      "5.01",
+      "25.1",
+      "15.2"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون انخفاض درجة التجمد: ΔT_f = i · K_f · m، حيث m = مولات المذاب ÷ كتلة المذيب بالكيلوغرام (kg)، وتكون T_f(المحلول) = T_f(المذيب النقي) − ΔT_f. بالتعويض الدقيق نحصل على (25.1).",
+    "original_id": "ch8_q145",
+    "bank": "shatha"
+  },
+  {
+    "id": 115,
+    "chapter": 8,
+    "qnum": 146,
+    "question": "A solution is formed by mixing 1.25 mole of liquid octane and 2.75 mole of liquid nonane. What is the vapor pressure, in torr, for this solution at 25°C? (Pooctane , 25°C = 14.03 torr, and Pononane , 25 °C = 4.35 torr)",
+    "options": [
+      "9.51",
+      "7.38",
+      "11.51",
+      "12.51"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق قانون راؤول للضغط البخاري: P_sol = X_solvent · P°_solvent (أو الانخفاض ΔP = X_solute · P°)، حيث نحسب الكسر المولي من مولات المذاب والمذيب ثم نضربه في ضغط المذيب النقي، فنحصل على (7.38).",
+    "original_id": "ch8_q146",
+    "bank": "shatha"
+  },
+  {
+    "id": 116,
+    "chapter": 8,
+    "qnum": 147,
+    "question": "The solubility of a gas in a liquid depends on: 1-The nature of the liquid solvent. 2-The nature of the gas. 3-The temperature. 4-The partial pressure of the gas.",
+    "options": [
+      "All of them",
+      "2, 3, 4 only",
+      "1, 3, 4 only",
+      "3.4 only"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قانون هنري لذوبانية الغازات: c = k · P (أو c₁/P₁ = c₂/P₂ عند ثبوت الحرارة)، حيث تتناسب ذوبانية الغاز طردياً مع ضغطه الجزئي. بالتعويض المباشر نحصل على (All of them).",
+    "original_id": "ch8_q147",
+    "bank": "shatha"
+  },
+  {
+    "id": 117,
+    "chapter": 8,
+    "qnum": 148,
+    "question": "Calculate the mole fraction of phosphoric acid (H3PO4) in a 25.4% (by mass) water solution. [Mwt(H3PO4) = 97.99 g/mol]",
+    "options": [
+      "0.06",
+      "0.25",
+      "0.04",
+      "1.00"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم قوانين التعبير عن التركيز: المولارية M = n/V(L)، الكسر المولي X_A = n_A/(n_A+n_B)، والنسبة المئوية بالكتلة = (كتلة المذاب ÷ كتلة المحلول الكلية) × 100%. بالتعويض نحصل على (0.06).",
+    "original_id": "ch8_q148",
+    "bank": "shatha"
+  },
+  {
+    "id": 118,
+    "chapter": 8,
+    "qnum": 152,
+    "question": "The mass (in g) of CH2OH-CH2OH (non-electrolyte) that should be dissolved in 1.0 kg of water to decrease the freezing point by 10°C, is: ( kf of water =1.86 oC/m) [Mwt(CH2OH) = 31.03 g/mol]",
+    "options": [
+      "333",
+      "275",
+      "420",
+      "395"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قانون انخفاض درجة التجمد: ΔT_f = i · K_f · m، حيث m = مولات المذاب ÷ كتلة المذيب بالكيلوغرام (kg)، وتكون T_f(المحلول) = T_f(المذيب النقي) − ΔT_f. بالتعويض الدقيق نحصل على (333).",
+    "original_id": "ch8_q152",
+    "bank": "shatha"
+  },
+  {
+    "id": 119,
+    "chapter": 8,
+    "qnum": 154,
+    "question": "The freezing point of an aqueous solution is -1.85 oC. Determine the boiling point of this solution. (For water: kf = 1.86 oC/m, kb = 0.512 oC/m).",
+    "options": [
+      "101.26",
+      "100.51",
+      "100.78",
+      "102.79"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق قانون انخفاض درجة التجمد: ΔT_f = i · K_f · m، حيث m = مولات المذاب ÷ كتلة المذيب بالكيلوغرام (kg)، وتكون T_f(المحلول) = T_f(المذيب النقي) − ΔT_f. بالتعويض الدقيق نحصل على (100.51).",
+    "original_id": "ch8_q154",
+    "bank": "shatha"
+  },
+  {
+    "id": 120,
+    "chapter": 8,
+    "qnum": 156,
+    "question": "The freezing point (in oC) of an aqueous solution of a nonelectrolyte solute that has a boiling point of 103.8 oC, is: (Kf of water = 1.86 oC/m, and Kb of water = 0.52 oC/m)",
+    "options": [
+      "-7.7",
+      "-9.8",
+      "-11.2",
+      "-13.6"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق قانون انخفاض درجة التجمد: ΔT_f = i · K_f · m، حيث m = مولات المذاب ÷ كتلة المذيب بالكيلوغرام (kg)، وتكون T_f(المحلول) = T_f(المذيب النقي) − ΔT_f. بالتعويض الدقيق نحصل على (-13.6).",
+    "original_id": "ch8_q156",
+    "bank": "shatha"
+  },
+  {
+    "id": 121,
+    "chapter": 8,
+    "qnum": 157,
+    "question": "Which of the following liquids dissolve in each other? [Mwt(C7H8) = 92.14 g/mol - Mwt(H2O) = 18.02 g/mol - Mwt(C6H6) = 78.11 g/mol - Mwt(CH3OH) = 32.04 g/mol]",
+    "options": [
+      "Toluene (C7H8) + Water (H2O)",
+      "Water (H2O) + Benzene (C6H6)",
+      "Methanol (CH3OH) + Water (H2O)",
+      "Both A. and C."
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون هنري لذوبانية الغازات: c = k · P (أو c₁/P₁ = c₂/P₂ عند ثبوت الحرارة)، حيث تتناسب ذوبانية الغاز طردياً مع ضغطه الجزئي. بالتعويض المباشر نحصل على (Methanol (CH3OH) + Water (H2O)).",
+    "original_id": "ch8_q157",
+    "bank": "shatha"
+  },
+  {
+    "id": 122,
+    "chapter": 8,
+    "qnum": 161,
+    "question": "Which of the following compounds should be soluble in CCl4? [Mwt(CCl4) = 153.81 g/mol - Mwt(H2O) = 18.02 g/mol - Mwt(C8H18) = 114.23 g/mol]",
+    "options": [
+      "NaCl",
+      "H2O",
+      "C8H18",
+      "NaOH"
+    ],
+    "answer": 2,
+    "explanation_ar": "بتطبيق قوانين المحاليل والخواص التجميعية (التركيز، راؤول، هنري، الغليان والتجمد، والأسموزية) والتعويض بالوحدات القياسية، نصل إلى الإجابة الصحيحة (C8H18).",
+    "original_id": "ch8_q161",
+    "bank": "shatha"
+  },
+  {
+    "id": 123,
+    "chapter": 8,
+    "qnum": 162,
+    "question": "The density of a 1.22 M aqueous solution of sucrose is 1.12 g/mL. What is the molality of the solution (in molal)? The molar mass of sucrose is 342.296 g/mol.",
+    "options": [
+      "4.90",
+      "11.20",
+      "1.74",
+      "11.09"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون المولالية: m = مولات المذاب (mol) ÷ كتلة المذيب بالكيلوغرام (kg). نحول كتلة المذاب إلى مولات (m/Mwt) وكتلة المذيب إلى kg (÷1000) ثم نقسم، فتكون النتيجة (1.74).",
+    "original_id": "ch8_q162",
+    "bank": "shatha"
+  },
+  {
+    "id": 124,
+    "chapter": 8,
+    "qnum": 163,
+    "question": "Which sample, when dissolved 20 g of solute in 1.0 L of water, produces a solution with the highest molarity at the same temperature?",
+    "options": [
+      "NaCl",
+      "NaBr​",
+      "Nal",
+      "NaF"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم قوانين التعبير عن التركيز: المولارية M = n/V(L)، الكسر المولي X_A = n_A/(n_A+n_B)، والنسبة المئوية بالكتلة = (كتلة المذاب ÷ كتلة المحلول الكلية) × 100%. بالتعويض نحصل على (NaF).",
+    "original_id": "ch8_q163",
+    "bank": "shatha"
+  },
+  {
+    "id": 125,
+    "chapter": 8,
+    "qnum": 164,
+    "question": "A solution contains 150 g of urea (nonelectrolyte, Mwt = 60 g/mol) in 612 g of water. Calculate the vapor pressure lowering (in torr) of the solution at 25 oC. (The vapor pressure of pure water at 25 oC is 23.76 torr)",
+    "options": [
+      "2.068",
+      "1.627",
+      "1.974",
+      "0.381"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق قانون راؤول للضغط البخاري: P_sol = X_solvent · P°_solvent (أو الانخفاض ΔP = X_solute · P°)، حيث نحسب الكسر المولي من مولات المذاب والمذيب ثم نضربه في ضغط المذيب النقي، فنحصل على (1.627).",
+    "original_id": "ch8_q164",
+    "bank": "shatha"
+  },
+  {
+    "id": 126,
+    "chapter": 8,
+    "qnum": 165,
+    "question": "What is the vapor pressure lowering (in torr) of 18% by mass an aqueous glucose (C6H12O6) solution at 25oC? Knowing that pure water is 23.87 torr at the same temperature? [Mwt(C6H12O6) = 180.16 g/mol]",
+    "options": [
+      "23.36",
+      "0.45",
+      "22.79",
+      "0.51"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق قانون راؤول للضغط البخاري: P_sol = X_solvent · P°_solvent (أو الانخفاض ΔP = X_solute · P°)، حيث نحسب الكسر المولي من مولات المذاب والمذيب ثم نضربه في ضغط المذيب النقي، فنحصل على (0.51).",
+    "original_id": "ch8_q165",
+    "bank": "shatha"
+  },
+  {
+    "id": 127,
+    "chapter": 8,
+    "qnum": 167,
+    "question": "The molality of an aqueous glucose (C6H12O6) solution is 0.52 molal. What is the mass percentage of the solvent?​ [Mwt(C6H12O6) = 180.16 g/mol]",
+    "options": [
+      "15.2",
+      "8.6",
+      "91.4",
+      "84.8"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون المولالية: m = مولات المذاب (mol) ÷ كتلة المذيب بالكيلوغرام (kg). نحول كتلة المذاب إلى مولات (m/Mwt) وكتلة المذيب إلى kg (÷1000) ثم نقسم، فتكون النتيجة (91.4).",
+    "original_id": "ch8_q167",
+    "bank": "shatha"
+  },
+  {
+    "id": 128,
+    "chapter": 8,
+    "qnum": 169,
+    "question": "Which of the following gives the molarity (in M) of a 17.0% by mass solution of sodium acetate. CH3COONa (molar mass = 82.0 g/mol) in water? The density of the solution is 1.09 g/mL [Mwt(CH3COONa) = 82.03 g/mol]",
+    "options": [
+      "2.26 × 10-6",
+      "0.207",
+      "2.26",
+      "2.07"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم قوانين التعبير عن التركيز: المولارية M = n/V(L)، الكسر المولي X_A = n_A/(n_A+n_B)، والنسبة المئوية بالكتلة = (كتلة المذاب ÷ كتلة المحلول الكلية) × 100%. بالتعويض نحصل على (2.26).",
+    "original_id": "ch8_q169",
+    "bank": "shatha"
+  },
+  {
+    "id": 129,
+    "chapter": 8,
+    "qnum": 170,
+    "question": "Calculate the mole fraction of phosphoric acid (H3PO4) in a 12.7% (by mass) water solution. [Mwt(H3PO4) = 97.99 g/mol]",
+    "options": [
+      "0.04",
+      "0.03",
+      "0.25",
+      "0.91"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم قوانين التعبير عن التركيز: المولارية M = n/V(L)، الكسر المولي X_A = n_A/(n_A+n_B)، والنسبة المئوية بالكتلة = (كتلة المذاب ÷ كتلة المحلول الكلية) × 100%. بالتعويض نحصل على (0.03).",
+    "original_id": "ch8_q170",
+    "bank": "shatha"
+  },
+  {
+    "id": 130,
+    "chapter": 8,
+    "qnum": 171,
+    "question": "During osmosis:",
+    "options": [
+      "pure solutes diffuse through a membrane but solvent does not.",
+      "pure solvent diffuses through a membrane but solutes do not.",
+      "pure solvent and a solution both diffuse at the same time through a membrane.",
+      "gases diffuse through a membrane into a solution and build up pressure."
+    ],
+    "answer": 1,
+    "explanation_ar": "بتطبيق قوانين المحاليل والخواص التجميعية (التركيز، راؤول، هنري، الغليان والتجمد، والأسموزية) والتعويض بالوحدات القياسية، نصل إلى الإجابة الصحيحة (pure solvent diffuses through a membrane but solutes do not.).",
+    "original_id": "ch8_q171",
+    "bank": "shatha"
+  },
+  {
+    "id": 131,
+    "chapter": 8,
+    "qnum": 173,
+    "question": "Formalin is a solution of 40.0% formaldehyde (H2CO), 10.0% methyl alcohol (CH3OH), and 50.0% water by mass. Calculate the mole fraction of methyl alcohol in formalin? [Mwt(H2CO) = 30.03 g/mol - Mwt(CH3OH) = 32.04 g/mol]",
+    "options": [
+      "0.07",
+      "0.63",
+      "0.30",
+      "0.44"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم قوانين التعبير عن التركيز: المولارية M = n/V(L)، الكسر المولي X_A = n_A/(n_A+n_B)، والنسبة المئوية بالكتلة = (كتلة المذاب ÷ كتلة المحلول الكلية) × 100%. بالتعويض نحصل على (0.07).",
+    "original_id": "ch8_q173",
+    "bank": "shatha"
+  },
+  {
+    "id": 132,
+    "chapter": 8,
+    "qnum": 176,
+    "question": "From the solubility curve of KNO₃ in water (≈ 48 g KNO₃ per 100 g H₂O at 30°C), estimate the approximate solubility of KNO₃ (in g/kg H₂O) at 30°C. [Mwt(KNO₃) = 101.1 g/mol; Mwt(H₂O) = 18.02 g/mol]",
+    "options": [
+      "4.8×102",
+      "48",
+      "3.3×102",
+      "33"
+    ],
+    "answer": 0,
+    "explanation_ar": "من منحنى الذوبانية عند 30°C تبلغ ذوبانية KNO₃ حوالي 48 g لكل 100 g ماء. وللتحويل إلى g لكل 1 kg (1000 g) ماء نضرب في 10: 48 × 10 = 480 = 4.8 × 10² g/kg H₂O.",
+    "original_id": "ch8_q176",
+    "bank": "shatha"
+  },
+  {
+    "id": 133,
+    "chapter": 8,
+    "qnum": 177,
+    "question": "A sulfuric acid solution containing 571.4 g of H2SO4 per liter of solution has a density of 1.329 g/mL. Calculate the molality \"m\" of H2SO4 in this solution? [Mwt(H2SO4) = 98.07 g/mol]",
+    "options": [
+      "5.83",
+      "7.69",
+      "4.38",
+      "10.19"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق قانون المولالية: m = مولات المذاب (mol) ÷ كتلة المذيب بالكيلوغرام (kg). نحول كتلة المذاب إلى مولات (m/Mwt) وكتلة المذيب إلى kg (÷1000) ثم نقسم، فتكون النتيجة (7.69).",
+    "original_id": "ch8_q177",
+    "bank": "shatha"
+  },
+  {
+    "id": 134,
+    "chapter": 8,
+    "qnum": 178,
+    "question": "How many grams of concentrated nitric acid solution should be used to prepare 250 ml of 2 M HNO3? The concentrated acid solution is 70% by mass of HNO3. [Mwt(HNO3) = 63.01 g/mol]",
+    "options": [
+      "54 g of conc. HNO3 solution",
+      "90 g of conc. HNO3 solution",
+      "45 g of conc. HNO3 solution",
+      "70 g of conc. HNO3 solution"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم قوانين التعبير عن التركيز: المولارية M = n/V(L)، الكسر المولي X_A = n_A/(n_A+n_B)، والنسبة المئوية بالكتلة = (كتلة المذاب ÷ كتلة المحلول الكلية) × 100%. بالتعويض نحصل على (45 g of conc. HNO3 solution).",
+    "original_id": "ch8_q178",
+    "bank": "shatha"
+  },
+  {
+    "id": 135,
+    "chapter": 8,
+    "qnum": 180,
+    "question": "Nicotine has the empirical formula C5H7N. A solution of 0.80 g of nicotine in 12.0 g of water boils at 100.21 oC at 760 mmHg. What is the molecular formula of nicotine? (kb = +0.512 oC/m) [Mwt(C5H7N) = 81.12 g/mol - Mwt(C10H14N2) = 162.24 g/mol - Mwt(C15H21N3) = 243.35 g/mol - Mwt(C25H35N5) = 405.59 g/mol - Mwt(C20H28N4) = 324.47 g/mol]",
+    "options": [
+      "C10H14N2",
+      "C15H21N3",
+      "C25H35N5",
+      "C20H28N4"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قانون ارتفاع درجة الغليان: ΔT_b = i · K_b · m، حيث m المولالية (mol/kg مذيب)، وتكون T_b(المحلول) = T_b(المذيب النقي) + ΔT_b. بالتعويض بالقيم المعطاة نحصل على (C10H14N2).",
+    "original_id": "ch8_q180",
+    "bank": "shatha"
+  },
+  {
+    "id": 136,
+    "chapter": 8,
+    "qnum": 181,
+    "question": "Which of the following describes Dalton’s Law?",
+    "options": [
+      "The pressure of a gas is proportional to its volume.",
+      "The total pressure of a gas mixture is the sum of the partial pressures of each gas in the mixture.",
+      "The temperature of a gas is proportional to its volume.",
+      "Only one variable can be changed from an initial state to a final state for a gas."
+    ],
+    "answer": 1,
+    "explanation_ar": "بتطبيق قوانين المحاليل والخواص التجميعية (التركيز، راؤول، هنري، الغليان والتجمد، والأسموزية) والتعويض بالوحدات القياسية، نصل إلى الإجابة الصحيحة (The total pressure of a gas mixture is the sum of the partial pressures of each gas in the mixture.).",
+    "original_id": "ch8_q181",
+    "bank": "shatha"
+  }
+]

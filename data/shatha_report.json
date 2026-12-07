@@ -1,0 +1,95 @@
+{
+  "bank_name": "بنوك شذى",
+  "main_source": "data/ch*.json",
+  "concise_source": "concise_data.js",
+  "threshold": 0.907,
+  "totals": {
+    "main": 1755,
+    "concise": 629,
+    "removed": 518,
+    "shatha": 1237,
+    "pdf_target": 1234
+  },
+  "chapters": {
+    "1": {
+      "main_count": 248,
+      "concise_count": 75,
+      "removed_count": 81,
+      "shatha_count": 167,
+      "pdf_target_pages": 182,
+      "diff_vs_pdf": -15,
+      "source_pdf": "ch1_short_testbank_leftovers.pdf",
+      "output_json": "data/shatha/ch1.json"
+    },
+    "2": {
+      "main_count": 336,
+      "concise_count": 79,
+      "removed_count": 101,
+      "shatha_count": 235,
+      "pdf_target_pages": 230,
+      "diff_vs_pdf": 5,
+      "source_pdf": "ch2_short_testbank_leftovers.pdf",
+      "output_json": "data/shatha/ch2.json"
+    },
+    "3": {
+      "main_count": 276,
+      "concise_count": 77,
+      "removed_count": 49,
+      "shatha_count": 227,
+      "pdf_target_pages": 231,
+      "diff_vs_pdf": -4,
+      "source_pdf": "ch3_short_testbank_leftovers.pdf",
+      "output_json": "data/shatha/ch3.json"
+    },
+    "4": {
+      "main_count": 152,
+      "concise_count": 77,
+      "removed_count": 78,
+      "shatha_count": 74,
+      "pdf_target_pages": 77,
+      "diff_vs_pdf": -3,
+      "source_pdf": "ch4_short_testbank_sorted.pdf",
+      "output_json": "data/shatha/ch4.json"
+    },
+    "5": {
+      "main_count": 196,
+      "concise_count": 78,
+      "removed_count": 44,
+      "shatha_count": 152,
+      "pdf_target_pages": 162,
+      "diff_vs_pdf": -10,
+      "source_pdf": "ch5_short_testbank_leftovers.pdf",
+      "output_json": "data/shatha/ch5.json"
+    },
+    "6": {
+      "main_count": 222,
+      "concise_count": 81,
+      "removed_count": 51,
+      "shatha_count": 171,
+      "pdf_target_pages": 138,
+      "diff_vs_pdf": 33,
+      "source_pdf": "ch6_short_testbank_leftovers.pdf",
+      "output_json": "data/shatha/ch6.json"
+    },
+    "7": {
+      "main_count": 144,
+      "concise_count": 79,
+      "removed_count": 69,
+      "shatha_count": 75,
+      "pdf_target_pages": 90,
+      "diff_vs_pdf": -15,
+      "source_pdf": "ch7_short_testbank_leftovers.pdf",
+      "output_json": "data/shatha/ch7.json"
+    },
+    "8": {
+      "main_count": 181,
+      "concise_count": 83,
+      "removed_count": 45,
+      "shatha_count": 136,
+      "pdf_target_pages": 124,
+      "diff_vs_pdf": 12,
+      "source_pdf": "ch12_short_testbank_leftovers.pdf",
+      "output_json": "data/shatha/ch8.json"
+    }
+  }
+}

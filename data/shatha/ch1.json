@@ -1,0 +1,2679 @@
+[
+  {
+    "id": 1,
+    "chapter": 1,
+    "qnum": 1,
+    "question": "What does 167°F equal to on the Kelvin scale (K)?",
+    "options": [
+      "75",
+      "107",
+      "-198",
+      "348"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم قوانين تحويل درجات الحرارة: K = °C + 273.15، و °F = (9/5)°C + 32، و °C = (5/9)(°F − 32). بالتعويض المباشر بالقيمة المعطاة نحصل على (348).",
+    "original_id": "ch1_q001",
+    "bank": "shatha"
+  },
+  {
+    "id": 2,
+    "chapter": 1,
+    "qnum": 4,
+    "question": "The normal body temperature is 37°C. this temperature is the same as... .",
+    "options": [
+      "69°F",
+      "236 K",
+      "98.6 K",
+      "98.6°F"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم قوانين تحويل درجات الحرارة: K = °C + 273.15، و °F = (9/5)°C + 32، و °C = (5/9)(°F − 32). بالتعويض المباشر بالقيمة المعطاة نحصل على (98.6°F).",
+    "original_id": "ch1_q004",
+    "bank": "shatha"
+  },
+  {
+    "id": 3,
+    "chapter": 1,
+    "qnum": 5,
+    "question": "A metal has a volume of 1.48 cm° and a mass of 6.67 g. Calculate the density of this metal in g/cm*. LQ",
+    "options": [
+      "5.859",
+      "4.50 g",
+      "0.585 g",
+      "0.005"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق قانون الكثافة d = m / V (حيث m الكتلة و V الحجم)، مع مراعاة توحيد الوحدات (1 kg = 1000 g، 1 L = 1000 mL = 1000 cm³، 1 g/cm³ = 1000 kg/m³). بالتعويض نحصل على (4.50 g).",
+    "original_id": "ch1_q005",
+    "bank": "shatha"
+  },
+  {
+    "id": 4,
+    "chapter": 1,
+    "qnum": 6,
+    "question": "The volume of a room is 2.05 x 10° dm. What is the volume (in m*)?",
+    "options": [
+      "2.05 = 107",
+      "2.05 x 10°",
+      "2.05 x 10°",
+      "2.05 x 10\""
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (2.05 x 10°).",
+    "original_id": "ch1_q006",
+    "bank": "shatha"
+  },
+  {
+    "id": 5,
+    "chapter": 1,
+    "qnum": 7,
+    "question": "At a certain temperature, if the speed of sound is 343 m/s; its speed in km/h is:",
+    "options": [
+      "1.23 x 10°",
+      "1.23 x 10°",
+      "1.26 x 10*",
+      "2.10 x 104"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم قوانين تحويل درجات الحرارة: K = °C + 273.15، و °F = (9/5)°C + 32، و °C = (5/9)(°F − 32). بالتعويض المباشر بالقيمة المعطاة نحصل على (1.23 x 10°).",
+    "original_id": "ch1_q007",
+    "bank": "shatha"
+  },
+  {
+    "id": 6,
+    "chapter": 1,
+    "qnum": 8,
+    "question": "Which of the following expressions represents a number in correct scientific notation?",
+    "options": [
+      "3.6 x 10°",
+      "0.45 x 10°",
+      "12 x 104",
+      "7.89 x 10°25"
+    ],
+    "answer": 0,
+    "explanation_ar": "في الترميز العلمي نكتب العدد بصورة N × 10ⁿ حيث 1 ≤ N < 10 مع الحفاظ على الأرقام المعنوية وتحريك الفاصلة (لليمين أس سالب، ولليسار أس موجب)، فتكون الصيغة الصحيحة (3.6 x 10°).",
+    "original_id": "ch1_q008",
+    "bank": "shatha"
+  },
+  {
+    "id": 7,
+    "chapter": 1,
+    "qnum": 10,
+    "question": "Carry out the following operations as if they were calculations of experimental results, and express each answer in the correct units with the correct number of significant figures. 5.6792 m+ 0.6 m+ 4.33 m",
+    "options": [
+      "10.6 m",
+      "9.5m",
+      "8.3m",
+      "10.0m"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قواعد الأرقام المعنوية: الأصفار البادئة يساراً غير معنوية، والمحصورة والطرفية بعد الفاصلة معنوية؛ وفي الجمع والطرح نُقرّب لأقل منازل عشرية، وفي الضرب والقسمة لأقل أرقام معنوية، فتكون النتيجة (10.6 m).",
+    "original_id": "ch1_q010",
+    "bank": "shatha"
+  },
+  {
+    "id": 8,
+    "chapter": 1,
+    "qnum": 12,
+    "question": "Carry out the following arithmetic operation to the correct number of significant figures: 66.59 L - 3.113 L",
+    "options": [
+      "63.477 L",
+      "63.48 L",
+      "63.5L",
+      "63.4770 L"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق قواعد الأرقام المعنوية: الأصفار البادئة يساراً غير معنوية، والمحصورة والطرفية بعد الفاصلة معنوية؛ وفي الجمع والطرح نُقرّب لأقل منازل عشرية، وفي الضرب والقسمة لأقل أرقام معنوية، فتكون النتيجة (63.48 L).",
+    "original_id": "ch1_q012",
+    "bank": "shatha"
+  },
+  {
+    "id": 9,
+    "chapter": 1,
+    "qnum": 13,
+    "question": "What is the density (in g/cm³) of 5.04 g of a metal cylinder with cross-sectional area A = 6 cm² and length l = 6 cm?",
+    "options": [
+      "0.14",
+      "5.20",
+      "1.44",
+      "0.52"
+    ],
+    "answer": 0,
+    "explanation_ar": "نحسب حجم الأسطوانة أولاً: V = A × l = 6 cm² × 6 cm = 36 cm³. ثم نحسب الكثافة: d = m / V = 5.04 g / 36 cm³ = 0.14 g/cm³.",
+    "original_id": "ch1_q013",
+    "bank": "shatha"
+  },
+  {
+    "id": 10,
+    "chapter": 1,
+    "qnum": 15,
+    "question": "How many significant figures should be reported for (8.5701 + 2.38)?",
+    "options": [
+      "6",
+      "5",
+      "4",
+      "3"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قواعد الأرقام المعنوية: الأصفار البادئة يساراً غير معنوية، والمحصورة والطرفية بعد الفاصلة معنوية؛ وفي الجمع والطرح نُقرّب لأقل منازل عشرية، وفي الضرب والقسمة لأقل أرقام معنوية، فتكون النتيجة (4).",
+    "original_id": "ch1_q015",
+    "bank": "shatha"
+  },
+  {
+    "id": 11,
+    "chapter": 1,
+    "qnum": 17,
+    "question": "Convert 35°C to degrees Fahrenheit:",
+    "options": [
+      "85°F",
+      "65°F",
+      "105°F",
+      "95°F"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم قوانين تحويل درجات الحرارة: K = °C + 273.15، و °F = (9/5)°C + 32، و °C = (5/9)(°F − 32). بالتعويض المباشر بالقيمة المعطاة نحصل على (95°F).",
+    "original_id": "ch1_q017",
+    "bank": "shatha"
+  },
+  {
+    "id": 12,
+    "chapter": 1,
+    "qnum": 18,
+    "question": "If the diameter of an atom is 7.35 x 10™° cm, express this value in nm?",
+    "options": [
+      "7.35 x 10'",
+      "7.35 x 10°7°",
+      "7.35 x 10°",
+      "7.35 x 107\""
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (7.35 x 107\").",
+    "original_id": "ch1_q018",
+    "bank": "shatha"
+  },
+  {
+    "id": 13,
+    "chapter": 1,
+    "qnum": 21,
+    "question": "The substance that cannot be separated into simpler substances by chemical means is called:",
+    "options": [
+      "an element",
+      "a compound",
+      "a mixture",
+      "a matter"
+    ],
+    "answer": 0,
+    "explanation_ar": "المادة النقية إما عنصر (نوع واحد من الذرات لا يتفكك كيميائياً) أو مركب (عنصران فأكثر بنسبة ثابتة يتفكك كيميائياً)، بينما المخلوط (متجانس أو غير متجانس) يُفصل بطرق فيزيائية؛ لذا الخيار الصحيح (an element).",
+    "original_id": "ch1_q021",
+    "bank": "shatha"
+  },
+  {
+    "id": 14,
+    "chapter": 1,
+    "qnum": 22,
+    "question": "An element can be all the following statements except:",
+    "options": [
+      "a part of a heterogeneous mixture",
+      "interact with other substances",
+      "a pure substance",
+      "separated into other substances"
+    ],
+    "answer": 3,
+    "explanation_ar": "المادة النقية إما عنصر (نوع واحد من الذرات لا يتفكك كيميائياً) أو مركب (عنصران فأكثر بنسبة ثابتة يتفكك كيميائياً)، بينما المخلوط (متجانس أو غير متجانس) يُفصل بطرق فيزيائية؛ لذا الخيار الصحيح (separated into other substances).",
+    "original_id": "ch1_q022",
+    "bank": "shatha"
+  },
+  {
+    "id": 15,
+    "chapter": 1,
+    "qnum": 23,
+    "question": "How many degrees Fahrenheit are equal to 350 K?",
+    "options": [
+      "662.6",
+      "232",
+      "170.6",
+      "77"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم قوانين تحويل درجات الحرارة: K = °C + 273.15، و °F = (9/5)°C + 32، و °C = (5/9)(°F − 32). بالتعويض المباشر بالقيمة المعطاة نحصل على (170.6).",
+    "original_id": "ch1_q023",
+    "bank": "shatha"
+  },
+  {
+    "id": 16,
+    "chapter": 1,
+    "qnum": 26,
+    "question": "The density of lead is 11.4 g/cm’ at 25 °C. Calculate the volume occupied by 25.0 g of lead.",
+    "options": [
+      "2.19 cm?",
+      "1.24 cm",
+      "285 cm*®",
+      "0.456 cm"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم قوانين تحويل درجات الحرارة: K = °C + 273.15، و °F = (9/5)°C + 32، و °C = (5/9)(°F − 32). بالتعويض المباشر بالقيمة المعطاة نحصل على (2.19 cm?).",
+    "original_id": "ch1_q026",
+    "bank": "shatha"
+  },
+  {
+    "id": 17,
+    "chapter": 1,
+    "qnum": 28,
+    "question": "The name and the symbol of an element that are correctly matched are:",
+    "options": [
+      "Pb, phosphorus",
+      "Mg, manganese",
+      "Ag, silver",
+      "Sn, silicon"
+    ],
+    "answer": 2,
+    "explanation_ar": "المادة النقية إما عنصر (نوع واحد من الذرات لا يتفكك كيميائياً) أو مركب (عنصران فأكثر بنسبة ثابتة يتفكك كيميائياً)، بينما المخلوط (متجانس أو غير متجانس) يُفصل بطرق فيزيائية؛ لذا الخيار الصحيح (Ag, silver).",
+    "original_id": "ch1_q028",
+    "bank": "shatha"
+  },
+  {
+    "id": 18,
+    "chapter": 1,
+    "qnum": 29,
+    "question": "A change that occurs when one or more substances change into entirely new substance with different properties?",
+    "options": [
+      "Intensive change",
+      "Chemical change",
+      "Physical change",
+      "Extensive Change"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (Chemical change).",
+    "original_id": "ch1_q029",
+    "bank": "shatha"
+  },
+  {
+    "id": 19,
+    "chapter": 1,
+    "qnum": 31,
+    "question": "An average adult has 5.2 L of blood. What is the volume of blood in m° ?",
+    "options": [
+      "5.2 10°",
+      "0.052 m?",
+      "5.2 x 10 m?",
+      "5.2 x 10°m*"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (5.2 10°).",
+    "original_id": "ch1_q031",
+    "bank": "shatha"
+  },
+  {
+    "id": 20,
+    "chapter": 1,
+    "qnum": 32,
+    "question": "Carry out the conversion of 19 m° to liters?",
+    "options": [
+      "19 * 10°L",
+      "19 x 10°L.",
+      "19* 10°L",
+      "19L"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (19 * 10°L).",
+    "original_id": "ch1_q032",
+    "bank": "shatha"
+  },
+  {
+    "id": 21,
+    "chapter": 1,
+    "qnum": 33,
+    "question": "How many micrometers are there in 1.0 km?",
+    "options": [
+      "1 x 10°",
+      "1x 10°",
+      "1 = 10°",
+      "1* 10°"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (1 x 10°).",
+    "original_id": "ch1_q033",
+    "bank": "shatha"
+  },
+  {
+    "id": 22,
+    "chapter": 1,
+    "qnum": 34,
+    "question": "The temperature on the surface of the sun is about 6300°C. Convert this temperature in degree Fahrenheit (°F):",
+    "options": [
+      "11372",
+      "3500",
+      "11340",
+      "7000"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم قوانين تحويل درجات الحرارة: K = °C + 273.15، و °F = (9/5)°C + 32، و °C = (5/9)(°F − 32). بالتعويض المباشر بالقيمة المعطاة نحصل على (11372).",
+    "original_id": "ch1_q034",
+    "bank": "shatha"
+  },
+  {
+    "id": 23,
+    "chapter": 1,
+    "qnum": 35,
+    "question": "Air in a certain container can be classified as :",
+    "options": [
+      "An element",
+      "A compound",
+      "A homogeneous mixture",
+      "A heterogeneous mixture"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (A homogeneous mixture).",
+    "original_id": "ch1_q035",
+    "bank": "shatha"
+  },
+  {
+    "id": 24,
+    "chapter": 1,
+    "qnum": 38,
+    "question": "Carry out the following arithmetic operation to the correct number of significant figures: 8.16 m x 5.1355",
+    "options": [
+      "41.9m",
+      "41.90568 m",
+      "41.91 m",
+      "42m"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قواعد الأرقام المعنوية: الأصفار البادئة يساراً غير معنوية، والمحصورة والطرفية بعد الفاصلة معنوية؛ وفي الجمع والطرح نُقرّب لأقل منازل عشرية، وفي الضرب والقسمة لأقل أرقام معنوية، فتكون النتيجة (41.9m).",
+    "original_id": "ch1_q038",
+    "bank": "shatha"
+  },
+  {
+    "id": 25,
+    "chapter": 1,
+    "qnum": 40,
+    "question": "The mass unit of SI is:",
+    "options": [
+      "Gram",
+      "Kilogram",
+      "Milligram",
+      "Microgram"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (Kilogram).",
+    "original_id": "ch1_q040",
+    "bank": "shatha"
+  },
+  {
+    "id": 26,
+    "chapter": 1,
+    "qnum": 41,
+    "question": "The mass, in kg, of 30.5 mL of a liquid which has a density of 2.67 g/cm’ is:",
+    "options": [
+      "0.0814",
+      "0.0875",
+      "81.4",
+      "11.4"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قانون الكثافة d = m / V (حيث m الكتلة و V الحجم)، مع مراعاة توحيد الوحدات (1 kg = 1000 g، 1 L = 1000 mL = 1000 cm³، 1 g/cm³ = 1000 kg/m³). بالتعويض نحصل على (0.0814).",
+    "original_id": "ch1_q041",
+    "bank": "shatha"
+  },
+  {
+    "id": 27,
+    "chapter": 1,
+    "qnum": 42,
+    "question": "How many L are in 2050 mL? [242",
+    "options": [
+      "2.050",
+      "20.50",
+      "205.0",
+      "0.205"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (2.050).",
+    "original_id": "ch1_q042",
+    "bank": "shatha"
+  },
+  {
+    "id": 28,
+    "chapter": 1,
+    "qnum": 43,
+    "question": "If the average speed is 229.8 km/h. What is the average speed in meters per second?",
+    "options": [
+      "82.7 mis",
+      "90.55 m/s",
+      "71.44 m/s",
+      "63.83 m/s"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (63.83 m/s).",
+    "original_id": "ch1_q043",
+    "bank": "shatha"
+  },
+  {
+    "id": 29,
+    "chapter": 1,
+    "qnum": 44,
+    "question": "NaCl (table salt) is identified as:",
+    "options": [
+      "Element",
+      "Heterogeneous mixture",
+      "Compound",
+      "homogeneous mixture"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (Compound).",
+    "original_id": "ch1_q044",
+    "bank": "shatha"
+  },
+  {
+    "id": 30,
+    "chapter": 1,
+    "qnum": 45,
+    "question": "Which one of the following is the tallest?",
+    "options": [
+      "5.01 m",
+      "503 cm",
+      "5048 mm",
+      "0.0051 km"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (0.0051 km).",
+    "original_id": "ch1_q045",
+    "bank": "shatha"
+  },
+  {
+    "id": 31,
+    "chapter": 1,
+    "qnum": 46,
+    "question": "Temperature on Kelvin scale is found to be 400K. The corresponding temperature on the Fahrenheit scale is",
+    "options": [
+      "260 °F",
+      "286 °F",
+      "88 °F",
+      "103 °F"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم قوانين تحويل درجات الحرارة: K = °C + 273.15، و °F = (9/5)°C + 32، و °C = (5/9)(°F − 32). بالتعويض المباشر بالقيمة المعطاة نحصل على (260 °F).",
+    "original_id": "ch1_q046",
+    "bank": "shatha"
+  },
+  {
+    "id": 32,
+    "chapter": 1,
+    "qnum": 49,
+    "question": "Which of the following is not an SI unit?",
+    "options": [
+      "inch (in)",
+      "second (s)",
+      "meter (m)",
+      "kilogram (kg)"
+    ],
+    "answer": 0,
+    "explanation_ar": "الوحدات الأساسية في النظام الدولي (SI) هي: المتر (m) والكيلوغرام (kg) والثانية (s) والمول (mol) والكلفن (K) والأمبير (A) والكانديلا (cd)، والوحدات المشتقة تُركّب منها مباشرة دون بادئات غير قياسية؛ إذن الإجابة (inch (in)).",
+    "original_id": "ch1_q049",
+    "bank": "shatha"
+  },
+  {
+    "id": 33,
+    "chapter": 1,
+    "qnum": 50,
+    "question": "A piece of a metal with a density of 21.5 g/cm? has a mass of 90.5 g. What is its volume (in cm*)?",
+    "options": [
+      "1945.75",
+      "0.24",
+      "4.21",
+      "14.5"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون الكثافة d = m / V (حيث m الكتلة و V الحجم)، مع مراعاة توحيد الوحدات (1 kg = 1000 g، 1 L = 1000 mL = 1000 cm³، 1 g/cm³ = 1000 kg/m³). بالتعويض نحصل على (4.21).",
+    "original_id": "ch1_q050",
+    "bank": "shatha"
+  },
+  {
+    "id": 34,
+    "chapter": 1,
+    "qnum": 51,
+    "question": "The element (Ga) gallium melts at 29.8°C. What temperature is this in °F?",
+    "options": [
+      "-54.1 °F",
+      "-7.80 °F",
+      "+13.5 °F",
+      "+85.6 °F"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم قوانين تحويل درجات الحرارة: K = °C + 273.15، و °F = (9/5)°C + 32، و °C = (5/9)(°F − 32). بالتعويض المباشر بالقيمة المعطاة نحصل على (+85.6 °F).",
+    "original_id": "ch1_q051",
+    "bank": "shatha"
+  },
+  {
+    "id": 35,
+    "chapter": 1,
+    "qnum": 53,
+    "question": "If iron metal heated up to 96.6°F, what is the equivalent temperature in degrees Celsius",
+    "options": [
+      "35.4°C",
+      "38.7°C",
+      "36.0°C",
+      "40.0°C"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم قوانين تحويل درجات الحرارة: K = °C + 273.15، و °F = (9/5)°C + 32، و °C = (5/9)(°F − 32). بالتعويض المباشر بالقيمة المعطاة نحصل على (36.0°C).",
+    "original_id": "ch1_q053",
+    "bank": "shatha"
+  },
+  {
+    "id": 36,
+    "chapter": 1,
+    "qnum": 54,
+    "question": "What is the density (in kg/m’) of 0.387 kg of a sphere (V = 5.236 x 104 m*)",
+    "options": [
+      "5.380 x 10?",
+      "3.791 x 10?",
+      "7.391 x 10?",
+      "4.399 x 10?"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون الكثافة d = m / V (حيث m الكتلة و V الحجم)، مع مراعاة توحيد الوحدات (1 kg = 1000 g، 1 L = 1000 mL = 1000 cm³، 1 g/cm³ = 1000 kg/m³). بالتعويض نحصل على (7.391 x 10?).",
+    "original_id": "ch1_q054",
+    "bank": "shatha"
+  },
+  {
+    "id": 37,
+    "chapter": 1,
+    "qnum": 56,
+    "question": "A piece of metal with a mass of 0.5 g has a volume of 0.142 cm®. What is the density (in g/cm)?",
+    "options": [
+      "3.1",
+      "2.9",
+      "3.5",
+      "3.8"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون الكثافة d = m / V (حيث m الكتلة و V الحجم)، مع مراعاة توحيد الوحدات (1 kg = 1000 g، 1 L = 1000 mL = 1000 cm³، 1 g/cm³ = 1000 kg/m³). بالتعويض نحصل على (3.5).",
+    "original_id": "ch1_q056",
+    "bank": "shatha"
+  },
+  {
+    "id": 38,
+    "chapter": 1,
+    "qnum": 57,
+    "question": "Convert 4.89 mm to pm.",
+    "options": [
+      "4.89 x 10° um",
+      "4.89 x 10? um",
+      "4.89 x 10° um",
+      "4.89 x 10° um"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (4.89 x 10? um).",
+    "original_id": "ch1_q057",
+    "bank": "shatha"
+  },
+  {
+    "id": 39,
+    "chapter": 1,
+    "qnum": 58,
+    "question": "The element gallium melts at 29.8°C. What temperature is this in °F?",
+    "options": [
+      "-85.64",
+      "83.64",
+      "84.64",
+      "85.64"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم قوانين تحويل درجات الحرارة: K = °C + 273.15، و °F = (9/5)°C + 32، و °C = (5/9)(°F − 32). بالتعويض المباشر بالقيمة المعطاة نحصل على (85.64).",
+    "original_id": "ch1_q058",
+    "bank": "shatha"
+  },
+  {
+    "id": 40,
+    "chapter": 1,
+    "qnum": 59,
+    "question": "Convert 250°F temperature measurement into Kelvin.",
+    "options": [
+      "121K",
+      "218 K",
+      "394 K",
+      "23.2K"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم قوانين تحويل درجات الحرارة: K = °C + 273.15، و °F = (9/5)°C + 32، و °C = (5/9)(°F − 32). بالتعويض المباشر بالقيمة المعطاة نحصل على (394 K).",
+    "original_id": "ch1_q059",
+    "bank": "shatha"
+  },
+  {
+    "id": 41,
+    "chapter": 1,
+    "qnum": 62,
+    "question": "Express the mass of potassium bromide (KBr) 0.000840 g in scientific notation.",
+    "options": [
+      "8.40 x 10°",
+      "8.4 x 104",
+      "8.40 x 107%",
+      "8.40 x 104"
+    ],
+    "answer": 2,
+    "explanation_ar": "في الترميز العلمي نكتب العدد بصورة N × 10ⁿ حيث 1 ≤ N < 10 مع الحفاظ على الأرقام المعنوية وتحريك الفاصلة (لليمين أس سالب، ولليسار أس موجب)، فتكون الصيغة الصحيحة (8.40 x 107%).",
+    "original_id": "ch1_q062",
+    "bank": "shatha"
+  },
+  {
+    "id": 42,
+    "chapter": 1,
+    "qnum": 64,
+    "question": "A temperature of 0.00°F is almost the same as....",
+    "options": [
+      "273 K",
+      "255 K",
+      "-57.6 K",
+      "-17.8K"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم قوانين تحويل درجات الحرارة: K = °C + 273.15، و °F = (9/5)°C + 32، و °C = (5/9)(°F − 32). بالتعويض المباشر بالقيمة المعطاة نحصل على (255 K).",
+    "original_id": "ch1_q064",
+    "bank": "shatha"
+  },
+  {
+    "id": 43,
+    "chapter": 1,
+    "qnum": 65,
+    "question": "How many significant figures are in 0.00854?",
+    "options": [
+      "7",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق قواعد الأرقام المعنوية: الأصفار البادئة يساراً غير معنوية، والمحصورة والطرفية بعد الفاصلة معنوية؛ وفي الجمع والطرح نُقرّب لأقل منازل عشرية، وفي الضرب والقسمة لأقل أرقام معنوية، فتكون النتيجة (3).",
+    "original_id": "ch1_q065",
+    "bank": "shatha"
+  },
+  {
+    "id": 44,
+    "chapter": 1,
+    "qnum": 66,
+    "question": "How many significant figures should be reported for the sum (4.097 + 0.12)?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قواعد الأرقام المعنوية: الأصفار البادئة يساراً غير معنوية، والمحصورة والطرفية بعد الفاصلة معنوية؛ وفي الجمع والطرح نُقرّب لأقل منازل عشرية، وفي الضرب والقسمة لأقل أرقام معنوية، فتكون النتيجة (3).",
+    "original_id": "ch1_q066",
+    "bank": "shatha"
+  },
+  {
+    "id": 45,
+    "chapter": 1,
+    "qnum": 67,
+    "question": "Convert 32 degrees Fahrenheit (°F) to degrees Celsius (°C)",
+    "options": [
+      "50°C",
+      "0°C",
+      "-10°C",
+      "89.6°C"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم قوانين تحويل درجات الحرارة: K = °C + 273.15، و °F = (9/5)°C + 32، و °C = (5/9)(°F − 32). بالتعويض المباشر بالقيمة المعطاة نحصل على (0°C).",
+    "original_id": "ch1_q067",
+    "bank": "shatha"
+  },
+  {
+    "id": 46,
+    "chapter": 1,
+    "qnum": 68,
+    "question": "How many picometers (pm) are there in 7.5 x 10-\"' m?",
+    "options": [
+      "0.75",
+      "7500.0",
+      "750.0",
+      "75.0"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (75.0).",
+    "original_id": "ch1_q068",
+    "bank": "shatha"
+  },
+  {
+    "id": 47,
+    "chapter": 1,
+    "qnum": 70,
+    "question": "The density and volume of a compound are 3.40 g/mL and 170 mL. The mass of the compound (in g) is:",
+    "options": [
+      "0.02",
+      "578",
+      "50",
+      "20"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق قانون الكثافة d = m / V (حيث m الكتلة و V الحجم)، مع مراعاة توحيد الوحدات (1 kg = 1000 g، 1 L = 1000 mL = 1000 cm³، 1 g/cm³ = 1000 kg/m³). بالتعويض نحصل على (578).",
+    "original_id": "ch1_q070",
+    "bank": "shatha"
+  },
+  {
+    "id": 48,
+    "chapter": 1,
+    "qnum": 71,
+    "question": "The diameter of an atom is 2.5 x 10°’ mm. Express this diameter in nanometer (nm):",
+    "options": [
+      "2.5 * 107",
+      "2.5 x 10~",
+      "2.5 x 10°",
+      "2.5 x 10°"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (2.5 * 107).",
+    "original_id": "ch1_q071",
+    "bank": "shatha"
+  },
+  {
+    "id": 49,
+    "chapter": 1,
+    "qnum": 72,
+    "question": "Convert 140 K to the Celsius scale",
+    "options": [
+      "133",
+      "-133",
+      "413",
+      "313"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم قوانين تحويل درجات الحرارة: K = °C + 273.15، و °F = (9/5)°C + 32، و °C = (5/9)(°F − 32). بالتعويض المباشر بالقيمة المعطاة نحصل على (-133).",
+    "original_id": "ch1_q072",
+    "bank": "shatha"
+  },
+  {
+    "id": 50,
+    "chapter": 1,
+    "qnum": 73,
+    "question": "Below is a list of common prefixes used in the SI and metric systems. Included with each is an abbreviation and meaning. Which set contains an error?",
+    "options": [
+      "mega- M 10°",
+      "deci- d 1071",
+      "centi- c 107",
+      "kilo- k 10°"
+    ],
+    "answer": 3,
+    "explanation_ar": "الوحدات الأساسية في النظام الدولي (SI) هي: المتر (m) والكيلوغرام (kg) والثانية (s) والمول (mol) والكلفن (K) والأمبير (A) والكانديلا (cd)، والوحدات المشتقة تُركّب منها مباشرة دون بادئات غير قياسية؛ إذن الإجابة (kilo- k 10°).",
+    "original_id": "ch1_q073",
+    "bank": "shatha"
+  },
+  {
+    "id": 51,
+    "chapter": 1,
+    "qnum": 76,
+    "question": "The volume of a room is 1.08 x 10° dm*? What is the volume in m°?",
+    "options": [
+      "1.08 x 10°",
+      "1.08 x 10\"",
+      "1.08 x 10°",
+      "1.08 x 107"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (1.08 x 10°).",
+    "original_id": "ch1_q076",
+    "bank": "shatha"
+  },
+  {
+    "id": 52,
+    "chapter": 1,
+    "qnum": 77,
+    "question": "Which of the following statements is correct?",
+    "options": [
+      "One milliliter (mL) is equal to one cubic decimeter (dm)",
+      "One liter (L) is equal to one cubic decimeter (dm*)",
+      "One milliliter (mL) is equal to one cubic meter (m*)",
+      "One liter (L) is equal to one cubic centimeter (cm?)"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (One liter (L) is equal to one cubic decimeter (dm*)).",
+    "original_id": "ch1_q077",
+    "bank": "shatha"
+  },
+  {
+    "id": 53,
+    "chapter": 1,
+    "qnum": 79,
+    "question": "The melting point of chlorine is (-154 °F), what is the melting point in °C?",
+    "options": [
+      "-140.33",
+      "-67.22",
+      "-102.78",
+      "-333.11"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم قوانين تحويل درجات الحرارة: K = °C + 273.15، و °F = (9/5)°C + 32، و °C = (5/9)(°F − 32). بالتعويض المباشر بالقيمة المعطاة نحصل على (-102.78).",
+    "original_id": "ch1_q079",
+    "bank": "shatha"
+  },
+  {
+    "id": 54,
+    "chapter": 1,
+    "qnum": 81,
+    "question": "Convert 40 mg into kg?",
+    "options": [
+      "4 x10",
+      "4 x 10°",
+      "4x 10°",
+      "4x 107"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (4 x 10°).",
+    "original_id": "ch1_q081",
+    "bank": "shatha"
+  },
+  {
+    "id": 55,
+    "chapter": 1,
+    "qnum": 82,
+    "question": "Which of these statements is true?",
+    "options": [
+      "Air is a substance.",
+      "Air is an element.",
+      "Air is a compound.",
+      "Air is a mixture of substances."
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (Air is a mixture of substances.).",
+    "original_id": "ch1_q082",
+    "bank": "shatha"
+  },
+  {
+    "id": 56,
+    "chapter": 1,
+    "qnum": 84,
+    "question": "The number, 0.0030600, can be expressed in scientific notation as ......",
+    "options": [
+      "3.0600 x 10°",
+      "0.30600 = 10°?",
+      "3.06 x 10°",
+      "3.0600 x 10°"
+    ],
+    "answer": 3,
+    "explanation_ar": "في الترميز العلمي نكتب العدد بصورة N × 10ⁿ حيث 1 ≤ N < 10 مع الحفاظ على الأرقام المعنوية وتحريك الفاصلة (لليمين أس سالب، ولليسار أس موجب)، فتكون الصيغة الصحيحة (3.0600 x 10°).",
+    "original_id": "ch1_q084",
+    "bank": "shatha"
+  },
+  {
+    "id": 57,
+    "chapter": 1,
+    "qnum": 85,
+    "question": "5°F is equal to ...",
+    "options": [
+      "15°C",
+      "37°C",
+      "-15°C",
+      "41°C"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم قوانين تحويل درجات الحرارة: K = °C + 273.15، و °F = (9/5)°C + 32، و °C = (5/9)(°F − 32). بالتعويض المباشر بالقيمة المعطاة نحصل على (-15°C).",
+    "original_id": "ch1_q085",
+    "bank": "shatha"
+  },
+  {
+    "id": 58,
+    "chapter": 1,
+    "qnum": 86,
+    "question": "How many nanometers are there in 1.0 dm?",
+    "options": [
+      "1 x 108",
+      "1x 10°",
+      "1 x 104",
+      "10 x 10%"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (1 x 108).",
+    "original_id": "ch1_q086",
+    "bank": "shatha"
+  },
+  {
+    "id": 59,
+    "chapter": 1,
+    "qnum": 87,
+    "question": "Carry out the following operations as if they were calculations of experimental results, and express each answer in the correct units with the correct number of significant figures. 3.70 g - 2.9133 g",
+    "options": [
+      "0.8g",
+      "0.80 g",
+      "0.81 g",
+      "0.79g"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق قواعد الأرقام المعنوية: الأصفار البادئة يساراً غير معنوية، والمحصورة والطرفية بعد الفاصلة معنوية؛ وفي الجمع والطرح نُقرّب لأقل منازل عشرية، وفي الضرب والقسمة لأقل أرقام معنوية، فتكون النتيجة (0.79g).",
+    "original_id": "ch1_q087",
+    "bank": "shatha"
+  },
+  {
+    "id": 60,
+    "chapter": 1,
+    "qnum": 88,
+    "question": "1 nanometer = m",
+    "options": [
+      "1x 10°",
+      "1x 10°",
+      "1* 10\"",
+      "1x 10%"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (1x 10°).",
+    "original_id": "ch1_q088",
+    "bank": "shatha"
+  },
+  {
+    "id": 61,
+    "chapter": 1,
+    "qnum": 90,
+    "question": "A metal has volume 1.48 cm° and a mass of 6.67 g. Calculate the density of the metal in g/cm®.",
+    "options": [
+      "5.85",
+      "4.50",
+      "0.585",
+      "0.005"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق قانون الكثافة d = m / V (حيث m الكتلة و V الحجم)، مع مراعاة توحيد الوحدات (1 kg = 1000 g، 1 L = 1000 mL = 1000 cm³، 1 g/cm³ = 1000 kg/m³). بالتعويض نحصل على (4.50).",
+    "original_id": "ch1_q090",
+    "bank": "shatha"
+  },
+  {
+    "id": 62,
+    "chapter": 1,
+    "qnum": 92,
+    "question": "The name and the symbol of an element that are correctly matched are:",
+    "options": [
+      "Fe, Iron",
+      "Mg, manganese",
+      "Ca, cadmium",
+      "S, silicon"
+    ],
+    "answer": 0,
+    "explanation_ar": "المادة النقية إما عنصر (نوع واحد من الذرات لا يتفكك كيميائياً) أو مركب (عنصران فأكثر بنسبة ثابتة يتفكك كيميائياً)، بينما المخلوط (متجانس أو غير متجانس) يُفصل بطرق فيزيائية؛ لذا الخيار الصحيح (Fe, Iron).",
+    "original_id": "ch1_q092",
+    "bank": "shatha"
+  },
+  {
+    "id": 63,
+    "chapter": 1,
+    "qnum": 93,
+    "question": "How many L are in 8730 mL.",
+    "options": [
+      "87.30",
+      "8.730",
+      "8700",
+      "0.870"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (8.730).",
+    "original_id": "ch1_q093",
+    "bank": "shatha"
+  },
+  {
+    "id": 64,
+    "chapter": 1,
+    "qnum": 94,
+    "question": "What is the density (in g/cm³) of 387 g of a sphere with radius r = 5 cm? (V = 4/3 π r³)",
+    "options": [
+      "0.74",
+      "3.09",
+      "2.46",
+      "1.35"
+    ],
+    "answer": 0,
+    "explanation_ar": "نحسب حجم الكرة: V = (4/3) × π × (5)³ = 523.6 cm³. ثم نطبق قانون الكثافة: d = m / V = 387 / 523.6 = 0.739 ≈ 0.74 g/cm³.",
+    "original_id": "ch1_q094",
+    "bank": "shatha"
+  },
+  {
+    "id": 65,
+    "chapter": 1,
+    "qnum": 95,
+    "question": "The speed of sound is 343 m/s. What is the speed of sound in km/h?",
+    "options": [
+      "1235",
+      "1.23 x 10°",
+      "1556",
+      "2.1 x 104"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (1235).",
+    "original_id": "ch1_q095",
+    "bank": "shatha"
+  },
+  {
+    "id": 66,
+    "chapter": 1,
+    "qnum": 96,
+    "question": "If the temperature is 44°C, what is this temperature in degrees Fahrenheit (°F)?",
+    "options": [
+      "56.4",
+      "111.2",
+      "79.2",
+      "47.2"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم قوانين تحويل درجات الحرارة: K = °C + 273.15، و °F = (9/5)°C + 32، و °C = (5/9)(°F − 32). بالتعويض المباشر بالقيمة المعطاة نحصل على (111.2).",
+    "original_id": "ch1_q096",
+    "bank": "shatha"
+  },
+  {
+    "id": 67,
+    "chapter": 1,
+    "qnum": 97,
+    "question": "How many significant figures are in 0.0510 km?",
+    "options": [
+      "3",
+      "4",
+      "2",
+      "5"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قواعد الأرقام المعنوية: الأصفار البادئة يساراً غير معنوية، والمحصورة والطرفية بعد الفاصلة معنوية؛ وفي الجمع والطرح نُقرّب لأقل منازل عشرية، وفي الضرب والقسمة لأقل أرقام معنوية، فتكون النتيجة (3).",
+    "original_id": "ch1_q097",
+    "bank": "shatha"
+  },
+  {
+    "id": 68,
+    "chapter": 1,
+    "qnum": 98,
+    "question": "1 nanometer equals:",
+    "options": [
+      "0.01 picometer",
+      "0.1 picometer",
+      "1000 picometer",
+      "10 picometer"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (1000 picometer).",
+    "original_id": "ch1_q098",
+    "bank": "shatha"
+  },
+  {
+    "id": 69,
+    "chapter": 1,
+    "qnum": 99,
+    "question": "The melting point of bromine is -7°C. What is the melting point in °F?",
+    "options": [
+      "39.3",
+      "-28.8",
+      "-13.8",
+      "19.4"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم قوانين تحويل درجات الحرارة: K = °C + 273.15، و °F = (9/5)°C + 32، و °C = (5/9)(°F − 32). بالتعويض المباشر بالقيمة المعطاة نحصل على (19.4).",
+    "original_id": "ch1_q099",
+    "bank": "shatha"
+  },
+  {
+    "id": 70,
+    "chapter": 1,
+    "qnum": 103,
+    "question": "The density (in kg/m*) of 5.70 g of metal with a volume of 22.4 cm’, is:",
+    "options": [
+      "0.2544",
+      "2.544",
+      "25.44",
+      "254.4"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق قانون الكثافة d = m / V (حيث m الكتلة و V الحجم)، مع مراعاة توحيد الوحدات (1 kg = 1000 g، 1 L = 1000 mL = 1000 cm³، 1 g/cm³ = 1000 kg/m³). بالتعويض نحصل على (254.4).",
+    "original_id": "ch1_q103",
+    "bank": "shatha"
+  },
+  {
+    "id": 71,
+    "chapter": 1,
+    "qnum": 104,
+    "question": "Atomic radius of H2 If the atomic radius of H, is 3.7 x 10-\" m, which of the following is correct for the atomic radius of H,?",
+    "options": [
+      "3.7nm",
+      "3.7 pm",
+      "3.7 x 10cm",
+      "3.7 x 10° km"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (3.7 x 10cm).",
+    "original_id": "ch1_q104",
+    "bank": "shatha"
+  },
+  {
+    "id": 72,
+    "chapter": 1,
+    "qnum": 107,
+    "question": "sa _-- _f0107] The SI unit for speed of light, is:",
+    "options": [
+      "km/s",
+      "km/hr",
+      "m/hr",
+      "m/s"
+    ],
+    "answer": 3,
+    "explanation_ar": "الوحدات الأساسية في النظام الدولي (SI) هي: المتر (m) والكيلوغرام (kg) والثانية (s) والمول (mol) والكلفن (K) والأمبير (A) والكانديلا (cd)، والوحدات المشتقة تُركّب منها مباشرة دون بادئات غير قياسية؛ إذن الإجابة (m/s).",
+    "original_id": "ch1_q107",
+    "bank": "shatha"
+  },
+  {
+    "id": 73,
+    "chapter": 1,
+    "qnum": 108,
+    "question": "Jf nt08] 08 The density of ethanol, a colorless liquid, is 0.798 g/mL. The mass of 900 mL of the liquid in kilogram is:",
+    "options": [
+      "718",
+      "1.12",
+      "0.718",
+      "7.18"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون الكثافة d = m / V (حيث m الكتلة و V الحجم)، مع مراعاة توحيد الوحدات (1 kg = 1000 g، 1 L = 1000 mL = 1000 cm³، 1 g/cm³ = 1000 kg/m³). بالتعويض نحصل على (0.718).",
+    "original_id": "ch1_q108",
+    "bank": "shatha"
+  },
+  {
+    "id": 74,
+    "chapter": 1,
+    "qnum": 109,
+    "question": "The number of significant figures in 0.07080 m, is:",
+    "options": [
+      "three",
+      "four",
+      "five",
+      "six",
+      "two"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق قواعد الأرقام المعنوية: الأصفار البادئة يساراً غير معنوية، والمحصورة والطرفية بعد الفاصلة معنوية؛ وفي الجمع والطرح نُقرّب لأقل منازل عشرية، وفي الضرب والقسمة لأقل أرقام معنوية، فتكون النتيجة (four).",
+    "original_id": "ch1_q109",
+    "bank": "shatha"
+  },
+  {
+    "id": 75,
+    "chapter": 1,
+    "qnum": 110,
+    "question": "Aluminium is a lightweight metal (density 52.70 g/cm*), What is its density in kg/m*?",
+    "options": [
+      "52.70 x 10° kg/m",
+      "52.70 x 10°? kg/m?",
+      "5.270 x 10° kg/m*",
+      "5.270 x 10° kg/m*"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قانون الكثافة d = m / V (حيث m الكتلة و V الحجم)، مع مراعاة توحيد الوحدات (1 kg = 1000 g، 1 L = 1000 mL = 1000 cm³، 1 g/cm³ = 1000 kg/m³). بالتعويض نحصل على (52.70 x 10° kg/m).",
+    "original_id": "ch1_q110",
+    "bank": "shatha"
+  },
+  {
+    "id": 76,
+    "chapter": 1,
+    "qnum": 111,
+    "question": "The density (in kg/m*) of 5.70 g of a metal with a volume of 22.4 cm’ is:",
+    "options": [
+      "25.44",
+      "2.544",
+      "0.2544",
+      "254.4"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق قانون الكثافة d = m / V (حيث m الكتلة و V الحجم)، مع مراعاة توحيد الوحدات (1 kg = 1000 g، 1 L = 1000 mL = 1000 cm³، 1 g/cm³ = 1000 kg/m³). بالتعويض نحصل على (254.4).",
+    "original_id": "ch1_q111",
+    "bank": "shatha"
+  },
+  {
+    "id": 77,
+    "chapter": 1,
+    "qnum": 112,
+    "question": "....+......./S a Substance that cannot be separated into simpler substances by chemical means.",
+    "options": [
+      "An element",
+      "A compound",
+      "A mixture",
+      "All of the above"
+    ],
+    "answer": 0,
+    "explanation_ar": "المادة النقية إما عنصر (نوع واحد من الذرات لا يتفكك كيميائياً) أو مركب (عنصران فأكثر بنسبة ثابتة يتفكك كيميائياً)، بينما المخلوط (متجانس أو غير متجانس) يُفصل بطرق فيزيائية؛ لذا الخيار الصحيح (An element).",
+    "original_id": "ch1_q112",
+    "bank": "shatha"
+  },
+  {
+    "id": 78,
+    "chapter": 1,
+    "qnum": 113,
+    "question": "What is the mass of 25.0 mL octane (density = 0.702 g/cm*)",
+    "options": [
+      "35.61 g",
+      "17.55",
+      "28.08 g",
+      "175.59"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق قانون الكثافة d = m / V (حيث m الكتلة و V الحجم)، مع مراعاة توحيد الوحدات (1 kg = 1000 g، 1 L = 1000 mL = 1000 cm³، 1 g/cm³ = 1000 kg/m³). بالتعويض نحصل على (17.55).",
+    "original_id": "ch1_q113",
+    "bank": "shatha"
+  },
+  {
+    "id": 79,
+    "chapter": 1,
+    "qnum": 114,
+    "question": "How many significant figures are there in a substance with a mass of 504.30 grams?",
+    "options": [
+      "3",
+      "4",
+      "6",
+      "5"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق قواعد الأرقام المعنوية: الأصفار البادئة يساراً غير معنوية، والمحصورة والطرفية بعد الفاصلة معنوية؛ وفي الجمع والطرح نُقرّب لأقل منازل عشرية، وفي الضرب والقسمة لأقل أرقام معنوية، فتكون النتيجة (5).",
+    "original_id": "ch1_q114",
+    "bank": "shatha"
+  },
+  {
+    "id": 80,
+    "chapter": 1,
+    "qnum": 115,
+    "question": "What is the SI unit for measuring the amount of substances?",
+    "options": [
+      "kilogram",
+      "gram",
+      "mole",
+      "pound"
+    ],
+    "answer": 2,
+    "explanation_ar": "الوحدات الأساسية في النظام الدولي (SI) هي: المتر (m) والكيلوغرام (kg) والثانية (s) والمول (mol) والكلفن (K) والأمبير (A) والكانديلا (cd)، والوحدات المشتقة تُركّب منها مباشرة دون بادئات غير قياسية؛ إذن الإجابة (mole).",
+    "original_id": "ch1_q115",
+    "bank": "shatha"
+  },
+  {
+    "id": 81,
+    "chapter": 1,
+    "qnum": 116,
+    "question": "The density of ethanol, a colorless liquid, is 0.798 g/mL. The mass of 1200 mL of the liquid in kilogram is:",
+    "options": [
+      "0.958",
+      "958",
+      "95.8",
+      "9.58"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قانون الكثافة d = m / V (حيث m الكتلة و V الحجم)، مع مراعاة توحيد الوحدات (1 kg = 1000 g، 1 L = 1000 mL = 1000 cm³، 1 g/cm³ = 1000 kg/m³). بالتعويض نحصل على (0.958).",
+    "original_id": "ch1_q116",
+    "bank": "shatha"
+  },
+  {
+    "id": 82,
+    "chapter": 1,
+    "qnum": 119,
+    "question": "If the length of covalent bond in H, is 7.4 x 10°\" m, what is the bond length in pm?",
+    "options": [
+      "7.4 x107°",
+      "7.4 x107",
+      "7.4 10°",
+      "7.4 x10!"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (7.4 x10!).",
+    "original_id": "ch1_q119",
+    "bank": "shatha"
+  },
+  {
+    "id": 83,
+    "chapter": 1,
+    "qnum": 121,
+    "question": "All the following units are NOT Sl-derived units except:",
+    "options": [
+      "kg/m*",
+      "g/mL",
+      "gL",
+      "cm/hour"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (kg/m*).",
+    "original_id": "ch1_q121",
+    "bank": "shatha"
+  },
+  {
+    "id": 84,
+    "chapter": 1,
+    "qnum": 124,
+    "question": "The bond length in Cl, is 0.199 nm. What is the bond length in meters (m)? - 0.199 nm} - ry NK ee",
+    "options": [
+      "1.99%10°",
+      "1.99x10\"",
+      "1.99%10°",
+      "1.99x10°°"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (1.99x10°°).",
+    "original_id": "ch1_q124",
+    "bank": "shatha"
+  },
+  {
+    "id": 85,
+    "chapter": 1,
+    "qnum": 125,
+    "question": "if the speed of light expressed in miles/hour, then the SI unit for speed of light, is :",
+    "options": [
+      "Km/s",
+      "Km/hr",
+      "m/hr",
+      "m/s"
+    ],
+    "answer": 3,
+    "explanation_ar": "الوحدات الأساسية في النظام الدولي (SI) هي: المتر (m) والكيلوغرام (kg) والثانية (s) والمول (mol) والكلفن (K) والأمبير (A) والكانديلا (cd)، والوحدات المشتقة تُركّب منها مباشرة دون بادئات غير قياسية؛ إذن الإجابة (m/s).",
+    "original_id": "ch1_q125",
+    "bank": "shatha"
+  },
+  {
+    "id": 86,
+    "chapter": 1,
+    "qnum": 126,
+    "question": "What is 194.5 Kelvins in degrees Fahrenheit (°F)? L126]",
+    "options": [
+      "-1093",
+      "-173.3",
+      "873.5",
+      "-11.6"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم قوانين تحويل درجات الحرارة: K = °C + 273.15، و °F = (9/5)°C + 32، و °C = (5/9)(°F − 32). بالتعويض المباشر بالقيمة المعطاة نحصل على (-1093).",
+    "original_id": "ch1_q126",
+    "bank": "shatha"
+  },
+  {
+    "id": 87,
+    "chapter": 1,
+    "qnum": 127,
+    "question": "9127] 27 The SI unit for mass is:",
+    "options": [
+      "pound (Ib)",
+      "kilogram (kg)",
+      "gram (9)",
+      "ounce (oz)"
+    ],
+    "answer": 1,
+    "explanation_ar": "الوحدات الأساسية في النظام الدولي (SI) هي: المتر (m) والكيلوغرام (kg) والثانية (s) والمول (mol) والكلفن (K) والأمبير (A) والكانديلا (cd)، والوحدات المشتقة تُركّب منها مباشرة دون بادئات غير قياسية؛ إذن الإجابة (kilogram (kg)).",
+    "original_id": "ch1_q127",
+    "bank": "shatha"
+  },
+  {
+    "id": 88,
+    "chapter": 1,
+    "qnum": 129,
+    "question": "1 nanometer = ym",
+    "options": [
+      "1 x 10%",
+      "1x 10°",
+      "1* 10-2",
+      "1x 10%"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (1x 10%).",
+    "original_id": "ch1_q129",
+    "bank": "shatha"
+  },
+  {
+    "id": 89,
+    "chapter": 1,
+    "qnum": 130,
+    "question": "How many significant figures are in 8.3 x 10* molecules of oxygen?",
+    "options": [
+      "5",
+      "4",
+      "2",
+      "1"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قواعد الأرقام المعنوية: الأصفار البادئة يساراً غير معنوية، والمحصورة والطرفية بعد الفاصلة معنوية؛ وفي الجمع والطرح نُقرّب لأقل منازل عشرية، وفي الضرب والقسمة لأقل أرقام معنوية، فتكون النتيجة (2).",
+    "original_id": "ch1_q130",
+    "bank": "shatha"
+  },
+  {
+    "id": 90,
+    "chapter": 1,
+    "qnum": 131,
+    "question": "A temperature of 400 K in Fahrenheit (°F) is:",
+    "options": [
+      "88",
+      "103",
+      "127",
+      "260"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم قوانين تحويل درجات الحرارة: K = °C + 273.15، و °F = (9/5)°C + 32، و °C = (5/9)(°F − 32). بالتعويض المباشر بالقيمة المعطاة نحصل على (260).",
+    "original_id": "ch1_q131",
+    "bank": "shatha"
+  },
+  {
+    "id": 91,
+    "chapter": 1,
+    "qnum": 132,
+    "question": "Carry out the following operations as if they were calculations of experimental results, and express each answer in the correct units with the correct number of significant figures. 7.310 km + 5.70 km",
+    "options": [
+      "1.28 km",
+      "1.30 km",
+      "1.32 km",
+      "1.35 km"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قواعد الأرقام المعنوية: الأصفار البادئة يساراً غير معنوية، والمحصورة والطرفية بعد الفاصلة معنوية؛ وفي الجمع والطرح نُقرّب لأقل منازل عشرية، وفي الضرب والقسمة لأقل أرقام معنوية، فتكون النتيجة (1.28 km).",
+    "original_id": "ch1_q132",
+    "bank": "shatha"
+  },
+  {
+    "id": 92,
+    "chapter": 1,
+    "qnum": 133,
+    "question": "a _f0133] Convert 35°C to degrees Fahrenheit (°F):",
+    "options": [
+      "85°F",
+      "65°F",
+      "95°F",
+      "105°F"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم قوانين تحويل درجات الحرارة: K = °C + 273.15، و °F = (9/5)°C + 32، و °C = (5/9)(°F − 32). بالتعويض المباشر بالقيمة المعطاة نحصل على (95°F).",
+    "original_id": "ch1_q133",
+    "bank": "shatha"
+  },
+  {
+    "id": 93,
+    "chapter": 1,
+    "qnum": 134,
+    "question": "Carry out the following arithmetic operation to the correct number of significant figures: 0.0154 kg + 88.3 mL",
+    "options": [
+      "1.74 x 104",
+      "1.74396 x 10¢",
+      "1.744 x 10%",
+      "1.7 x 10%"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قواعد الأرقام المعنوية: الأصفار البادئة يساراً غير معنوية، والمحصورة والطرفية بعد الفاصلة معنوية؛ وفي الجمع والطرح نُقرّب لأقل منازل عشرية، وفي الضرب والقسمة لأقل أرقام معنوية، فتكون النتيجة (1.74 x 104).",
+    "original_id": "ch1_q134",
+    "bank": "shatha"
+  },
+  {
+    "id": 94,
+    "chapter": 1,
+    "qnum": 135,
+    "question": "Carry out the following operations as if they were calculations of experimental results, and express each answer in the correct units with the correct number of significant figures. 4.51 cm x 3.6666 cm",
+    "options": [
+      "16.45 cm?",
+      "16.50 cm?",
+      "16.5 cm?",
+      "16 cm?"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قواعد الأرقام المعنوية: الأصفار البادئة يساراً غير معنوية، والمحصورة والطرفية بعد الفاصلة معنوية؛ وفي الجمع والطرح نُقرّب لأقل منازل عشرية، وفي الضرب والقسمة لأقل أرقام معنوية، فتكون النتيجة (16.5 cm?).",
+    "original_id": "ch1_q135",
+    "bank": "shatha"
+  },
+  {
+    "id": 95,
+    "chapter": 1,
+    "qnum": 136,
+    "question": "The substance that is easily separated into its components by physical techniques is called:",
+    "options": [
+      "Mixture",
+      "Element",
+      "Compound",
+      "None"
+    ],
+    "answer": 3,
+    "explanation_ar": "المادة النقية إما عنصر (نوع واحد من الذرات لا يتفكك كيميائياً) أو مركب (عنصران فأكثر بنسبة ثابتة يتفكك كيميائياً)، بينما المخلوط (متجانس أو غير متجانس) يُفصل بطرق فيزيائية؛ لذا الخيار الصحيح (None).",
+    "original_id": "ch1_q136",
+    "bank": "shatha"
+  },
+  {
+    "id": 96,
+    "chapter": 1,
+    "qnum": 137,
+    "question": "0137] Convert 7.5 x 10° nm to picometers (pm).",
+    "options": [
+      "7.5 x 10°",
+      "7.5 x 10",
+      "7.5 x 10°",
+      "7.5 x 10°"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (7.5 x 10°).",
+    "original_id": "ch1_q137",
+    "bank": "shatha"
+  },
+  {
+    "id": 97,
+    "chapter": 1,
+    "qnum": 138,
+    "question": "Speed is defined as the distance traveled per unit of time. Express the unit of speed in terms of the fundamental SI units.",
+    "options": [
+      "Km/h",
+      "miles/h",
+      "mis",
+      "m/s?"
+    ],
+    "answer": 2,
+    "explanation_ar": "الوحدات الأساسية في النظام الدولي (SI) هي: المتر (m) والكيلوغرام (kg) والثانية (s) والمول (mol) والكلفن (K) والأمبير (A) والكانديلا (cd)، والوحدات المشتقة تُركّب منها مباشرة دون بادئات غير قياسية؛ إذن الإجابة (mis).",
+    "original_id": "ch1_q138",
+    "bank": "shatha"
+  },
+  {
+    "id": 98,
+    "chapter": 1,
+    "qnum": 140,
+    "question": "What is the mass (in g) of a piece of metal (d = 7.14 g/cm³) with rectangular dimensions 3.0 cm × 1.5 cm × 0.2 cm?",
+    "options": [
+      "1.43",
+      "10.71",
+      "21.42",
+      "6.43"
+    ],
+    "answer": 3,
+    "explanation_ar": "نحسب حجم القطعة: V = 3.0 × 1.5 × 0.2 = 0.90 cm³. ثم الكتلة: m = d × V = 7.14 × 0.90 = 6.426 ≈ 6.43 g.",
+    "original_id": "ch1_q140",
+    "bank": "shatha"
+  },
+  {
+    "id": 99,
+    "chapter": 1,
+    "qnum": 142,
+    "question": "Which of the following statements is (are) true? 1- Compounds can be separated by physical methods into pure elements. 2- Homogeneous mixtures cannot easily be separated by chemical or physical methods. 3- Heterogeneous mixtures can easily be separated by physical methods. 4- Elements can be separated into small particles by physical methods.",
+    "options": [
+      "4 only",
+      "1, 3,4",
+      "3 only",
+      "2,4"
+    ],
+    "answer": 2,
+    "explanation_ar": "المادة النقية إما عنصر (نوع واحد من الذرات لا يتفكك كيميائياً) أو مركب (عنصران فأكثر بنسبة ثابتة يتفكك كيميائياً)، بينما المخلوط (متجانس أو غير متجانس) يُفصل بطرق فيزيائية؛ لذا الخيار الصحيح (3 only).",
+    "original_id": "ch1_q142",
+    "bank": "shatha"
+  },
+  {
+    "id": 100,
+    "chapter": 1,
+    "qnum": 144,
+    "question": "The SI-Unit of density is: Lat44",
+    "options": [
+      "g/cm?",
+      "kg/L",
+      "kg/m$",
+      "g/mL."
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون الكثافة d = m / V (حيث m الكتلة و V الحجم)، مع مراعاة توحيد الوحدات (1 kg = 1000 g، 1 L = 1000 mL = 1000 cm³، 1 g/cm³ = 1000 kg/m³). بالتعويض نحصل على (kg/m$).",
+    "original_id": "ch1_q144",
+    "bank": "shatha"
+  },
+  {
+    "id": 101,
+    "chapter": 1,
+    "qnum": 146,
+    "question": "Which one of the following is true about the liter?",
+    "options": [
+      "It is the SI base unit for volume.",
+      "It is equivalent to a cubic decimeter.",
+      "It is slightly smaller than a quart.",
+      "It contains 10° cubic centimeters.",
+      "It is slightly smaller than a gallon."
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (It is equivalent to a cubic decimeter.).",
+    "original_id": "ch1_q146",
+    "bank": "shatha"
+  },
+  {
+    "id": 102,
+    "chapter": 1,
+    "qnum": 148,
+    "question": "SI _ fates] What is 37.0°C in degrees Fahrenheit (°F)?",
+    "options": [
+      "310",
+      "298",
+      "32.0",
+      "98.6"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم قوانين تحويل درجات الحرارة: K = °C + 273.15، و °F = (9/5)°C + 32، و °C = (5/9)(°F − 32). بالتعويض المباشر بالقيمة المعطاة نحصل على (98.6).",
+    "original_id": "ch1_q148",
+    "bank": "shatha"
+  },
+  {
+    "id": 103,
+    "chapter": 1,
+    "qnum": 150,
+    "question": "The speed of light is 3 x 10® ms“. What is the speed of light in km hr-.",
+    "options": [
+      "1.08 x 10°",
+      "3x 10°",
+      "1.8 x 107",
+      "1.08 x 10°"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (1.08 x 10°).",
+    "original_id": "ch1_q150",
+    "bank": "shatha"
+  },
+  {
+    "id": 104,
+    "chapter": 1,
+    "qnum": 151,
+    "question": "A roll of aluminum foil has a mass of 1.07 kg. What is mass in pounds? (1 kg = 2.2 Ib)",
+    "options": [
+      "2.4 Ib",
+      "3.5 lb",
+      "6.1 Ib",
+      "0.5 Ib"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (2.4 Ib).",
+    "original_id": "ch1_q151",
+    "bank": "shatha"
+  },
+  {
+    "id": 105,
+    "chapter": 1,
+    "qnum": 153,
+    "question": "753] 53 The gravitational acceleration is 32.4 km/min?, convert the value into \"m/s?\".",
+    "options": [
+      "2",
+      "9",
+      "9x 10°",
+      "2* 10%"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (9).",
+    "original_id": "ch1_q153",
+    "bank": "shatha"
+  },
+  {
+    "id": 106,
+    "chapter": 1,
+    "qnum": 157,
+    "question": "27157] 57 Convert the values below into SI units (units must be written) 50mg =.........",
+    "options": [
+      "5 x 10% kg",
+      "5x 10%g",
+      "0.0005 kg",
+      "50000 yg"
+    ],
+    "answer": 0,
+    "explanation_ar": "الوحدات الأساسية في النظام الدولي (SI) هي: المتر (m) والكيلوغرام (kg) والثانية (s) والمول (mol) والكلفن (K) والأمبير (A) والكانديلا (cd)، والوحدات المشتقة تُركّب منها مباشرة دون بادئات غير قياسية؛ إذن الإجابة (5 x 10% kg).",
+    "original_id": "ch1_q157",
+    "bank": "shatha"
+  },
+  {
+    "id": 107,
+    "chapter": 1,
+    "qnum": 158,
+    "question": "Convert the values below into SI! units (units must be written) 50km=........-",
+    "options": [
+      "5 x 104 cm",
+      "5x 10¢m",
+      "5* 10°m",
+      "5 x 10° cm"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (5x 10¢m).",
+    "original_id": "ch1_q158",
+    "bank": "shatha"
+  },
+  {
+    "id": 108,
+    "chapter": 1,
+    "qnum": 159,
+    "question": "If the mass of object X is 11.8 g, and placing it in a graduated cylinder raises the water level from 20 cm³ to 25 cm³, its density (in g/cm³) is:",
+    "options": [
+      "0.60",
+      "0.47",
+      "2.36",
+      "5.90"
+    ],
+    "answer": 2,
+    "explanation_ar": "حجم الجسم يساوي حجم الماء المزاح: V = 25 − 20 = 5 cm³. نطبق قانون الكثافة: d = m / V = 11.8 / 5 = 2.36 g/cm³.",
+    "original_id": "ch1_q159",
+    "bank": "shatha"
+  },
+  {
+    "id": 109,
+    "chapter": 1,
+    "qnum": 161,
+    "question": "Which of the following statements is correct?",
+    "options": [
+      "One milliliter (mL) is equal to one cubic decimeter (dm)",
+      "One cubic meter (m*) is equal to one hundred liters (L)",
+      "One liter (L) is equal to one thousand cubic centimeters (cm*)",
+      "One cubic decimeter (dm*) is equal to one hundred milliliters (mL)"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (One liter (L) is equal to one thousand cubic centimeters (cm*)).",
+    "original_id": "ch1_q161",
+    "bank": "shatha"
+  },
+  {
+    "id": 110,
+    "chapter": 1,
+    "qnum": 163,
+    "question": "3163] 63 Identify the incorrect statement:",
+    "options": [
+      "Helium is an element",
+      "Paint is a mixture",
+      "Milk is a compound",
+      "Mercury is an element"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (Milk is a compound).",
+    "original_id": "ch1_q163",
+    "bank": "shatha"
+  },
+  {
+    "id": 111,
+    "chapter": 1,
+    "qnum": 164,
+    "question": "In the classification of matter chart (Matter → Mixtures & Pure Substances; Pure Substances split into X and Y, with X → Y by chemical methods), which two terms best represent (X) and (Y)?",
+    "options": [
+      "(X) element, and (Y) mixture.",
+      "(X) compound, and (Y) element.",
+      "(X) element, (Y) ion.",
+      "(X) element, and (Y) property."
+    ],
+    "answer": 1,
+    "explanation_ar": "المواد النقية تنقسم إلى مركبات (Compounds) وعناصر (Elements)، ويمكن تفكيك المركب (X) إلى عناصر (Y) بطرق كيميائية فقط؛ إذن X مركب و Y عنصر.",
+    "original_id": "ch1_q164",
+    "bank": "shatha"
+  },
+  {
+    "id": 112,
+    "chapter": 1,
+    "qnum": 166,
+    "question": "The lowest temperature from the following is:",
+    "options": [
+      "275K",
+      "3°C",
+      "6°C",
+      "33°F"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم قوانين تحويل درجات الحرارة: K = °C + 273.15، و °F = (9/5)°C + 32، و °C = (5/9)(°F − 32). بالتعويض المباشر بالقيمة المعطاة نحصل على (33°F).",
+    "original_id": "ch1_q166",
+    "bank": "shatha"
+  },
+  {
+    "id": 113,
+    "chapter": 1,
+    "qnum": 167,
+    "question": "a _f arte] The international system (SI), amount of substance is measured in:",
+    "options": [
+      "meter",
+      "mol",
+      "kilograms",
+      "candela"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (mol).",
+    "original_id": "ch1_q167",
+    "bank": "shatha"
+  },
+  {
+    "id": 114,
+    "chapter": 1,
+    "qnum": 168,
+    "question": "ft] 68 A piece of gold metal with a density of 18.5 g/cm* has a volume of 3.25 cm®. Its mass in SI unit equals to:",
+    "options": [
+      "0.0601",
+      "56.9",
+      "60.1",
+      "5.69"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قانون الكثافة d = m / V (حيث m الكتلة و V الحجم)، مع مراعاة توحيد الوحدات (1 kg = 1000 g، 1 L = 1000 mL = 1000 cm³، 1 g/cm³ = 1000 kg/m³). بالتعويض نحصل على (0.0601).",
+    "original_id": "ch1_q168",
+    "bank": "shatha"
+  },
+  {
+    "id": 115,
+    "chapter": 1,
+    "qnum": 170,
+    "question": "ST _fart70] Carry out the following arithmetic operation to the correct number of significant figures: 2.64 x 10° cm + 3.27 x 10? cm",
+    "options": [
+      "2.97 x 10° cm",
+      "2.967 x 10°cm",
+      "2.970 x 10° cm",
+      "3.0 x 10° cm"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قواعد الأرقام المعنوية: الأصفار البادئة يساراً غير معنوية، والمحصورة والطرفية بعد الفاصلة معنوية؛ وفي الجمع والطرح نُقرّب لأقل منازل عشرية، وفي الضرب والقسمة لأقل أرقام معنوية، فتكون النتيجة (2.97 x 10° cm).",
+    "original_id": "ch1_q170",
+    "bank": "shatha"
+  },
+  {
+    "id": 116,
+    "chapter": 1,
+    "qnum": 171,
+    "question": "Convert the values below into SI! units (units must be written) 50min=.........",
+    "options": [
+      "300s",
+      "0.83 s",
+      "0.83 hr",
+      "3000 s"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (3000 s).",
+    "original_id": "ch1_q171",
+    "bank": "shatha"
+  },
+  {
+    "id": 117,
+    "chapter": 1,
+    "qnum": 172,
+    "question": "0172] 72 Which of the following represent the greatest mass?",
+    "options": [
+      "1.0 x 10? mg",
+      "1.0 x 102g",
+      "0.0050 kg",
+      "1.0 x 10° yg"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (1.0 x 102g).",
+    "original_id": "ch1_q172",
+    "bank": "shatha"
+  },
+  {
+    "id": 118,
+    "chapter": 1,
+    "qnum": 174,
+    "question": "as faa] A certain liquid has a density of 2.67 g/cm’, and a mass of 1340 g of this liquid would occupy a volume of L.",
+    "options": [
+      "50.2",
+      "3.58",
+      "35.8",
+      "0.502"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق قانون الكثافة d = m / V (حيث m الكتلة و V الحجم)، مع مراعاة توحيد الوحدات (1 kg = 1000 g، 1 L = 1000 mL = 1000 cm³، 1 g/cm³ = 1000 kg/m³). بالتعويض نحصل على (0.502).",
+    "original_id": "ch1_q174",
+    "bank": "shatha"
+  },
+  {
+    "id": 119,
+    "chapter": 1,
+    "qnum": 175,
+    "question": "7175] 75 A uniform matter, which can only be decomposed into other substances by chemical processes, is called a (an) :",
+    "options": [
+      "Heterogeneous mixture",
+      "Compound",
+      "Homogeneous mixture",
+      "Element"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (Compound).",
+    "original_id": "ch1_q175",
+    "bank": "shatha"
+  },
+  {
+    "id": 120,
+    "chapter": 1,
+    "qnum": 177,
+    "question": "7177] What is 850 yg in grams?",
+    "options": [
+      "8.5* 10g",
+      "8.0 x 10°%g",
+      "8.0x10%g",
+      "8.5x10%g"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (8.5* 10g).",
+    "original_id": "ch1_q177",
+    "bank": "shatha"
+  },
+  {
+    "id": 121,
+    "chapter": 1,
+    "qnum": 178,
+    "question": "What is the result of the operation 143.290 + 20.1 to the correct number of significant figures?",
+    "options": [
+      "163",
+      "163.3910",
+      "163.4",
+      "163.39"
+    ],
+    "answer": 2,
+    "explanation_ar": "في الجمع نُقرّب لأقل عدد من المنازل العشرية: 20.1 له منزلة عشرية واحدة. المجموع 163.390 يُقرّب لمنزلة عشرية واحدة فيصبح 163.4.",
+    "original_id": "ch1_q178",
+    "bank": "shatha"
+  },
+  {
+    "id": 122,
+    "chapter": 1,
+    "qnum": 179,
+    "question": "Which of the following is correct about units? [SI units | Non SI units]",
+    "options": [
+      "m⁻³ for volume | L for volume",
+      "cm² for area | dm² for area",
+      "km·h⁻¹ for speed | m·s⁻¹ for speed",
+      "kg·m⁻³ for density | kg·L⁻¹ for density"
+    ],
+    "answer": 3,
+    "explanation_ar": "وحدة الكثافة المشتقة في النظام الدولي (SI) هي kg·m⁻³ (كيلوغرام لكل متر مكعب)، بينما kg·L⁻¹ وحدة غير دولية؛ لذا الخيار D هو الصحيح.",
+    "original_id": "ch1_q179",
+    "bank": "shatha"
+  },
+  {
+    "id": 123,
+    "chapter": 1,
+    "qnum": 182,
+    "question": "Convert the values below into SI units (units must be written) 50 dmo=.........",
+    "options": [
+      "5m",
+      "5 x 102m?",
+      "5x 10% m?",
+      "5 x 10% cm"
+    ],
+    "answer": 1,
+    "explanation_ar": "الوحدات الأساسية في النظام الدولي (SI) هي: المتر (m) والكيلوغرام (kg) والثانية (s) والمول (mol) والكلفن (K) والأمبير (A) والكانديلا (cd)، والوحدات المشتقة تُركّب منها مباشرة دون بادئات غير قياسية؛ إذن الإجابة (5 x 102m?).",
+    "original_id": "ch1_q182",
+    "bank": "shatha"
+  },
+  {
+    "id": 124,
+    "chapter": 1,
+    "qnum": 184,
+    "question": "SS fat] How many picograms in a gram?",
+    "options": [
+      "1 x 1072",
+      "1x 10%",
+      "1 = 10°",
+      "1x 10°"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (1x 10%).",
+    "original_id": "ch1_q184",
+    "bank": "shatha"
+  },
+  {
+    "id": 125,
+    "chapter": 1,
+    "qnum": 186,
+    "question": "ST -_f artes] A certain liquid has a density of 2.67 g/cm®. A mass of 1340 g of this liquid would occupy a volume of liter.",
+    "options": [
+      "0.502",
+      "3.58",
+      "35.8",
+      "50.2"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قانون الكثافة d = m / V (حيث m الكتلة و V الحجم)، مع مراعاة توحيد الوحدات (1 kg = 1000 g، 1 L = 1000 mL = 1000 cm³، 1 g/cm³ = 1000 kg/m³). بالتعويض نحصل على (0.502).",
+    "original_id": "ch1_q186",
+    "bank": "shatha"
+  },
+  {
+    "id": 126,
+    "chapter": 1,
+    "qnum": 188,
+    "question": "2188] 88 When 0.199 nm is expressed using the SI unit, the value becomes:",
+    "options": [
+      "1.99 x 107",
+      "1.99 x 10°\"°",
+      "1.99 x 10°",
+      "1.99 x 10°°"
+    ],
+    "answer": 1,
+    "explanation_ar": "الوحدات الأساسية في النظام الدولي (SI) هي: المتر (m) والكيلوغرام (kg) والثانية (s) والمول (mol) والكلفن (K) والأمبير (A) والكانديلا (cd)، والوحدات المشتقة تُركّب منها مباشرة دون بادئات غير قياسية؛ إذن الإجابة (1.99 x 10°\"°).",
+    "original_id": "ch1_q188",
+    "bank": "shatha"
+  },
+  {
+    "id": 127,
+    "chapter": 1,
+    "qnum": 189,
+    "question": "2189] 89 If the temperature is -40 °F, its value in °C is:",
+    "options": [
+      "O",
+      "-8",
+      "40",
+      "-32",
+      "-40"
+    ],
+    "answer": 4,
+    "explanation_ar": "نستخدم قوانين تحويل درجات الحرارة: K = °C + 273.15، و °F = (9/5)°C + 32، و °C = (5/9)(°F − 32). بالتعويض المباشر بالقيمة المعطاة نحصل على (-40).",
+    "original_id": "ch1_q189",
+    "bank": "shatha"
+  },
+  {
+    "id": 128,
+    "chapter": 1,
+    "qnum": 191,
+    "question": "Which of the following is correct for elements and compounds? [Element | Compound]",
+    "options": [
+      "CO(s) | KOH(aq)",
+      "Mg(s) | CO₂(g)",
+      "Br₂(aq) | O₂(g)",
+      "Air(g) | I₂(s)"
+    ],
+    "answer": 1,
+    "explanation_ar": "المغنيسيوم Mg(s) عنصر نقي يتكون من نوع واحد من الذرات، بينما ثاني أكسيد الكربون CO₂(g) مركب يتكون من عنصرين متحدين كيميائياً؛ إذن الخيار B صحيح.",
+    "original_id": "ch1_q191",
+    "bank": "shatha"
+  },
+  {
+    "id": 129,
+    "chapter": 1,
+    "qnum": 192,
+    "question": "The specific heat of the substance is 2.4 kJ/g°C. Convert the value into J/kg °C?",
+    "options": [
+      "2.4x10°",
+      "2.4x10°",
+      "2x10°",
+      "2.4"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم قوانين تحويل درجات الحرارة: K = °C + 273.15، و °F = (9/5)°C + 32، و °C = (5/9)(°F − 32). بالتعويض المباشر بالقيمة المعطاة نحصل على (2.4x10°).",
+    "original_id": "ch1_q192",
+    "bank": "shatha"
+  },
+  {
+    "id": 130,
+    "chapter": 1,
+    "qnum": 193,
+    "question": "F193] 93 Carry out the following operations as if they were calculations of experimental results, and express each answer in the correct units with the correct number of significant figures. (4.02 = 108 dm) + (7.74 x 107 dm)",
+    "options": [
+      "81.4 x 10° dm",
+      "81.0 x 10° dm",
+      "81 x 10°dm",
+      "8.14 x 107 dm"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق قواعد الأرقام المعنوية: الأصفار البادئة يساراً غير معنوية، والمحصورة والطرفية بعد الفاصلة معنوية؛ وفي الجمع والطرح نُقرّب لأقل منازل عشرية، وفي الضرب والقسمة لأقل أرقام معنوية، فتكون النتيجة (8.14 x 107 dm).",
+    "original_id": "ch1_q193",
+    "bank": "shatha"
+  },
+  {
+    "id": 131,
+    "chapter": 1,
+    "qnum": 198,
+    "question": "Carry out the following operations as if they were calculations of experimental results, and express each answer in the correct pec the correct number of significant figures. (3.26 x 10°? mg) - (7.88 = 10° mg)",
+    "options": [
+      "3.18 x 10° mg",
+      "3.25 x 10° mg",
+      "3.2 x 10° mg",
+      "3.20 x 10° mg"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قواعد الأرقام المعنوية: الأصفار البادئة يساراً غير معنوية، والمحصورة والطرفية بعد الفاصلة معنوية؛ وفي الجمع والطرح نُقرّب لأقل منازل عشرية، وفي الضرب والقسمة لأقل أرقام معنوية، فتكون النتيجة (3.18 x 10° mg).",
+    "original_id": "ch1_q198",
+    "bank": "shatha"
+  },
+  {
+    "id": 132,
+    "chapter": 1,
+    "qnum": 199,
+    "question": "3.337 g/cm? = kg/m?",
+    "options": [
+      "3.337 x 10°",
+      "3.337 x 10°",
+      "3337",
+      "0.3337"
+    ],
+    "answer": 2,
+    "explanation_ar": "نطبق قانون الكثافة d = m / V (حيث m الكتلة و V الحجم)، مع مراعاة توحيد الوحدات (1 kg = 1000 g، 1 L = 1000 mL = 1000 cm³، 1 g/cm³ = 1000 kg/m³). بالتعويض نحصل على (3337).",
+    "original_id": "ch1_q199",
+    "bank": "shatha"
+  },
+  {
+    "id": 133,
+    "chapter": 1,
+    "qnum": 200,
+    "question": "Liquid nitrogen boils at -195.8°C. Express the boiling point of liquid nitrogen in kelvin.",
+    "options": [
+      "469",
+      "77.4",
+      "-469.0",
+      "-77.4"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم قوانين تحويل درجات الحرارة: K = °C + 273.15، و °F = (9/5)°C + 32، و °C = (5/9)(°F − 32). بالتعويض المباشر بالقيمة المعطاة نحصل على (77.4).",
+    "original_id": "ch1_q200",
+    "bank": "shatha"
+  },
+  {
+    "id": 134,
+    "chapter": 1,
+    "qnum": 202,
+    "question": "Which of the following is not an SI Unit?",
+    "options": [
+      "grams",
+      "meters",
+      "seconds",
+      "ampere"
+    ],
+    "answer": 0,
+    "explanation_ar": "الوحدات الأساسية في النظام الدولي (SI) هي: المتر (m) والكيلوغرام (kg) والثانية (s) والمول (mol) والكلفن (K) والأمبير (A) والكانديلا (cd)، والوحدات المشتقة تُركّب منها مباشرة دون بادئات غير قياسية؛ إذن الإجابة (grams).",
+    "original_id": "ch1_q202",
+    "bank": "shatha"
+  },
+  {
+    "id": 135,
+    "chapter": 1,
+    "qnum": 203,
+    "question": "A {020 ] How many mm* equal one nm??",
+    "options": [
+      "10°",
+      "10°?",
+      "10°",
+      "10°"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (10°).",
+    "original_id": "ch1_q203",
+    "bank": "shatha"
+  },
+  {
+    "id": 136,
+    "chapter": 1,
+    "qnum": 205,
+    "question": "Walking consumes 5.0 kcal per minute. How many hours are required to consume 1881 kJ? (1 kcal = 4.18 kJ)",
+    "options": [
+      "1.75",
+      "1.25",
+      "1.5",
+      "2.5"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (1.5).",
+    "original_id": "ch1_q205",
+    "bank": "shatha"
+  },
+  {
+    "id": 137,
+    "chapter": 1,
+    "qnum": 206,
+    "question": "The melting point of lead is 601.0 Celsius, what is the melting point in Fahrenheit?",
+    "options": [
+      "365",
+      "1114",
+      "876",
+      "519"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم قوانين تحويل درجات الحرارة: K = °C + 273.15، و °F = (9/5)°C + 32، و °C = (5/9)(°F − 32). بالتعويض المباشر بالقيمة المعطاة نحصل على (1114).",
+    "original_id": "ch1_q206",
+    "bank": "shatha"
+  },
+  {
+    "id": 138,
+    "chapter": 1,
+    "qnum": 207,
+    "question": "NTN {207 ] Which of the following statements is correct?",
+    "options": [
+      "One liter (L) is equal to one hundred cubic centimeters (cm*)",
+      "One milliliter (mL) is equal to one cubic decimeter (dm*)",
+      "One cubic decimeter (dm*) is equal to one hundred milliliters (mL)",
+      "One cubic meter (m*) is equal to one thousand liters (L)"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (One cubic meter (m*) is equal to one thousand liters (L)).",
+    "original_id": "ch1_q207",
+    "bank": "shatha"
+  },
+  {
+    "id": 139,
+    "chapter": 1,
+    "qnum": 209,
+    "question": "Which of the following is compound ?",
+    "options": [
+      "lithium fluoride",
+      "quartz",
+      "dry ice",
+      "all above"
+    ],
+    "answer": 3,
+    "explanation_ar": "المادة النقية إما عنصر (نوع واحد من الذرات لا يتفكك كيميائياً) أو مركب (عنصران فأكثر بنسبة ثابتة يتفكك كيميائياً)، بينما المخلوط (متجانس أو غير متجانس) يُفصل بطرق فيزيائية؛ لذا الخيار الصحيح (all above).",
+    "original_id": "ch1_q209",
+    "bank": "shatha"
+  },
+  {
+    "id": 140,
+    "chapter": 1,
+    "qnum": 211,
+    "question": "Carry out the following operations as if they were calculations of experimental results, and express each answer in the correct units with the correct number of significant figures. (7.8m-0.34m)/(1.15s +0.82s)",
+    "options": [
+      "4.0 m/s",
+      "3.0 m/s",
+      "3.80 m/s",
+      "3.8 m/s"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق قواعد الأرقام المعنوية: الأصفار البادئة يساراً غير معنوية، والمحصورة والطرفية بعد الفاصلة معنوية؛ وفي الجمع والطرح نُقرّب لأقل منازل عشرية، وفي الضرب والقسمة لأقل أرقام معنوية، فتكون النتيجة (3.8 m/s).",
+    "original_id": "ch1_q211",
+    "bank": "shatha"
+  },
+  {
+    "id": 141,
+    "chapter": 1,
+    "qnum": 213,
+    "question": "The average of three measured lengths: 6.64, 6.68, and 6.70 is:",
+    "options": [
+      "6.6733",
+      "6.673",
+      "6.67",
+      "6.7",
+      "7"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (6.67).",
+    "original_id": "ch1_q213",
+    "bank": "shatha"
+  },
+  {
+    "id": 142,
+    "chapter": 1,
+    "qnum": 214,
+    "question": "A patient is prescribed 2.5 mg of medication per kg of body weight per day. If the patient weighs 154 Ibs, how many milligrams of medication should they receive daily? (1 Ib = 0.45359 kg)",
+    "options": [
+      "150",
+      "175",
+      "350",
+      "1750"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (175).",
+    "original_id": "ch1_q214",
+    "bank": "shatha"
+  },
+  {
+    "id": 143,
+    "chapter": 1,
+    "qnum": 215,
+    "question": "In the relation a = Bt + A, a and A is measured in meter (m) and t is measured in second (s). The SI unit of B must be :",
+    "options": [
+      "m.s?",
+      "ms",
+      "ms?",
+      "m.s*"
+    ],
+    "answer": 3,
+    "explanation_ar": "الوحدات الأساسية في النظام الدولي (SI) هي: المتر (m) والكيلوغرام (kg) والثانية (s) والمول (mol) والكلفن (K) والأمبير (A) والكانديلا (cd)، والوحدات المشتقة تُركّب منها مباشرة دون بادئات غير قياسية؛ إذن الإجابة (m.s*).",
+    "original_id": "ch1_q215",
+    "bank": "shatha"
+  },
+  {
+    "id": 144,
+    "chapter": 1,
+    "qnum": 217,
+    "question": "How many significant figures in 0.081 m?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق قواعد الأرقام المعنوية: الأصفار البادئة يساراً غير معنوية، والمحصورة والطرفية بعد الفاصلة معنوية؛ وفي الجمع والطرح نُقرّب لأقل منازل عشرية، وفي الضرب والقسمة لأقل أرقام معنوية، فتكون النتيجة (2).",
+    "original_id": "ch1_q217",
+    "bank": "shatha"
+  },
+  {
+    "id": 145,
+    "chapter": 1,
+    "qnum": 218,
+    "question": "Liquid nitrogen boils at -195.8°C. Express the boiling point of liquid nitrogen in kelvin.",
+    "options": [
+      "469.0",
+      "-77.4",
+      "77.4",
+      "-469.0"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم قوانين تحويل درجات الحرارة: K = °C + 273.15، و °F = (9/5)°C + 32، و °C = (5/9)(°F − 32). بالتعويض المباشر بالقيمة المعطاة نحصل على (77.4).",
+    "original_id": "ch1_q218",
+    "bank": "shatha"
+  },
+  {
+    "id": 146,
+    "chapter": 1,
+    "qnum": 220,
+    "question": "A person's average daily intake of glucose (a form of sugar) is 0.0833 pound (Ib). What is this mass in milligrams (mg)? (1 Ib = 453.6 g)",
+    "options": [
+      "3.78 x 10‘ mg",
+      "4.5 x 10¢mg",
+      "3.0 x 104mg",
+      "2.5 x 104mg"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (3.78 x 10‘ mg).",
+    "original_id": "ch1_q220",
+    "bank": "shatha"
+  },
+  {
+    "id": 147,
+    "chapter": 1,
+    "qnum": 224,
+    "question": "density for water is :",
+    "options": [
+      "1 g/mL",
+      "1 kg/m?",
+      "1 g/L",
+      "1 kg/cm*®"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق قانون الكثافة d = m / V (حيث m الكتلة و V الحجم)، مع مراعاة توحيد الوحدات (1 kg = 1000 g، 1 L = 1000 mL = 1000 cm³، 1 g/cm³ = 1000 kg/m³). بالتعويض نحصل على (1 g/mL).",
+    "original_id": "ch1_q224",
+    "bank": "shatha"
+  },
+  {
+    "id": 148,
+    "chapter": 1,
+    "qnum": 225,
+    "question": "A cyclist burns 500 calories per hour of cycling. If they cycle for 2.5 hours at a constant rate, how many kilojoules of energy have they burned? (1 calorie = 4.184 kJ)",
+    "options": [
+      "2092",
+      "5230",
+      "7200",
+      "5240"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (5230).",
+    "original_id": "ch1_q225",
+    "bank": "shatha"
+  },
+  {
+    "id": 149,
+    "chapter": 1,
+    "qnum": 227,
+    "question": "0227] Which of the following is a substance?",
+    "options": [
+      "liquid nitrogen",
+      "gold ingots",
+      "silicon crystals",
+      "all above"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (all above).",
+    "original_id": "ch1_q227",
+    "bank": "shatha"
+  },
+  {
+    "id": 150,
+    "chapter": 1,
+    "qnum": 228,
+    "question": "5.9721 m + 0.6 m + 0.0279 m + 4.0351 m",
+    "options": [
+      "10.6351",
+      "10.635",
+      "10.64",
+      "10.6"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (10.6).",
+    "original_id": "ch1_q228",
+    "bank": "shatha"
+  },
+  {
+    "id": 151,
+    "chapter": 1,
+    "qnum": 229,
+    "question": "The correct result for (4 x 15.9994) + 32.066 + (2 x 1.0079), is: (4 and 2 are exact numbers)",
+    "options": [
+      "98.079",
+      "98.1",
+      "98.0795",
+      "98.08"
+    ],
+    "answer": 0,
+    "explanation_ar": "الأعداد الدقيقة (Exact numbers) ناتجة عن العد المباشر أو التعريفات وليس بها شك، بينما الأعداد المقاسة (Measured numbers) ناتجة عن أجهزة قياس بوحدات مثل mm و mL و g؛ إذن الإجابة (98.079).",
+    "original_id": "ch1_q229",
+    "bank": "shatha"
+  },
+  {
+    "id": 152,
+    "chapter": 1,
+    "qnum": 230,
+    "question": "Which of the following is homogenous mixture?",
+    "options": [
+      "soft drink",
+      "milk",
+      "solder",
+      "all above"
+    ],
+    "answer": 3,
+    "explanation_ar": "المادة النقية إما عنصر (نوع واحد من الذرات لا يتفكك كيميائياً) أو مركب (عنصران فأكثر بنسبة ثابتة يتفكك كيميائياً)، بينما المخلوط (متجانس أو غير متجانس) يُفصل بطرق فيزيائية؛ لذا الخيار الصحيح (all above).",
+    "original_id": "ch1_q230",
+    "bank": "shatha"
+  },
+  {
+    "id": 153,
+    "chapter": 1,
+    "qnum": 233,
+    "question": "$f 0233] Acar moves at a speed of 88 feet per second (1 ft = 0.3048 m). What is the speed of the car in SI units (m/s)?",
+    "options": [
+      "26.8 mis",
+      "268 mis",
+      "880 m/s",
+      "2.68 m/s"
+    ],
+    "answer": 0,
+    "explanation_ar": "الوحدات الأساسية في النظام الدولي (SI) هي: المتر (m) والكيلوغرام (kg) والثانية (s) والمول (mol) والكلفن (K) والأمبير (A) والكانديلا (cd)، والوحدات المشتقة تُركّب منها مباشرة دون بادئات غير قياسية؛ إذن الإجابة (26.8 mis).",
+    "original_id": "ch1_q233",
+    "bank": "shatha"
+  },
+  {
+    "id": 154,
+    "chapter": 1,
+    "qnum": 234,
+    "question": "A car's fuel efficiency is 15 km per liter. If a car has a 50-liter fuel tank and drives until it is empty, how many miles has the car traveled? (1 km = 0.62 miles)",
+    "options": [
+      "466",
+      "621",
+      "150",
+      "930"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (466).",
+    "original_id": "ch1_q234",
+    "bank": "shatha"
+  },
+  {
+    "id": 155,
+    "chapter": 1,
+    "qnum": 236,
+    "question": "What is the correct result of the operation 4.51 cm x 3.6666 cm?",
+    "options": [
+      "16.536 cm",
+      "16.54 cm",
+      "16.5 cm",
+      "16.5364 cm"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (16.5 cm).",
+    "original_id": "ch1_q236",
+    "bank": "shatha"
+  },
+  {
+    "id": 156,
+    "chapter": 1,
+    "qnum": 237,
+    "question": "as ___f 0237] Which of the following is heterogeneous mixture?",
+    "options": [
+      "cement",
+      "iron filings in sand",
+      "sandy water",
+      "all above"
+    ],
+    "answer": 3,
+    "explanation_ar": "المادة النقية إما عنصر (نوع واحد من الذرات لا يتفكك كيميائياً) أو مركب (عنصران فأكثر بنسبة ثابتة يتفكك كيميائياً)، بينما المخلوط (متجانس أو غير متجانس) يُفصل بطرق فيزيائية؛ لذا الخيار الصحيح (all above).",
+    "original_id": "ch1_q237",
+    "bank": "shatha"
+  },
+  {
+    "id": 157,
+    "chapter": 1,
+    "qnum": 238,
+    "question": "The value 1.5 x 10° mg/cm‘ in SI derived unit is:",
+    "options": [
+      "1.5",
+      "1.5 * 10?",
+      "1.5 x 10°",
+      "1.5 x 10°"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق قانون الكثافة d = m / V (حيث m الكتلة و V الحجم)، مع مراعاة توحيد الوحدات (1 kg = 1000 g، 1 L = 1000 mL = 1000 cm³، 1 g/cm³ = 1000 kg/m³). بالتعويض نحصل على (1.5 x 10°).",
+    "original_id": "ch1_q238",
+    "bank": "shatha"
+  },
+  {
+    "id": 158,
+    "chapter": 1,
+    "qnum": 239,
+    "question": "The physical means (process) used to separate acetic acid from water is:",
+    "options": [
+      "Distillation",
+      "Filtration",
+      "Solvation",
+      "Centrifugation"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (Distillation).",
+    "original_id": "ch1_q239",
+    "bank": "shatha"
+  },
+  {
+    "id": 159,
+    "chapter": 1,
+    "qnum": 240,
+    "question": "Which of the following is correct about volume?",
+    "options": [
+      "1 x 10°dm*> 1 x 10° cm?",
+      "1 x 10° m* <1 x 10° dm?",
+      "1 x 10° m?# 1 x 10° dm?",
+      "1 x 10° dm’ = 1 x 10° cm?"
+    ],
+    "answer": 3,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (1 x 10° dm’ = 1 x 10° cm?).",
+    "original_id": "ch1_q240",
+    "bank": "shatha"
+  },
+  {
+    "id": 160,
+    "chapter": 1,
+    "qnum": 241,
+    "question": "Which of the following is a measured number?",
+    "options": [
+      "75.02 mm",
+      "18.90 mL",
+      "12 test tubes",
+      "A&B"
+    ],
+    "answer": 3,
+    "explanation_ar": "الأعداد الدقيقة (Exact numbers) ناتجة عن العد المباشر أو التعريفات وليس بها شك، بينما الأعداد المقاسة (Measured numbers) ناتجة عن أجهزة قياس بوحدات مثل mm و mL و g؛ إذن الإجابة (A&B).",
+    "original_id": "ch1_q241",
+    "bank": "shatha"
+  },
+  {
+    "id": 161,
+    "chapter": 1,
+    "qnum": 242,
+    "question": "Which of the following is an exact number?",
+    "options": [
+      "75.02 mm",
+      "18.90 mL",
+      "12 test tubes",
+      "0.0049 g"
+    ],
+    "answer": 2,
+    "explanation_ar": "الأعداد الدقيقة (Exact numbers) ناتجة عن العد المباشر أو التعريفات وليس بها شك، بينما الأعداد المقاسة (Measured numbers) ناتجة عن أجهزة قياس بوحدات مثل mm و mL و g؛ إذن الإجابة (12 test tubes).",
+    "original_id": "ch1_q242",
+    "bank": "shatha"
+  },
+  {
+    "id": 162,
+    "chapter": 1,
+    "qnum": 243,
+    "question": "The SI units of the following values are: [5 cm³ , 45 µg , 7 hrs , −18 °C]",
+    "options": [
+      "5×10⁻⁶ m³, 4.5×10⁻⁸ kg, 2.52×10⁴ s, 2.55×10² K",
+      "5×10⁻³ m³, 4.5×10⁻⁸ kg, 6.0×10² s, −4.0×10⁻¹ K",
+      "5×10⁻³ m³, 4.5×10⁻⁵ kg, 3.6×10³ s, −2.55×10² K",
+      "5×10⁻⁶ m³, 4.5×10⁻⁸ kg, 1.2×10⁻⁸ s, 4.0×10⁻¹ K"
+    ],
+    "answer": 0,
+    "explanation_ar": "نحوّل كل قيمة لوحدة SI: الحجم 5 cm³ = 5×10⁻⁶ m³، والكتلة 45 µg = 45×10⁻⁹ kg = 4.5×10⁻⁸ kg، والزمن 7×3600 = 2.52×10⁴ s، والحرارة −18 + 273 = 255 K = 2.55×10² K.",
+    "original_id": "ch1_q243",
+    "bank": "shatha"
+  },
+  {
+    "id": 163,
+    "chapter": 1,
+    "qnum": 244,
+    "question": "An object is moving at speed of 750 m/s after 5.8 x 10~ min, its rate of acceleration in (m/s?) is:",
+    "options": [
+      "3.6",
+      "215.5",
+      "0.3",
+      "16.5"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (215.5).",
+    "original_id": "ch1_q244",
+    "bank": "shatha"
+  },
+  {
+    "id": 164,
+    "chapter": 1,
+    "qnum": 245,
+    "question": "For which of the following can the composition vary?",
+    "options": [
+      "pure substance",
+      "element",
+      "both homogeneous and heterogeneous mixtures",
+      "homogeneous mixture",
+      "heterogeneous mixture"
+    ],
+    "answer": 2,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (both homogeneous and heterogeneous mixtures).",
+    "original_id": "ch1_q245",
+    "bank": "shatha"
+  },
+  {
+    "id": 165,
+    "chapter": 1,
+    "qnum": 246,
+    "question": "Which of the following is greater? Lo246|",
+    "options": [
+      "1.3 x 107! mg/cm>",
+      "1.3 * 10 pg/uL",
+      "1.3 x 10? pg/cm?",
+      "1.3 x 1074 mg/pL"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (1.3 * 10 pg/uL).",
+    "original_id": "ch1_q246",
+    "bank": "shatha"
+  },
+  {
+    "id": 166,
+    "chapter": 1,
+    "qnum": 247,
+    "question": "af 0247] A solution contains 0.75 g of a substance per liter. If you have 3.5 gallons of the solution, what is the total mass of the substance in grams? (1 gallon = 3.78541 liters)",
+    "options": [
+      "9.9",
+      "12.5",
+      "13.2",
+      "15.0"
+    ],
+    "answer": 0,
+    "explanation_ar": "نستخدم معاملات التحويل المترية القياسية (تحليل الأبعاد: البادئات k=10³, d=10⁻¹, c=10⁻², m=10⁻³, µ=10⁻⁶, n=10⁻⁹, p=10⁻¹²) مع مراعاة تكعيب معامل التحويل للحجوم، فنحصل على (9.9).",
+    "original_id": "ch1_q247",
+    "bank": "shatha"
+  },
+  {
+    "id": 167,
+    "chapter": 1,
+    "qnum": 248,
+    "question": "An ice cube has a side length of 2.0 centimeters. If this ice cube melts completely and reforms into a perfect sphere, what is the [a2a8 that sphere? (The volume of a sphere is given by the formula: Volume = ‘/, - Tr - radius*)",
+    "options": [
+      "0.53",
+      "1.24",
+      "2.0",
+      "0.78"
+    ],
+    "answer": 1,
+    "explanation_ar": "نستخدم قوانين تحويل درجات الحرارة: K = °C + 273.15، و °F = (9/5)°C + 32، و °C = (5/9)(°F − 32). بالتعويض المباشر بالقيمة المعطاة نحصل على (1.24).",
+    "original_id": "ch1_q248",
+    "bank": "shatha"
+  }
+]

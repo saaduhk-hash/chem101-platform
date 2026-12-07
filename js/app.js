@@ -3,6 +3,7 @@
 
   const CHAPTERS = window.CHEM101_CHAPTERS || [];
   const RAW_CONCISE_BANKS = window.CONCISE_BANKS || {};
+  const RAW_SHATHA_BANKS = window.SHATHA_BANKS || {};
   const ELEMENTS = window.CHEM101_ELEMENTS || [];
   const WB = window.CHEM101_WB;
   const TOOLS = window.CHEM101_TOOLS;
@@ -19,8 +20,10 @@
   const QUESTION_MAP = {};
   const CHAPTER_INDEX_MAP = {};
   const CONCISE_INDEX_MAP = {};
+  const SHATHA_INDEX_MAP = {};
   let TOTAL_MAIN_QUESTIONS = 0;
   let TOTAL_CONCISE_QUESTIONS = 0;
+  let TOTAL_SHATHA_QUESTIONS = 0;
 
   // Build normalized read-only view of window.CONCISE_BANKS without mutating source data
   const CONCISE_CHAPTERS = [];
@@ -61,12 +64,73 @@
     });
   }
 
+  // Build normalized read-only view of window.SHATHA_BANKS ("بنوك شذى 🌸") without mutating source data
+  const SHATHA_CHAPTERS = [];
+  for (let chNum = 1; chNum <= 8; chNum++) {
+    const chKey = "ch" + chNum;
+    const rawEntry = RAW_SHATHA_BANKS[chKey] || RAW_SHATHA_BANKS[String(chNum)] || [];
+    const rawArr = Array.isArray(rawEntry)
+      ? rawEntry
+      : (rawEntry && Array.isArray(rawEntry.questions) ? rawEntry.questions : []);
+    const meta = CHAPTERS.find(c => c.chapter === chNum) || {
+      chapter: chNum,
+      key: chKey,
+      title_ar: chNum === 8 ? "الشابتر الثامن (Ch 12): الخواص الفيزيائية للمحاليل" : "الشابتر " + chNum,
+      title_en: chNum === 8 ? "Ch 8 (Ch 12): Physical Properties of Solutions" : "Chapter " + chNum
+    };
+    const normQs = rawArr.map((rq, idx) => {
+      let optsArr = [];
+      let optLetters = ["A", "B", "C", "D"];
+      let ansIdx = 0;
+      if (Array.isArray(rq.options)) {
+        optsArr = rq.options.slice();
+        optLetters = optsArr.map((_, i) => String.fromCharCode(65 + i));
+        if (typeof rq.answer === "number") {
+          ansIdx = Math.max(0, Math.min(optsArr.length - 1, rq.answer));
+        } else if (rq.correct !== undefined) {
+          const ltr = String(rq.correct).trim().toUpperCase();
+          ansIdx = Math.max(0, optLetters.indexOf(ltr));
+        }
+      } else if (rq.options && typeof rq.options === "object") {
+        optLetters = Object.keys(rq.options).sort();
+        optsArr = optLetters.map(k => rq.options[k]);
+        const ltr = String(rq.correct || rq.answer || "A").trim().toUpperCase();
+        ansIdx = Math.max(0, optLetters.indexOf(ltr));
+      }
+      return {
+        id: `s_${chKey}_q${String(idx + 1).padStart(3, "0")}`,
+        originalId: rq.original_id || rq.id,
+        chapter: chNum,
+        qnum: idx + 1,
+        question: rq.question || "",
+        options: optsArr,
+        optionLetters: optLetters,
+        answer: ansIdx,
+        explanation_ar: rq.explanation_ar || "",
+        isConcise: false,
+        isShatha: true,
+        bank: "shatha"
+      };
+    });
+    SHATHA_CHAPTERS.push({
+      chapter: chNum,
+      key: "s_" + chKey,
+      title_ar: meta.title_ar,
+      title_en: meta.title_en,
+      count: normQs.length,
+      isConcise: false,
+      isShatha: true,
+      questions: normQs
+    });
+  }
+
   function rebuildQuestionIndexes() {
     if (ADMIN) {
-      ADMIN.applyOverridesToRuntime(CHAPTERS, CONCISE_CHAPTERS, QUESTION_MAP);
+      ADMIN.applyOverridesToRuntime(CHAPTERS, CONCISE_CHAPTERS, QUESTION_MAP, SHATHA_CHAPTERS);
     }
     TOTAL_MAIN_QUESTIONS = 0;
     TOTAL_CONCISE_QUESTIONS = 0;
+    TOTAL_SHATHA_QUESTIONS = 0;
     CHAPTERS.forEach(ch => {
       ch.questions.forEach((q, idx) => {
         QUESTION_MAP[q.id] = q;
@@ -79,6 +143,13 @@
         QUESTION_MAP[q.id] = q;
         CONCISE_INDEX_MAP[q.id] = idx;
         TOTAL_CONCISE_QUESTIONS++;
+      });
+    });
+    SHATHA_CHAPTERS.forEach(ch => {
+      ch.questions.forEach((q, idx) => {
+        QUESTION_MAP[q.id] = q;
+        SHATHA_INDEX_MAP[q.id] = idx;
+        TOTAL_SHATHA_QUESTIONS++;
       });
     });
   }
@@ -109,6 +180,7 @@
       activeBankTab: "main",
       lastChapterPos: {},
       lastConcisePos: {},
+      lastShathaPos: {},
       mockHistory: [],
       activeMockSession: null,
       lastActiveView: "dashboard",
@@ -148,7 +220,8 @@
     if (typeof st.smartMistakeMode !== "boolean") st.smartMistakeMode = true;
     if (!st.lastChapterPos || typeof st.lastChapterPos !== "object") st.lastChapterPos = {};
     if (!st.lastConcisePos || typeof st.lastConcisePos !== "object") st.lastConcisePos = {};
-    if (st.activeBankTab !== "concise" && st.activeBankTab !== "main") st.activeBankTab = "main";
+    if (!st.lastShathaPos || typeof st.lastShathaPos !== "object") st.lastShathaPos = {};
+    if (!["main", "concise", "shatha"].includes(st.activeBankTab)) st.activeBankTab = "main";
     if (!Array.isArray(st.mockHistory)) st.mockHistory = [];
     if (!st.gamification || typeof st.gamification !== "object") {
       st.gamification = createDefaultState().gamification;
@@ -320,7 +393,7 @@
     if (qs.length === 0) return false;
 
     ui.mockMode = sess.mode === "practice" ? "practice" : "real";
-    ui.mockSource = sess.source === "concise" ? "concise" : "main";
+    ui.mockSource = sess.source === "shatha" ? "shatha" : (sess.source === "concise" ? "concise" : "main");
     ui.mockDurationMin = Number(sess.durationMin) || 120;
     ui.mockStartedAtMs = Number(sess.startedAtMs) || Date.now();
     ui.mockEndTimeMs = Number(sess.endTimeMs) || (Date.now() + ui.mockDurationMin * 60000);
@@ -516,7 +589,9 @@
   }
 
   function getActiveChaptersCollection() {
-    return ui.chapterBank === "concise" ? CONCISE_CHAPTERS : CHAPTERS;
+    if (ui.chapterBank === "shatha") return SHATHA_CHAPTERS;
+    if (ui.chapterBank === "concise") return CONCISE_CHAPTERS;
+    return CHAPTERS;
   }
 
   function getFilteredList() {
@@ -527,7 +602,8 @@
       const bucket = ui.view === "mistakes" ? state.mistakes : state.bookmarks;
       const items = Object.keys(bucket).map(id => QUESTION_MAP[id]).filter(Boolean);
       if (ui.sourceFilter === "concise") return items.filter(q => !!q.isConcise);
-      if (ui.sourceFilter === "main") return items.filter(q => !q.isConcise);
+      if (ui.sourceFilter === "shatha") return items.filter(q => !!q.isShatha);
+      if (ui.sourceFilter === "main") return items.filter(q => !q.isConcise && !q.isShatha);
       return items;
     }
     const collection = getActiveChaptersCollection();
@@ -544,10 +620,11 @@
 
   function recordChapterPosition(q) {
     if (!q || ui.view !== "chapter") return;
+    const isShatha = !!q.isShatha;
     const isConcise = !!q.isConcise;
-    const allIdx = isConcise ? CONCISE_INDEX_MAP[q.id] : CHAPTER_INDEX_MAP[q.id];
+    const allIdx = isShatha ? SHATHA_INDEX_MAP[q.id] : (isConcise ? CONCISE_INDEX_MAP[q.id] : CHAPTER_INDEX_MAP[q.id]);
     if (typeof allIdx !== "number") return;
-    const posStore = isConcise ? state.lastConcisePos : state.lastChapterPos;
+    const posStore = isShatha ? state.lastShathaPos : (isConcise ? state.lastConcisePos : state.lastChapterPos);
     const existing = posStore[q.chapter];
     if (allIdx === 0 && existing && existing.allIdx > 0) return;
     posStore[q.chapter] = { qId: q.id, qnum: q.qnum, allIdx, ts: Date.now() };
@@ -556,7 +633,7 @@
 
   function getChapterResumeTarget(ch) {
     if (!ch) return null;
-    const posStore = ch.isConcise ? state.lastConcisePos : state.lastChapterPos;
+    const posStore = ch.isShatha ? state.lastShathaPos : (ch.isConcise ? state.lastConcisePos : state.lastChapterPos);
     const saved = posStore[ch.chapter];
     if (saved && typeof saved.allIdx === "number" && saved.allIdx > 0 && saved.allIdx < ch.questions.length) {
       return { allIdx: saved.allIdx, qnum: ch.questions[saved.allIdx].qnum, source: "saved" };
@@ -673,6 +750,7 @@
     AI.setContextProvider(getActiveQuestionForAi);
     AI.setBankQuestionsProvider(() => [
       ...CONCISE_CHAPTERS.flatMap(c => c.questions),
+      ...SHATHA_CHAPTERS.flatMap(c => c.questions),
       ...CHAPTERS.flatMap(c => c.questions)
     ]);
     AI.onStartAiQuiz((topicTitle, quizQuestions) => {
@@ -693,7 +771,7 @@
   if (ADMIN) {
     ADMIN.configureCallbacks({
       onToast: showToast,
-      getCollections: () => ({ chapters: CHAPTERS, conciseChapters: CONCISE_CHAPTERS, questionMap: QUESTION_MAP }),
+      getCollections: () => ({ chapters: CHAPTERS, conciseChapters: CONCISE_CHAPTERS, shathaChapters: SHATHA_CHAPTERS, questionMap: QUESTION_MAP }),
       onApplyChanges: () => {
         rebuildQuestionIndexes();
         applyAdminSiteSettingsToDom();
@@ -786,8 +864,9 @@
 
   function startNewMockExam(mode, durationMin, sourceBank) {
     stopMockTimer();
+    const useShatha = sourceBank === "shatha" && SHATHA_CHAPTERS.length === 8;
     const useConcise = sourceBank === "concise" && CONCISE_CHAPTERS.length === 8;
-    const bankCollection = useConcise ? CONCISE_CHAPTERS : CHAPTERS;
+    const bankCollection = useShatha ? SHATHA_CHAPTERS : (useConcise ? CONCISE_CHAPTERS : CHAPTERS);
     const picked = [];
     for (let chNum = 1; chNum <= 8; chNum++) {
       const need = MOCK_DISTRIBUTION[chNum];
@@ -798,7 +877,7 @@
     const dur = Math.max(5, Math.min(300, Number(durationMin) || 120));
     const now = Date.now();
     ui.mockMode = mode === "practice" ? "practice" : "real";
-    ui.mockSource = useConcise ? "concise" : "main";
+    ui.mockSource = useShatha ? "shatha" : (useConcise ? "concise" : "main");
     ui.mockDurationMin = dur;
     ui.mockStartedAtMs = now;
     ui.mockEndTimeMs = now + dur * 60 * 1000;
@@ -1040,15 +1119,21 @@
   // Render Dashboard
   // ========================================================
   function renderDashboard() {
-    const isConciseTab = state.activeBankTab === "concise";
+    const activeTab = ["main", "concise", "shatha"].includes(state.activeBankTab) ? state.activeBankTab : "main";
+    const isConciseTab = activeTab === "concise";
+    const isShathaTab = activeTab === "shatha";
     let mainAnswered = 0, mainCorrect = 0;
     let conciseAnswered = 0, conciseCorrect = 0;
+    let shathaAnswered = 0, shathaCorrect = 0;
 
     Object.keys(state.answered).forEach(qid => {
       const q = QUESTION_MAP[qid];
       if (!q) return;
       const ans = state.answered[qid];
-      if (q.isConcise) {
+      if (q.isShatha) {
+        shathaAnswered++;
+        if (ans && ans.correct) shathaCorrect++;
+      } else if (q.isConcise) {
         conciseAnswered++;
         if (ans && ans.correct) conciseCorrect++;
       } else {
@@ -1060,10 +1145,12 @@
     const mistakesKeys = Object.keys(state.mistakes).filter(id => !!QUESTION_MAP[id]);
     const mistakesCount = mistakesKeys.length;
     const conciseMistakesCount = mistakesKeys.filter(id => QUESTION_MAP[id].isConcise).length;
+    const shathaMistakesCount = mistakesKeys.filter(id => QUESTION_MAP[id].isShatha).length;
 
     const bookmarksKeys = Object.keys(state.bookmarks).filter(id => !!QUESTION_MAP[id]);
     const bookmarksCount = bookmarksKeys.length;
     const conciseBookmarksCount = bookmarksKeys.filter(id => QUESTION_MAP[id].isConcise).length;
+    const shathaBookmarksCount = bookmarksKeys.filter(id => QUESTION_MAP[id].isShatha).length;
 
     const bestMock = state.mockHistory.length
       ? Math.max(...state.mockHistory.map(m => m.score)) + "/40"
@@ -1104,7 +1191,7 @@
 
             <div class="fc-plan-bar">
               <span>📅 <strong>خطة الختم التلقائية (${fc.studyDaysLeft} يوم متبقي):</strong></span>
-              <span>المختصر ⚡: <strong class="mono" style="color:var(--amber);">${fc.concisePerDay} سؤال/يوم</strong> &nbsp;|&nbsp; الشامل: <strong class="mono" style="color:var(--accent);">${fc.mainPerDay} سؤال/يوم</strong></span>
+              <span>المختصر ⚡: <strong class="mono" style="color:var(--amber);">${fc.concisePerDay} سؤال/يوم</strong> &nbsp;|&nbsp; شذى 🌸: <strong class="mono" style="color:var(--purple);">${Math.max(1, Math.ceil(Math.max(0, TOTAL_SHATHA_QUESTIONS - shathaAnswered) / Math.max(1, fc.studyDaysLeft)))} سؤال/يوم</strong> &nbsp;|&nbsp; الشامل: <strong class="mono" style="color:var(--accent);">${fc.mainPerDay} سؤال/يوم</strong></span>
             </div>
           </div>
 
@@ -1160,23 +1247,26 @@
       </div>
     ` : "";
 
-    const activeChapters = isConciseTab ? CONCISE_CHAPTERS : CHAPTERS;
+    const activeChapters = isShathaTab ? SHATHA_CHAPTERS : (isConciseTab ? CONCISE_CHAPTERS : CHAPTERS);
     let cardsHtml = "";
 
     activeChapters.forEach(ch => {
       const st = getChapterStats(ch);
       const pct = st.total ? Math.round((st.answeredCount / st.total) * 100) : 0;
       const resumeInfo = getChapterResumeTarget(ch);
-      const bankType = ch.isConcise ? "concise" : "main";
+      const bankType = ch.isShatha ? "shatha" : (ch.isConcise ? "concise" : "main");
+      const cardAccentCls = ch.isShatha ? "shatha-card" : (ch.isConcise ? "concise-card" : "");
+      const chBadgeLabel = ch.chapter === 8 ? "Chapter 8 (Ch 12)" : `Chapter ${ch.chapter}`;
 
       cardsHtml += `
-        <button type="button" class="section-card ${ch.isConcise ? "concise-card" : ""}"
+        <button type="button" class="section-card ${cardAccentCls}"
           data-open-chapter="${ch.chapter}" data-bank-type="${bankType}">
           <div class="card-top">
             <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
               ${IC ? IC.chapterSquircle(ch.chapter) : ""}
-              <span class="ch-num">Chapter ${ch.chapter}</span>
+              <span class="ch-num">${chBadgeLabel}</span>
               ${ch.isConcise ? `<span class="badge-concise">مختصر ⚡ (${st.total} سؤالاً)</span>` : ""}
+              ${ch.isShatha ? `<span class="badge-shatha">بنوك شذى 🌸 (${st.total} سؤالاً)</span>` : ""}
             </div>
             <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
               ${resumeInfo ? `<span class="ch-num" style="background:var(--purple-bg);color:var(--purple);">سؤال #${resumeInfo.qnum} ↩</span>` : ""}
@@ -1202,8 +1292,9 @@
             ${IC ? IC.squircle("alert", "rose", 20) : ""}
             <span class="ch-num" style="background:var(--red-bg);color:var(--red);">قسم 9</span>
           </div>
-          <div style="display:flex;gap:6px;align-items:center;">
+          <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
             ${conciseMistakesCount > 0 ? `<span class="badge-concise">${conciseMistakesCount} مختصر ⚡</span>` : ""}
+            ${shathaMistakesCount > 0 ? `<span class="badge-shatha">${shathaMistakesCount} شذى 🌸</span>` : ""}
             <span class="badge-err">${mistakesCount} سؤال</span>
           </div>
         </div>
@@ -1224,14 +1315,15 @@
             ${IC ? IC.squircle("star", "amber", 20) : ""}
             <span class="ch-num" style="background:var(--amber-bg);color:var(--amber);">قسم 10</span>
           </div>
-          <div style="display:flex;gap:6px;align-items:center;">
+          <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
             ${conciseBookmarksCount > 0 ? `<span class="badge-concise">${conciseBookmarksCount} مختصر ⚡</span>` : ""}
+            ${shathaBookmarksCount > 0 ? `<span class="badge-shatha">${shathaBookmarksCount} شذى 🌸</span>` : ""}
             <span class="badge-ok" style="background:var(--amber-bg);color:var(--amber);border-color:var(--amber-border);">${bookmarksCount} سؤال</span>
           </div>
         </div>
         <div>
           <h3 class="card-title">الأسئلة المعلّمة (Bookmarked)</h3>
-          <div class="card-en">جميع الأسئلة التي علّمتها للمراجعة السريعة من البنوك الأساسية والمختصرة</div>
+          <div class="card-en">جميع الأسئلة التي علّمتها للمراجعة السريعة من البنوك الأساسية والمختصرة وبنوك شذى</div>
         </div>
         <div class="card-meta">
           <span>اضغط لفتح قائمة المراجعة</span>
@@ -1264,27 +1356,34 @@
         </div>
       </button>`;
 
-    const heroSolvedTxt = isConciseTab ? `${conciseAnswered}/${TOTAL_CONCISE_QUESTIONS}` : `${mainAnswered}/${TOTAL_MAIN_QUESTIONS}`;
-    const heroCorrectTxt = isConciseTab ? conciseCorrect : mainCorrect;
+    const heroSolvedTxt = isShathaTab
+      ? `${shathaAnswered}/${TOTAL_SHATHA_QUESTIONS}`
+      : (isConciseTab ? `${conciseAnswered}/${TOTAL_CONCISE_QUESTIONS}` : `${mainAnswered}/${TOTAL_MAIN_QUESTIONS}`);
+    const heroCorrectTxt = isShathaTab ? shathaCorrect : (isConciseTab ? conciseCorrect : mainCorrect);
+    const heroColor = isShathaTab ? "var(--purple)" : (isConciseTab ? "var(--amber)" : "var(--accent)");
+    const heroSolvedLabel = isShathaTab ? "محلول (بنوك شذى 🌸)" : (isConciseTab ? "محلول (المختصر ⚡)" : "محلول (الأساسي)");
+    const heroCorrectLabel = isShathaTab ? "صحيح (بنوك شذى 🌸)" : (isConciseTab ? "صحيح (المختصر ⚡)" : "إجابات صحيحة");
 
     return `
       <section class="hero-panel">
         <div>
           <h1 class="hero-title">بنك أسئلة الكيمياء العامة <span class="chem-ltr">(CHEM 101)</span></h1>
           <p class="hero-desc">
-            ${isConciseTab
-              ? `البنوك المختصرة ⚡ (${TOTAL_CONCISE_QUESTIONS} سؤالاً مكثفاً بأفكار غير مكررة) مع السبورة الذكية بإصبعين وأسلحة الفهم M1–M10 وهايزنبيرج 🤖.`
-              : `البنوك الأساسية الشاملة (${TOTAL_MAIN_QUESTIONS} سؤالاً) + البنوك المختصرة ⚡ (${TOTAL_CONCISE_QUESTIONS} سؤالاً) مع السبورة الذكية وهايزنبيرج 🤖.`}
+            ${isShathaTab
+              ? `بنوك شذى 🌸 (${TOTAL_SHATHA_QUESTIONS} سؤالاً إضافياً شاملاً لجميع أفكار التست بانك المتبقية للشابترات 1–8 حيث Ch 8 = Ch 12 المحاليل) مع السبورة الذكية وهايزنبيرج 🤖.`
+              : (isConciseTab
+                ? `البنوك المختصرة ⚡ (${TOTAL_CONCISE_QUESTIONS} سؤالاً مكثفاً بأفكار غير مكررة) مع السبورة الذكية بإصبعين وأسلحة الفهم M1–M10 وهايزنبيرج 🤖.`
+                : `البنوك الأساسية (${TOTAL_MAIN_QUESTIONS} سؤالاً) + البنوك المختصرة ⚡ (${TOTAL_CONCISE_QUESTIONS} سؤالاً) + بنوك شذى 🌸 (${TOTAL_SHATHA_QUESTIONS} سؤالاً) مع السبورة الذكية وهايزنبيرج 🤖.`)}
           </p>
         </div>
         <div class="stats-row">
           <div class="stat-pill">
-            <div class="stat-num" style="color:${isConciseTab ? "var(--amber)" : "var(--accent)"};">${heroSolvedTxt}</div>
-            <div class="stat-label">${isConciseTab ? "محلول (المختصر ⚡)" : "محلول (الأساسي)"}</div>
+            <div class="stat-num" style="color:${heroColor};">${heroSolvedTxt}</div>
+            <div class="stat-label">${heroSolvedLabel}</div>
           </div>
           <div class="stat-pill">
             <div class="stat-num" style="color:var(--green);">${heroCorrectTxt}</div>
-            <div class="stat-label">${isConciseTab ? "صحيح (المختصر ⚡)" : "إجابات صحيحة"}</div>
+            <div class="stat-label">${heroCorrectLabel}</div>
           </div>
           <div class="stat-pill">
             <div class="stat-num" style="color:var(--red);">${mistakesCount}</div>
@@ -1297,10 +1396,10 @@
       ${quickLaunchHtml}
       ${weakBannerHtml}
 
-      <nav class="bank-switcher-wrap" aria-label="التبديل بين البنوك الأساسية والبنوك المختصرة">
+      <nav class="bank-switcher-wrap" aria-label="التبديل بين البنوك الأساسية والبنوك المختصرة وبنوك شذى">
         <div class="bank-switcher-tabs">
           <button type="button" id="tabBankMain"
-            class="bank-switch-btn ${!isConciseTab ? "active-main" : ""}"
+            class="bank-switch-btn ${activeTab === "main" ? "active-main" : ""}"
             data-switch-bank="main">
             <div>
               <div class="bank-switch-title">📚 البنوك الأساسية (الشاملة)</div>
@@ -1313,10 +1412,20 @@
             class="bank-switch-btn ${isConciseTab ? "active-concise" : ""}"
             data-switch-bank="concise">
             <div>
-              <div class="bank-switch-title">⚡ البنوك المختصرة (مراجعة سريعة بدون تكرار)</div>
+              <div class="bank-switch-title">⚡ البنوك المختصرة (مراجعة سريعة)</div>
               <span class="bank-switch-sub">أسئلة مركّزة بأفكار غير مكررة مع شروحات الحل التفصيلية</span>
             </div>
             <span class="bank-count-pill">${conciseAnswered} / ${TOTAL_CONCISE_QUESTIONS}</span>
+          </button>
+
+          <button type="button" id="tabBankShatha"
+            class="bank-switch-btn ${isShathaTab ? "active-shatha" : ""}"
+            data-switch-bank="shatha">
+            <div>
+              <div class="bank-switch-title">🌸 بنوك شذى (التدريب الإضافي المتكامل)</div>
+              <span class="bank-switch-sub">أسئلة التست بانك المتبقية للشابترات 1–8 (شابتر 8 = Ch 12 المحاليل)</span>
+            </div>
+            <span class="bank-count-pill">${shathaAnswered} / ${TOTAL_SHATHA_QUESTIONS}</span>
           </button>
         </div>
       </nav>
@@ -1333,6 +1442,7 @@
     let headerTitle = "";
     const chObj = getActiveChaptersCollection().find(c => c.chapter === ui.chapterNum);
     const isConciseChapter = ui.view === "chapter" && ui.chapterBank === "concise";
+    const isShathaChapter = ui.view === "chapter" && ui.chapterBank === "shatha";
 
     if (ui.view === "mistakes") headerTitle = "🔴 أخطائي — نظام الإتقان وورقة الإنقاذ";
     else if (ui.view === "bookmarks") headerTitle = "⭐ الأسئلة المعلّمة (Bookmarked)";
@@ -1381,8 +1491,9 @@
     if (ui.view === "mistakes" || ui.view === "bookmarks") {
       const bucket = ui.view === "mistakes" ? state.mistakes : state.bookmarks;
       const allBucketItems = Object.keys(bucket).map(id => QUESTION_MAP[id]).filter(Boolean);
-      const mainCnt = allBucketItems.filter(x => !x.isConcise).length;
+      const mainCnt = allBucketItems.filter(x => !x.isConcise && !x.isShatha).length;
       const conCnt = allBucketItems.filter(x => !!x.isConcise).length;
+      const shaCnt = allBucketItems.filter(x => !!x.isShatha).length;
       if (allBucketItems.length > 0) {
         sourceTabsHtml = `
           <div class="filter-tabs" style="margin-bottom:14px;">
@@ -1394,6 +1505,9 @@
             </button>
             <button type="button" class="filter-tab ${ui.sourceFilter === "concise" ? "active" : ""}" data-source-filter="concise">
               البنوك المختصرة ⚡ <span class="filter-count">${conCnt}</span>
+            </button>
+            <button type="button" class="filter-tab ${ui.sourceFilter === "shatha" ? "active" : ""}" data-source-filter="shatha">
+              بنوك شذى 🌸 <span class="filter-count">${shaCnt}</span>
             </button>
           </div>`;
       }
@@ -1428,6 +1542,7 @@
           <div class="quiz-title-group" style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
             <h2>${escapeHtml(headerTitle)}</h2>
             ${isConciseChapter ? `<span class="badge-concise">⚡ البنك المختصر</span>` : ""}
+            ${isShathaChapter ? `<span class="badge-shatha">🌸 بنوك شذى</span>` : ""}
           </div>
           <button type="button" class="btn btn-sm" id="btnBackDash">→ العودة للرئيسية</button>
         </div>
@@ -1695,6 +1810,7 @@
         <div class="quiz-title-group" style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
           <h2>${escapeHtml(headerTitle)}</h2>
           ${isConciseChapter ? `<span class="badge-concise">⚡ البنك المختصر</span>` : ""}
+          ${isShathaChapter ? `<span class="badge-shatha">🌸 بنوك شذى</span>` : ""}
           ${challengeBadgeHtml}
         </div>
         <div class="quiz-controls">
@@ -1709,9 +1825,10 @@
           <div class="q-counter">
             <span>${displayCounter}</span>
             <span style="opacity:0.4;">|</span>
-            <span>Ch ${q.chapter} • #${q.qnum}</span>
+            <span>${q.chapter === 8 ? "Ch 8 (Ch 12)" : `Ch ${q.chapter}`} • #${q.qnum}</span>
             <span class="imp-stars" title="أهمية السؤال في الاختبارات">${"★".repeat(stars)}</span>
             ${q.isConcise ? `<span class="badge-concise">⚡ مختصر</span>` : ""}
+            ${q.isShatha ? `<span class="badge-shatha">🌸 شذى</span>` : ""}
             ${mistakeBadgeHtml}
           </div>
           <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
@@ -1864,8 +1981,9 @@
           <div class="q-counter">
             <span>سؤال ${ui.mockIdx + 1} / 40</span>
             <span style="opacity:0.4;">|</span>
-            <span>Chapter ${q.chapter}</span>
+            <span>${q.chapter === 8 ? "Chapter 8 (Ch 12)" : `Chapter ${q.chapter}`}</span>
             ${q.isConcise ? `<span class="badge-concise">⚡ مختصر</span>` : ""}
+            ${q.isShatha ? `<span class="badge-shatha">🌸 شذى</span>` : ""}
           </div>
           <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
             ${renderWhiteboardButtonHtml(q.id)}
@@ -2051,7 +2169,7 @@
     if (ui.view === "dashboard") {
       main.innerHTML = renderDashboard();
     } else if (ui.view === "analytics" && ANALYTICS) {
-      main.innerHTML = ANALYTICS.renderAnalyticsViewHtml(state, CHAPTERS, CONCISE_CHAPTERS, QUESTION_MAP);
+      main.innerHTML = ANALYTICS.renderAnalyticsViewHtml(state, CHAPTERS, CONCISE_CHAPTERS, QUESTION_MAP, SHATHA_CHAPTERS);
     } else if (ui.view === "mock") {
       main.innerHTML = renderMockExam();
     } else if (ui.view === "mock_result") {
@@ -2115,7 +2233,7 @@
   }
 
   function openSingleQuestionWithWhiteboard(q, openWb) {
-    ui.chapterBank = q.isConcise ? "concise" : "main";
+    ui.chapterBank = q.isShatha ? "shatha" : (q.isConcise ? "concise" : "main");
     ui.chapterNum = q.chapter;
     ui.filter = "all";
     const col = getActiveChaptersCollection().find(c => c.chapter === q.chapter);
@@ -2141,7 +2259,7 @@
     document.querySelectorAll("[data-switch-bank]").forEach(btn => {
       btn.addEventListener("click", () => {
         const b = btn.getAttribute("data-switch-bank");
-        state.activeBankTab = b === "concise" ? "concise" : "main";
+        state.activeBankTab = b === "shatha" ? "shatha" : (b === "concise" ? "concise" : "main");
         if (FOCUS) FOCUS.playClick();
         persistState();
         render();
@@ -2153,7 +2271,7 @@
       btn.addEventListener("click", () => {
         stopMockTimer();
         const bankAttr = btn.getAttribute("data-bank-type");
-        ui.chapterBank = bankAttr === "concise" ? "concise" : (bankAttr === "main" ? "main" : state.activeBankTab);
+        ui.chapterBank = bankAttr === "shatha" ? "shatha" : (bankAttr === "concise" ? "concise" : (bankAttr === "main" ? "main" : state.activeBankTab));
         state.activeBankTab = ui.chapterBank;
         ui.chapterNum = Number(btn.getAttribute("data-open-chapter"));
         ui.view = "chapter";
@@ -2813,7 +2931,8 @@
 
     document.querySelectorAll("[data-mock-source]").forEach(btn => {
       btn.addEventListener("click", () => {
-        ui.setupMockSource = btn.getAttribute("data-mock-source") === "concise" ? "concise" : "main";
+        const src = btn.getAttribute("data-mock-source");
+        ui.setupMockSource = src === "shatha" ? "shatha" : (src === "concise" ? "concise" : "main");
         syncMockSetupCards();
       });
     });

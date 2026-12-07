@@ -1,0 +1,3771 @@
+[
+  {
+    "id": 1,
+    "chapter": 2,
+    "qnum": 1,
+    "question": "What is the number of electrons in the ⁵⁴Fe²⁺ ion?",
+    "options": [
+      "26",
+      "28",
+      "2",
+      "24"
+    ],
+    "answer": 3,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (24).",
+    "original_id": "ch2_q001",
+    "bank": "shatha"
+  },
+  {
+    "id": 2,
+    "chapter": 2,
+    "qnum": 2,
+    "question": "How many neutrons are in the isotope potassium-40?",
+    "options": [
+      "59",
+      "40",
+      "21",
+      "19"
+    ],
+    "answer": 2,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (21).",
+    "original_id": "ch2_q002",
+    "bank": "shatha"
+  },
+  {
+    "id": 3,
+    "chapter": 2,
+    "qnum": 3,
+    "question": "Which of the following is a molecular compound?",
+    "options": [
+      "VCl₃",
+      "KCl",
+      "PCl₃",
+      "CsCl"
+    ],
+    "answer": 2,
+    "explanation_ar": "المركب الأيوني يتكون من فلز ولافلز (أو أيون متعدد الذرات كالأمونيوم NH₄⁺) عبر كاتيونات موجبة وأنيونات سالبة، بينما المركب الجزيئي (التساهمي) يتكون من لافلزات فقط؛ وعليه فالإجابة الصحيحة هي (PCl₃).",
+    "original_id": "ch2_q003",
+    "bank": "shatha"
+  },
+  {
+    "id": 4,
+    "chapter": 2,
+    "qnum": 4,
+    "question": "Which of the following compounds are expected to be ionic: KBr, ICl, NO₂, NaCl, C₆H₁₂",
+    "options": [
+      "NO₂ and ICl",
+      "C₆H₁₂, NO₂ and KBr",
+      "ICl, NaCl, and KBr",
+      "NaCl and KBr"
+    ],
+    "answer": 3,
+    "explanation_ar": "المركب الأيوني يتكون من فلز ولافلز (أو أيون متعدد الذرات كالأمونيوم NH₄⁺) عبر كاتيونات موجبة وأنيونات سالبة، بينما المركب الجزيئي (التساهمي) يتكون من لافلزات فقط؛ وعليه فالإجابة الصحيحة هي (NaCl and KBr).",
+    "original_id": "ch2_q004",
+    "bank": "shatha"
+  },
+  {
+    "id": 5,
+    "chapter": 2,
+    "qnum": 5,
+    "question": "Which of the following compounds would you expect to be ionic?",
+    "options": [
+      "H₂O₂",
+      "InN",
+      "SF₅",
+      "BaBr₂"
+    ],
+    "answer": 3,
+    "explanation_ar": "المركب الأيوني يتكون من فلز ولافلز (أو أيون متعدد الذرات كالأمونيوم NH₄⁺) عبر كاتيونات موجبة وأنيونات سالبة، بينما المركب الجزيئي (التساهمي) يتكون من لافلزات فقط؛ وعليه فالإجابة الصحيحة هي (BaBr₂).",
+    "original_id": "ch2_q005",
+    "bank": "shatha"
+  },
+  {
+    "id": 6,
+    "chapter": 2,
+    "qnum": 6,
+    "question": "What is the formula of the compound formed between potassium ions and nitrogen ions?",
+    "options": [
+      "KN",
+      "K₃N",
+      "KN₃",
+      "K₃N₃"
+    ],
+    "answer": 1,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (K₃N).",
+    "original_id": "ch2_q006",
+    "bank": "shatha"
+  },
+  {
+    "id": 7,
+    "chapter": 2,
+    "qnum": 7,
+    "question": "What is the formula for the ionic compound formed by calcium ions and phosphate ions?",
+    "options": [
+      "CaPO₄",
+      "Ca₃PO₄",
+      "Ca₃(PO₄)₂",
+      "Ca(PO₄)₃"
+    ],
+    "answer": 2,
+    "explanation_ar": "تُسمى الأحماض والأنيونات الأكسجينية حسب عدد ذرات الأكسجين: الأنيون المنتهي بـ -ate يعطي حمضاً بـ -ic acid، والمنتهي بـ -ite يعطي -ous acid، مع البادئة per- للأكثر أكسجيناً و hypo- للأقل؛ لذا الإجابة الصحيحة هي (Ca₃(PO₄)₂).",
+    "original_id": "ch2_q007",
+    "bank": "shatha"
+  },
+  {
+    "id": 8,
+    "chapter": 2,
+    "qnum": 8,
+    "question": "Which element of these would form an ionic compound when combined with fluorine?",
+    "options": [
+      "Oxygen",
+      "Calcium",
+      "Sulfur",
+      "Chlorine"
+    ],
+    "answer": 1,
+    "explanation_ar": "المركب الأيوني يتكون من فلز ولافلز (أو أيون متعدد الذرات كالأمونيوم NH₄⁺) عبر كاتيونات موجبة وأنيونات سالبة، بينما المركب الجزيئي (التساهمي) يتكون من لافلزات فقط؛ وعليه فالإجابة الصحيحة هي (Calcium).",
+    "original_id": "ch2_q008",
+    "bank": "shatha"
+  },
+  {
+    "id": 9,
+    "chapter": 2,
+    "qnum": 9,
+    "question": "The ions of calcium and phosphate form an ionic compound with the formula ________",
+    "options": [
+      "Ca₃(PO₄)₂",
+      "CaPO₄",
+      "Ca₃PO₄",
+      "Ca₂(PO₄)₃"
+    ],
+    "answer": 0,
+    "explanation_ar": "تُسمى الأحماض والأنيونات الأكسجينية حسب عدد ذرات الأكسجين: الأنيون المنتهي بـ -ate يعطي حمضاً بـ -ic acid، والمنتهي بـ -ite يعطي -ous acid، مع البادئة per- للأكثر أكسجيناً و hypo- للأقل؛ لذا الإجابة الصحيحة هي (Ca₃(PO₄)₂).",
+    "original_id": "ch2_q009",
+    "bank": "shatha"
+  },
+  {
+    "id": 10,
+    "chapter": 2,
+    "qnum": 12,
+    "question": "The name of the oxoacid anion (IO₂⁻) is:",
+    "options": [
+      "Iodite",
+      "Iodate",
+      "Hypoiodite",
+      "Periodate"
+    ],
+    "answer": 0,
+    "explanation_ar": "تُسمى الأحماض والأنيونات الأكسجينية حسب عدد ذرات الأكسجين: الأنيون المنتهي بـ -ate يعطي حمضاً بـ -ic acid، والمنتهي بـ -ite يعطي -ous acid، مع البادئة per- للأكثر أكسجيناً و hypo- للأقل؛ لذا الإجابة الصحيحة هي (Iodite).",
+    "original_id": "ch2_q012",
+    "bank": "shatha"
+  },
+  {
+    "id": 11,
+    "chapter": 2,
+    "qnum": 13,
+    "question": "Potassium is a .......... and chlorine is a .......... :",
+    "options": [
+      "metal, metal",
+      "metal, nonmetal",
+      "nonmetal, metal",
+      "metal, metalloid"
+    ],
+    "answer": 1,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (metal, nonmetal).",
+    "original_id": "ch2_q013",
+    "bank": "shatha"
+  },
+  {
+    "id": 12,
+    "chapter": 2,
+    "qnum": 14,
+    "question": "The name of the compound H₂SO₃ is:",
+    "options": [
+      "Sulfurous acid",
+      "Sulfuric acid",
+      "Hydrosulfuric acid",
+      "Sulfur hydroxide"
+    ],
+    "answer": 0,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Sulfurous acid).",
+    "original_id": "ch2_q014",
+    "bank": "shatha"
+  },
+  {
+    "id": 13,
+    "chapter": 2,
+    "qnum": 15,
+    "question": "Which of the compounds {NH₄Cl, NF₃, BaF₂} is/are likely to be ionic?",
+    "options": [
+      "only NH₄Cl",
+      "only NF₃",
+      "both CCl₄ and BaF₂",
+      "both NH₄Cl and BaF₂",
+      "both CCl₄ and NF₃"
+    ],
+    "answer": 3,
+    "explanation_ar": "المركب الأيوني يتكون من فلز ولافلز (أو أيون متعدد الذرات كالأمونيوم NH₄⁺) عبر كاتيونات موجبة وأنيونات سالبة، بينما المركب الجزيئي (التساهمي) يتكون من لافلزات فقط؛ وعليه فالإجابة الصحيحة هي (both NH₄Cl and BaF₂).",
+    "original_id": "ch2_q015",
+    "bank": "shatha"
+  },
+  {
+    "id": 14,
+    "chapter": 2,
+    "qnum": 16,
+    "question": "Which compound of these is not a molecular compound?",
+    "options": [
+      "CoO",
+      "N₂O₅",
+      "SF₆",
+      "P₄O₁₀"
+    ],
+    "answer": 0,
+    "explanation_ar": "المركب الأيوني يتكون من فلز ولافلز (أو أيون متعدد الذرات كالأمونيوم NH₄⁺) عبر كاتيونات موجبة وأنيونات سالبة، بينما المركب الجزيئي (التساهمي) يتكون من لافلزات فقط؛ وعليه فالإجابة الصحيحة هي (CoO).",
+    "original_id": "ch2_q016",
+    "bank": "shatha"
+  },
+  {
+    "id": 15,
+    "chapter": 2,
+    "qnum": 17,
+    "question": "How many protons, neutrons, and electrons respectively are in ¹³³Cs atom?",
+    "options": [
+      "55, 78, 55",
+      "55, 55, 78",
+      "78, 55, 78",
+      "55, 133, 55"
+    ],
+    "answer": 0,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (55, 78, 55).",
+    "original_id": "ch2_q017",
+    "bank": "shatha"
+  },
+  {
+    "id": 16,
+    "chapter": 2,
+    "qnum": 18,
+    "question": "How many of the following substances are a molecular compound? SiC, PO₅, K₂SO₄, SO₂, CaCl₂.",
+    "options": [
+      "5",
+      "4",
+      "2",
+      "3"
+    ],
+    "answer": 3,
+    "explanation_ar": "المركب الأيوني يتكون من فلز ولافلز (أو أيون متعدد الذرات كالأمونيوم NH₄⁺) عبر كاتيونات موجبة وأنيونات سالبة، بينما المركب الجزيئي (التساهمي) يتكون من لافلزات فقط؛ وعليه فالإجابة الصحيحة هي (3).",
+    "original_id": "ch2_q018",
+    "bank": "shatha"
+  },
+  {
+    "id": 17,
+    "chapter": 2,
+    "qnum": 19,
+    "question": "The formula of hypochlorous acid is:",
+    "options": [
+      "HClO₄",
+      "HClO",
+      "HClO₃",
+      "HClO₂"
+    ],
+    "answer": 1,
+    "explanation_ar": "تُسمى الأحماض والأنيونات الأكسجينية حسب عدد ذرات الأكسجين: الأنيون المنتهي بـ -ate يعطي حمضاً بـ -ic acid، والمنتهي بـ -ite يعطي -ous acid، مع البادئة per- للأكثر أكسجيناً و hypo- للأقل؛ لذا الإجابة الصحيحة هي (HClO).",
+    "original_id": "ch2_q019",
+    "bank": "shatha"
+  },
+  {
+    "id": 18,
+    "chapter": 2,
+    "qnum": 21,
+    "question": "The compound P₂S₅ is used to manufacture safety matches. What is the name of this compound?",
+    "options": [
+      "diphosphorus pentasulfide",
+      "diphosphorus sulfide",
+      "diphosphorus hexasulfide",
+      "pentaphosphorus sulfide"
+    ],
+    "answer": 0,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (diphosphorus pentasulfide).",
+    "original_id": "ch2_q021",
+    "bank": "shatha"
+  },
+  {
+    "id": 19,
+    "chapter": 2,
+    "qnum": 22,
+    "question": "Atoms of the same element with different mass numbers are called ......",
+    "options": [
+      "ions",
+      "neutrons",
+      "allotropes",
+      "isotopes"
+    ],
+    "answer": 3,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (isotopes).",
+    "original_id": "ch2_q022",
+    "bank": "shatha"
+  },
+  {
+    "id": 20,
+    "chapter": 2,
+    "qnum": 23,
+    "question": "Which pair of atoms contain the same number of neutrons?",
+    "options": [
+      "³⁵Cl and ³⁷Ar",
+      "³²S and ³⁷Cl",
+      "³¹P and ³¹S",
+      "³⁰Si and ³²S"
+    ],
+    "answer": 3,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (³⁰Si and ³²S).",
+    "original_id": "ch2_q023",
+    "bank": "shatha"
+  },
+  {
+    "id": 21,
+    "chapter": 2,
+    "qnum": 28,
+    "question": "Which pair of atoms are isotopes of the same element?",
+    "options": [
+      "³⁰₁₅L , ¹⁵₃₀L",
+      "³⁰₁₅X , ³¹₁₅X",
+      "³⁰₁₅E , ³¹₁₆E",
+      "³⁰₁₅Y , ³¹₁₆Y"
+    ],
+    "answer": 1,
+    "explanation_ar": "النظائر (Isotopes) هي ذرات للعنصر نفسه لها نفس العدد الذري (نفس عدد البروتونات Z) ولكنها تختلف في العدد الكتلي لاختلاف عدد النيوترونات فيها؛ وعليه فالإجابة الصحيحة (³⁰₁₅X , ³¹₁₅X).",
+    "original_id": "ch2_q028",
+    "bank": "shatha"
+  },
+  {
+    "id": 22,
+    "chapter": 2,
+    "qnum": 29,
+    "question": "How many electrons are in As³⁻?",
+    "options": [
+      "72",
+      "30",
+      "36",
+      "78"
+    ],
+    "answer": 2,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (36).",
+    "original_id": "ch2_q029",
+    "bank": "shatha"
+  },
+  {
+    "id": 23,
+    "chapter": 2,
+    "qnum": 30,
+    "question": "How many neutrons and electrons are in the ion ⁶³Cu²⁺?",
+    "options": [
+      "63 neutrons, and 2 electrons",
+      "34 neutrons, and 27 electrons",
+      "34 neutrons, and 31 electrons",
+      "29 neutrons, and 27 electrons"
+    ],
+    "answer": 1,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (34 neutrons, and 27 electrons).",
+    "original_id": "ch2_q030",
+    "bank": "shatha"
+  },
+  {
+    "id": 24,
+    "chapter": 2,
+    "qnum": 32,
+    "question": "What is the formula of the compound formed between strontium ions and nitrogen ions?",
+    "options": [
+      "SrN",
+      "Sr₃N₂",
+      "Sr₂N₃",
+      "SrN₂"
+    ],
+    "answer": 1,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Sr₃N₂).",
+    "original_id": "ch2_q032",
+    "bank": "shatha"
+  },
+  {
+    "id": 25,
+    "chapter": 2,
+    "qnum": 33,
+    "question": "How many neutrons and electrons are in the ion ⁵⁶Fe²⁺?",
+    "options": [
+      "28 electrons and 30 neutrons",
+      "24 electrons and 30 neutrons",
+      "26 electrons and 30 neutrons",
+      "56 electrons and 26 neutrons"
+    ],
+    "answer": 1,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (24 electrons and 30 neutrons).",
+    "original_id": "ch2_q033",
+    "bank": "shatha"
+  },
+  {
+    "id": 26,
+    "chapter": 2,
+    "qnum": 34,
+    "question": "Which of the following has a positive charge?",
+    "options": [
+      "neutron",
+      "electron",
+      "proton",
+      "atom"
+    ],
+    "answer": 2,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (proton).",
+    "original_id": "ch2_q034",
+    "bank": "shatha"
+  },
+  {
+    "id": 27,
+    "chapter": 2,
+    "qnum": 35,
+    "question": "Name the compound Cl₂O₅",
+    "options": [
+      "dichlorine pentaoxide",
+      "dichlorine pentoxygen",
+      "dichlorine pentoxide",
+      "dichloride pentoxide"
+    ],
+    "answer": 2,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (dichlorine pentoxide).",
+    "original_id": "ch2_q035",
+    "bank": "shatha"
+  },
+  {
+    "id": 28,
+    "chapter": 2,
+    "qnum": 36,
+    "question": "Two isotopes of an element differ in their:",
+    "options": [
+      "atomic mass",
+      "atomic numbers",
+      "numbers of protons",
+      "numbers of electrons"
+    ],
+    "answer": 0,
+    "explanation_ar": "النظائر (Isotopes) هي ذرات للعنصر نفسه لها نفس العدد الذري (نفس عدد البروتونات Z) ولكنها تختلف في العدد الكتلي لاختلاف عدد النيوترونات فيها؛ وعليه فالإجابة الصحيحة (atomic mass).",
+    "original_id": "ch2_q036",
+    "bank": "shatha"
+  },
+  {
+    "id": 29,
+    "chapter": 2,
+    "qnum": 37,
+    "question": "Which pair of atoms constitutes a pair of isotopes of the same element?",
+    "options": [
+      "¹⁴₆X and ¹⁴₇X",
+      "¹⁴₆X and ¹²₆X",
+      "¹⁹₁₀X and ¹⁹₉X",
+      "²⁰₁₀X and ²¹₁₁X"
+    ],
+    "answer": 1,
+    "explanation_ar": "النظائر (Isotopes) هي ذرات للعنصر نفسه لها نفس العدد الذري (نفس عدد البروتونات Z) ولكنها تختلف في العدد الكتلي لاختلاف عدد النيوترونات فيها؛ وعليه فالإجابة الصحيحة (¹⁴₆X and ¹²₆X).",
+    "original_id": "ch2_q037",
+    "bank": "shatha"
+  },
+  {
+    "id": 30,
+    "chapter": 2,
+    "qnum": 38,
+    "question": "Which of the following statements is true?",
+    "options": [
+      "All particles in the nucleus of an atom are charged.",
+      "The atom is best described as a uniform sphere of matter in which electrons are embedded.",
+      "The mass of the nucleus is only a very small fraction of the mass of the entire atom.",
+      "The volume of the nucleus is only a very small fraction of the total volume of the atom.",
+      "The number of neutrons in a neutral atom must equal the number of electrons."
+    ],
+    "answer": 3,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (The volume of the nucleus is only a very small fraction of the total volume of the atom.).",
+    "original_id": "ch2_q038",
+    "bank": "shatha"
+  },
+  {
+    "id": 31,
+    "chapter": 2,
+    "qnum": 39,
+    "question": "Strontium is below calcium in Group II of the periodic table. The correct statement concerning strontium is/are: (1) It combines with chlorine to form an ionic compound. (2) It is in Period 4 of the periodic table.",
+    "options": [
+      "(1) only",
+      "(1) and (2)",
+      "(2) only",
+      "None"
+    ],
+    "answer": 0,
+    "explanation_ar": "المركب الأيوني يتكون من فلز ولافلز (أو أيون متعدد الذرات كالأمونيوم NH₄⁺) عبر كاتيونات موجبة وأنيونات سالبة، بينما المركب الجزيئي (التساهمي) يتكون من لافلزات فقط؛ وعليه فالإجابة الصحيحة هي ((1) only).",
+    "original_id": "ch2_q039",
+    "bank": "shatha"
+  },
+  {
+    "id": 32,
+    "chapter": 2,
+    "qnum": 40,
+    "question": "What is the correct name for the compound CoF₂?",
+    "options": [
+      "Cobalt(II) fluoride",
+      "Cobalt(II) fluorine",
+      "Cobalt fluorine",
+      "Cobalt difluorine"
+    ],
+    "answer": 0,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Cobalt(II) fluoride).",
+    "original_id": "ch2_q040",
+    "bank": "shatha"
+  },
+  {
+    "id": 33,
+    "chapter": 2,
+    "qnum": 41,
+    "question": "What is the empirical formula for the following molecule: C₂H₂",
+    "options": [
+      "C₂H₂",
+      "CH",
+      "C₂H",
+      "CH₂"
+    ],
+    "answer": 1,
+    "explanation_ar": "الصيغة الأولية (Empirical Formula) هي أبسط نسبة عددية صحيحة لذرات العناصر في الجزيء، ونحصل عليها بقسمة أعداد الذرات في الصيغة الجزيئية على القاسم المشترك الأكبر، فتكون النتيجة (CH).",
+    "original_id": "ch2_q041",
+    "bank": "shatha"
+  },
+  {
+    "id": 34,
+    "chapter": 2,
+    "qnum": 44,
+    "question": "Which of the following is an ionic compound?",
+    "options": [
+      "CO₂",
+      "H₂O₂",
+      "CaSO₄",
+      "SO₃"
+    ],
+    "answer": 2,
+    "explanation_ar": "المركب الأيوني يتكون من فلز ولافلز (أو أيون متعدد الذرات كالأمونيوم NH₄⁺) عبر كاتيونات موجبة وأنيونات سالبة، بينما المركب الجزيئي (التساهمي) يتكون من لافلزات فقط؛ وعليه فالإجابة الصحيحة هي (CaSO₄).",
+    "original_id": "ch2_q044",
+    "bank": "shatha"
+  },
+  {
+    "id": 35,
+    "chapter": 2,
+    "qnum": 46,
+    "question": "The elements that is chemically similar to potassium is:",
+    "options": [
+      "Cs",
+      "Sc",
+      "Kr",
+      "Ca"
+    ],
+    "answer": 0,
+    "explanation_ar": "تُرتب العناصر في الجدول الدوري تصاعدياً حسب العدد الذري، وتتشابه عناصر المجموعة الرأسية الواحدة في خواصها الكيميائية وشحنة أيوناتها (1A: +1، 2A: +2، 7A هالوجينات: −1، 8A غازات نبيلة)؛ إذن الإجابة (Cs).",
+    "original_id": "ch2_q046",
+    "bank": "shatha"
+  },
+  {
+    "id": 36,
+    "chapter": 2,
+    "qnum": 47,
+    "question": "What is the most correct chemical name for P₂O₅:",
+    "options": [
+      "phosphorus oxide",
+      "diphosphorus pentoxide",
+      "phosphorus hexoxide",
+      "pentaphosphorus dioxide"
+    ],
+    "answer": 1,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (diphosphorus pentoxide).",
+    "original_id": "ch2_q047",
+    "bank": "shatha"
+  },
+  {
+    "id": 37,
+    "chapter": 2,
+    "qnum": 48,
+    "question": "How many protons, neutrons, and electrons are in the neutral ³¹P isotope?",
+    "options": [
+      "15 protons, 16 neutrons, 15 electrons",
+      "15 protons, 15 neutrons, 15 electrons",
+      "15 protons, 31 neutrons, 15 electrons",
+      "16 protons, 15 neutrons, 15 electrons"
+    ],
+    "answer": 0,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (15 protons, 16 neutrons, 15 electrons).",
+    "original_id": "ch2_q048",
+    "bank": "shatha"
+  },
+  {
+    "id": 38,
+    "chapter": 2,
+    "qnum": 50,
+    "question": "____________ typically form ions with a 2+ charge.",
+    "options": [
+      "Halogens",
+      "Alkaline earth metals",
+      "Alkali metals",
+      "Transition metals"
+    ],
+    "answer": 1,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Alkaline earth metals).",
+    "original_id": "ch2_q050",
+    "bank": "shatha"
+  },
+  {
+    "id": 39,
+    "chapter": 2,
+    "qnum": 51,
+    "question": "The name of the compound N₂O₅ is ............",
+    "options": [
+      "nitrogen pentoxide",
+      "dinitrogen pentoxide",
+      "dinitrogen pentaoxide",
+      "nitrogen oxide"
+    ],
+    "answer": 1,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (dinitrogen pentoxide).",
+    "original_id": "ch2_q051",
+    "bank": "shatha"
+  },
+  {
+    "id": 40,
+    "chapter": 2,
+    "qnum": 52,
+    "question": "The chemical name for ClO₄⁻ is:",
+    "options": [
+      "hypochlorite",
+      "chlorite",
+      "chlorous acid",
+      "perchlorate"
+    ],
+    "answer": 3,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (perchlorate).",
+    "original_id": "ch2_q052",
+    "bank": "shatha"
+  },
+  {
+    "id": 41,
+    "chapter": 2,
+    "qnum": 53,
+    "question": "The classification of the following compounds, respectively, is: MoCl₆ , PCl₂ , SCl₂ , RbCl",
+    "options": [
+      "Molecular, Ionic, Ionic, Molecular",
+      "Ionic, Ionic, Molecular, Ionic",
+      "Molecular, Molecular, Molecular, Ionic",
+      "Ionic, Molecular, Molecular, Ionic"
+    ],
+    "answer": 3,
+    "explanation_ar": "المركب الأيوني يتكون من فلز ولافلز (أو أيون متعدد الذرات كالأمونيوم NH₄⁺) عبر كاتيونات موجبة وأنيونات سالبة، بينما المركب الجزيئي (التساهمي) يتكون من لافلزات فقط؛ وعليه فالإجابة الصحيحة هي (Ionic, Molecular, Molecular, Ionic).",
+    "original_id": "ch2_q053",
+    "bank": "shatha"
+  },
+  {
+    "id": 42,
+    "chapter": 2,
+    "qnum": 54,
+    "question": "The Gallium ion (Ga³⁺) has:",
+    "options": [
+      "28 electrons and 31 protons",
+      "31 electrons and 31 protons",
+      "62 electrons and 31 protons",
+      "31 electrons and 28 protons"
+    ],
+    "answer": 0,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (28 electrons and 31 protons).",
+    "original_id": "ch2_q054",
+    "bank": "shatha"
+  },
+  {
+    "id": 43,
+    "chapter": 2,
+    "qnum": 56,
+    "question": "Which pair of elements below should be the most similar in chemical properties?",
+    "options": [
+      "K and Kr",
+      "H and He",
+      "F and V",
+      "Mg and Ca"
+    ],
+    "answer": 3,
+    "explanation_ar": "تُرتب العناصر في الجدول الدوري تصاعدياً حسب العدد الذري، وتتشابه عناصر المجموعة الرأسية الواحدة في خواصها الكيميائية وشحنة أيوناتها (1A: +1، 2A: +2، 7A هالوجينات: −1، 8A غازات نبيلة)؛ إذن الإجابة (Mg and Ca).",
+    "original_id": "ch2_q056",
+    "bank": "shatha"
+  },
+  {
+    "id": 44,
+    "chapter": 2,
+    "qnum": 57,
+    "question": "Which of the following is the correct name for the compound H₃PO₃?",
+    "options": [
+      "Phosphoric acid",
+      "Phosphorous acid",
+      "Perphosphoric acid",
+      "Hypophosphorous acid"
+    ],
+    "answer": 1,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Phosphorous acid).",
+    "original_id": "ch2_q057",
+    "bank": "shatha"
+  },
+  {
+    "id": 45,
+    "chapter": 2,
+    "qnum": 59,
+    "question": "The formula for compound formed from Rb and O is:",
+    "options": [
+      "Rb₂O",
+      "RbO₂",
+      "Rb₂O₃",
+      "RbO"
+    ],
+    "answer": 0,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Rb₂O).",
+    "original_id": "ch2_q059",
+    "bank": "shatha"
+  },
+  {
+    "id": 46,
+    "chapter": 2,
+    "qnum": 60,
+    "question": "What is the chemical formula of hypobromous acid?",
+    "options": [
+      "HBrO",
+      "HBr",
+      "HBrO₂",
+      "HBrO₄"
+    ],
+    "answer": 0,
+    "explanation_ar": "تُسمى الأحماض والأنيونات الأكسجينية حسب عدد ذرات الأكسجين: الأنيون المنتهي بـ -ate يعطي حمضاً بـ -ic acid، والمنتهي بـ -ite يعطي -ous acid، مع البادئة per- للأكثر أكسجيناً و hypo- للأقل؛ لذا الإجابة الصحيحة هي (HBrO).",
+    "original_id": "ch2_q060",
+    "bank": "shatha"
+  },
+  {
+    "id": 47,
+    "chapter": 2,
+    "qnum": 61,
+    "question": "What is the formula of a compound formed from strontium ions and nitrogen ions?",
+    "options": [
+      "SrN",
+      "Sr₃N₂",
+      "Sr₂N₃",
+      "SrN₂"
+    ],
+    "answer": 1,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Sr₃N₂).",
+    "original_id": "ch2_q061",
+    "bank": "shatha"
+  },
+  {
+    "id": 48,
+    "chapter": 2,
+    "qnum": 63,
+    "question": "An aluminum ion, Al³⁺, has:",
+    "options": [
+      "13 protons and 13 electrons",
+      "27 protons and 24 electrons",
+      "16 protons and 13 electrons",
+      "13 protons and 10 electrons"
+    ],
+    "answer": 3,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (13 protons and 10 electrons).",
+    "original_id": "ch2_q063",
+    "bank": "shatha"
+  },
+  {
+    "id": 49,
+    "chapter": 2,
+    "qnum": 64,
+    "question": "A ...... is a molecular compound, while .......... is ionic, respectively:",
+    "options": [
+      "CS₂; CCl₄",
+      "CsCl; SiC",
+      "SO₂; RbBr",
+      "NO₂; NH₃"
+    ],
+    "answer": 2,
+    "explanation_ar": "المركب الأيوني يتكون من فلز ولافلز (أو أيون متعدد الذرات كالأمونيوم NH₄⁺) عبر كاتيونات موجبة وأنيونات سالبة، بينما المركب الجزيئي (التساهمي) يتكون من لافلزات فقط؛ وعليه فالإجابة الصحيحة هي (SO₂; RbBr).",
+    "original_id": "ch2_q064",
+    "bank": "shatha"
+  },
+  {
+    "id": 50,
+    "chapter": 2,
+    "qnum": 66,
+    "question": "How many neutrons and electrons are in the ion ⁴⁰Ca²⁺ ?",
+    "options": [
+      "20 electrons and 18 neutrons",
+      "20 electrons and 20 neutrons",
+      "22 electrons and 20 neutrons",
+      "18 electrons and 20 neutrons"
+    ],
+    "answer": 3,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (18 electrons and 20 neutrons).",
+    "original_id": "ch2_q066",
+    "bank": "shatha"
+  },
+  {
+    "id": 51,
+    "chapter": 2,
+    "qnum": 68,
+    "question": "The correct name of CoCl₃ is:",
+    "options": [
+      "cobalt chloride",
+      "cobalt trichloride",
+      "cobalt(III) chloride",
+      "cobalt(III) trichloride"
+    ],
+    "answer": 2,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (cobalt(III) chloride).",
+    "original_id": "ch2_q068",
+    "bank": "shatha"
+  },
+  {
+    "id": 52,
+    "chapter": 2,
+    "qnum": 69,
+    "question": "In the periodic table the elements are arranged in:",
+    "options": [
+      "alphabetical order",
+      "order of increasing atomic number",
+      "order of increasing metallic properties",
+      "order of increasing neutron content"
+    ],
+    "answer": 1,
+    "explanation_ar": "تُرتب العناصر في الجدول الدوري تصاعدياً حسب العدد الذري، وتتشابه عناصر المجموعة الرأسية الواحدة في خواصها الكيميائية وشحنة أيوناتها (1A: +1، 2A: +2، 7A هالوجينات: −1، 8A غازات نبيلة)؛ إذن الإجابة (order of increasing atomic number).",
+    "original_id": "ch2_q069",
+    "bank": "shatha"
+  },
+  {
+    "id": 53,
+    "chapter": 2,
+    "qnum": 70,
+    "question": "The element most similar to calcium in chemical and physical properties is:",
+    "options": [
+      "Sr",
+      "Li",
+      "Rb",
+      "Cs"
+    ],
+    "answer": 0,
+    "explanation_ar": "تُرتب العناصر في الجدول الدوري تصاعدياً حسب العدد الذري، وتتشابه عناصر المجموعة الرأسية الواحدة في خواصها الكيميائية وشحنة أيوناتها (1A: +1، 2A: +2، 7A هالوجينات: −1، 8A غازات نبيلة)؛ إذن الإجابة (Sr).",
+    "original_id": "ch2_q070",
+    "bank": "shatha"
+  },
+  {
+    "id": 54,
+    "chapter": 2,
+    "qnum": 71,
+    "question": "The correct name for the compound Al₄C₃ is:",
+    "options": [
+      "Aluminum carbon",
+      "Aluminum(IV) carbon",
+      "Aluminum(III) carbon",
+      "Aluminum carbide"
+    ],
+    "answer": 3,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Aluminum carbide).",
+    "original_id": "ch2_q071",
+    "bank": "shatha"
+  },
+  {
+    "id": 55,
+    "chapter": 2,
+    "qnum": 76,
+    "question": "The correct name for H₂SO₃ is ............",
+    "options": [
+      "sulfurous acid",
+      "sulfuric acid",
+      "hydrosulfuric acid",
+      "hydrosulfate."
+    ],
+    "answer": 0,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (sulfurous acid).",
+    "original_id": "ch2_q076",
+    "bank": "shatha"
+  },
+  {
+    "id": 56,
+    "chapter": 2,
+    "qnum": 77,
+    "question": "The correct name of K₂S is:",
+    "options": [
+      "potassium sulfate",
+      "potassium disulfide",
+      "potassium disulfate",
+      "potassium sulfide"
+    ],
+    "answer": 3,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (potassium sulfide).",
+    "original_id": "ch2_q077",
+    "bank": "shatha"
+  },
+  {
+    "id": 57,
+    "chapter": 2,
+    "qnum": 78,
+    "question": "Which of the following is a molecular compound?",
+    "options": [
+      "Co",
+      "NH₃",
+      "CoCl₂",
+      "CsCl"
+    ],
+    "answer": 1,
+    "explanation_ar": "المركب الأيوني يتكون من فلز ولافلز (أو أيون متعدد الذرات كالأمونيوم NH₄⁺) عبر كاتيونات موجبة وأنيونات سالبة، بينما المركب الجزيئي (التساهمي) يتكون من لافلزات فقط؛ وعليه فالإجابة الصحيحة هي (NH₃).",
+    "original_id": "ch2_q078",
+    "bank": "shatha"
+  },
+  {
+    "id": 58,
+    "chapter": 2,
+    "qnum": 79,
+    "question": "Which pair of atoms are isotopes of the same element?",
+    "options": [
+      "¹⁴₆X  ¹⁴₇X",
+      "¹⁹₁₀X  ¹⁹₉X",
+      "²⁰₁₀X  ²¹₁₁X",
+      "¹⁴₆X  ¹²₆X"
+    ],
+    "answer": 3,
+    "explanation_ar": "النظائر (Isotopes) هي ذرات للعنصر نفسه لها نفس العدد الذري (نفس عدد البروتونات Z) ولكنها تختلف في العدد الكتلي لاختلاف عدد النيوترونات فيها؛ وعليه فالإجابة الصحيحة (¹⁴₆X  ¹²₆X).",
+    "original_id": "ch2_q079",
+    "bank": "shatha"
+  },
+  {
+    "id": 59,
+    "chapter": 2,
+    "qnum": 83,
+    "question": "The formula for hypobromous acid is:",
+    "options": [
+      "HBrO₃",
+      "HBrO",
+      "HBrO₂",
+      "H₂BrO"
+    ],
+    "answer": 1,
+    "explanation_ar": "تُسمى الأحماض والأنيونات الأكسجينية حسب عدد ذرات الأكسجين: الأنيون المنتهي بـ -ate يعطي حمضاً بـ -ic acid، والمنتهي بـ -ite يعطي -ous acid، مع البادئة per- للأكثر أكسجيناً و hypo- للأقل؛ لذا الإجابة الصحيحة هي (HBrO).",
+    "original_id": "ch2_q083",
+    "bank": "shatha"
+  },
+  {
+    "id": 60,
+    "chapter": 2,
+    "qnum": 84,
+    "question": "Which of the following is a molecular compound?",
+    "options": [
+      "NH₄Cl",
+      "SiCl₄",
+      "BaCl₂",
+      "Li₃N"
+    ],
+    "answer": 1,
+    "explanation_ar": "المركب الأيوني يتكون من فلز ولافلز (أو أيون متعدد الذرات كالأمونيوم NH₄⁺) عبر كاتيونات موجبة وأنيونات سالبة، بينما المركب الجزيئي (التساهمي) يتكون من لافلزات فقط؛ وعليه فالإجابة الصحيحة هي (SiCl₄).",
+    "original_id": "ch2_q084",
+    "bank": "shatha"
+  },
+  {
+    "id": 61,
+    "chapter": 2,
+    "qnum": 85,
+    "question": "How many protons (p) and electrons (e) are present in Ca²⁺ ion?",
+    "options": [
+      "20 p and 22 e",
+      "18 p and 20 e",
+      "20 p and 18 e",
+      "22 p and 20 e"
+    ],
+    "answer": 2,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (20 p and 18 e).",
+    "original_id": "ch2_q085",
+    "bank": "shatha"
+  },
+  {
+    "id": 62,
+    "chapter": 2,
+    "qnum": 88,
+    "question": "The number of electrons in Al³⁺ is:",
+    "options": [
+      "13",
+      "12",
+      "10",
+      "14"
+    ],
+    "answer": 2,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (10).",
+    "original_id": "ch2_q088",
+    "bank": "shatha"
+  },
+  {
+    "id": 63,
+    "chapter": 2,
+    "qnum": 89,
+    "question": "The element .......... is the most similar to strontium in chemical and physical properties.",
+    "options": [
+      "Li",
+      "Xe",
+      "Rb",
+      "Ba"
+    ],
+    "answer": 3,
+    "explanation_ar": "تُرتب العناصر في الجدول الدوري تصاعدياً حسب العدد الذري، وتتشابه عناصر المجموعة الرأسية الواحدة في خواصها الكيميائية وشحنة أيوناتها (1A: +1، 2A: +2، 7A هالوجينات: −1، 8A غازات نبيلة)؛ إذن الإجابة (Ba).",
+    "original_id": "ch2_q089",
+    "bank": "shatha"
+  },
+  {
+    "id": 64,
+    "chapter": 2,
+    "qnum": 91,
+    "question": "The chemical name for HClO₂ is:",
+    "options": [
+      "perchloric acid",
+      "chloric acid",
+      "hypychloric acid",
+      "chlorous acid"
+    ],
+    "answer": 3,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (chlorous acid).",
+    "original_id": "ch2_q091",
+    "bank": "shatha"
+  },
+  {
+    "id": 65,
+    "chapter": 2,
+    "qnum": 94,
+    "question": "The formula of hypobromous acid and of bromite ion respectively are:",
+    "options": [
+      "HBrO and BrO₂⁻",
+      "HBrO and BrO⁻",
+      "HBrO₂ and BrO²⁻",
+      "HBrO₂ and BrO₂⁻",
+      "HBrO₂ and BrO⁻"
+    ],
+    "answer": 0,
+    "explanation_ar": "تُسمى الأحماض والأنيونات الأكسجينية حسب عدد ذرات الأكسجين: الأنيون المنتهي بـ -ate يعطي حمضاً بـ -ic acid، والمنتهي بـ -ite يعطي -ous acid، مع البادئة per- للأكثر أكسجيناً و hypo- للأقل؛ لذا الإجابة الصحيحة هي (HBrO and BrO₂⁻).",
+    "original_id": "ch2_q094",
+    "bank": "shatha"
+  },
+  {
+    "id": 66,
+    "chapter": 2,
+    "qnum": 95,
+    "question": "The correct formula for Manganese(II) chloride tetrahydrate is:",
+    "options": [
+      "MgCl · 3H₂O",
+      "MnCl₂ · 4H₂O",
+      "Mn₂Cl · 4H₂O",
+      "MnCl · 4H₂O"
+    ],
+    "answer": 1,
+    "explanation_ar": "في تسمية الأملاح المائية (Hydrates) نسمي المركب الأيوني أولاً (مع رقم روماني للفلز الانتقالي متعدد التكافؤ) ثم نضيف البادئة اليونانية الدالة على عدد جزيئات الماء (mono, di, tri, tetra, penta, hexa, hepta, nona, deca) متبوعة بكلمة hydrate، فتكون الإجابة (MnCl₂ · 4H₂O).",
+    "original_id": "ch2_q095",
+    "bank": "shatha"
+  },
+  {
+    "id": 67,
+    "chapter": 2,
+    "qnum": 96,
+    "question": "What is the formula for phosphoric acid:",
+    "options": [
+      "H₂PO₃",
+      "H₂PO₄",
+      "H₃PO₄",
+      "H₃PO₃"
+    ],
+    "answer": 2,
+    "explanation_ar": "تُسمى الأحماض والأنيونات الأكسجينية حسب عدد ذرات الأكسجين: الأنيون المنتهي بـ -ate يعطي حمضاً بـ -ic acid، والمنتهي بـ -ite يعطي -ous acid، مع البادئة per- للأكثر أكسجيناً و hypo- للأقل؛ لذا الإجابة الصحيحة هي (H₃PO₄).",
+    "original_id": "ch2_q096",
+    "bank": "shatha"
+  },
+  {
+    "id": 68,
+    "chapter": 2,
+    "qnum": 97,
+    "question": "What is the name of BrO⁻ anion?",
+    "options": [
+      "hypobromite",
+      "perbromate",
+      "hypobromate",
+      "bromate"
+    ],
+    "answer": 0,
+    "explanation_ar": "المركب الأيوني يتكون من فلز ولافلز (أو أيون متعدد الذرات كالأمونيوم NH₄⁺) عبر كاتيونات موجبة وأنيونات سالبة، بينما المركب الجزيئي (التساهمي) يتكون من لافلزات فقط؛ وعليه فالإجابة الصحيحة هي (hypobromite).",
+    "original_id": "ch2_q097",
+    "bank": "shatha"
+  },
+  {
+    "id": 69,
+    "chapter": 2,
+    "qnum": 98,
+    "question": "How many protons (p) and electrons (e) are present in a Ca²⁺ ion?",
+    "options": [
+      "18 p and 20 e",
+      "20 p and 18 e",
+      "20 p and 21 e",
+      "22 p and 20 e"
+    ],
+    "answer": 1,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (20 p and 18 e).",
+    "original_id": "ch2_q098",
+    "bank": "shatha"
+  },
+  {
+    "id": 70,
+    "chapter": 2,
+    "qnum": 99,
+    "question": "In which set, the elements are likely to have similar chemical properties?",
+    "options": [
+      "N, O, F",
+      "Ne, Na, C",
+      "Be, Mg, Ca",
+      "S, Se, Si"
+    ],
+    "answer": 2,
+    "explanation_ar": "تُرتب العناصر في الجدول الدوري تصاعدياً حسب العدد الذري، وتتشابه عناصر المجموعة الرأسية الواحدة في خواصها الكيميائية وشحنة أيوناتها (1A: +1، 2A: +2، 7A هالوجينات: −1، 8A غازات نبيلة)؛ إذن الإجابة (Be, Mg, Ca).",
+    "original_id": "ch2_q099",
+    "bank": "shatha"
+  },
+  {
+    "id": 71,
+    "chapter": 2,
+    "qnum": 100,
+    "question": "Which pair of atoms constitutes a pair of isotopes?",
+    "options": [
+      "¹³₆X  ¹⁴₆X",
+      "¹⁷₈X  ¹⁷₉X",
+      "¹⁹₁₀X  ¹⁰₁₉X",
+      "⁹₉X  ⁹₉X"
+    ],
+    "answer": 0,
+    "explanation_ar": "النظائر (Isotopes) هي ذرات للعنصر نفسه لها نفس العدد الذري (نفس عدد البروتونات Z) ولكنها تختلف في العدد الكتلي لاختلاف عدد النيوترونات فيها؛ وعليه فالإجابة الصحيحة (¹³₆X  ¹⁴₆X).",
+    "original_id": "ch2_q100",
+    "bank": "shatha"
+  },
+  {
+    "id": 72,
+    "chapter": 2,
+    "qnum": 101,
+    "question": "What is the empirical formula for the following molecule: C₆H₁₂O₆",
+    "options": [
+      "CH₂O",
+      "CHO",
+      "C₃H₆O₃",
+      "CHO₂"
+    ],
+    "answer": 0,
+    "explanation_ar": "الصيغة الأولية (Empirical Formula) هي أبسط نسبة عددية صحيحة لذرات العناصر في الجزيء، ونحصل عليها بقسمة أعداد الذرات في الصيغة الجزيئية على القاسم المشترك الأكبر، فتكون النتيجة (CH₂O).",
+    "original_id": "ch2_q101",
+    "bank": "shatha"
+  },
+  {
+    "id": 73,
+    "chapter": 2,
+    "qnum": 104,
+    "question": "Which one is a molecular compound",
+    "options": [
+      "SrO",
+      "SO₂",
+      "(NH₄)₂SO₄",
+      "NiSO₄"
+    ],
+    "answer": 1,
+    "explanation_ar": "المركب الأيوني يتكون من فلز ولافلز (أو أيون متعدد الذرات كالأمونيوم NH₄⁺) عبر كاتيونات موجبة وأنيونات سالبة، بينما المركب الجزيئي (التساهمي) يتكون من لافلزات فقط؛ وعليه فالإجابة الصحيحة هي (SO₂).",
+    "original_id": "ch2_q104",
+    "bank": "shatha"
+  },
+  {
+    "id": 74,
+    "chapter": 2,
+    "qnum": 107,
+    "question": "The name of the SeO₃ compound is:",
+    "options": [
+      "monoselenium trioxide",
+      "selenium oxide",
+      "selenium trioxide",
+      "trioxygen selenide"
+    ],
+    "answer": 2,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (selenium trioxide).",
+    "original_id": "ch2_q107",
+    "bank": "shatha"
+  },
+  {
+    "id": 75,
+    "chapter": 2,
+    "qnum": 108,
+    "question": "What is the correct name for CrCl₃? [ملاحظة: طُبعت Cr₂Cl₃ خطأً في الأصل والمقصود CrCl₃]",
+    "options": [
+      "Chromium chlorine",
+      "Monochromium trichloride",
+      "Chromium(III) chloride",
+      "Chromium(III) trichloride"
+    ],
+    "answer": 2,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Chromium(III) chloride).",
+    "original_id": "ch2_q108",
+    "bank": "shatha"
+  },
+  {
+    "id": 76,
+    "chapter": 2,
+    "qnum": 109,
+    "question": "Two isotopes of an element differ in their:",
+    "options": [
+      "number of protons",
+      "number of neutrons",
+      "number of electrons",
+      "element symbol"
+    ],
+    "answer": 1,
+    "explanation_ar": "النظائر (Isotopes) هي ذرات للعنصر نفسه لها نفس العدد الذري (نفس عدد البروتونات Z) ولكنها تختلف في العدد الكتلي لاختلاف عدد النيوترونات فيها؛ وعليه فالإجابة الصحيحة (number of neutrons).",
+    "original_id": "ch2_q109",
+    "bank": "shatha"
+  },
+  {
+    "id": 77,
+    "chapter": 2,
+    "qnum": 110,
+    "question": "Elements in the modern periodic table are arranged in order of increasing ......",
+    "options": [
+      "oxidation number",
+      "mass number",
+      "average",
+      "atomic number"
+    ],
+    "answer": 3,
+    "explanation_ar": "تُرتب العناصر في الجدول الدوري تصاعدياً حسب العدد الذري، وتتشابه عناصر المجموعة الرأسية الواحدة في خواصها الكيميائية وشحنة أيوناتها (1A: +1، 2A: +2، 7A هالوجينات: −1، 8A غازات نبيلة)؛ إذن الإجابة (atomic number).",
+    "original_id": "ch2_q110",
+    "bank": "shatha"
+  },
+  {
+    "id": 78,
+    "chapter": 2,
+    "qnum": 112,
+    "question": "The name of the HClO₂ is:",
+    "options": [
+      "perchloric acid",
+      "hypochlorous acid",
+      "chloric acid",
+      "chlorous acid"
+    ],
+    "answer": 3,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (chlorous acid).",
+    "original_id": "ch2_q112",
+    "bank": "shatha"
+  },
+  {
+    "id": 79,
+    "chapter": 2,
+    "qnum": 116,
+    "question": "What is the correct formula for lithium chloride monohydrate?",
+    "options": [
+      "LiCl",
+      "LiCl · H₂O",
+      "LiCl · 2H₂O",
+      "LiCl · 3H₂O"
+    ],
+    "answer": 1,
+    "explanation_ar": "في تسمية الأملاح المائية (Hydrates) نسمي المركب الأيوني أولاً (مع رقم روماني للفلز الانتقالي متعدد التكافؤ) ثم نضيف البادئة اليونانية الدالة على عدد جزيئات الماء (mono, di, tri, tetra, penta, hexa, hepta, nona, deca) متبوعة بكلمة hydrate، فتكون الإجابة (LiCl · H₂O).",
+    "original_id": "ch2_q116",
+    "bank": "shatha"
+  },
+  {
+    "id": 80,
+    "chapter": 2,
+    "qnum": 117,
+    "question": "What is the formula of the compound formed of strontium ions and nitrogen ions?",
+    "options": [
+      "SrN",
+      "Sr₂N₃",
+      "Sr₃N₂",
+      "SrN₂"
+    ],
+    "answer": 2,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Sr₃N₂).",
+    "original_id": "ch2_q117",
+    "bank": "shatha"
+  },
+  {
+    "id": 81,
+    "chapter": 2,
+    "qnum": 120,
+    "question": "What is the formula of chlorous acid?",
+    "options": [
+      "HClO₄",
+      "HClO₃",
+      "HClO₂",
+      "HClO"
+    ],
+    "answer": 2,
+    "explanation_ar": "تُسمى الأحماض والأنيونات الأكسجينية حسب عدد ذرات الأكسجين: الأنيون المنتهي بـ -ate يعطي حمضاً بـ -ic acid، والمنتهي بـ -ite يعطي -ous acid، مع البادئة per- للأكثر أكسجيناً و hypo- للأقل؛ لذا الإجابة الصحيحة هي (HClO₂).",
+    "original_id": "ch2_q120",
+    "bank": "shatha"
+  },
+  {
+    "id": 82,
+    "chapter": 2,
+    "qnum": 121,
+    "question": "The correct name for H₂SO₃ , is:",
+    "options": [
+      "sulfurous acid",
+      "persulfuric acid",
+      "hyposulfurous acid",
+      "sulfuric acid"
+    ],
+    "answer": 0,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (sulfurous acid).",
+    "original_id": "ch2_q121",
+    "bank": "shatha"
+  },
+  {
+    "id": 83,
+    "chapter": 2,
+    "qnum": 122,
+    "question": "How many neutrons and electrons are in the ²⁴Mg?",
+    "options": [
+      "24 neutrons, and 24 electrons",
+      "12 neutrons, and 12 electrons",
+      "12 neutrons, and 24 electrons",
+      "24 neutrons, and 12 electrons"
+    ],
+    "answer": 1,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (12 neutrons, and 12 electrons).",
+    "original_id": "ch2_q122",
+    "bank": "shatha"
+  },
+  {
+    "id": 84,
+    "chapter": 2,
+    "qnum": 123,
+    "question": "How many protons (p), neutrons (n), and electrons (e) in an atom of ¹³⁷Ba²⁺?",
+    "options": [
+      "56 p, 81 n, 58 e",
+      "56 p, 81 n, 54 e",
+      "56 p, 81 n, 56 e",
+      "137 p, 81 n, 56 e"
+    ],
+    "answer": 1,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (56 p, 81 n, 54 e).",
+    "original_id": "ch2_q123",
+    "bank": "shatha"
+  },
+  {
+    "id": 85,
+    "chapter": 2,
+    "qnum": 124,
+    "question": "Elements in group 7A form ions with charge of:",
+    "options": [
+      "1−",
+      "1+",
+      "2−",
+      "2+"
+    ],
+    "answer": 0,
+    "explanation_ar": "تُرتب العناصر في الجدول الدوري تصاعدياً حسب العدد الذري، وتتشابه عناصر المجموعة الرأسية الواحدة في خواصها الكيميائية وشحنة أيوناتها (1A: +1، 2A: +2، 7A هالوجينات: −1، 8A غازات نبيلة)؛ إذن الإجابة (1−).",
+    "original_id": "ch2_q124",
+    "bank": "shatha"
+  },
+  {
+    "id": 86,
+    "chapter": 2,
+    "qnum": 126,
+    "question": "The chemical name for ClO₄⁻ is:",
+    "options": [
+      "Hypochlorite",
+      "Perchlorate",
+      "Chlorous acid",
+      "Chlorite"
+    ],
+    "answer": 1,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Perchlorate).",
+    "original_id": "ch2_q126",
+    "bank": "shatha"
+  },
+  {
+    "id": 87,
+    "chapter": 2,
+    "qnum": 127,
+    "question": "What is the empirical formula for the following molecule: N₂O",
+    "options": [
+      "N₂O",
+      "NO",
+      "NO₂",
+      "there is no empirical formula"
+    ],
+    "answer": 0,
+    "explanation_ar": "الصيغة الأولية (Empirical Formula) هي أبسط نسبة عددية صحيحة لذرات العناصر في الجزيء، ونحصل عليها بقسمة أعداد الذرات في الصيغة الجزيئية على القاسم المشترك الأكبر، فتكون النتيجة (N₂O).",
+    "original_id": "ch2_q127",
+    "bank": "shatha"
+  },
+  {
+    "id": 88,
+    "chapter": 2,
+    "qnum": 129,
+    "question": "A compound containing Cr³⁺ and SO₄²⁻ ions. What is the correct formula of it?",
+    "options": [
+      "CrSO₄",
+      "Cr₂(SO₄)₃",
+      "Cr₃(SO₄)₂",
+      "Cr₂SO₁₂"
+    ],
+    "answer": 1,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Cr₂(SO₄)₃).",
+    "original_id": "ch2_q129",
+    "bank": "shatha"
+  },
+  {
+    "id": 89,
+    "chapter": 2,
+    "qnum": 135,
+    "question": "What is the correct name for the compound P₄O₆?",
+    "options": [
+      "Tetraphosphorus hexoxide",
+      "Phosphorus hexoxide",
+      "Phosphorus oxide",
+      "Phosphorus oxygen"
+    ],
+    "answer": 0,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Tetraphosphorus hexoxide).",
+    "original_id": "ch2_q135",
+    "bank": "shatha"
+  },
+  {
+    "id": 90,
+    "chapter": 2,
+    "qnum": 137,
+    "question": "The correct formula of copper(II) sulfide, is:",
+    "options": [
+      "CuSO₃",
+      "CuS",
+      "CuS₂",
+      "CuSO₄"
+    ],
+    "answer": 1,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (CuS).",
+    "original_id": "ch2_q137",
+    "bank": "shatha"
+  },
+  {
+    "id": 91,
+    "chapter": 2,
+    "qnum": 139,
+    "question": "The name of the compound HClO₄ is ........",
+    "options": [
+      "hypochlorous acid",
+      "chlorous acid",
+      "perchloric acid",
+      "chloric acid"
+    ],
+    "answer": 2,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (perchloric acid).",
+    "original_id": "ch2_q139",
+    "bank": "shatha"
+  },
+  {
+    "id": 92,
+    "chapter": 2,
+    "qnum": 140,
+    "question": "Which of the following compounds would you expect to be ionic?",
+    "options": [
+      "CO₂",
+      "SrCl₂",
+      "SO₂",
+      "H₂S"
+    ],
+    "answer": 1,
+    "explanation_ar": "المركب الأيوني يتكون من فلز ولافلز (أو أيون متعدد الذرات كالأمونيوم NH₄⁺) عبر كاتيونات موجبة وأنيونات سالبة، بينما المركب الجزيئي (التساهمي) يتكون من لافلزات فقط؛ وعليه فالإجابة الصحيحة هي (SrCl₂).",
+    "original_id": "ch2_q140",
+    "bank": "shatha"
+  },
+  {
+    "id": 93,
+    "chapter": 2,
+    "qnum": 141,
+    "question": "The number of neutrons in ⁶⁵Zn²⁺ is:",
+    "options": [
+      "30",
+      "35",
+      "33",
+      "37"
+    ],
+    "answer": 1,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (35).",
+    "original_id": "ch2_q141",
+    "bank": "shatha"
+  },
+  {
+    "id": 94,
+    "chapter": 2,
+    "qnum": 142,
+    "question": "The correct name for CCl₄ is:",
+    "options": [
+      "Carbon chloride",
+      "Carbon chlorate",
+      "Carbon tetrachlorate",
+      "Carbon tetrachloride"
+    ],
+    "answer": 3,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Carbon tetrachloride).",
+    "original_id": "ch2_q142",
+    "bank": "shatha"
+  },
+  {
+    "id": 95,
+    "chapter": 2,
+    "qnum": 143,
+    "question": "The name of the compound HClO₃ is __________ :",
+    "options": [
+      "Perchloric acid",
+      "Chloric acid",
+      "Chlorous acid",
+      "Hypochlorous acid"
+    ],
+    "answer": 1,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Chloric acid).",
+    "original_id": "ch2_q143",
+    "bank": "shatha"
+  },
+  {
+    "id": 96,
+    "chapter": 2,
+    "qnum": 145,
+    "question": "What is the chemical formula for Sulfurous acid?",
+    "options": [
+      "H₃PO₄",
+      "H₂SO₃",
+      "H₂SO₄",
+      "H₂S"
+    ],
+    "answer": 1,
+    "explanation_ar": "تُسمى الأحماض والأنيونات الأكسجينية حسب عدد ذرات الأكسجين: الأنيون المنتهي بـ -ate يعطي حمضاً بـ -ic acid، والمنتهي بـ -ite يعطي -ous acid، مع البادئة per- للأكثر أكسجيناً و hypo- للأقل؛ لذا الإجابة الصحيحة هي (H₂SO₃).",
+    "original_id": "ch2_q145",
+    "bank": "shatha"
+  },
+  {
+    "id": 97,
+    "chapter": 2,
+    "qnum": 149,
+    "question": "How many protons, neutrons, and electrons are there in ⁷⁸Se:",
+    "options": [
+      "34 protons, 34 neutrons, and 44 electrons.",
+      "44 protons, 34 neutrons, and 78 electrons.",
+      "34 protons, 44 neutrons, and 34 electrons.",
+      "78 protons, 34 neutrons, and 44 electrons."
+    ],
+    "answer": 2,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (34 protons, 44 neutrons, and 34 electrons.).",
+    "original_id": "ch2_q149",
+    "bank": "shatha"
+  },
+  {
+    "id": 98,
+    "chapter": 2,
+    "qnum": 150,
+    "question": "Name the acid H₃PO₄:",
+    "options": [
+      "Phosphoric acid",
+      "Phosphorous acid",
+      "Hydrogen phosphate acid",
+      "Hydrophosphate acid"
+    ],
+    "answer": 0,
+    "explanation_ar": "تُسمى الأحماض والأنيونات الأكسجينية حسب عدد ذرات الأكسجين: الأنيون المنتهي بـ -ate يعطي حمضاً بـ -ic acid، والمنتهي بـ -ite يعطي -ous acid، مع البادئة per- للأكثر أكسجيناً و hypo- للأقل؛ لذا الإجابة الصحيحة هي (Phosphoric acid).",
+    "original_id": "ch2_q150",
+    "bank": "shatha"
+  },
+  {
+    "id": 99,
+    "chapter": 2,
+    "qnum": 153,
+    "question": "What is the formula for the ionic compound containing sodium ions and nitride ions?",
+    "options": [
+      "NaN",
+      "Na₂N",
+      "NNa₂",
+      "Na₃N"
+    ],
+    "answer": 3,
+    "explanation_ar": "المركب الأيوني يتكون من فلز ولافلز (أو أيون متعدد الذرات كالأمونيوم NH₄⁺) عبر كاتيونات موجبة وأنيونات سالبة، بينما المركب الجزيئي (التساهمي) يتكون من لافلزات فقط؛ وعليه فالإجابة الصحيحة هي (Na₃N).",
+    "original_id": "ch2_q153",
+    "bank": "shatha"
+  },
+  {
+    "id": 100,
+    "chapter": 2,
+    "qnum": 155,
+    "question": "The gold ion Au³⁺ has:",
+    "options": [
+      "79 electrons and 79 protons",
+      "82 electrons and 179 protons",
+      "179 electrons and 79 protons",
+      "76 electrons and 79 protons"
+    ],
+    "answer": 3,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (76 electrons and 79 protons).",
+    "original_id": "ch2_q155",
+    "bank": "shatha"
+  },
+  {
+    "id": 101,
+    "chapter": 2,
+    "qnum": 156,
+    "question": "The number of the molecular compounds in the following substances is: SiC , PO₅ , Na₂SO₄ , SO₂ and BaCl₂",
+    "options": [
+      "1",
+      "3",
+      "2",
+      "4"
+    ],
+    "answer": 1,
+    "explanation_ar": "المركب الأيوني يتكون من فلز ولافلز (أو أيون متعدد الذرات كالأمونيوم NH₄⁺) عبر كاتيونات موجبة وأنيونات سالبة، بينما المركب الجزيئي (التساهمي) يتكون من لافلزات فقط؛ وعليه فالإجابة الصحيحة هي (3).",
+    "original_id": "ch2_q156",
+    "bank": "shatha"
+  },
+  {
+    "id": 102,
+    "chapter": 2,
+    "qnum": 157,
+    "question": "The correct stock system name for CoCl₃ is:",
+    "options": [
+      "cobalt(III) chloride",
+      "cobalt trichloride",
+      "cobalt chloride",
+      "cobalt(III) trichloride"
+    ],
+    "answer": 0,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (cobalt(III) chloride).",
+    "original_id": "ch2_q157",
+    "bank": "shatha"
+  },
+  {
+    "id": 103,
+    "chapter": 2,
+    "qnum": 158,
+    "question": "A chlorine-37 atom has:",
+    "options": [
+      "17 protons, 17 neutrons, 20 electrons",
+      "20 protons, 17 neutrons, 17 electrons",
+      "17 protons, 20 neutrons, 17 electrons",
+      "20 protons, 17 neutrons, 20 electrons"
+    ],
+    "answer": 2,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (17 protons, 20 neutrons, 17 electrons).",
+    "original_id": "ch2_q158",
+    "bank": "shatha"
+  },
+  {
+    "id": 104,
+    "chapter": 2,
+    "qnum": 160,
+    "question": "Which of the following is not an ionic compound?",
+    "options": [
+      "BaCl₂",
+      "LiF",
+      "C₂H₆",
+      "KCl"
+    ],
+    "answer": 2,
+    "explanation_ar": "المركب الأيوني يتكون من فلز ولافلز (أو أيون متعدد الذرات كالأمونيوم NH₄⁺) عبر كاتيونات موجبة وأنيونات سالبة، بينما المركب الجزيئي (التساهمي) يتكون من لافلزات فقط؛ وعليه فالإجابة الصحيحة هي (C₂H₆).",
+    "original_id": "ch2_q160",
+    "bank": "shatha"
+  },
+  {
+    "id": 105,
+    "chapter": 2,
+    "qnum": 161,
+    "question": "Two isotopes of an element differ in ________ :",
+    "options": [
+      "atomic numbers.",
+      "number of protons.",
+      "number of electrons.",
+      "atomic mass"
+    ],
+    "answer": 3,
+    "explanation_ar": "النظائر (Isotopes) هي ذرات للعنصر نفسه لها نفس العدد الذري (نفس عدد البروتونات Z) ولكنها تختلف في العدد الكتلي لاختلاف عدد النيوترونات فيها؛ وعليه فالإجابة الصحيحة (atomic mass).",
+    "original_id": "ch2_q161",
+    "bank": "shatha"
+  },
+  {
+    "id": 106,
+    "chapter": 2,
+    "qnum": 164,
+    "question": "How many electrons and neutrons are in ⁵²Cr³⁺ ion?",
+    "options": [
+      "27 e, 28 n",
+      "21 e, 28 n",
+      "24 e, 28 n",
+      "52 e, 24 n"
+    ],
+    "answer": 1,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (21 e, 28 n).",
+    "original_id": "ch2_q164",
+    "bank": "shatha"
+  },
+  {
+    "id": 107,
+    "chapter": 2,
+    "qnum": 165,
+    "question": "Which is the correct formula for lithium sulfide?",
+    "options": [
+      "Li₂S",
+      "LiS",
+      "LiSO₄",
+      "Li₂SO₄"
+    ],
+    "answer": 0,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Li₂S).",
+    "original_id": "ch2_q165",
+    "bank": "shatha"
+  },
+  {
+    "id": 108,
+    "chapter": 2,
+    "qnum": 169,
+    "question": "Which species has 54 electrons?",
+    "options": [
+      "¹²⁸Te²⁻",
+      "¹³²X⁺",
+      "¹¹⁸Sn²⁺",
+      "¹¹²Cd"
+    ],
+    "answer": 0,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (¹²⁸Te²⁻).",
+    "original_id": "ch2_q169",
+    "bank": "shatha"
+  },
+  {
+    "id": 109,
+    "chapter": 2,
+    "qnum": 170,
+    "question": "The correct name of CoCl₃ · 5H₂O, is:",
+    "options": [
+      "cobalt(III) chloride pentahydrate",
+      "cobalt chloride pentahydrate",
+      "cobalt(III) chloride hydrate",
+      "cobalt trichloride pentahydrate"
+    ],
+    "answer": 0,
+    "explanation_ar": "في تسمية الأملاح المائية (Hydrates) نسمي المركب الأيوني أولاً (مع رقم روماني للفلز الانتقالي متعدد التكافؤ) ثم نضيف البادئة اليونانية الدالة على عدد جزيئات الماء (mono, di, tri, tetra, penta, hexa, hepta, nona, deca) متبوعة بكلمة hydrate، فتكون الإجابة (cobalt(III) chloride pentahydrate).",
+    "original_id": "ch2_q170",
+    "bank": "shatha"
+  },
+  {
+    "id": 110,
+    "chapter": 2,
+    "qnum": 171,
+    "question": "Choose the particle that carries a positive charge:",
+    "options": [
+      "Neutron",
+      "Electron",
+      "Alpha",
+      "Beta"
+    ],
+    "answer": 2,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (Alpha).",
+    "original_id": "ch2_q171",
+    "bank": "shatha"
+  },
+  {
+    "id": 111,
+    "chapter": 2,
+    "qnum": 172,
+    "question": "The formula for compound formed from \"Cs and O\" is:",
+    "options": [
+      "CsO",
+      "Cs₂O",
+      "Cs₂O₃",
+      "CsO₃"
+    ],
+    "answer": 1,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Cs₂O).",
+    "original_id": "ch2_q172",
+    "bank": "shatha"
+  },
+  {
+    "id": 112,
+    "chapter": 2,
+    "qnum": 173,
+    "question": "Which element, when combined with fluorine (F), would most likely form an ionic compound?",
+    "options": [
+      "Carbon (C)",
+      "Phosphorus (P)",
+      "Lithium (Li)",
+      "Chlorine (Cl)"
+    ],
+    "answer": 2,
+    "explanation_ar": "المركب الأيوني يتكون من فلز ولافلز (أو أيون متعدد الذرات كالأمونيوم NH₄⁺) عبر كاتيونات موجبة وأنيونات سالبة، بينما المركب الجزيئي (التساهمي) يتكون من لافلزات فقط؛ وعليه فالإجابة الصحيحة هي (Lithium (Li)).",
+    "original_id": "ch2_q173",
+    "bank": "shatha"
+  },
+  {
+    "id": 113,
+    "chapter": 2,
+    "qnum": 174,
+    "question": "Which of the following is the correct formula of chromium(III) sulfate?",
+    "options": [
+      "Cr₃SO₄",
+      "Cr₂(SO₄)₃",
+      "CrSO₄",
+      "Cr₃(SO₄)₂"
+    ],
+    "answer": 1,
+    "explanation_ar": "تُسمى الأحماض والأنيونات الأكسجينية حسب عدد ذرات الأكسجين: الأنيون المنتهي بـ -ate يعطي حمضاً بـ -ic acid، والمنتهي بـ -ite يعطي -ous acid، مع البادئة per- للأكثر أكسجيناً و hypo- للأقل؛ لذا الإجابة الصحيحة هي (Cr₂(SO₄)₃).",
+    "original_id": "ch2_q174",
+    "bank": "shatha"
+  },
+  {
+    "id": 114,
+    "chapter": 2,
+    "qnum": 175,
+    "question": "The chemical name for ClO₃⁻ is chlorate ion. Therefore, the name of HClO₃ is....",
+    "options": [
+      "perchloric acid",
+      "chloric acid",
+      "chlorous acid",
+      "hypochlorous acid"
+    ],
+    "answer": 1,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (chloric acid).",
+    "original_id": "ch2_q175",
+    "bank": "shatha"
+  },
+  {
+    "id": 115,
+    "chapter": 2,
+    "qnum": 176,
+    "question": "The name of CrPO₄ · 4H₂O is:",
+    "options": [
+      "Chromium(III) phosphate hydrate N",
+      "Chromium(III) phosphate tetrahydrate",
+      "Chromium phosphate tetrahydrate",
+      "Chromium phosphate hydrate"
+    ],
+    "answer": 1,
+    "explanation_ar": "في تسمية الأملاح المائية (Hydrates) نسمي المركب الأيوني أولاً (مع رقم روماني للفلز الانتقالي متعدد التكافؤ) ثم نضيف البادئة اليونانية الدالة على عدد جزيئات الماء (mono, di, tri, tetra, penta, hexa, hepta, nona, deca) متبوعة بكلمة hydrate، فتكون الإجابة (Chromium(III) phosphate tetrahydrate).",
+    "original_id": "ch2_q176",
+    "bank": "shatha"
+  },
+  {
+    "id": 116,
+    "chapter": 2,
+    "qnum": 178,
+    "question": "The correct name for FeSO₄ is .............. and the charge on the iron ion in this compound is .............. :",
+    "options": [
+      "iron sulfate; +2",
+      "iron(II) sulfate; +2",
+      "iron(I) sulfate; +1",
+      "iron(III) sulfate; +3"
+    ],
+    "answer": 1,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (iron(II) sulfate; +2).",
+    "original_id": "ch2_q178",
+    "bank": "shatha"
+  },
+  {
+    "id": 117,
+    "chapter": 2,
+    "qnum": 180,
+    "question": "The chemical formula of the compound that contains Cd & Cl is:",
+    "options": [
+      "CdCl",
+      "CdCl₂",
+      "Cd₂Cl",
+      "CdCl₃"
+    ],
+    "answer": 1,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (CdCl₂).",
+    "original_id": "ch2_q180",
+    "bank": "shatha"
+  },
+  {
+    "id": 118,
+    "chapter": 2,
+    "qnum": 184,
+    "question": "The Cr element forms ____________ .",
+    "options": [
+      "+2 ions only",
+      "+3 ions only",
+      "anions",
+      "either +2 or +3 ions"
+    ],
+    "answer": 3,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (either +2 or +3 ions).",
+    "original_id": "ch2_q184",
+    "bank": "shatha"
+  },
+  {
+    "id": 119,
+    "chapter": 2,
+    "qnum": 185,
+    "question": "What is the name of Co₂(SO₃)₃?",
+    "options": [
+      "Cobalt(III) Sulfate",
+      "Cobalt trisulfate",
+      "Cobalt(III) Sulfite",
+      "Cobalt(II) trisulfite"
+    ],
+    "answer": 2,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Cobalt(III) Sulfite).",
+    "original_id": "ch2_q185",
+    "bank": "shatha"
+  },
+  {
+    "id": 120,
+    "chapter": 2,
+    "qnum": 189,
+    "question": "The formula for the ionic compound containing potassium ions and phosphide ions is:",
+    "options": [
+      "KP₃",
+      "K₃P",
+      "K₂P",
+      "KP"
+    ],
+    "answer": 1,
+    "explanation_ar": "المركب الأيوني يتكون من فلز ولافلز (أو أيون متعدد الذرات كالأمونيوم NH₄⁺) عبر كاتيونات موجبة وأنيونات سالبة، بينما المركب الجزيئي (التساهمي) يتكون من لافلزات فقط؛ وعليه فالإجابة الصحيحة هي (K₃P).",
+    "original_id": "ch2_q189",
+    "bank": "shatha"
+  },
+  {
+    "id": 121,
+    "chapter": 2,
+    "qnum": 190,
+    "question": "The chemical formula for ammonium carbonate is ________ :",
+    "options": [
+      "NH₄CO₃",
+      "(NH₄)₂CO₃",
+      "(NH₃)₂CO₄",
+      "N₂(CO₃)₃"
+    ],
+    "answer": 1,
+    "explanation_ar": "تُسمى الأحماض والأنيونات الأكسجينية حسب عدد ذرات الأكسجين: الأنيون المنتهي بـ -ate يعطي حمضاً بـ -ic acid، والمنتهي بـ -ite يعطي -ous acid، مع البادئة per- للأكثر أكسجيناً و hypo- للأقل؛ لذا الإجابة الصحيحة هي ((NH₄)₂CO₃).",
+    "original_id": "ch2_q190",
+    "bank": "shatha"
+  },
+  {
+    "id": 122,
+    "chapter": 2,
+    "qnum": 191,
+    "question": "What is the correct name for Ni₂(SO₄)₃?",
+    "options": [
+      "Nickel(III) sulfate",
+      "Nickel(III) sulfite",
+      "Nickel(II) sulfate",
+      "dinickel trisulfate"
+    ],
+    "answer": 0,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Nickel(III) sulfate).",
+    "original_id": "ch2_q191",
+    "bank": "shatha"
+  },
+  {
+    "id": 123,
+    "chapter": 2,
+    "qnum": 193,
+    "question": "The elements ⁷²Zn, ⁷⁴Ge, and ⁷⁵As have:",
+    "options": [
+      "The same number of electrons",
+      "The same number of protons",
+      "The same number of protons and neutrons",
+      "The same number of neutrons"
+    ],
+    "answer": 3,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (The same number of neutrons).",
+    "original_id": "ch2_q193",
+    "bank": "shatha"
+  },
+  {
+    "id": 124,
+    "chapter": 2,
+    "qnum": 195,
+    "question": "The correct formula of molybdenum (IV) hypochlorite is:",
+    "options": [
+      "Mo(ClO₃)₄",
+      "Mo(ClO₂)₄",
+      "Mo(ClO₄)₄",
+      "Mo(ClO)₄"
+    ],
+    "answer": 3,
+    "explanation_ar": "تُسمى الأحماض والأنيونات الأكسجينية حسب عدد ذرات الأكسجين: الأنيون المنتهي بـ -ate يعطي حمضاً بـ -ic acid، والمنتهي بـ -ite يعطي -ous acid، مع البادئة per- للأكثر أكسجيناً و hypo- للأقل؛ لذا الإجابة الصحيحة هي (Mo(ClO)₄).",
+    "original_id": "ch2_q195",
+    "bank": "shatha"
+  },
+  {
+    "id": 125,
+    "chapter": 2,
+    "qnum": 196,
+    "question": "The correct formula for calcium phosphate is:",
+    "options": [
+      "Ca₂(PO₄)₃",
+      "Ca₃(PO₄)₂",
+      "Ca(PO₄)₂",
+      "Ca₃P₂"
+    ],
+    "answer": 1,
+    "explanation_ar": "تُسمى الأحماض والأنيونات الأكسجينية حسب عدد ذرات الأكسجين: الأنيون المنتهي بـ -ate يعطي حمضاً بـ -ic acid، والمنتهي بـ -ite يعطي -ous acid، مع البادئة per- للأكثر أكسجيناً و hypo- للأقل؛ لذا الإجابة الصحيحة هي (Ca₃(PO₄)₂).",
+    "original_id": "ch2_q196",
+    "bank": "shatha"
+  },
+  {
+    "id": 126,
+    "chapter": 2,
+    "qnum": 198,
+    "question": "Which of the following is not true: [Substance | Protons | Neutrons | Electrons]",
+    "options": [
+      "²⁵₁₂Mg²⁺ | 12 p | 13 n | 10 e",
+      "⁵⁶₂₆Fe²⁺ | 26 p | 30 n | 28 e",
+      "³²₁₆S²⁻ | 16 p | 16 n | 18 e",
+      "³⁵₁₇Cl | 17 p | 18 n | 17 e"
+    ],
+    "answer": 1,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (⁵⁶₂₆Fe²⁺ | 26 p | 30 n | 28 e).",
+    "original_id": "ch2_q198",
+    "bank": "shatha"
+  },
+  {
+    "id": 127,
+    "chapter": 2,
+    "qnum": 199,
+    "question": "Complete the following table: [Ba²⁺: Mass Number=137, Neutrons=a, Electrons=b] and [Cl⁻: Mass Number=c, Neutrons=20, Electrons=d]",
+    "options": [
+      "a = 79, b = 54, c = 37, d = 18",
+      "a = 81, b = 52, c = 37, d = 18",
+      "a = 81, b = 54, c = 39, d = 18",
+      "a = 81, b = 54, c = 37, d = 18"
+    ],
+    "answer": 3,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (a = 81, b = 54, c = 37, d = 18).",
+    "original_id": "ch2_q199",
+    "bank": "shatha"
+  },
+  {
+    "id": 128,
+    "chapter": 2,
+    "qnum": 200,
+    "question": "Which of the following is true? [Substance | Protons | Neutrons | Electrons]",
+    "options": [
+      "¹²⁰₅₀Sn | 70 p | 50 n | 70 e",
+      "²⁵₁₂Mg²⁺ | 12 p | 13 n | 12 e",
+      "⁵⁶₂₆Fe²⁺ | 26 p | 30 n | 24 e",
+      "³²₁₆S²⁻ | 16 p | 18 n | 18 e",
+      "³⁵₁₇Cl | 18 p | 18 n | 18 e"
+    ],
+    "answer": 2,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (⁵⁶₂₆Fe²⁺ | 26 p | 30 n | 24 e).",
+    "original_id": "ch2_q200",
+    "bank": "shatha"
+  },
+  {
+    "id": 129,
+    "chapter": 2,
+    "qnum": 201,
+    "question": "Consider the species ⁷²Zn, ⁷⁵As and ⁷⁴Ge. These species have the same number of ____________ .",
+    "options": [
+      "electrons",
+      "protons",
+      "neutrons",
+      "atomic masses"
+    ],
+    "answer": 2,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (neutrons).",
+    "original_id": "ch2_q201",
+    "bank": "shatha"
+  },
+  {
+    "id": 130,
+    "chapter": 2,
+    "qnum": 202,
+    "question": "The formula for calcium phosphate is:",
+    "options": [
+      "CaPO₄",
+      "Ca₃(PO₄)₂",
+      "Ca₂(PO₄)₃",
+      "Ca₃P₂"
+    ],
+    "answer": 1,
+    "explanation_ar": "تُسمى الأحماض والأنيونات الأكسجينية حسب عدد ذرات الأكسجين: الأنيون المنتهي بـ -ate يعطي حمضاً بـ -ic acid، والمنتهي بـ -ite يعطي -ous acid، مع البادئة per- للأكثر أكسجيناً و hypo- للأقل؛ لذا الإجابة الصحيحة هي (Ca₃(PO₄)₂).",
+    "original_id": "ch2_q202",
+    "bank": "shatha"
+  },
+  {
+    "id": 131,
+    "chapter": 2,
+    "qnum": 204,
+    "question": "Calcium phosphide and Cu₃(PO₄)₂ respectively are:",
+    "options": [
+      "Ca₃P₂ and Copper(II) phosphate",
+      "Ca₂(PO₄)₃ and Copper(III) phosphate",
+      "Ca₂P₃ and Copper(II) phosphite",
+      "Ca₃(PO₄)₂ and Copperous phosphate"
+    ],
+    "answer": 0,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Ca₃P₂ and Copper(II) phosphate).",
+    "original_id": "ch2_q204",
+    "bank": "shatha"
+  },
+  {
+    "id": 132,
+    "chapter": 2,
+    "qnum": 205,
+    "question": "What is the name of the compound Cl₂O₇?",
+    "options": [
+      "Dichlorine heptoxide",
+      "Chlorine(II) heptoxide",
+      "Dichloride heptaoxide",
+      "Chlorine(II) oxide"
+    ],
+    "answer": 0,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Dichlorine heptoxide).",
+    "original_id": "ch2_q205",
+    "bank": "shatha"
+  },
+  {
+    "id": 133,
+    "chapter": 2,
+    "qnum": 206,
+    "question": "The name of the compound ( MgSO₄ · 9H₂O ) is:",
+    "options": [
+      "Magnesium sulfide nonahydrate",
+      "Magnesium sulfate nonahydrate",
+      "Magnesium sulfite nonahydrate",
+      "Magnesium sulfate decahydrate"
+    ],
+    "answer": 1,
+    "explanation_ar": "في تسمية الأملاح المائية (Hydrates) نسمي المركب الأيوني أولاً (مع رقم روماني للفلز الانتقالي متعدد التكافؤ) ثم نضيف البادئة اليونانية الدالة على عدد جزيئات الماء (mono, di, tri, tetra, penta, hexa, hepta, nona, deca) متبوعة بكلمة hydrate، فتكون الإجابة (Magnesium sulfate nonahydrate).",
+    "original_id": "ch2_q206",
+    "bank": "shatha"
+  },
+  {
+    "id": 134,
+    "chapter": 2,
+    "qnum": 207,
+    "question": "The X-ion has 28 electrons in ionic compound \"X₂S₃\". The metal X is:",
+    "options": [
+      "Mn",
+      "Ni",
+      "Ga",
+      "Ti"
+    ],
+    "answer": 2,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (Ga).",
+    "original_id": "ch2_q207",
+    "bank": "shatha"
+  },
+  {
+    "id": 135,
+    "chapter": 2,
+    "qnum": 208,
+    "question": "The correct formula for Manganese(III) chloride tetrahydrate is:",
+    "options": [
+      "Mn₂Cl₃ · 3H₂O",
+      "MnCl₃ · 4H₂O",
+      "Mn₃Cl · 4H₂O",
+      "MnCl · 4H₂O"
+    ],
+    "answer": 1,
+    "explanation_ar": "في تسمية الأملاح المائية (Hydrates) نسمي المركب الأيوني أولاً (مع رقم روماني للفلز الانتقالي متعدد التكافؤ) ثم نضيف البادئة اليونانية الدالة على عدد جزيئات الماء (mono, di, tri, tetra, penta, hexa, hepta, nona, deca) متبوعة بكلمة hydrate، فتكون الإجابة (MnCl₃ · 4H₂O).",
+    "original_id": "ch2_q208",
+    "bank": "shatha"
+  },
+  {
+    "id": 136,
+    "chapter": 2,
+    "qnum": 209,
+    "question": "The formula of a compound formed by calcium ions and phosphate ions, is:",
+    "options": [
+      "Ca₃(PO₄)₂",
+      "Ca(PO₄)",
+      "Ca₃PO₄",
+      "CaPO₄"
+    ],
+    "answer": 0,
+    "explanation_ar": "تُسمى الأحماض والأنيونات الأكسجينية حسب عدد ذرات الأكسجين: الأنيون المنتهي بـ -ate يعطي حمضاً بـ -ic acid، والمنتهي بـ -ite يعطي -ous acid، مع البادئة per- للأكثر أكسجيناً و hypo- للأقل؛ لذا الإجابة الصحيحة هي (Ca₃(PO₄)₂).",
+    "original_id": "ch2_q209",
+    "bank": "shatha"
+  },
+  {
+    "id": 137,
+    "chapter": 2,
+    "qnum": 210,
+    "question": "The density of bromine at 25°C is 3.12 g/L. What is the volume (in mL) of 28.08 g of bromine at 25°C?",
+    "options": [
+      "9.0 × 10⁻⁶",
+      "9.0 × 10³",
+      "9.0 × 10⁻³",
+      "9.0 × 10⁶"
+    ],
+    "answer": 1,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (9.0 × 10³).",
+    "original_id": "ch2_q210",
+    "bank": "shatha"
+  },
+  {
+    "id": 138,
+    "chapter": 2,
+    "qnum": 211,
+    "question": "Which of the following can be classified both as an element and a molecule?",
+    "options": [
+      "S₈",
+      "O",
+      "CH₄",
+      "Cs"
+    ],
+    "answer": 0,
+    "explanation_ar": "المركب الأيوني يتكون من فلز ولافلز (أو أيون متعدد الذرات كالأمونيوم NH₄⁺) عبر كاتيونات موجبة وأنيونات سالبة، بينما المركب الجزيئي (التساهمي) يتكون من لافلزات فقط؛ وعليه فالإجابة الصحيحة هي (S₈).",
+    "original_id": "ch2_q211",
+    "bank": "shatha"
+  },
+  {
+    "id": 139,
+    "chapter": 2,
+    "qnum": 212,
+    "question": "Chromium and polyanion form an ionic compound whose formula is Cr(NO₃)₃ · 9H₂O. The name of this compound is ............",
+    "options": [
+      "chromium(III) nitrate nonahydrate",
+      "chromium(III) nitrate hydrate",
+      "chromium(III) trinitrate nonahydrate",
+      "chromium nitrite nonahydrate"
+    ],
+    "answer": 0,
+    "explanation_ar": "في تسمية الأملاح المائية (Hydrates) نسمي المركب الأيوني أولاً (مع رقم روماني للفلز الانتقالي متعدد التكافؤ) ثم نضيف البادئة اليونانية الدالة على عدد جزيئات الماء (mono, di, tri, tetra, penta, hexa, hepta, nona, deca) متبوعة بكلمة hydrate، فتكون الإجابة (chromium(III) nitrate nonahydrate).",
+    "original_id": "ch2_q212",
+    "bank": "shatha"
+  },
+  {
+    "id": 140,
+    "chapter": 2,
+    "qnum": 214,
+    "question": "In the formula \"X₂O₃\", the X ion has 23 electrons. What is the metal X?",
+    "options": [
+      "Mn",
+      "Cr",
+      "Al",
+      "Fe"
+    ],
+    "answer": 3,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (Fe).",
+    "original_id": "ch2_q214",
+    "bank": "shatha"
+  },
+  {
+    "id": 141,
+    "chapter": 2,
+    "qnum": 215,
+    "question": "How many neutrons in a hydrogen isotope has a mass number equals 3:",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "answer": 2,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (2).",
+    "original_id": "ch2_q215",
+    "bank": "shatha"
+  },
+  {
+    "id": 142,
+    "chapter": 2,
+    "qnum": 216,
+    "question": "Which compound is named incorrectly?",
+    "options": [
+      "CaCl₂ : calcium chloride",
+      "NO : nitrogen monoxide",
+      "FeO : iron(II) oxide",
+      "HBrO₂ : hypobromous acid"
+    ],
+    "answer": 3,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (HBrO₂ : hypobromous acid).",
+    "original_id": "ch2_q216",
+    "bank": "shatha"
+  },
+  {
+    "id": 143,
+    "chapter": 2,
+    "qnum": 217,
+    "question": "The gold foil experiment \"Rutherford's experiment\" confirmed that:",
+    "options": [
+      "atoms are composed of only protons.",
+      "protons are located in the atom nucleus.",
+      "atoms are composed of only electrons.",
+      "electrons are located in the atom nucleus."
+    ],
+    "answer": 1,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (protons are located in the atom nucleus.).",
+    "original_id": "ch2_q217",
+    "bank": "shatha"
+  },
+  {
+    "id": 144,
+    "chapter": 2,
+    "qnum": 219,
+    "question": "The formula of an ionic compound is XCl. If the X-ion has 28 electrons, the metal X is:",
+    "options": [
+      "Ni",
+      "Fe",
+      "Cu",
+      "Zn"
+    ],
+    "answer": 2,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (Cu).",
+    "original_id": "ch2_q219",
+    "bank": "shatha"
+  },
+  {
+    "id": 145,
+    "chapter": 2,
+    "qnum": 220,
+    "question": "The formula for aluminum hydroxide is ............",
+    "options": [
+      "AlOH₃",
+      "Al₃OH",
+      "Al₂(OH)₃",
+      "Al(OH)₃"
+    ],
+    "answer": 3,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Al(OH)₃).",
+    "original_id": "ch2_q220",
+    "bank": "shatha"
+  },
+  {
+    "id": 146,
+    "chapter": 2,
+    "qnum": 221,
+    "question": "The formula for chromium(III) nitrite is:",
+    "options": [
+      "Cr₃(NO₂)₂",
+      "Cr₂(NO₂)₃",
+      "Cr(NO₂)₃",
+      "CrNO₃"
+    ],
+    "answer": 2,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Cr(NO₂)₃).",
+    "original_id": "ch2_q221",
+    "bank": "shatha"
+  },
+  {
+    "id": 147,
+    "chapter": 2,
+    "qnum": 222,
+    "question": "The formula of a salt is XCl₂. The X-ion in this salt has 36 electrons. The metal \"X\" is:",
+    "options": [
+      "Fe",
+      "Kr",
+      "Sr",
+      "Zr"
+    ],
+    "answer": 2,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (Sr).",
+    "original_id": "ch2_q222",
+    "bank": "shatha"
+  },
+  {
+    "id": 148,
+    "chapter": 2,
+    "qnum": 223,
+    "question": "The formula of a salt is XCl₂. The X-ion in this salt has 28 electrons. The metal X is ............",
+    "options": [
+      "Ni",
+      "Zn",
+      "Fe",
+      "V"
+    ],
+    "answer": 1,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (Zn).",
+    "original_id": "ch2_q223",
+    "bank": "shatha"
+  },
+  {
+    "id": 149,
+    "chapter": 2,
+    "qnum": 225,
+    "question": "The name of the compound having the formula Mn₃(PO₃)₂ is:",
+    "options": [
+      "Manganese(II) phosphite",
+      "Manganese(III) phosphite",
+      "Manganese(II) phosphate",
+      "Manganese(II) phosphide"
+    ],
+    "answer": 0,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Manganese(II) phosphite).",
+    "original_id": "ch2_q225",
+    "bank": "shatha"
+  },
+  {
+    "id": 150,
+    "chapter": 2,
+    "qnum": 226,
+    "question": "The element (Na) reacts with element (X) to form an ionic compound with the formula Na₃X. The element (Ca) will react with the same element X to form ......",
+    "options": [
+      "Ca₂X₃",
+      "Ca₃X₂",
+      "CaX",
+      "CaX₂"
+    ],
+    "answer": 1,
+    "explanation_ar": "المركب الأيوني يتكون من فلز ولافلز (أو أيون متعدد الذرات كالأمونيوم NH₄⁺) عبر كاتيونات موجبة وأنيونات سالبة، بينما المركب الجزيئي (التساهمي) يتكون من لافلزات فقط؛ وعليه فالإجابة الصحيحة هي (Ca₃X₂).",
+    "original_id": "ch2_q226",
+    "bank": "shatha"
+  },
+  {
+    "id": 151,
+    "chapter": 2,
+    "qnum": 229,
+    "question": "The scientist who determined the electric charge of the electron was:",
+    "options": [
+      "Robert Millikan",
+      "John Dalton",
+      "J. J. Thomson",
+      "R. Chang"
+    ],
+    "answer": 0,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (Robert Millikan).",
+    "original_id": "ch2_q229",
+    "bank": "shatha"
+  },
+  {
+    "id": 152,
+    "chapter": 2,
+    "qnum": 230,
+    "question": "What is the correct formula for chromium(III) sulfate?",
+    "options": [
+      "Cr₃(SO₄)₂",
+      "Cr₂S₃",
+      "Cr(SO₄)₃",
+      "Cr₂(SO₄)₃"
+    ],
+    "answer": 3,
+    "explanation_ar": "تُسمى الأحماض والأنيونات الأكسجينية حسب عدد ذرات الأكسجين: الأنيون المنتهي بـ -ate يعطي حمضاً بـ -ic acid، والمنتهي بـ -ite يعطي -ous acid، مع البادئة per- للأكثر أكسجيناً و hypo- للأقل؛ لذا الإجابة الصحيحة هي (Cr₂(SO₄)₃).",
+    "original_id": "ch2_q230",
+    "bank": "shatha"
+  },
+  {
+    "id": 153,
+    "chapter": 2,
+    "qnum": 231,
+    "question": "The correct name for Cr(NO₃)₃ · 9H₂O, is:",
+    "options": [
+      "chromium nitrate nonahydrate",
+      "chromium(III) nitrite nonahydrate",
+      "chromium(III) trinitrate nonahydrate",
+      "chromium(III) nitrate nonahydrate"
+    ],
+    "answer": 3,
+    "explanation_ar": "في تسمية الأملاح المائية (Hydrates) نسمي المركب الأيوني أولاً (مع رقم روماني للفلز الانتقالي متعدد التكافؤ) ثم نضيف البادئة اليونانية الدالة على عدد جزيئات الماء (mono, di, tri, tetra, penta, hexa, hepta, nona, deca) متبوعة بكلمة hydrate، فتكون الإجابة (chromium(III) nitrate nonahydrate).",
+    "original_id": "ch2_q231",
+    "bank": "shatha"
+  },
+  {
+    "id": 154,
+    "chapter": 2,
+    "qnum": 232,
+    "question": "The correct formula for molybdenum(IV) phosphate:",
+    "options": [
+      "Mo(PO₄)₄",
+      "Mo₂(PO₃)₄",
+      "Mo₃(PO₄)₄",
+      "Mo₃P₄"
+    ],
+    "answer": 2,
+    "explanation_ar": "تُسمى الأحماض والأنيونات الأكسجينية حسب عدد ذرات الأكسجين: الأنيون المنتهي بـ -ate يعطي حمضاً بـ -ic acid، والمنتهي بـ -ite يعطي -ous acid، مع البادئة per- للأكثر أكسجيناً و hypo- للأقل؛ لذا الإجابة الصحيحة هي (Mo₃(PO₄)₄).",
+    "original_id": "ch2_q232",
+    "bank": "shatha"
+  },
+  {
+    "id": 155,
+    "chapter": 2,
+    "qnum": 234,
+    "question": "The correct name of MgSO₄ · 7H₂O is:",
+    "options": [
+      "magnesium sulfate hydrate",
+      "magnesium sulfide heptahydrate",
+      "magnesium sulfate heptahydrate",
+      "magnesium(II) sulfate heptahydrate"
+    ],
+    "answer": 2,
+    "explanation_ar": "في تسمية الأملاح المائية (Hydrates) نسمي المركب الأيوني أولاً (مع رقم روماني للفلز الانتقالي متعدد التكافؤ) ثم نضيف البادئة اليونانية الدالة على عدد جزيئات الماء (mono, di, tri, tetra, penta, hexa, hepta, nona, deca) متبوعة بكلمة hydrate، فتكون الإجابة (magnesium sulfate heptahydrate).",
+    "original_id": "ch2_q234",
+    "bank": "shatha"
+  },
+  {
+    "id": 156,
+    "chapter": 2,
+    "qnum": 235,
+    "question": "Which of the following can be classified as an element but not a molecule?",
+    "options": [
+      "CO",
+      "P₄",
+      "O₃",
+      "Au"
+    ],
+    "answer": 3,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Au).",
+    "original_id": "ch2_q235",
+    "bank": "shatha"
+  },
+  {
+    "id": 157,
+    "chapter": 2,
+    "qnum": 237,
+    "question": "The correct formula for molybdenum(IV) hypochlorite is:",
+    "options": [
+      "Mo(ClO₃)₄",
+      "Mo(ClO)₄",
+      "Mo(ClO₂)₄",
+      "Mo(ClO₄)₄"
+    ],
+    "answer": 1,
+    "explanation_ar": "تُسمى الأحماض والأنيونات الأكسجينية حسب عدد ذرات الأكسجين: الأنيون المنتهي بـ -ate يعطي حمضاً بـ -ic acid، والمنتهي بـ -ite يعطي -ous acid، مع البادئة per- للأكثر أكسجيناً و hypo- للأقل؛ لذا الإجابة الصحيحة هي (Mo(ClO)₄).",
+    "original_id": "ch2_q237",
+    "bank": "shatha"
+  },
+  {
+    "id": 158,
+    "chapter": 2,
+    "qnum": 238,
+    "question": "The correct formula for cobalt(II) chlorate dihydrate is:",
+    "options": [
+      "Co(ClO₃)₂ · (H₂O)₂",
+      "CoCl₂ · 2H₂O",
+      "Co(ClO₃)₂ · 2H₂O",
+      "CoCl₃ · (H₂O₂)₂"
+    ],
+    "answer": 2,
+    "explanation_ar": "في تسمية الأملاح المائية (Hydrates) نسمي المركب الأيوني أولاً (مع رقم روماني للفلز الانتقالي متعدد التكافؤ) ثم نضيف البادئة اليونانية الدالة على عدد جزيئات الماء (mono, di, tri, tetra, penta, hexa, hepta, nona, deca) متبوعة بكلمة hydrate، فتكون الإجابة (Co(ClO₃)₂ · 2H₂O).",
+    "original_id": "ch2_q238",
+    "bank": "shatha"
+  },
+  {
+    "id": 159,
+    "chapter": 2,
+    "qnum": 240,
+    "question": "The formula of the ionic compound formed by calcium ions and phosphate ions, is:",
+    "options": [
+      "CaPO₄",
+      "Ca(PO₄)₃",
+      "Ca₃PO₄",
+      "Ca₃(PO₄)₂"
+    ],
+    "answer": 3,
+    "explanation_ar": "تُسمى الأحماض والأنيونات الأكسجينية حسب عدد ذرات الأكسجين: الأنيون المنتهي بـ -ate يعطي حمضاً بـ -ic acid، والمنتهي بـ -ite يعطي -ous acid، مع البادئة per- للأكثر أكسجيناً و hypo- للأقل؛ لذا الإجابة الصحيحة هي (Ca₃(PO₄)₂).",
+    "original_id": "ch2_q240",
+    "bank": "shatha"
+  },
+  {
+    "id": 160,
+    "chapter": 2,
+    "qnum": 241,
+    "question": "The formula of an ionic compound is XCl₂. If the X-ion has 28 electrons, the metal X is:",
+    "options": [
+      "Fe",
+      "Zn",
+      "V",
+      "Ni"
+    ],
+    "answer": 1,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (Zn).",
+    "original_id": "ch2_q241",
+    "bank": "shatha"
+  },
+  {
+    "id": 161,
+    "chapter": 2,
+    "qnum": 242,
+    "question": "The nitride ion (N³⁻) has:",
+    "options": [
+      "7 protons and 10 electrons",
+      "10 protons and 10 electrons",
+      "7 protons and 4 electrons",
+      "7 protons and 9 electrons"
+    ],
+    "answer": 0,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (7 protons and 10 electrons).",
+    "original_id": "ch2_q242",
+    "bank": "shatha"
+  },
+  {
+    "id": 162,
+    "chapter": 2,
+    "qnum": 243,
+    "question": "Which element, when combined with fluorine, would most likely form a molecular compound?",
+    "options": [
+      "Li",
+      "Fe",
+      "P",
+      "Mg"
+    ],
+    "answer": 2,
+    "explanation_ar": "المركب الأيوني يتكون من فلز ولافلز (أو أيون متعدد الذرات كالأمونيوم NH₄⁺) عبر كاتيونات موجبة وأنيونات سالبة، بينما المركب الجزيئي (التساهمي) يتكون من لافلزات فقط؛ وعليه فالإجابة الصحيحة هي (P).",
+    "original_id": "ch2_q243",
+    "bank": "shatha"
+  },
+  {
+    "id": 163,
+    "chapter": 2,
+    "qnum": 246,
+    "question": "Which of the following is not true: [Symbol | Protons | Neutrons | Electrons]",
+    "options": [
+      "⁵⁶₂₆Fe³⁺ | 26 | 30 | 23",
+      "³⁵₁₇Cl⁻ | 17 | 18 | 18",
+      "⁴⁰₂₀Ca²⁺ | 20 | 20 | 18",
+      "²³⁸₉₂U⁺⁶ | 92 | 146 | 87"
+    ],
+    "answer": 3,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (²³⁸₉₂U⁺⁶ | 92 | 146 | 87).",
+    "original_id": "ch2_q246",
+    "bank": "shatha"
+  },
+  {
+    "id": 164,
+    "chapter": 2,
+    "qnum": 248,
+    "question": "What is the most correct chemical name for Cu(NO₃)₂?",
+    "options": [
+      "Copper nitrate",
+      "Copper(III) nitrate",
+      "Copper(II) nitrate",
+      "Copper(I) nitrate"
+    ],
+    "answer": 2,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Copper(II) nitrate).",
+    "original_id": "ch2_q248",
+    "bank": "shatha"
+  },
+  {
+    "id": 165,
+    "chapter": 2,
+    "qnum": 249,
+    "question": "What is the correct formula for potassium sulfite?",
+    "options": [
+      "KHSO₃",
+      "KHSO₄",
+      "K₂SO₄",
+      "K₂SO₃"
+    ],
+    "answer": 3,
+    "explanation_ar": "تُسمى الأحماض والأنيونات الأكسجينية حسب عدد ذرات الأكسجين: الأنيون المنتهي بـ -ate يعطي حمضاً بـ -ic acid، والمنتهي بـ -ite يعطي -ous acid، مع البادئة per- للأكثر أكسجيناً و hypo- للأقل؛ لذا الإجابة الصحيحة هي (K₂SO₃).",
+    "original_id": "ch2_q249",
+    "bank": "shatha"
+  },
+  {
+    "id": 166,
+    "chapter": 2,
+    "qnum": 250,
+    "question": "The number of protons, neutrons and electrons of the following elements [Sr , Ca²⁺]:",
+    "options": [
+      "(38 p, 50 n, 38 e) , (20 p, 18 n, 21 e)",
+      "(38 p, 38 n, 50 e) , (20 p, 18 n, 20 e)",
+      "(50 p, 38 n, 38 e) , (18 p, 20 n, 20 e)",
+      "(38 p, 50 n, 38 e) , (20 p, 20 n, 18 e)"
+    ],
+    "answer": 3,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى ((38 p, 50 n, 38 e) , (20 p, 20 n, 18 e)).",
+    "original_id": "ch2_q250",
+    "bank": "shatha"
+  },
+  {
+    "id": 167,
+    "chapter": 2,
+    "qnum": 251,
+    "question": "The chemical formula of sodium carbonate decahydrate is:",
+    "options": [
+      "Na₂CO₃ · 10H₂O",
+      "NaCO₂ · 10H₂O",
+      "Na₂CO₂ · 9H₂O",
+      "NaHCO₃ · 10H₂O"
+    ],
+    "answer": 0,
+    "explanation_ar": "في تسمية الأملاح المائية (Hydrates) نسمي المركب الأيوني أولاً (مع رقم روماني للفلز الانتقالي متعدد التكافؤ) ثم نضيف البادئة اليونانية الدالة على عدد جزيئات الماء (mono, di, tri, tetra, penta, hexa, hepta, nona, deca) متبوعة بكلمة hydrate، فتكون الإجابة (Na₂CO₃ · 10H₂O).",
+    "original_id": "ch2_q251",
+    "bank": "shatha"
+  },
+  {
+    "id": 168,
+    "chapter": 2,
+    "qnum": 252,
+    "question": "The formula for barium sulfite is:",
+    "options": [
+      "BaSO₃",
+      "BaSO₄",
+      "BaS",
+      "BaSO₂"
+    ],
+    "answer": 0,
+    "explanation_ar": "تُسمى الأحماض والأنيونات الأكسجينية حسب عدد ذرات الأكسجين: الأنيون المنتهي بـ -ate يعطي حمضاً بـ -ic acid، والمنتهي بـ -ite يعطي -ous acid، مع البادئة per- للأكثر أكسجيناً و hypo- للأقل؛ لذا الإجابة الصحيحة هي (BaSO₃).",
+    "original_id": "ch2_q252",
+    "bank": "shatha"
+  },
+  {
+    "id": 169,
+    "chapter": 2,
+    "qnum": 253,
+    "question": "What is the formula for cobalt(II) chlorate dihydrate?",
+    "options": [
+      "CoCl₂ · 2H₂O",
+      "Co(ClO₃)₂ · (H₂O)₂",
+      "CoClO₃ · (H₂O)₂",
+      "Co(ClO₃)₂ · 2H₂O"
+    ],
+    "answer": 3,
+    "explanation_ar": "في تسمية الأملاح المائية (Hydrates) نسمي المركب الأيوني أولاً (مع رقم روماني للفلز الانتقالي متعدد التكافؤ) ثم نضيف البادئة اليونانية الدالة على عدد جزيئات الماء (mono, di, tri, tetra, penta, hexa, hepta, nona, deca) متبوعة بكلمة hydrate، فتكون الإجابة (Co(ClO₃)₂ · 2H₂O).",
+    "original_id": "ch2_q253",
+    "bank": "shatha"
+  },
+  {
+    "id": 170,
+    "chapter": 2,
+    "qnum": 254,
+    "question": "What is the correct name for Mn₃(PO₄)₂?",
+    "options": [
+      "trimanganese diphosphate",
+      "Manganese(II) phosphate",
+      "Manganese(III) phosphate",
+      "Manganese(II) phosphide"
+    ],
+    "answer": 1,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Manganese(II) phosphate).",
+    "original_id": "ch2_q254",
+    "bank": "shatha"
+  },
+  {
+    "id": 171,
+    "chapter": 2,
+    "qnum": 255,
+    "question": "Consider the species ⁷²Zn, ⁷⁵As and ⁷⁴Ge. These species have ..........",
+    "options": [
+      "the same number of electrons",
+      "the same number of protons",
+      "the same number of neutrons",
+      "the same number of protons and neutrons"
+    ],
+    "answer": 2,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (the same number of neutrons).",
+    "original_id": "ch2_q255",
+    "bank": "shatha"
+  },
+  {
+    "id": 172,
+    "chapter": 2,
+    "qnum": 257,
+    "question": "The P₂S₅ is used to manufacture safety matches. What is the name of this compound?",
+    "options": [
+      "diphosphorus hexasulfide",
+      "diphosphorus pentasulfide",
+      "pentaphosphorus sulfide",
+      "diphosphorus sulfide"
+    ],
+    "answer": 1,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (diphosphorus pentasulfide).",
+    "original_id": "ch2_q257",
+    "bank": "shatha"
+  },
+  {
+    "id": 173,
+    "chapter": 2,
+    "qnum": 258,
+    "question": "The correct set of atomic symbols for each of the following isotopes: (1) Z = 8, neutrons = 9; (2) Cl isotope with neutrons = 20; (3) Z = 27, neutrons = 33; (4) protons = 26, neutrons = 31",
+    "options": [
+      "¹⁶₈O, ³⁷₁₇Cl, ⁶⁰₂₇Co, ⁵⁶₂₆Fe",
+      "¹⁷₈O, ³⁷₁₇Cl, ⁶⁰₂₇Co, ⁵⁷₂₆Fe",
+      "¹⁷₈O, ³⁵₁₇Cl, ⁶⁰₂₇Co, ⁵⁶₂₆Fe",
+      "¹⁷₈O, ³⁷₁₇Cl, ⁵⁹₂₇Co, ⁵⁶₂₆Fe"
+    ],
+    "answer": 1,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (¹⁷₈O, ³⁷₁₇Cl, ⁶⁰₂₇Co, ⁵⁷₂₆Fe).",
+    "original_id": "ch2_q258",
+    "bank": "shatha"
+  },
+  {
+    "id": 174,
+    "chapter": 2,
+    "qnum": 259,
+    "question": "What is the correct name for Cr₂(SO₄)₃?",
+    "options": [
+      "Dichromium trisulfate",
+      "Chromium(II) sulfate",
+      "Chromium(III) sulfate",
+      "Chromium(III) sulfite"
+    ],
+    "answer": 2,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Chromium(III) sulfate).",
+    "original_id": "ch2_q259",
+    "bank": "shatha"
+  },
+  {
+    "id": 175,
+    "chapter": 2,
+    "qnum": 260,
+    "question": "Which of the following can be classified as a compound but not a molecule?",
+    "options": [
+      "SO₂",
+      "CO",
+      "KBr",
+      "O₂"
+    ],
+    "answer": 2,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (KBr).",
+    "original_id": "ch2_q260",
+    "bank": "shatha"
+  },
+  {
+    "id": 176,
+    "chapter": 2,
+    "qnum": 261,
+    "question": "Which of the following elements is not correctly classified?",
+    "options": [
+      "Na : Alkali metal",
+      "Kr : Noble gas",
+      "Bi : Metalloid",
+      "F : halogen"
+    ],
+    "answer": 2,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Bi : Metalloid).",
+    "original_id": "ch2_q261",
+    "bank": "shatha"
+  },
+  {
+    "id": 177,
+    "chapter": 2,
+    "qnum": 262,
+    "question": "Which of the following can be classified both as a compound and a molecule?",
+    "options": [
+      "S₈",
+      "LiF",
+      "CH₄",
+      "Cs"
+    ],
+    "answer": 2,
+    "explanation_ar": "المركب الأيوني يتكون من فلز ولافلز (أو أيون متعدد الذرات كالأمونيوم NH₄⁺) عبر كاتيونات موجبة وأنيونات سالبة، بينما المركب الجزيئي (التساهمي) يتكون من لافلزات فقط؛ وعليه فالإجابة الصحيحة هي (CH₄).",
+    "original_id": "ch2_q262",
+    "bank": "shatha"
+  },
+  {
+    "id": 178,
+    "chapter": 2,
+    "qnum": 264,
+    "question": "The name of BrO₄⁻ is:",
+    "options": [
+      "Perbromate",
+      "Bromate",
+      "Bromite",
+      "Hypobromate"
+    ],
+    "answer": 0,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Perbromate).",
+    "original_id": "ch2_q264",
+    "bank": "shatha"
+  },
+  {
+    "id": 179,
+    "chapter": 2,
+    "qnum": 266,
+    "question": "The name of the compound which has the formula FeCl₃ · 6H₂O is:",
+    "options": [
+      "Iron(III) chloride water (VI)",
+      "Iron(III) chloride hexahydrate",
+      "Ferrous(III) hexahydrate",
+      "iron chloride hexahydrate",
+      "iron trichloride hexawater"
+    ],
+    "answer": 1,
+    "explanation_ar": "في تسمية الأملاح المائية (Hydrates) نسمي المركب الأيوني أولاً (مع رقم روماني للفلز الانتقالي متعدد التكافؤ) ثم نضيف البادئة اليونانية الدالة على عدد جزيئات الماء (mono, di, tri, tetra, penta, hexa, hepta, nona, deca) متبوعة بكلمة hydrate، فتكون الإجابة (Iron(III) chloride hexahydrate).",
+    "original_id": "ch2_q266",
+    "bank": "shatha"
+  },
+  {
+    "id": 180,
+    "chapter": 2,
+    "qnum": 268,
+    "question": "The correct name for Fe(NO₃)₂ is:",
+    "options": [
+      "Iron nitrite",
+      "Iron (II) nitrite",
+      "Iron (II) nitrate",
+      "Iron (I) nitrate"
+    ],
+    "answer": 2,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Iron (II) nitrate).",
+    "original_id": "ch2_q268",
+    "bank": "shatha"
+  },
+  {
+    "id": 181,
+    "chapter": 2,
+    "qnum": 269,
+    "question": "The formula of a salt is XCl₂. The X-ion in this salt has 36 electrons. The metal \"X\" is:",
+    "options": [
+      "Sr",
+      "K",
+      "Ba",
+      "Zn"
+    ],
+    "answer": 0,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (Sr).",
+    "original_id": "ch2_q269",
+    "bank": "shatha"
+  },
+  {
+    "id": 182,
+    "chapter": 2,
+    "qnum": 270,
+    "question": "The formula of a salt is XCl₂. The X-ion in this salt has 28 electrons. The metal X is ______.",
+    "options": [
+      "Cr",
+      "Ni",
+      "Fe",
+      "Zn"
+    ],
+    "answer": 3,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (Zn).",
+    "original_id": "ch2_q270",
+    "bank": "shatha"
+  },
+  {
+    "id": 183,
+    "chapter": 2,
+    "qnum": 271,
+    "question": "The formula of vanadium(III) phosphide is: [ملاحظة: المفتاح في البنك B (VPO₄ فوسفات)، بينما الفوسفيد كيميائياً VP]",
+    "options": [
+      "VP₃",
+      "VPO₄",
+      "VPO₃",
+      "VP"
+    ],
+    "answer": 1,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (VPO₄).",
+    "original_id": "ch2_q271",
+    "bank": "shatha"
+  },
+  {
+    "id": 184,
+    "chapter": 2,
+    "qnum": 272,
+    "question": "The correct name of \"FePO₄ · 4H₂O\" is:",
+    "options": [
+      "Iron (II) phosphate tetrahydrate",
+      "Iron phosphate tetrahydrate",
+      "Iron (III) phosphate tetrahydrate",
+      "Iron (III) phosphite tetrahydrate"
+    ],
+    "answer": 2,
+    "explanation_ar": "في تسمية الأملاح المائية (Hydrates) نسمي المركب الأيوني أولاً (مع رقم روماني للفلز الانتقالي متعدد التكافؤ) ثم نضيف البادئة اليونانية الدالة على عدد جزيئات الماء (mono, di, tri, tetra, penta, hexa, hepta, nona, deca) متبوعة بكلمة hydrate، فتكون الإجابة (Iron (III) phosphate tetrahydrate).",
+    "original_id": "ch2_q272",
+    "bank": "shatha"
+  },
+  {
+    "id": 185,
+    "chapter": 2,
+    "qnum": 273,
+    "question": "Complete the following chart, in order from left to right: [Isotope = ?, Mass Number = 40, Protons = 19, Neutrons = ?, Electrons = 19]",
+    "options": [
+      "⁴⁰Zr, 21",
+      "¹⁹K, 40",
+      "²¹K, 19",
+      "⁴⁰K, 21"
+    ],
+    "answer": 3,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (⁴⁰K, 21).",
+    "original_id": "ch2_q273",
+    "bank": "shatha"
+  },
+  {
+    "id": 186,
+    "chapter": 2,
+    "qnum": 274,
+    "question": "The chemical formula for ammonium sulfide is",
+    "options": [
+      "NH₄SO₃",
+      "(NH₄)₂SO₄",
+      "NH₃S",
+      "(NH₄)₂S"
+    ],
+    "answer": 3,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي ((NH₄)₂S).",
+    "original_id": "ch2_q274",
+    "bank": "shatha"
+  },
+  {
+    "id": 187,
+    "chapter": 2,
+    "qnum": 275,
+    "question": "The correct name for Cr₂O₃ · 2H₂O is:",
+    "options": [
+      "Chromium(III) oxide 2-hydrate",
+      "Chromium(III) oxygen dihydrate",
+      "Chromium(III) oxygen 2-hydrate",
+      "Chromium(III) oxide dihydrate"
+    ],
+    "answer": 3,
+    "explanation_ar": "في تسمية الأملاح المائية (Hydrates) نسمي المركب الأيوني أولاً (مع رقم روماني للفلز الانتقالي متعدد التكافؤ) ثم نضيف البادئة اليونانية الدالة على عدد جزيئات الماء (mono, di, tri, tetra, penta, hexa, hepta, nona, deca) متبوعة بكلمة hydrate، فتكون الإجابة (Chromium(III) oxide dihydrate).",
+    "original_id": "ch2_q275",
+    "bank": "shatha"
+  },
+  {
+    "id": 188,
+    "chapter": 2,
+    "qnum": 276,
+    "question": "Which of the following compounds is named incorrectly ?",
+    "options": [
+      "NO : nitrogen monoxide",
+      "CaCl₂ : calcium dichloride",
+      "FeO : iron(II) oxide",
+      "LiF : lithium fluoride"
+    ],
+    "answer": 1,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (CaCl₂ : calcium dichloride).",
+    "original_id": "ch2_q276",
+    "bank": "shatha"
+  },
+  {
+    "id": 189,
+    "chapter": 2,
+    "qnum": 279,
+    "question": "What is the name of Fe₃(PO₄)₂",
+    "options": [
+      "Iron (II) phosphate",
+      "Iron (III) phosphate",
+      "Iron (II) phosphite",
+      "Iron (III) phosphite"
+    ],
+    "answer": 0,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Iron (II) phosphate).",
+    "original_id": "ch2_q279",
+    "bank": "shatha"
+  },
+  {
+    "id": 190,
+    "chapter": 2,
+    "qnum": 281,
+    "question": "What are the correct isotopes of Silicon:",
+    "options": [
+      "²⁸₁₆Si, ²⁹₁₆Si, ³⁰₁₆Si and ³²₁₆Si",
+      "²⁸₁₄Si, ²⁹₁₄Si, ³⁰₁₄Si and ³²₁₄Si",
+      "²⁸₂₈Si, ²⁹₂₉Si, ³⁰₃₀Si and ³²₃₂Si",
+      "²⁸₂₉Si, ²⁹₃₀Si, ³⁰₃₂Si and ³²₂₈Si"
+    ],
+    "answer": 1,
+    "explanation_ar": "النظائر (Isotopes) هي ذرات للعنصر نفسه لها نفس العدد الذري (نفس عدد البروتونات Z) ولكنها تختلف في العدد الكتلي لاختلاف عدد النيوترونات فيها؛ وعليه فالإجابة الصحيحة (²⁸₁₄Si, ²⁹₁₄Si, ³⁰₁₄Si and ³²₁₄Si).",
+    "original_id": "ch2_q281",
+    "bank": "shatha"
+  },
+  {
+    "id": 191,
+    "chapter": 2,
+    "qnum": 282,
+    "question": "The formula of salt is XBr₂. The X-ion in this salt has 26 electrons. The metal X is ______.",
+    "options": [
+      "Cr",
+      "Zn",
+      "Fe",
+      "Ni"
+    ],
+    "answer": 3,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (Ni).",
+    "original_id": "ch2_q282",
+    "bank": "shatha"
+  },
+  {
+    "id": 192,
+    "chapter": 2,
+    "qnum": 283,
+    "question": "The correct name of FePO₄ · 4H₂O is:",
+    "options": [
+      "Iron(III) phosphate tetrahydrate",
+      "Iron phosphate tetrahydrate",
+      "Iron(II) phosphate hydrate",
+      "Iron(II) phosphate tetrahydrate"
+    ],
+    "answer": 0,
+    "explanation_ar": "في تسمية الأملاح المائية (Hydrates) نسمي المركب الأيوني أولاً (مع رقم روماني للفلز الانتقالي متعدد التكافؤ) ثم نضيف البادئة اليونانية الدالة على عدد جزيئات الماء (mono, di, tri, tetra, penta, hexa, hepta, nona, deca) متبوعة بكلمة hydrate، فتكون الإجابة (Iron(III) phosphate tetrahydrate).",
+    "original_id": "ch2_q283",
+    "bank": "shatha"
+  },
+  {
+    "id": 193,
+    "chapter": 2,
+    "qnum": 284,
+    "question": "How many neutrons are in ³⁵Cl, ³⁷Cl, respectively?",
+    "options": [
+      "35, 17",
+      "35, 37",
+      "17, 37",
+      "18, 20"
+    ],
+    "answer": 3,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (18, 20).",
+    "original_id": "ch2_q284",
+    "bank": "shatha"
+  },
+  {
+    "id": 194,
+    "chapter": 2,
+    "qnum": 285,
+    "question": "The formula of ammonium carbonate is:",
+    "options": [
+      "(NH₃)₂CO₃",
+      "(NH₄)₂CO₃",
+      "(NH₃)₂CO₄",
+      "NH₄CO₂"
+    ],
+    "answer": 1,
+    "explanation_ar": "تُسمى الأحماض والأنيونات الأكسجينية حسب عدد ذرات الأكسجين: الأنيون المنتهي بـ -ate يعطي حمضاً بـ -ic acid، والمنتهي بـ -ite يعطي -ous acid، مع البادئة per- للأكثر أكسجيناً و hypo- للأقل؛ لذا الإجابة الصحيحة هي ((NH₄)₂CO₃).",
+    "original_id": "ch2_q285",
+    "bank": "shatha"
+  },
+  {
+    "id": 195,
+    "chapter": 2,
+    "qnum": 288,
+    "question": "The formula of a chemical compound is \"X₃N₂\". If the X-ion has 23 electrons, what is the metal X?",
+    "options": [
+      "Mn",
+      "Ti",
+      "Ni",
+      "Co"
+    ],
+    "answer": 0,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (Mn).",
+    "original_id": "ch2_q288",
+    "bank": "shatha"
+  },
+  {
+    "id": 196,
+    "chapter": 2,
+    "qnum": 289,
+    "question": "Choose the name-formula pair that does not correctly match:",
+    "options": [
+      "Mg₃(PO₄)₂ : Magnesium(III) phosphate",
+      "Ca(C₂H₃O₂)₂ : calcium acetate",
+      "(NH₄)₂S : ammonium sulfide",
+      "KF : potassium fluoride"
+    ],
+    "answer": 0,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Mg₃(PO₄)₂ : Magnesium(III) phosphate).",
+    "original_id": "ch2_q289",
+    "bank": "shatha"
+  },
+  {
+    "id": 197,
+    "chapter": 2,
+    "qnum": 290,
+    "question": "How many electrons, protons, and neutrons are there in ⁸⁰Br⁻?",
+    "options": [
+      "34, 35, 45",
+      "36, 35, 45",
+      "45, 35, 36",
+      "35, 80, 45"
+    ],
+    "answer": 1,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (36, 35, 45).",
+    "original_id": "ch2_q290",
+    "bank": "shatha"
+  },
+  {
+    "id": 198,
+    "chapter": 2,
+    "qnum": 291,
+    "question": "Consider the species ⁷²Zn, ⁷⁵As, and ⁷⁴Ge. These species have:",
+    "options": [
+      "the same number of electrons",
+      "the same number of protons",
+      "the same number of neutrons",
+      "the same number of protons and neutrons."
+    ],
+    "answer": 2,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (the same number of neutrons).",
+    "original_id": "ch2_q291",
+    "bank": "shatha"
+  },
+  {
+    "id": 199,
+    "chapter": 2,
+    "qnum": 292,
+    "question": "Which of the following statements is incorrect:",
+    "options": [
+      "atoms are electrically neutral, the number of electrons is equal to the number of protons.",
+      "Cations are positively charged, the number of protons is greater than the number of electrons.",
+      "Anions are positively charged, the number of protons is greater than the number of electrons.",
+      "Anions are negatively charged, the number of electrons is greater than the number of protons."
+    ],
+    "answer": 2,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Anions are positively charged, the number of protons is greater than the number of electrons.).",
+    "original_id": "ch2_q292",
+    "bank": "shatha"
+  },
+  {
+    "id": 200,
+    "chapter": 2,
+    "qnum": 293,
+    "question": "The chemical formula of hydrogen phosphate is:",
+    "options": [
+      "H₂PO₄¹⁻",
+      "HPO₄²⁻",
+      "HPO₄",
+      "PO₄³⁻"
+    ],
+    "answer": 1,
+    "explanation_ar": "تُسمى الأحماض والأنيونات الأكسجينية حسب عدد ذرات الأكسجين: الأنيون المنتهي بـ -ate يعطي حمضاً بـ -ic acid، والمنتهي بـ -ite يعطي -ous acid، مع البادئة per- للأكثر أكسجيناً و hypo- للأقل؛ لذا الإجابة الصحيحة هي (HPO₄²⁻).",
+    "original_id": "ch2_q293",
+    "bank": "shatha"
+  },
+  {
+    "id": 201,
+    "chapter": 2,
+    "qnum": 294,
+    "question": "The oxoanion of carbonic acid is:",
+    "options": [
+      "H₂CO₃",
+      "H₂CO₃⁻",
+      "HCO₃⁻",
+      "CO₃⁻"
+    ],
+    "answer": 2,
+    "explanation_ar": "تُسمى الأحماض والأنيونات الأكسجينية حسب عدد ذرات الأكسجين: الأنيون المنتهي بـ -ate يعطي حمضاً بـ -ic acid، والمنتهي بـ -ite يعطي -ous acid، مع البادئة per- للأكثر أكسجيناً و hypo- للأقل؛ لذا الإجابة الصحيحة هي (HCO₃⁻).",
+    "original_id": "ch2_q294",
+    "bank": "shatha"
+  },
+  {
+    "id": 202,
+    "chapter": 2,
+    "qnum": 295,
+    "question": "The elements that is chemically similar to potassium is:",
+    "options": [
+      "Cs",
+      "Sc",
+      "Kr",
+      "Ca"
+    ],
+    "answer": 0,
+    "explanation_ar": "تُرتب العناصر في الجدول الدوري تصاعدياً حسب العدد الذري، وتتشابه عناصر المجموعة الرأسية الواحدة في خواصها الكيميائية وشحنة أيوناتها (1A: +1، 2A: +2، 7A هالوجينات: −1، 8A غازات نبيلة)؛ إذن الإجابة (Cs).",
+    "original_id": "ch2_q295",
+    "bank": "shatha"
+  },
+  {
+    "id": 203,
+    "chapter": 2,
+    "qnum": 297,
+    "question": "The correct names for the acid HNO₂ and its oxoanion are respectively?",
+    "options": [
+      "nitric acid, nitrate",
+      "hybonitric acid, nitrite",
+      "nitrous acid, nitrite",
+      "nitrous acid, nitride"
+    ],
+    "answer": 2,
+    "explanation_ar": "تُسمى الأحماض والأنيونات الأكسجينية حسب عدد ذرات الأكسجين: الأنيون المنتهي بـ -ate يعطي حمضاً بـ -ic acid، والمنتهي بـ -ite يعطي -ous acid، مع البادئة per- للأكثر أكسجيناً و hypo- للأقل؛ لذا الإجابة الصحيحة هي (nitrous acid, nitrite).",
+    "original_id": "ch2_q297",
+    "bank": "shatha"
+  },
+  {
+    "id": 204,
+    "chapter": 2,
+    "qnum": 298,
+    "question": "What is the chemical formula for copper(II) oxide?",
+    "options": [
+      "Cu₂O₂",
+      "Cu₂O",
+      "CuO",
+      "CuO₂"
+    ],
+    "answer": 2,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (CuO).",
+    "original_id": "ch2_q298",
+    "bank": "shatha"
+  },
+  {
+    "id": 205,
+    "chapter": 2,
+    "qnum": 300,
+    "question": "What is the name of Cr₂(Cr₂O₇)₃?",
+    "options": [
+      "Chromium (II) dichromate",
+      "Chromium (II) trichromate",
+      "Chromium (III) trichromate",
+      "Chromium (III) dichromate"
+    ],
+    "answer": 3,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Chromium (III) dichromate).",
+    "original_id": "ch2_q300",
+    "bank": "shatha"
+  },
+  {
+    "id": 206,
+    "chapter": 2,
+    "qnum": 301,
+    "question": "The oxoanion of HClO₄ is:",
+    "options": [
+      "perchlorate",
+      "chlorate",
+      "perchlorite",
+      "hypochlorite"
+    ],
+    "answer": 0,
+    "explanation_ar": "تُسمى الأحماض والأنيونات الأكسجينية حسب عدد ذرات الأكسجين: الأنيون المنتهي بـ -ate يعطي حمضاً بـ -ic acid، والمنتهي بـ -ite يعطي -ous acid، مع البادئة per- للأكثر أكسجيناً و hypo- للأقل؛ لذا الإجابة الصحيحة هي (perchlorate).",
+    "original_id": "ch2_q301",
+    "bank": "shatha"
+  },
+  {
+    "id": 207,
+    "chapter": 2,
+    "qnum": 302,
+    "question": "A positive ion is formed when an atom ____________ .",
+    "options": [
+      "gains protons",
+      "loses electrons",
+      "gains electrons",
+      "loses protons"
+    ],
+    "answer": 1,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (loses electrons).",
+    "original_id": "ch2_q302",
+    "bank": "shatha"
+  },
+  {
+    "id": 208,
+    "chapter": 2,
+    "qnum": 304,
+    "question": "The Oxoanions of carbonic acid (H₂CO₃) are:",
+    "options": [
+      "CO₃²⁻",
+      "CO₃⁻",
+      "HCO₃⁻",
+      "A and C"
+    ],
+    "answer": 3,
+    "explanation_ar": "تُسمى الأحماض والأنيونات الأكسجينية حسب عدد ذرات الأكسجين: الأنيون المنتهي بـ -ate يعطي حمضاً بـ -ic acid، والمنتهي بـ -ite يعطي -ous acid، مع البادئة per- للأكثر أكسجيناً و hypo- للأقل؛ لذا الإجابة الصحيحة هي (A and C).",
+    "original_id": "ch2_q304",
+    "bank": "shatha"
+  },
+  {
+    "id": 209,
+    "chapter": 2,
+    "qnum": 305,
+    "question": "Which of the following is not true: [Symbol | Protons | Neutrons | Electrons]",
+    "options": [
+      "⁵⁶Fe²⁺ | 26 | 30 | 24",
+      "⁸⁰Br⁻ | 35 | 45 | 36",
+      "⁴⁰Ca²⁺ | 20 | 20 | 18",
+      "²³⁸₉₂U⁴⁺ | 92 | 146 | 87"
+    ],
+    "answer": 3,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (²³⁸₉₂U⁴⁺ | 92 | 146 | 87).",
+    "original_id": "ch2_q305",
+    "bank": "shatha"
+  },
+  {
+    "id": 210,
+    "chapter": 2,
+    "qnum": 306,
+    "question": "Which of the following is not a cation?",
+    "options": [
+      "sulfate",
+      "iron(III)",
+      "mercurous",
+      "calcium ion"
+    ],
+    "answer": 0,
+    "explanation_ar": "المركب الأيوني يتكون من فلز ولافلز (أو أيون متعدد الذرات كالأمونيوم NH₄⁺) عبر كاتيونات موجبة وأنيونات سالبة، بينما المركب الجزيئي (التساهمي) يتكون من لافلزات فقط؛ وعليه فالإجابة الصحيحة هي (sulfate).",
+    "original_id": "ch2_q306",
+    "bank": "shatha"
+  },
+  {
+    "id": 211,
+    "chapter": 2,
+    "qnum": 307,
+    "question": "What is the correct name of the compound Hg₂S according to the Stock system?",
+    "options": [
+      "Mercury(II) sulfide",
+      "Mercury(I) sulfide",
+      "Dimercury sulfide",
+      "Mercury monosulfide"
+    ],
+    "answer": 1,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Mercury(I) sulfide).",
+    "original_id": "ch2_q307",
+    "bank": "shatha"
+  },
+  {
+    "id": 212,
+    "chapter": 2,
+    "qnum": 308,
+    "question": "What is the percent composition of chlorine in calcium chloride, CaCl₂?",
+    "options": [
+      "36.0%",
+      "50.0%",
+      "63.9%",
+      "72.7%"
+    ],
+    "answer": 2,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (63.9%).",
+    "original_id": "ch2_q308",
+    "bank": "shatha"
+  },
+  {
+    "id": 213,
+    "chapter": 2,
+    "qnum": 311,
+    "question": "The correct name of Ag₂CO₃ is:",
+    "options": [
+      "Silver carbonate",
+      "Silver(I) carbonate",
+      "Disilver carbonate",
+      "Argentum carbonate"
+    ],
+    "answer": 0,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Silver carbonate).",
+    "original_id": "ch2_q311",
+    "bank": "shatha"
+  },
+  {
+    "id": 214,
+    "chapter": 2,
+    "qnum": 312,
+    "question": "An example of polyatomic cation, is:",
+    "options": [
+      "hydroxide ion",
+      "calcium ion",
+      "ammonium ion",
+      "hydrogen carbonate ion"
+    ],
+    "answer": 2,
+    "explanation_ar": "المركب الأيوني يتكون من فلز ولافلز (أو أيون متعدد الذرات كالأمونيوم NH₄⁺) عبر كاتيونات موجبة وأنيونات سالبة، بينما المركب الجزيئي (التساهمي) يتكون من لافلزات فقط؛ وعليه فالإجابة الصحيحة هي (ammonium ion).",
+    "original_id": "ch2_q312",
+    "bank": "shatha"
+  },
+  {
+    "id": 215,
+    "chapter": 2,
+    "qnum": 313,
+    "question": "The correct name of TiCl₄ is:",
+    "options": [
+      "Titanium chloride",
+      "Titanium(IV) chloride",
+      "Titanium tetrachloride",
+      "Titanium(II) chloride"
+    ],
+    "answer": 1,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Titanium(IV) chloride).",
+    "original_id": "ch2_q313",
+    "bank": "shatha"
+  },
+  {
+    "id": 216,
+    "chapter": 2,
+    "qnum": 314,
+    "question": "How many electrons, protons, and neutrons respectively are in ¹²⁷I⁻ ?",
+    "options": [
+      "54, 53, 74",
+      "53, 53, 127",
+      "53, 53, 74",
+      "1, 53, 127"
+    ],
+    "answer": 0,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (54, 53, 74).",
+    "original_id": "ch2_q314",
+    "bank": "shatha"
+  },
+  {
+    "id": 217,
+    "chapter": 2,
+    "qnum": 315,
+    "question": "²³⁵U and ²³²U are described as ...",
+    "options": [
+      "Isotopes with different number of neutrons",
+      "Isotopes with different number of protons",
+      "Isotopes with different number of electrons",
+      "Isotopes with different numbers of protons and neutrons"
+    ],
+    "answer": 0,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Isotopes with different number of neutrons).",
+    "original_id": "ch2_q315",
+    "bank": "shatha"
+  },
+  {
+    "id": 218,
+    "chapter": 2,
+    "qnum": 317,
+    "question": "The correct formula for sodium hydrogen sulfide is:",
+    "options": [
+      "NaHSO₄",
+      "NaHS",
+      "NaH₂S",
+      "Na₂HS"
+    ],
+    "answer": 1,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (NaHS).",
+    "original_id": "ch2_q317",
+    "bank": "shatha"
+  },
+  {
+    "id": 219,
+    "chapter": 2,
+    "qnum": 318,
+    "question": "What is the oxoanion for sulfuric acid (H₂SO₄)?",
+    "options": [
+      "HSO₂⁻",
+      "HSO₃",
+      "SO₄²⁻",
+      "H₂SO₃⁻"
+    ],
+    "answer": 2,
+    "explanation_ar": "تُسمى الأحماض والأنيونات الأكسجينية حسب عدد ذرات الأكسجين: الأنيون المنتهي بـ -ate يعطي حمضاً بـ -ic acid، والمنتهي بـ -ite يعطي -ous acid، مع البادئة per- للأكثر أكسجيناً و hypo- للأقل؛ لذا الإجابة الصحيحة هي (SO₄²⁻).",
+    "original_id": "ch2_q318",
+    "bank": "shatha"
+  },
+  {
+    "id": 220,
+    "chapter": 2,
+    "qnum": 319,
+    "question": "What is the correct name for Sn₃(PO₄)₂?",
+    "options": [
+      "tritin diphosphate",
+      "tin(III) phosphate",
+      "tin(II) phosphate",
+      "tin(IV) phosphate"
+    ],
+    "answer": 2,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (tin(II) phosphate).",
+    "original_id": "ch2_q319",
+    "bank": "shatha"
+  },
+  {
+    "id": 221,
+    "chapter": 2,
+    "qnum": 320,
+    "question": "When silver combines with oxygen, the product is ____________ .",
+    "options": [
+      "Ag₂O",
+      "AgO",
+      "AgO₂",
+      "Ag₂O₃"
+    ],
+    "answer": 0,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Ag₂O).",
+    "original_id": "ch2_q320",
+    "bank": "shatha"
+  },
+  {
+    "id": 222,
+    "chapter": 2,
+    "qnum": 321,
+    "question": "Which is the correct formula for ammonium hydrogen phosphate?",
+    "options": [
+      "NH₄(H₂PO₄)₂",
+      "(NH₄)₂(HPO₄)₃",
+      "(NH₄)H₂PO₄",
+      "(NH₄)₂HPO₄"
+    ],
+    "answer": 3,
+    "explanation_ar": "تُسمى الأحماض والأنيونات الأكسجينية حسب عدد ذرات الأكسجين: الأنيون المنتهي بـ -ate يعطي حمضاً بـ -ic acid، والمنتهي بـ -ite يعطي -ous acid، مع البادئة per- للأكثر أكسجيناً و hypo- للأقل؛ لذا الإجابة الصحيحة هي ((NH₄)₂HPO₄).",
+    "original_id": "ch2_q321",
+    "bank": "shatha"
+  },
+  {
+    "id": 223,
+    "chapter": 2,
+    "qnum": 322,
+    "question": "The Cr element forms ____________ .",
+    "options": [
+      "+2 ions only",
+      "+3 ions only",
+      "either +2 or +3 ions",
+      "anions"
+    ],
+    "answer": 2,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (either +2 or +3 ions).",
+    "original_id": "ch2_q322",
+    "bank": "shatha"
+  },
+  {
+    "id": 224,
+    "chapter": 2,
+    "qnum": 323,
+    "question": "Which of the following is not a cation?",
+    "options": [
+      "ammonium",
+      "copper(II)",
+      "mercurous",
+      "chloride ion",
+      "gold(I)"
+    ],
+    "answer": 3,
+    "explanation_ar": "المركب الأيوني يتكون من فلز ولافلز (أو أيون متعدد الذرات كالأمونيوم NH₄⁺) عبر كاتيونات موجبة وأنيونات سالبة، بينما المركب الجزيئي (التساهمي) يتكون من لافلزات فقط؛ وعليه فالإجابة الصحيحة هي (chloride ion).",
+    "original_id": "ch2_q323",
+    "bank": "shatha"
+  },
+  {
+    "id": 225,
+    "chapter": 2,
+    "qnum": 324,
+    "question": "The isotope of an unknown element, X, has a mass number of 79. The most stable ion of the isotope has 36 electrons and forms a binary ionic compound with sodium, having a formula of NaX. Which of the following statements is true?",
+    "options": [
+      "NaX is a covalent compound.",
+      "The isotope of X has 35 protons.",
+      "The isotope of X has 43 neutrons.",
+      "X is the krypton element, Kr.",
+      "The isotope of X has 43 protons."
+    ],
+    "answer": 1,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (The isotope of X has 35 protons.).",
+    "original_id": "ch2_q324",
+    "bank": "shatha"
+  },
+  {
+    "id": 226,
+    "chapter": 2,
+    "qnum": 326,
+    "question": "The formula for molybdenum(VI) oxide is:",
+    "options": [
+      "MoO",
+      "MoO₄",
+      "MoO₃",
+      "MoO₂"
+    ],
+    "answer": 2,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (MoO₃).",
+    "original_id": "ch2_q326",
+    "bank": "shatha"
+  },
+  {
+    "id": 227,
+    "chapter": 2,
+    "qnum": 327,
+    "question": "How many of the following substances are molecular compounds? CH₄ , Glucose (C₆H₁₂O₆) , K₂SO₄ , SO₂ , NaCl",
+    "options": [
+      "5",
+      "3",
+      "4",
+      "2"
+    ],
+    "answer": 1,
+    "explanation_ar": "المركب الأيوني يتكون من فلز ولافلز (أو أيون متعدد الذرات كالأمونيوم NH₄⁺) عبر كاتيونات موجبة وأنيونات سالبة، بينما المركب الجزيئي (التساهمي) يتكون من لافلزات فقط؛ وعليه فالإجابة الصحيحة هي (3).",
+    "original_id": "ch2_q327",
+    "bank": "shatha"
+  },
+  {
+    "id": 228,
+    "chapter": 2,
+    "qnum": 329,
+    "question": "Which of the following names is not true:",
+    "options": [
+      "Dihydrogen monoxide (water), H₂O.",
+      "Carbon dioxide (dry ice), CO₂.",
+      "Dinitrogen monoxide (laughing gas), N₂O.",
+      "Hydrogen monoiodide, HI.",
+      "Dinitrogen tetrachloride, N₂Cl₄."
+    ],
+    "answer": 3,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Hydrogen monoiodide, HI.).",
+    "original_id": "ch2_q329",
+    "bank": "shatha"
+  },
+  {
+    "id": 229,
+    "chapter": 2,
+    "qnum": 330,
+    "question": "Predict the product of the following reaction: Al(s) + O₂(g) → ?",
+    "options": [
+      "Al₂O₃",
+      "Al₃O",
+      "AlO₂",
+      "AlO"
+    ],
+    "answer": 0,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Al₂O₃).",
+    "original_id": "ch2_q330",
+    "bank": "shatha"
+  },
+  {
+    "id": 230,
+    "chapter": 2,
+    "qnum": 331,
+    "question": "Which of the following pairs is correct?",
+    "options": [
+      "ammonium carbonate , (NH₃)₂CO₃",
+      "calcium hydroxide , CaOH",
+      "cadmium sulfide , CdSO₃",
+      "zinc dichromate , ZnCrO₄",
+      "all above is incorrect"
+    ],
+    "answer": 4,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (all above is incorrect).",
+    "original_id": "ch2_q331",
+    "bank": "shatha"
+  },
+  {
+    "id": 231,
+    "chapter": 2,
+    "qnum": 332,
+    "question": "Which of the following (Ca, Mg, I, Pb, H, S, Li, Si, W, O, Xe) is an alkali metal, a halogen, a transition metal and a noble gas? The correct answers in order are:",
+    "options": [
+      "Li, I, W, Xe",
+      "Ca, I, Pb, Xe",
+      "Ca, O, W, Xe",
+      "Li, I, Pb, H"
+    ],
+    "answer": 0,
+    "explanation_ar": "تُرتب العناصر في الجدول الدوري تصاعدياً حسب العدد الذري، وتتشابه عناصر المجموعة الرأسية الواحدة في خواصها الكيميائية وشحنة أيوناتها (1A: +1، 2A: +2، 7A هالوجينات: −1، 8A غازات نبيلة)؛ إذن الإجابة (Li, I, W, Xe).",
+    "original_id": "ch2_q332",
+    "bank": "shatha"
+  },
+  {
+    "id": 232,
+    "chapter": 2,
+    "qnum": 333,
+    "question": "The formula of formic acid is CH₂O₂, then the name of CHO₂⁻ will be:",
+    "options": [
+      "Carbonate",
+      "Formite",
+      "Formate",
+      "Bicarbonate"
+    ],
+    "answer": 2,
+    "explanation_ar": "في تسمية الأملاح المائية (Hydrates) نسمي المركب الأيوني أولاً (مع رقم روماني للفلز الانتقالي متعدد التكافؤ) ثم نضيف البادئة اليونانية الدالة على عدد جزيئات الماء (mono, di, tri, tetra, penta, hexa, hepta, nona, deca) متبوعة بكلمة hydrate، فتكون الإجابة (Formate).",
+    "original_id": "ch2_q333",
+    "bank": "shatha"
+  },
+  {
+    "id": 233,
+    "chapter": 2,
+    "qnum": 334,
+    "question": "What is the chemical formula for the following compound: mercury(I) nitrite",
+    "options": [
+      "HgNO₂",
+      "Hg₂(NO₂)₂",
+      "Hg(NO₂)₂",
+      "Hg₂NO₂"
+    ],
+    "answer": 1,
+    "explanation_ar": "بتطبيق قواعد التسمية وكتابة الصيغ الكيميائية (موازنة الشحنات في المركبات الأيونية مع الأرقام الرومانية للفلزات الانتقالية، واستخدام البادئات اليونانية di/tri/tetra/penta/hexa/hepta في المركبات الجزيئية التساهمية)، نجد أن الإجابة الصحيحة هي (Hg₂(NO₂)₂).",
+    "original_id": "ch2_q334",
+    "bank": "shatha"
+  },
+  {
+    "id": 234,
+    "chapter": 2,
+    "qnum": 335,
+    "question": "An element has 15 protons can be classified as:",
+    "options": [
+      "halogen",
+      "noble gas",
+      "representative element",
+      "transition element"
+    ],
+    "answer": 2,
+    "explanation_ar": "عدد البروتونات يساوي العدد الذري (Z)، وعدد النيوترونات = العدد الكتلي (A) − العدد الذري (Z)، وفي الأيونات نطرح الشحنة الموجبة أو نجمع الشحنة السالبة لحساب الإلكترونات (e = Z − الشحنة). بالتطبيق المباشر نصل إلى (representative element).",
+    "original_id": "ch2_q335",
+    "bank": "shatha"
+  },
+  {
+    "id": 235,
+    "chapter": 2,
+    "qnum": 336,
+    "question": "Which one is not metal?",
+    "options": [
+      "Sulfur",
+      "Sugar",
+      "Nitrogen",
+      "All of (A, B, C)"
+    ],
+    "answer": 3,
+    "explanation_ar": "تُرتب العناصر في الجدول الدوري تصاعدياً حسب العدد الذري، وتتشابه عناصر المجموعة الرأسية الواحدة في خواصها الكيميائية وشحنة أيوناتها (1A: +1، 2A: +2، 7A هالوجينات: −1، 8A غازات نبيلة)؛ إذن الإجابة (All of (A, B, C)).",
+    "original_id": "ch2_q336",
+    "bank": "shatha"
+  }
+]

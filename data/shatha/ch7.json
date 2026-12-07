@@ -1,0 +1,1202 @@
+[
+  {
+    "id": 1,
+    "chapter": 7,
+    "qnum": 1,
+    "question": "Which of the following sets of quantum numbers is not possible? n I m ms,",
+    "options": [
+      "4 3 -2 +h",
+      "3 0 0 +%,",
+      "3 0 1 -%",
+      "2 4 1 -%"
+    ],
+    "answer": 2,
+    "explanation_ar": "نراجع قواعد أعداد الكم الأربعة: n ≥ 1 (عدد صحيح)، و 0 ≤ l ≤ n−1، و −l ≤ mₗ ≤ +l، و mₛ = +½ أو −½. بفحص الخيارات وفق هذه القواعد يتبين أن الإجابة الصحيحة هي (3 0 1 -%).",
+    "original_id": "ch7_q001",
+    "bank": "shatha"
+  },
+  {
+    "id": 2,
+    "chapter": 7,
+    "qnum": 5,
+    "question": "What is the wavelength of a photon (in nanometers) absorbed during a transition from the n; = 2 state to the n;= 7 state in the hydrogen atom?",
+    "options": [
+      "3970",
+      "397",
+      "5",
+      "501"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق معادلات الإشعاع الكهرومغناطيسي والفوتون: c = λ·ν و E = h·ν = h·c / λ (حيث c = 3.00×10⁸ m/s و h = 6.626×10⁻³⁴ J·s و 1 nm = 10⁻⁹ m). بالتعويض المباشر نحصل على (397).",
+    "original_id": "ch7_q005",
+    "bank": "shatha"
+  },
+  {
+    "id": 3,
+    "chapter": 7,
+    "qnum": 6,
+    "question": "One of the listed sets of quantum numbers in an atom is unacceptable:",
+    "options": [
+      "n=3,1=1,m,=-1,m, = +1/2",
+      "n=2,1=1,m,=0, m, = +1/2",
+      "n=3,1=0,m,=0, m, = +1/2",
+      "n=2,1=2,m,=-1,m,=~-1/2"
+    ],
+    "answer": 3,
+    "explanation_ar": "نراجع قواعد أعداد الكم الأربعة: n ≥ 1 (عدد صحيح)، و 0 ≤ l ≤ n−1، و −l ≤ mₗ ≤ +l، و mₛ = +½ أو −½. بفحص الخيارات وفق هذه القواعد يتبين أن الإجابة الصحيحة هي (n=2,1=2,m,=-1,m,=~-1/2).",
+    "original_id": "ch7_q006",
+    "bank": "shatha"
+  },
+  {
+    "id": 4,
+    "chapter": 7,
+    "qnum": 7,
+    "question": "re <1 7) \"Fill up electrons in the lowest energy orbital\" is related to:",
+    "options": [
+      "Pauli exclusion principle",
+      "Hund's rule",
+      "Heisenberg uncertainty principle",
+      "Aufbau principle"
+    ],
+    "answer": 3,
+    "explanation_ar": "تُحدد سعة المستويات بالقواعد: عدد الأفلاك في المستوى الرئيسي = n²، وفي تحت المستوى = (2l + 1)، وأقصى عدد للإلكترونات = 2n² في المستوى الرئيسي و 2(2l+1) في تحت المستوى؛ لذا الجواب هو (Aufbau principle).",
+    "original_id": "ch7_q007",
+    "bank": "shatha"
+  },
+  {
+    "id": 5,
+    "chapter": 7,
+    "qnum": 8,
+    "question": "Which one of the following sets of quantum numbers is not possible?",
+    "options": [
+      "n = 4, l = 3, mₗ = −2, mₛ = +1/2",
+      "n = 3, l = 2, mₗ = −3, mₛ = −1/2",
+      "n = 3, l = 0, mₗ = 0, mₛ = +1/2",
+      "n = 4, l = 1, mₗ = 1, mₛ = −1/2"
+    ],
+    "answer": 1,
+    "explanation_ar": "يشترط في عدد الكم المغناطيسي mₗ أن يقع ضمن المدى [−l إلى +l]. في الخيار B قيمة l = 2، لذا قيم mₗ المسموحة هي (−2, −1, 0, +1, +2) فقط، ولا يمكن أن تكون −3.",
+    "original_id": "ch7_q008",
+    "bank": "shatha"
+  },
+  {
+    "id": 6,
+    "chapter": 7,
+    "qnum": 11,
+    "question": "Which atom has a ground-state electron configuration described by the following orbital diagram? Ay 4s 3d 4p",
+    "options": [
+      "germanium (Ge)",
+      "phosphorus (P)",
+      "selenium (Se)",
+      "Arsenic (As)"
+    ],
+    "answer": 2,
+    "explanation_ar": "نكتب التوزيع الإلكتروني وفق مبدأ أوفباو (1s 2s 2p 3s 3p 4s 3d...) وقاعدة هوند ومبدأ باولي (مع مراعاة استثناءات Cr و Cu، وإزالة إلكترونات 4s قبل 3d عند تكوين الأيونات)، فنصل إلى (selenium (Se)).",
+    "original_id": "ch7_q011",
+    "bank": "shatha"
+  },
+  {
+    "id": 7,
+    "chapter": 7,
+    "qnum": 13,
+    "question": "Four electrons in an atom have the quantum number given below. Which electron is at the lowest energy?",
+    "options": [
+      "n=4,1=2,m,=-1, m,=-\"/",
+      "n=5,1=1,m,=0, m,=+'/,",
+      "n=5,1=0,m,=0,m,=-\",",
+      "n=4,1=0, m,=0, m,= +\","
+    ],
+    "answer": 3,
+    "explanation_ar": "نراجع قواعد أعداد الكم الأربعة: n ≥ 1 (عدد صحيح)، و 0 ≤ l ≤ n−1، و −l ≤ mₗ ≤ +l، و mₛ = +½ أو −½. بفحص الخيارات وفق هذه القواعد يتبين أن الإجابة الصحيحة هي (n=4,1=0, m,=0, m,= +\",).",
+    "original_id": "ch7_q013",
+    "bank": "shatha"
+  },
+  {
+    "id": 8,
+    "chapter": 7,
+    "qnum": 14,
+    "question": "All four numbers listed below describe an electron in 2p orbitals except for:",
+    "options": [
+      "(2, 1, -1, +1/2)",
+      "(2, 1, 1, -1/2)",
+      "(2, 1, 0, +1/2)",
+      "(2, 0, 0, +1/2)"
+    ],
+    "answer": 3,
+    "explanation_ar": "تُحدد سعة المستويات بالقواعد: عدد الأفلاك في المستوى الرئيسي = n²، وفي تحت المستوى = (2l + 1)، وأقصى عدد للإلكترونات = 2n² في المستوى الرئيسي و 2(2l+1) في تحت المستوى؛ لذا الجواب هو ((2, 0, 0, +1/2)).",
+    "original_id": "ch7_q014",
+    "bank": "shatha"
+  },
+  {
+    "id": 9,
+    "chapter": 7,
+    "qnum": 16,
+    "question": "What is the electron configuration of Sodium \"Na\"?",
+    "options": [
+      "[Ne] 3s\"",
+      "1s? 2s? 2p”",
+      "[Ar] 3s\"",
+      "1s? 2s? 2p® 2s”"
+    ],
+    "answer": 0,
+    "explanation_ar": "نكتب التوزيع الإلكتروني وفق مبدأ أوفباو (1s 2s 2p 3s 3p 4s 3d...) وقاعدة هوند ومبدأ باولي (مع مراعاة استثناءات Cr و Cu، وإزالة إلكترونات 4s قبل 3d عند تكوين الأيونات)، فنصل إلى ([Ne] 3s\").",
+    "original_id": "ch7_q016",
+    "bank": "shatha"
+  },
+  {
+    "id": 10,
+    "chapter": 7,
+    "qnum": 17,
+    "question": "The quantum numbers (n, |) for the last (outermost) electrons in potassium (K) are:",
+    "options": [
+      "4,3",
+      "4,2",
+      "4,1",
+      "4,0"
+    ],
+    "answer": 3,
+    "explanation_ar": "نراجع قواعد أعداد الكم الأربعة: n ≥ 1 (عدد صحيح)، و 0 ≤ l ≤ n−1، و −l ≤ mₗ ≤ +l، و mₛ = +½ أو −½. بفحص الخيارات وفق هذه القواعد يتبين أن الإجابة الصحيحة هي (4,0).",
+    "original_id": "ch7_q017",
+    "bank": "shatha"
+  },
+  {
+    "id": 11,
+    "chapter": 7,
+    "qnum": 19,
+    "question": "The magnetic quantum number determines:",
+    "options": [
+      "The shape of the orbitals.",
+      "The size and energy of the orbitals.",
+      "The spin of an electron.",
+      "The orientation of orbitals in space."
+    ],
+    "answer": 3,
+    "explanation_ar": "نراجع قواعد أعداد الكم الأربعة: n ≥ 1 (عدد صحيح)، و 0 ≤ l ≤ n−1، و −l ≤ mₗ ≤ +l، و mₛ = +½ أو −½. بفحص الخيارات وفق هذه القواعد يتبين أن الإجابة الصحيحة هي (The orientation of orbitals in space.).",
+    "original_id": "ch7_q019",
+    "bank": "shatha"
+  },
+  {
+    "id": 12,
+    "chapter": 7,
+    "qnum": 24,
+    "question": "The electronic structure (configuration) of the six electron of carbon atom is:",
+    "options": [
+      "1s? 2s? e",
+      "1s? 2s? 2p?",
+      "1s? 2s? 2p)",
+      "as? - 25? pt"
+    ],
+    "answer": 0,
+    "explanation_ar": "وفق مبادئ نظرية الكم والتركيب الإلكتروني للذرة (أعداد الكم، طاقة الفوتون، وتوزيع الإلكترونات في الأفلاك)، فإن الإجابة الصحيحة هي (1s? 2s? e).",
+    "original_id": "ch7_q024",
+    "bank": "shatha"
+  },
+  {
+    "id": 13,
+    "chapter": 7,
+    "qnum": 29,
+    "question": "Which of the following sets of quantum numbers (n, I, m,, m,) is not allowed for an electron in an atom?",
+    "options": [
+      "(3, 2, 1, +1/2)",
+      "(2, 1, 0, -\"/2)",
+      "(4, 0, 0, -\"/2)",
+      "(1, 1, 0, +%)"
+    ],
+    "answer": 3,
+    "explanation_ar": "نراجع قواعد أعداد الكم الأربعة: n ≥ 1 (عدد صحيح)، و 0 ≤ l ≤ n−1، و −l ≤ mₗ ≤ +l، و mₛ = +½ أو −½. بفحص الخيارات وفق هذه القواعد يتبين أن الإجابة الصحيحة هي ((1, 1, 0, +%)).",
+    "original_id": "ch7_q029",
+    "bank": "shatha"
+  },
+  {
+    "id": 14,
+    "chapter": 7,
+    "qnum": 30,
+    "question": "One of the listed sets of quantum numbers in an atom is unacceptable:",
+    "options": [
+      "n=2,1=1,m,=+1",
+      "n=4,1=2,m,=0",
+      "n=3,1=3, m=-2",
+      "n=1,1=0,m=0"
+    ],
+    "answer": 2,
+    "explanation_ar": "نراجع قواعد أعداد الكم الأربعة: n ≥ 1 (عدد صحيح)، و 0 ≤ l ≤ n−1، و −l ≤ mₗ ≤ +l، و mₛ = +½ أو −½. بفحص الخيارات وفق هذه القواعد يتبين أن الإجابة الصحيحة هي (n=3,1=3, m=-2).",
+    "original_id": "ch7_q030",
+    "bank": "shatha"
+  },
+  {
+    "id": 15,
+    "chapter": 7,
+    "qnum": 32,
+    "question": "According to Aufbau’s principle, the sub-shell that will be filled with electrons first",
+    "options": [
+      "4d",
+      "5p",
+      "5s",
+      "4f"
+    ],
+    "answer": 2,
+    "explanation_ar": "نكتب التوزيع الإلكتروني وفق مبدأ أوفباو (1s 2s 2p 3s 3p 4s 3d...) وقاعدة هوند ومبدأ باولي (مع مراعاة استثناءات Cr و Cu، وإزالة إلكترونات 4s قبل 3d عند تكوين الأيونات)، فنصل إلى (5s).",
+    "original_id": "ch7_q032",
+    "bank": "shatha"
+  },
+  {
+    "id": 16,
+    "chapter": 7,
+    "qnum": 34,
+    "question": "The orbital diagram for ground-state oxygen atom (Z = 8) is:",
+    "options": [
+      "1s[↑↓] 2s[↑↓] 2p[↑][↑][↑]",
+      "1s[↑↓] 2s[↑↓] 2p[↑↓][↑↓][ ]",
+      "1s[↑↓] 2s[↑↓] 2p[↑↓][↑↓][↑]",
+      "1s[↑↓] 2s[↑↓] 2p[↑↓][↑][↑]"
+    ],
+    "answer": 3,
+    "explanation_ar": "ذرة الأكسجين (Z = 8) توزيعها 1s² 2s² 2p⁴. وفق قاعدة هوند، تُوزع الإلكترونات الأربعة في أفلاك 2p فرادى أولاً بنفس الغزل ثم يزدوج الرابع في أول فلك: 2p[↑↓][↑][↑].",
+    "original_id": "ch7_q034",
+    "bank": "shatha"
+  },
+  {
+    "id": 17,
+    "chapter": 7,
+    "qnum": 35,
+    "question": "What is the maximum number of electrons that can fit in all the orbitals with n = 2 and | = 1?",
+    "options": [
+      "6",
+      "2",
+      "4",
+      "8"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق معادلة بور/ريدبيرغ لانتقالات الإلكترون في ذرة الهيدروجين: ΔE = −2.18×10⁻¹⁸ × (1/n_f² − 1/n_i²) J، ثم نجد الطول الموجي أو التردد من |ΔE| = hc/λ = hν، فتكون النتيجة (6).",
+    "original_id": "ch7_q035",
+    "bank": "shatha"
+  },
+  {
+    "id": 18,
+    "chapter": 7,
+    "qnum": 36,
+    "question": "The pauli exclusion principle states that........",
+    "options": [
+      "Electrons have two kinds of spins; (+1/2, -1/2)",
+      "Two electrons in an atom can have the same set of four quantum numbers.",
+      "Two electrons in an atom can not have the same set of four quantum numbers.",
+      "The most stable arrangement of electrons in subshells is the one with the greatest number of parallel spins."
+    ],
+    "answer": 2,
+    "explanation_ar": "نكتب التوزيع الإلكتروني وفق مبدأ أوفباو (1s 2s 2p 3s 3p 4s 3d...) وقاعدة هوند ومبدأ باولي (مع مراعاة استثناءات Cr و Cu، وإزالة إلكترونات 4s قبل 3d عند تكوين الأيونات)، فنصل إلى (Two electrons in an atom can not have the same set of four quantum numbers.).",
+    "original_id": "ch7_q036",
+    "bank": "shatha"
+  },
+  {
+    "id": 19,
+    "chapter": 7,
+    "qnum": 37,
+    "question": "How many orbitals in the shell (n = 4)?",
+    "options": [
+      "9",
+      "16",
+      "17",
+      "18"
+    ],
+    "answer": 1,
+    "explanation_ar": "عدد الأفلاك الكلي في أي مستوى طاقة رئيسي n يُعطى بالقاعدة n². عند n = 4 يكون عدد الأفلاك = 4² = 16 فلكاً (فلك 4s + 3 أفلاك 4p + 5 أفلاك 4d + 7 أفلاك 4f).",
+    "original_id": "ch7_q037",
+    "bank": "shatha"
+  },
+  {
+    "id": 20,
+    "chapter": 7,
+    "qnum": 38,
+    "question": "According to the Aufbau principle:",
+    "options": [
+      "electrons enter the lowest available energy level.",
+      "only two electrons can occupy an orbital.",
+      "no two electrons in an atom can have the same set of four quantum numbers.",
+      "electrons tend to remain unpaired."
+    ],
+    "answer": 0,
+    "explanation_ar": "نكتب التوزيع الإلكتروني وفق مبدأ أوفباو (1s 2s 2p 3s 3p 4s 3d...) وقاعدة هوند ومبدأ باولي (مع مراعاة استثناءات Cr و Cu، وإزالة إلكترونات 4s قبل 3d عند تكوين الأيونات)، فنصل إلى (electrons enter the lowest available energy level.).",
+    "original_id": "ch7_q038",
+    "bank": "shatha"
+  },
+  {
+    "id": 21,
+    "chapter": 7,
+    "qnum": 39,
+    "question": "Which set of quantum numbers of an electron in an atom is correct?",
+    "options": [
+      "(2,1, %, %)",
+      "(3, 2, 1, %)",
+      "(3, 3, 0, %)",
+      "(2, 1, -2, %)"
+    ],
+    "answer": 1,
+    "explanation_ar": "نراجع قواعد أعداد الكم الأربعة: n ≥ 1 (عدد صحيح)، و 0 ≤ l ≤ n−1، و −l ≤ mₗ ≤ +l، و mₛ = +½ أو −½. بفحص الخيارات وفق هذه القواعد يتبين أن الإجابة الصحيحة هي ((3, 2, 1, %)).",
+    "original_id": "ch7_q039",
+    "bank": "shatha"
+  },
+  {
+    "id": 22,
+    "chapter": 7,
+    "qnum": 40,
+    "question": "The electronic configuration of Arsenic (As) atom in ground state is:",
+    "options": [
+      "[Ar] 3d\" 48° 4p®",
+      "[Ar] 3d® 4s? 4p®",
+      "[Ar] 4s? 3d” 4p®",
+      "[Ar] 4s? 3d\"? 4p?"
+    ],
+    "answer": 3,
+    "explanation_ar": "نكتب التوزيع الإلكتروني وفق مبدأ أوفباو (1s 2s 2p 3s 3p 4s 3d...) وقاعدة هوند ومبدأ باولي (مع مراعاة استثناءات Cr و Cu، وإزالة إلكترونات 4s قبل 3d عند تكوين الأيونات)، فنصل إلى ([Ar] 4s? 3d\"? 4p?).",
+    "original_id": "ch7_q040",
+    "bank": "shatha"
+  },
+  {
+    "id": 23,
+    "chapter": 7,
+    "qnum": 41,
+    "question": "What is the total number of orbitals associated with the principal quantum number n = 4?",
+    "options": [
+      "4",
+      "8",
+      "16",
+      "32"
+    ],
+    "answer": 2,
+    "explanation_ar": "نراجع قواعد أعداد الكم الأربعة: n ≥ 1 (عدد صحيح)، و 0 ≤ l ≤ n−1، و −l ≤ mₗ ≤ +l، و mₛ = +½ أو −½. بفحص الخيارات وفق هذه القواعد يتبين أن الإجابة الصحيحة هي (16).",
+    "original_id": "ch7_q041",
+    "bank": "shatha"
+  },
+  {
+    "id": 24,
+    "chapter": 7,
+    "qnum": 42,
+    "question": "The orbital diagram for a ground-state nitrogen atom (Z = 7) is:",
+    "options": [
+      "1s[↑↓] 2s[↑↓] 2p[↑][↑][↑]",
+      "1s[↑↓] 2s[↑↓] 2p[↑↓][↑][ ]",
+      "1s[↑↓] 2s[↑] 2p[↑][↑][↑]",
+      "1s[↑↓] 2s[↑↓] 2p[↑↓][↑][↑]"
+    ],
+    "answer": 0,
+    "explanation_ar": "ذرة النيتروجين (Z = 7) توزيعها 1s² 2s² 2p³. وفق قاعدة هوند، تتوزع الإلكترونات الثلاثة في أفلاك 2p الثلاثة بشكل منفرد ومتوازي الغزل: 1s[↑↓] 2s[↑↓] 2p[↑][↑][↑].",
+    "original_id": "ch7_q042",
+    "bank": "shatha"
+  },
+  {
+    "id": 25,
+    "chapter": 7,
+    "qnum": 43,
+    "question": "“The most stable arrangement of electrons in a subshell is the one that has the greatest number of parallel spins”. The statement is called:",
+    "options": [
+      "Pauli exclusion principle",
+      "Hund’s rule",
+      "Plank statement",
+      "“n+” rule"
+    ],
+    "answer": 1,
+    "explanation_ar": "تُحدد سعة المستويات بالقواعد: عدد الأفلاك في المستوى الرئيسي = n²، وفي تحت المستوى = (2l + 1)، وأقصى عدد للإلكترونات = 2n² في المستوى الرئيسي و 2(2l+1) في تحت المستوى؛ لذا الجواب هو (Hund’s rule).",
+    "original_id": "ch7_q043",
+    "bank": "shatha"
+  },
+  {
+    "id": 26,
+    "chapter": 7,
+    "qnum": 45,
+    "question": "Which set of quantum numbers of an electron in an atom is correct?",
+    "options": [
+      "(3, 2, 1, %)",
+      "(3, 3, 1, %)",
+      "(2, -2, 1, %)",
+      "(2, 0, -1, %)"
+    ],
+    "answer": 0,
+    "explanation_ar": "نراجع قواعد أعداد الكم الأربعة: n ≥ 1 (عدد صحيح)، و 0 ≤ l ≤ n−1، و −l ≤ mₗ ≤ +l، و mₛ = +½ أو −½. بفحص الخيارات وفق هذه القواعد يتبين أن الإجابة الصحيحة هي ((3, 2, 1, %)).",
+    "original_id": "ch7_q045",
+    "bank": "shatha"
+  },
+  {
+    "id": 27,
+    "chapter": 7,
+    "qnum": 47,
+    "question": "Which one of the following sets of quantum numbers is not possible?",
+    "options": [
+      "n = 4, l = 3, mₗ = −2, mₛ = +1/2",
+      "n = 2, l = 1, mₗ = 1, mₛ = −1/2",
+      "n = 3, l = 0, mₗ = 0, mₛ = +1/2",
+      "n = 3, l = 0, mₗ = 1, mₛ = −1/2"
+    ],
+    "answer": 3,
+    "explanation_ar": "عندما تكون قيمة l = 0 (تحت المستوى s)، فإن القيمة الوحيدة المسموحة للعدد المغناطيسي mₗ هي 0 فقط، لذا فإن mₗ = 1 في الخيار D غير ممكنة.",
+    "original_id": "ch7_q047",
+    "bank": "shatha"
+  },
+  {
+    "id": 28,
+    "chapter": 7,
+    "qnum": 49,
+    "question": "How many orbitals are there in the third shell (n = 3)?",
+    "options": [
+      "25",
+      "9",
+      "4",
+      "16"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق معادلة بور/ريدبيرغ لانتقالات الإلكترون في ذرة الهيدروجين: ΔE = −2.18×10⁻¹⁸ × (1/n_f² − 1/n_i²) J، ثم نجد الطول الموجي أو التردد من |ΔE| = hc/λ = hν، فتكون النتيجة (9).",
+    "original_id": "ch7_q049",
+    "bank": "shatha"
+  },
+  {
+    "id": 29,
+    "chapter": 7,
+    "qnum": 50,
+    "question": "The magnetic quantum number (m,) describes:",
+    "options": [
+      "The orientation of the orbital in space.",
+      "The shape of the orbital.",
+      "The average distance of the electron from the nucleus.",
+      "The spinning motion of an electron."
+    ],
+    "answer": 0,
+    "explanation_ar": "نراجع قواعد أعداد الكم الأربعة: n ≥ 1 (عدد صحيح)، و 0 ≤ l ≤ n−1، و −l ≤ mₗ ≤ +l، و mₛ = +½ أو −½. بفحص الخيارات وفق هذه القواعد يتبين أن الإجابة الصحيحة هي (The orientation of the orbital in space.).",
+    "original_id": "ch7_q050",
+    "bank": "shatha"
+  },
+  {
+    "id": 30,
+    "chapter": 7,
+    "qnum": 51,
+    "question": "Which set of quantum numbers of an electron in an atom is correct?",
+    "options": [
+      "(2, 1, +1/2, +1/2)",
+      "(3, 3, 0, +4/2)",
+      "(3, 2, 1, +1/2)",
+      "(2, 1, -2, +1/2)"
+    ],
+    "answer": 2,
+    "explanation_ar": "نراجع قواعد أعداد الكم الأربعة: n ≥ 1 (عدد صحيح)، و 0 ≤ l ≤ n−1، و −l ≤ mₗ ≤ +l، و mₛ = +½ أو −½. بفحص الخيارات وفق هذه القواعد يتبين أن الإجابة الصحيحة هي ((3, 2, 1, +1/2)).",
+    "original_id": "ch7_q051",
+    "bank": "shatha"
+  },
+  {
+    "id": 31,
+    "chapter": 7,
+    "qnum": 59,
+    "question": "“No two electrons in an atom can have the same four quantum numbers’ is a statement that is called:",
+    "options": [
+      "Hund’s rule",
+      "Pauli principle",
+      "Bohr’s equation",
+      "Aufbau principle"
+    ],
+    "answer": 1,
+    "explanation_ar": "نراجع قواعد أعداد الكم الأربعة: n ≥ 1 (عدد صحيح)، و 0 ≤ l ≤ n−1، و −l ≤ mₗ ≤ +l، و mₛ = +½ أو −½. بفحص الخيارات وفق هذه القواعد يتبين أن الإجابة الصحيحة هي (Pauli principle).",
+    "original_id": "ch7_q059",
+    "bank": "shatha"
+  },
+  {
+    "id": 32,
+    "chapter": 7,
+    "qnum": 61,
+    "question": "The energy level of an orbital in a many-electron atom is determined by .....",
+    "options": [
+      "n,!",
+      "n, m,",
+      "n",
+      "n, m,"
+    ],
+    "answer": 0,
+    "explanation_ar": "تُحدد سعة المستويات بالقواعد: عدد الأفلاك في المستوى الرئيسي = n²، وفي تحت المستوى = (2l + 1)، وأقصى عدد للإلكترونات = 2n² في المستوى الرئيسي و 2(2l+1) في تحت المستوى؛ لذا الجواب هو (n,!).",
+    "original_id": "ch7_q061",
+    "bank": "shatha"
+  },
+  {
+    "id": 33,
+    "chapter": 7,
+    "qnum": 62,
+    "question": "What is the energy (in Joules) of a photon with a wavelength of 475 nm?",
+    "options": [
+      "3.15 x 10°\"",
+      "1.05 x 10°",
+      "4.18 x 10°",
+      "4.19 x 10°"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق معادلات الإشعاع الكهرومغناطيسي والفوتون: c = λ·ν و E = h·ν = h·c / λ (حيث c = 3.00×10⁸ m/s و h = 6.626×10⁻³⁴ J·s و 1 nm = 10⁻⁹ m). بالتعويض المباشر نحصل على (4.19 x 10°).",
+    "original_id": "ch7_q062",
+    "bank": "shatha"
+  },
+  {
+    "id": 34,
+    "chapter": 7,
+    "qnum": 65,
+    "question": "Which set of three quantum numbers (n, I, m,) corresponds to a 3d orbital?",
+    "options": [
+      "3, 2,3",
+      "2, 1,0",
+      "3,2,2",
+      "3, 3,2"
+    ],
+    "answer": 2,
+    "explanation_ar": "نراجع قواعد أعداد الكم الأربعة: n ≥ 1 (عدد صحيح)، و 0 ≤ l ≤ n−1، و −l ≤ mₗ ≤ +l، و mₛ = +½ أو −½. بفحص الخيارات وفق هذه القواعد يتبين أن الإجابة الصحيحة هي (3,2,2).",
+    "original_id": "ch7_q065",
+    "bank": "shatha"
+  },
+  {
+    "id": 35,
+    "chapter": 7,
+    "qnum": 66,
+    "question": "Regarding electrons in the orbitals of: 3s, 3p, 3d, 4s. The highest in energy is the electron in:",
+    "options": [
+      "3s",
+      "3p",
+      "4s",
+      "3d"
+    ],
+    "answer": 3,
+    "explanation_ar": "تُحدد سعة المستويات بالقواعد: عدد الأفلاك في المستوى الرئيسي = n²، وفي تحت المستوى = (2l + 1)، وأقصى عدد للإلكترونات = 2n² في المستوى الرئيسي و 2(2l+1) في تحت المستوى؛ لذا الجواب هو (3d).",
+    "original_id": "ch7_q066",
+    "bank": "shatha"
+  },
+  {
+    "id": 36,
+    "chapter": 7,
+    "qnum": 67,
+    "question": "What is the wavelength (in nm) of light emitted in an electron transition from n = 3 to the n = 1 in the hydrogen atom?",
+    "options": [
+      "1.94 x 1078",
+      "1.03 x 10",
+      "1.03 x 107",
+      "1.40 x 10-8"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق معادلات الإشعاع الكهرومغناطيسي والفوتون: c = λ·ν و E = h·ν = h·c / λ (حيث c = 3.00×10⁸ m/s و h = 6.626×10⁻³⁴ J·s و 1 nm = 10⁻⁹ m). بالتعويض المباشر نحصل على (1.03 x 10).",
+    "original_id": "ch7_q067",
+    "bank": "shatha"
+  },
+  {
+    "id": 37,
+    "chapter": 7,
+    "qnum": 69,
+    "question": "Which one of the following sets of quantum numbers is not possible:",
+    "options": [
+      "n = 4, l = 3, mₗ = −2, mₛ = +1/2",
+      "n = 3, l = 0, mₗ = 1, mₛ = −1/2",
+      "n = 3, l = 0, mₗ = 0, mₛ = +1/2",
+      "n = 2, l = 1, mₗ = 1, mₛ = −1/2"
+    ],
+    "answer": 1,
+    "explanation_ar": "في الخيار B قيمة l = 0، ووفق القاعدة (−l ≤ mₗ ≤ +l) يجب أن تكون mₗ = 0 حصراً، لذلك فإن mₗ = 1 غير ممكنة.",
+    "original_id": "ch7_q069",
+    "bank": "shatha"
+  },
+  {
+    "id": 38,
+    "chapter": 7,
+    "qnum": 70,
+    "question": "The following figures represent the shape of which orbital(s): y y Zz Zz x x",
+    "options": [
+      "s and p orbitals",
+      "p and d orbitals",
+      "d and f orbitals",
+      "d and s orbitals"
+    ],
+    "answer": 0,
+    "explanation_ar": "تُحدد سعة المستويات بالقواعد: عدد الأفلاك في المستوى الرئيسي = n²، وفي تحت المستوى = (2l + 1)، وأقصى عدد للإلكترونات = 2n² في المستوى الرئيسي و 2(2l+1) في تحت المستوى؛ لذا الجواب هو (s and p orbitals).",
+    "original_id": "ch7_q070",
+    "bank": "shatha"
+  },
+  {
+    "id": 39,
+    "chapter": 7,
+    "qnum": 72,
+    "question": "What is the frequency of light having a wavelength of 4.50 x 10°° cm? Note: the speed of light is 3.0 x 10° m/s",
+    "options": [
+      "2.84 = 10°?",
+      "3.10 x 10?",
+      "9.29 x 10°",
+      "6.67 x 10°"
+    ],
+    "answer": 3,
+    "explanation_ar": "نطبق معادلات الإشعاع الكهرومغناطيسي والفوتون: c = λ·ν و E = h·ν = h·c / λ (حيث c = 3.00×10⁸ m/s و h = 6.626×10⁻³⁴ J·s و 1 nm = 10⁻⁹ m). بالتعويض المباشر نحصل على (6.67 x 10°).",
+    "original_id": "ch7_q072",
+    "bank": "shatha"
+  },
+  {
+    "id": 40,
+    "chapter": 7,
+    "qnum": 73,
+    "question": "All of the listed sets of quantum numbers in an atom are not possible except:",
+    "options": [
+      "n = 2, l = 2, mₗ = 0, mₛ = −1/2",
+      "n = 4, l = 2, mₗ = −2, mₛ = −1/2",
+      "n = 3, l = 2, mₗ = −3, mₛ = +1/2",
+      "n = 1, l = 0, mₗ = 2, mₛ = +1/2"
+    ],
+    "answer": 1,
+    "explanation_ar": "الخيار A خاطئ لأن l لا تساوي n، و C خاطئ لأن |mₗ| أكبر من l، و D خاطئ لأن mₗ يجب أن تساوي 0. الخيار الوحيد الصحيح هو B (n=4, l=2, mₗ=−2, mₛ=−1/2).",
+    "original_id": "ch7_q073",
+    "bank": "shatha"
+  },
+  {
+    "id": 41,
+    "chapter": 7,
+    "qnum": 74,
+    "question": "What are the four quantum numbers for an electron in 3d orbital?",
+    "options": [
+      "(3, 1, +1, +%)",
+      "(3, 2, +1, +%)",
+      "(2, 3, +1, +%)",
+      "(2, 2, +1, +%)"
+    ],
+    "answer": 1,
+    "explanation_ar": "نراجع قواعد أعداد الكم الأربعة: n ≥ 1 (عدد صحيح)، و 0 ≤ l ≤ n−1، و −l ≤ mₗ ≤ +l، و mₛ = +½ أو −½. بفحص الخيارات وفق هذه القواعد يتبين أن الإجابة الصحيحة هي ((3, 2, +1, +%)).",
+    "original_id": "ch7_q074",
+    "bank": "shatha"
+  },
+  {
+    "id": 42,
+    "chapter": 7,
+    "qnum": 76,
+    "question": "What is the maximum number of electrons that can be accommodated in a subshell for which angular momentum quantum number | = 3?",
+    "options": [
+      "2",
+      "14",
+      "10",
+      "6"
+    ],
+    "answer": 1,
+    "explanation_ar": "نراجع قواعد أعداد الكم الأربعة: n ≥ 1 (عدد صحيح)، و 0 ≤ l ≤ n−1، و −l ≤ mₗ ≤ +l، و mₛ = +½ أو −½. بفحص الخيارات وفق هذه القواعد يتبين أن الإجابة الصحيحة هي (14).",
+    "original_id": "ch7_q076",
+    "bank": "shatha"
+  },
+  {
+    "id": 43,
+    "chapter": 7,
+    "qnum": 77,
+    "question": "The following figure represents the shape of:",
+    "options": [
+      "“p” electron orbital",
+      "“s” electron orbital",
+      "“d” electron orbital",
+      "“f’ electron orbital"
+    ],
+    "answer": 0,
+    "explanation_ar": "وفق مبادئ نظرية الكم والتركيب الإلكتروني للذرة (أعداد الكم، طاقة الفوتون، وتوزيع الإلكترونات في الأفلاك)، فإن الإجابة الصحيحة هي (“p” electron orbital).",
+    "original_id": "ch7_q077",
+    "bank": "shatha"
+  },
+  {
+    "id": 44,
+    "chapter": 7,
+    "qnum": 78,
+    "question": "how many orbitals in the shell n = 3?",
+    "options": [
+      "9Q",
+      "3",
+      "6",
+      "18"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق معادلة بور/ريدبيرغ لانتقالات الإلكترون في ذرة الهيدروجين: ΔE = −2.18×10⁻¹⁸ × (1/n_f² − 1/n_i²) J، ثم نجد الطول الموجي أو التردد من |ΔE| = hc/λ = hν، فتكون النتيجة (9Q).",
+    "original_id": "ch7_q078",
+    "bank": "shatha"
+  },
+  {
+    "id": 45,
+    "chapter": 7,
+    "qnum": 80,
+    "question": "The orbital diagram for a ground-state oxygen atom (Z = 8) is:",
+    "options": [
+      "1s[↑↓] 2s[↑↓] 2p[↑][↑][↑]",
+      "1s[↑↓] 2s[↑↓] 2p[↑↓][↑↓][ ]",
+      "1s[↑↓] 2s[↑↓] 2p[↑↓][↑↓][↑]",
+      "1s[↑↓] 2s[↑↓] 2p[↑↓][↑][↑]"
+    ],
+    "answer": 3,
+    "explanation_ar": "ذرة الأكسجين تحتوي على 8 إلكترونات (1s² 2s² 2p⁴). حسب قاعدة هوند نشغل أفلاك 2p الثلاثة فرادى أولاً ثم يزدوج الإلكترون الرابع في الفلك الأول: 2p[↑↓][↑][↑].",
+    "original_id": "ch7_q080",
+    "bank": "shatha"
+  },
+  {
+    "id": 46,
+    "chapter": 7,
+    "qnum": 81,
+    "question": "The energy of the electron in its orbital is determined by the value of its:",
+    "options": [
+      "Principal quantum number",
+      "Principal quantum number and angular quantum number",
+      "Spin quantum number",
+      "Magnetic quantum number"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق معادلات الإشعاع الكهرومغناطيسي والفوتون: c = λ·ν و E = h·ν = h·c / λ (حيث c = 3.00×10⁸ m/s و h = 6.626×10⁻³⁴ J·s و 1 nm = 10⁻⁹ m). بالتعويض المباشر نحصل على (Principal quantum number and angular quantum number).",
+    "original_id": "ch7_q081",
+    "bank": "shatha"
+  },
+  {
+    "id": 47,
+    "chapter": 7,
+    "qnum": 82,
+    "question": "Of all the quantum numbers, the magnetic quantum number determines:",
+    "options": [
+      "The shape of the orbitals.",
+      "The orientation of orbitals in space.",
+      "The spin of an electron.",
+      "The size and energy of the orbitals."
+    ],
+    "answer": 1,
+    "explanation_ar": "نراجع قواعد أعداد الكم الأربعة: n ≥ 1 (عدد صحيح)، و 0 ≤ l ≤ n−1، و −l ≤ mₗ ≤ +l، و mₛ = +½ أو −½. بفحص الخيارات وفق هذه القواعد يتبين أن الإجابة الصحيحة هي (The orientation of orbitals in space.).",
+    "original_id": "ch7_q082",
+    "bank": "shatha"
+  },
+  {
+    "id": 48,
+    "chapter": 7,
+    "qnum": 83,
+    "question": "Which of the following quantum numbers describes about orientation of orbitals?",
+    "options": [
+      "Principal quantum number",
+      "Spin quantum number",
+      "Angular momentum quantum number",
+      "Magnetic quantum number"
+    ],
+    "answer": 3,
+    "explanation_ar": "نراجع قواعد أعداد الكم الأربعة: n ≥ 1 (عدد صحيح)، و 0 ≤ l ≤ n−1، و −l ≤ mₗ ≤ +l، و mₛ = +½ أو −½. بفحص الخيارات وفق هذه القواعد يتبين أن الإجابة الصحيحة هي (Magnetic quantum number).",
+    "original_id": "ch7_q083",
+    "bank": "shatha"
+  },
+  {
+    "id": 49,
+    "chapter": 7,
+    "qnum": 85,
+    "question": "How many subshells are associated with the principal quantum number n = 2?",
+    "options": [
+      "1",
+      "O",
+      "3",
+      "2"
+    ],
+    "answer": 3,
+    "explanation_ar": "نراجع قواعد أعداد الكم الأربعة: n ≥ 1 (عدد صحيح)، و 0 ≤ l ≤ n−1، و −l ≤ mₗ ≤ +l، و mₛ = +½ أو −½. بفحص الخيارات وفق هذه القواعد يتبين أن الإجابة الصحيحة هي (2).",
+    "original_id": "ch7_q085",
+    "bank": "shatha"
+  },
+  {
+    "id": 50,
+    "chapter": 7,
+    "qnum": 89,
+    "question": "What is the maximum number of orbitals in n = 3?",
+    "options": [
+      "9Q",
+      "3",
+      "2",
+      "18"
+    ],
+    "answer": 0,
+    "explanation_ar": "نطبق معادلة بور/ريدبيرغ لانتقالات الإلكترون في ذرة الهيدروجين: ΔE = −2.18×10⁻¹⁸ × (1/n_f² − 1/n_i²) J، ثم نجد الطول الموجي أو التردد من |ΔE| = hc/λ = hν، فتكون النتيجة (9Q).",
+    "original_id": "ch7_q089",
+    "bank": "shatha"
+  },
+  {
+    "id": 51,
+    "chapter": 7,
+    "qnum": 92,
+    "question": "How many orbitals in the d subshell?",
+    "options": [
+      "1",
+      "7",
+      "3",
+      "5"
+    ],
+    "answer": 3,
+    "explanation_ar": "تُحدد سعة المستويات بالقواعد: عدد الأفلاك في المستوى الرئيسي = n²، وفي تحت المستوى = (2l + 1)، وأقصى عدد للإلكترونات = 2n² في المستوى الرئيسي و 2(2l+1) في تحت المستوى؛ لذا الجواب هو (5).",
+    "original_id": "ch7_q092",
+    "bank": "shatha"
+  },
+  {
+    "id": 52,
+    "chapter": 7,
+    "qnum": 93,
+    "question": "The orbital diagram for a ground-state oxygen atom (Z = 8) is:",
+    "options": [
+      "1s[↑↓] 2s[↑↓] 2p[↑][↑][↑]",
+      "1s[↑↓] 2s[↑↓] 2p[↑↓][↑↓][ ]",
+      "1s[↑↓] 2s[↑↓] 2p[↑↓][↑↓][↑]",
+      "1s[↑↓] 2s[↑↓] 2p[↑↓][↑][↑]"
+    ],
+    "answer": 3,
+    "explanation_ar": "للأكسجين (Z = 8) أربعة إلكترونات في 2p؛ نضع واحداً في كل فلك من الأفلاك الثلاثة ثم نزاوج الرابع في الفلك الأول تطبيقاً لقاعدة هوند، فتكون الإجابة D.",
+    "original_id": "ch7_q093",
+    "bank": "shatha"
+  },
+  {
+    "id": 53,
+    "chapter": 7,
+    "qnum": 94,
+    "question": "What is the wavelength of a photon emitted during the transition from energy levels n = 4 to n = 2 in a hydrogen atom? Note: Ry = 2.18 x 10° J.",
+    "options": [
+      "4.87m",
+      "487 nm",
+      "5.42 mm",
+      "3.42 pm"
+    ],
+    "answer": 1,
+    "explanation_ar": "نطبق معادلات الإشعاع الكهرومغناطيسي والفوتون: c = λ·ν و E = h·ν = h·c / λ (حيث c = 3.00×10⁸ m/s و h = 6.626×10⁻³⁴ J·s و 1 nm = 10⁻⁹ m). بالتعويض المباشر نحصل على (487 nm).",
+    "original_id": "ch7_q094",
+    "bank": "shatha"
+  },
+  {
+    "id": 54,
+    "chapter": 7,
+    "qnum": 95,
+    "question": "Which one of the following sets of quantum numbers is NOT possible?",
+    "options": [
+      "n = 4, l = 3, mₗ = −2, mₛ = +1/2",
+      "n = 3, l = 2, mₗ = −3, mₛ = −1/2",
+      "n = 3, l = 0, mₗ = 0, mₛ = +1/2",
+      "n = 4, l = 1, mₗ = 1, mₛ = −1/2"
+    ],
+    "answer": 1,
+    "explanation_ar": "في الخيار B قيمة l = 2، وبما أن قيم mₗ تنحصر بين −l و +l (أي من −2 إلى +2)، فإن القيمة mₗ = −3 مستحيلة.",
+    "original_id": "ch7_q095",
+    "bank": "shatha"
+  },
+  {
+    "id": 55,
+    "chapter": 7,
+    "qnum": 97,
+    "question": "The electron configuration of a ground-state Fe atom is:",
+    "options": [
+      "[Ar] 4s‘ 3d’",
+      "[Ar] 4s?3d°",
+      "[Kr] 5s? 3d”",
+      "[Kr] 4s\" 4d”"
+    ],
+    "answer": 1,
+    "explanation_ar": "نكتب التوزيع الإلكتروني وفق مبدأ أوفباو (1s 2s 2p 3s 3p 4s 3d...) وقاعدة هوند ومبدأ باولي (مع مراعاة استثناءات Cr و Cu، وإزالة إلكترونات 4s قبل 3d عند تكوين الأيونات)، فنصل إلى ([Ar] 4s?3d°).",
+    "original_id": "ch7_q097",
+    "bank": "shatha"
+  },
+  {
+    "id": 56,
+    "chapter": 7,
+    "qnum": 98,
+    "question": "“No two electrons in an atom can have the same four quantum numbers’ is a statement of",
+    "options": [
+      "Hund’s rule",
+      "Aufbau principle",
+      "Pauli exclusion principle",
+      "Bohr’s theory"
+    ],
+    "answer": 2,
+    "explanation_ar": "نراجع قواعد أعداد الكم الأربعة: n ≥ 1 (عدد صحيح)، و 0 ≤ l ≤ n−1، و −l ≤ mₗ ≤ +l، و mₛ = +½ أو −½. بفحص الخيارات وفق هذه القواعد يتبين أن الإجابة الصحيحة هي (Pauli exclusion principle).",
+    "original_id": "ch7_q098",
+    "bank": "shatha"
+  },
+  {
+    "id": 57,
+    "chapter": 7,
+    "qnum": 99,
+    "question": "The orientation of orbitals in space can be determined by:",
+    "options": [
+      "Principal quantum number",
+      "Angular momentum quantum, number",
+      "Magnetic quantum number",
+      "Spin quantum number"
+    ],
+    "answer": 2,
+    "explanation_ar": "تُحدد سعة المستويات بالقواعد: عدد الأفلاك في المستوى الرئيسي = n²، وفي تحت المستوى = (2l + 1)، وأقصى عدد للإلكترونات = 2n² في المستوى الرئيسي و 2(2l+1) في تحت المستوى؛ لذا الجواب هو (Magnetic quantum number).",
+    "original_id": "ch7_q099",
+    "bank": "shatha"
+  },
+  {
+    "id": 58,
+    "chapter": 7,
+    "qnum": 101,
+    "question": "Number of unpaired electrons in sulfur atom is:",
+    "options": [
+      "4",
+      "3",
+      "1",
+      "2"
+    ],
+    "answer": 3,
+    "explanation_ar": "نكتب التوزيع الإلكتروني وفق مبدأ أوفباو (1s 2s 2p 3s 3p 4s 3d...) وقاعدة هوند ومبدأ باولي (مع مراعاة استثناءات Cr و Cu، وإزالة إلكترونات 4s قبل 3d عند تكوين الأيونات)، فنصل إلى (2).",
+    "original_id": "ch7_q101",
+    "bank": "shatha"
+  },
+  {
+    "id": 59,
+    "chapter": 7,
+    "qnum": 111,
+    "question": "The outer electronic configuration ns*np* corresponds to element in its ground state.",
+    "options": [
+      "As",
+      "Ca",
+      "Cr",
+      "s"
+    ],
+    "answer": 3,
+    "explanation_ar": "نكتب التوزيع الإلكتروني وفق مبدأ أوفباو (1s 2s 2p 3s 3p 4s 3d...) وقاعدة هوند ومبدأ باولي (مع مراعاة استثناءات Cr و Cu، وإزالة إلكترونات 4s قبل 3d عند تكوين الأيونات)، فنصل إلى (s).",
+    "original_id": "ch7_q111",
+    "bank": "shatha"
+  },
+  {
+    "id": 60,
+    "chapter": 7,
+    "qnum": 114,
+    "question": "The number if valence electrons in carbon atom can be represented as:",
+    "options": [
+      "2s?",
+      "2p?",
+      "2s? 2p\"",
+      "2s? 2p?"
+    ],
+    "answer": 3,
+    "explanation_ar": "نكتب التوزيع الإلكتروني وفق مبدأ أوفباو (1s 2s 2p 3s 3p 4s 3d...) وقاعدة هوند ومبدأ باولي (مع مراعاة استثناءات Cr و Cu، وإزالة إلكترونات 4s قبل 3d عند تكوين الأيونات)، فنصل إلى (2s? 2p?).",
+    "original_id": "ch7_q114",
+    "bank": "shatha"
+  },
+  {
+    "id": 61,
+    "chapter": 7,
+    "qnum": 115,
+    "question": "How many unpaired electrons does a ground-state atom of sulfur have?",
+    "options": [
+      "O",
+      "1",
+      "3",
+      "2"
+    ],
+    "answer": 3,
+    "explanation_ar": "نكتب التوزيع الإلكتروني وفق مبدأ أوفباو (1s 2s 2p 3s 3p 4s 3d...) وقاعدة هوند ومبدأ باولي (مع مراعاة استثناءات Cr و Cu، وإزالة إلكترونات 4s قبل 3d عند تكوين الأيونات)، فنصل إلى (2).",
+    "original_id": "ch7_q115",
+    "bank": "shatha"
+  },
+  {
+    "id": 62,
+    "chapter": 7,
+    "qnum": 116,
+    "question": "The general electron configuration for noble gas atoms is:",
+    "options": [
+      "ns? np®",
+      "ns*np*",
+      "ns? np®",
+      "ns?"
+    ],
+    "answer": 0,
+    "explanation_ar": "نكتب التوزيع الإلكتروني وفق مبدأ أوفباو (1s 2s 2p 3s 3p 4s 3d...) وقاعدة هوند ومبدأ باولي (مع مراعاة استثناءات Cr و Cu، وإزالة إلكترونات 4s قبل 3d عند تكوين الأيونات)، فنصل إلى (ns? np®).",
+    "original_id": "ch7_q116",
+    "bank": "shatha"
+  },
+  {
+    "id": 63,
+    "chapter": 7,
+    "qnum": 118,
+    "question": "The ground-state electron configuration for Cr is:",
+    "options": [
+      "[Ar] 4s? 3d¢",
+      "[Ar] 4s\" 3d®",
+      "[Kr] 4s\" 3d°",
+      "[Kr] 4s? 3d*"
+    ],
+    "answer": 1,
+    "explanation_ar": "نكتب التوزيع الإلكتروني وفق مبدأ أوفباو (1s 2s 2p 3s 3p 4s 3d...) وقاعدة هوند ومبدأ باولي (مع مراعاة استثناءات Cr و Cu، وإزالة إلكترونات 4s قبل 3d عند تكوين الأيونات)، فنصل إلى ([Ar] 4s\" 3d®).",
+    "original_id": "ch7_q118",
+    "bank": "shatha"
+  },
+  {
+    "id": 64,
+    "chapter": 7,
+    "qnum": 122,
+    "question": "A ground-state atom of cobalt (Co) has unpaired electrons and it is :",
+    "options": [
+      "3, diamagnetic",
+      "2, diamagnetic",
+      "3, paramagnetic",
+      "7, paramagnetic"
+    ],
+    "answer": 2,
+    "explanation_ar": "نكتب التوزيع الإلكتروني وفق مبدأ أوفباو (1s 2s 2p 3s 3p 4s 3d...) وقاعدة هوند ومبدأ باولي (مع مراعاة استثناءات Cr و Cu، وإزالة إلكترونات 4s قبل 3d عند تكوين الأيونات)، فنصل إلى (3, paramagnetic).",
+    "original_id": "ch7_q122",
+    "bank": "shatha"
+  },
+  {
+    "id": 65,
+    "chapter": 7,
+    "qnum": 125,
+    "question": "The general ground state electron configuration of the group 3A is:",
+    "options": [
+      "ns? 2p\"",
+      "ns! 2p*",
+      "ns? 2p*",
+      "ns? 2p*"
+    ],
+    "answer": 0,
+    "explanation_ar": "نكتب التوزيع الإلكتروني وفق مبدأ أوفباو (1s 2s 2p 3s 3p 4s 3d...) وقاعدة هوند ومبدأ باولي (مع مراعاة استثناءات Cr و Cu، وإزالة إلكترونات 4s قبل 3d عند تكوين الأيونات)، فنصل إلى (ns? 2p\").",
+    "original_id": "ch7_q125",
+    "bank": "shatha"
+  },
+  {
+    "id": 66,
+    "chapter": 7,
+    "qnum": 126,
+    "question": "The maximum number of electrons in an atom that can have the following quantum number is: n=3,1=2",
+    "options": [
+      "18",
+      "2",
+      "5",
+      "10"
+    ],
+    "answer": 3,
+    "explanation_ar": "نراجع قواعد أعداد الكم الأربعة: n ≥ 1 (عدد صحيح)، و 0 ≤ l ≤ n−1، و −l ≤ mₗ ≤ +l، و mₛ = +½ أو −½. بفحص الخيارات وفق هذه القواعد يتبين أن الإجابة الصحيحة هي (10).",
+    "original_id": "ch7_q126",
+    "bank": "shatha"
+  },
+  {
+    "id": 67,
+    "chapter": 7,
+    "qnum": 129,
+    "question": "The outer electronic configuration ns?np‘ corresponds to which one of the following elements in its ground state?",
+    "options": [
+      "Ca",
+      "O",
+      "Cr",
+      "Br"
+    ],
+    "answer": 1,
+    "explanation_ar": "نكتب التوزيع الإلكتروني وفق مبدأ أوفباو (1s 2s 2p 3s 3p 4s 3d...) وقاعدة هوند ومبدأ باولي (مع مراعاة استثناءات Cr و Cu، وإزالة إلكترونات 4s قبل 3d عند تكوين الأيونات)، فنصل إلى (O).",
+    "original_id": "ch7_q129",
+    "bank": "shatha"
+  },
+  {
+    "id": 68,
+    "chapter": 7,
+    "qnum": 130,
+    "question": "Which one of these ions does not have [Kr] as its electronic configuration:",
+    "options": [
+      "Br",
+      "Zn",
+      "Rb*",
+      "Se?"
+    ],
+    "answer": 1,
+    "explanation_ar": "وفق مبادئ نظرية الكم والتركيب الإلكتروني للذرة (أعداد الكم، طاقة الفوتون، وتوزيع الإلكترونات في الأفلاك)، فإن الإجابة الصحيحة هي (Zn).",
+    "original_id": "ch7_q130",
+    "bank": "shatha"
+  },
+  {
+    "id": 69,
+    "chapter": 7,
+    "qnum": 132,
+    "question": "Which of the following orbitals is an s orbital having the highest energy:",
+    "options": [
+      "p_x orbital (dumbbell shape along x-axis)",
+      "Small spherical s orbital (1s)",
+      "Medium spherical s orbital (2s)",
+      "Largest spherical s orbital (3s)"
+    ],
+    "answer": 3,
+    "explanation_ar": "أفلاك s كروية الشكل (لذا يُستبعد الخيار A ذو الفصين p)، وتزداد طاقة وحجم فلك s كلما زاد العدد الكمي الرئيسي n (3s > 2s > 1s)؛ لذا الفلك الكروي الأكبر حجماً (D) هو الأعلى طاقة.",
+    "original_id": "ch7_q132",
+    "bank": "shatha"
+  },
+  {
+    "id": 70,
+    "chapter": 7,
+    "qnum": 133,
+    "question": "a _f0133] The outer electronic configuration 4s? 4p° corresponds to element in its ground state.",
+    "options": [
+      "As",
+      "Sb",
+      "Se",
+      "s"
+    ],
+    "answer": 0,
+    "explanation_ar": "نكتب التوزيع الإلكتروني وفق مبدأ أوفباو (1s 2s 2p 3s 3p 4s 3d...) وقاعدة هوند ومبدأ باولي (مع مراعاة استثناءات Cr و Cu، وإزالة إلكترونات 4s قبل 3d عند تكوين الأيونات)، فنصل إلى (As).",
+    "original_id": "ch7_q133",
+    "bank": "shatha"
+  },
+  {
+    "id": 71,
+    "chapter": 7,
+    "qnum": 135,
+    "question": "Consider The element with electron configuration: [Ar] 4s? 3d°° 4p> This element is:",
+    "options": [
+      "a transition metal",
+      "a halogen",
+      "anoble gas",
+      "an alkali metal"
+    ],
+    "answer": 1,
+    "explanation_ar": "نكتب التوزيع الإلكتروني وفق مبدأ أوفباو (1s 2s 2p 3s 3p 4s 3d...) وقاعدة هوند ومبدأ باولي (مع مراعاة استثناءات Cr و Cu، وإزالة إلكترونات 4s قبل 3d عند تكوين الأيونات)، فنصل إلى (a halogen).",
+    "original_id": "ch7_q135",
+    "bank": "shatha"
+  },
+  {
+    "id": 72,
+    "chapter": 7,
+    "qnum": 136,
+    "question": "How many unpaired electrons does a ground-state atom of sulfur (S) have?",
+    "options": [
+      "2",
+      "4",
+      "o",
+      "1"
+    ],
+    "answer": 0,
+    "explanation_ar": "نكتب التوزيع الإلكتروني وفق مبدأ أوفباو (1s 2s 2p 3s 3p 4s 3d...) وقاعدة هوند ومبدأ باولي (مع مراعاة استثناءات Cr و Cu، وإزالة إلكترونات 4s قبل 3d عند تكوين الأيونات)، فنصل إلى (2).",
+    "original_id": "ch7_q136",
+    "bank": "shatha"
+  },
+  {
+    "id": 73,
+    "chapter": 7,
+    "qnum": 137,
+    "question": "ST _f 0137] The quantum numbers of the electron having the highest energy in a sodium atom are: n I m ms,",
+    "options": [
+      "3 0 0 +h",
+      "2 1 -1 -h",
+      "3 1 0 +",
+      "2 1 1 he"
+    ],
+    "answer": 0,
+    "explanation_ar": "نراجع قواعد أعداد الكم الأربعة: n ≥ 1 (عدد صحيح)، و 0 ≤ l ≤ n−1، و −l ≤ mₗ ≤ +l، و mₛ = +½ أو −½. بفحص الخيارات وفق هذه القواعد يتبين أن الإجابة الصحيحة هي (3 0 0 +h).",
+    "original_id": "ch7_q137",
+    "bank": "shatha"
+  },
+  {
+    "id": 74,
+    "chapter": 7,
+    "qnum": 141,
+    "question": "The electron configuration of the phosphide ion (P*-)?",
+    "options": [
+      "[Ne] 3s?",
+      "[Ne] 3s?3p'",
+      "[Ne] 3s? 3p?",
+      "[Ne] 3s? 3p®"
+    ],
+    "answer": 3,
+    "explanation_ar": "نكتب التوزيع الإلكتروني وفق مبدأ أوفباو (1s 2s 2p 3s 3p 4s 3d...) وقاعدة هوند ومبدأ باولي (مع مراعاة استثناءات Cr و Cu، وإزالة إلكترونات 4s قبل 3d عند تكوين الأيونات)، فنصل إلى ([Ne] 3s? 3p®).",
+    "original_id": "ch7_q141",
+    "bank": "shatha"
+  },
+  {
+    "id": 75,
+    "chapter": 7,
+    "qnum": 143,
+    "question": "Which element has the following ground-state electron configuration [Kr] 5s? 4d\" 5p??",
+    "options": [
+      "Sb",
+      "Sn",
+      "Pb",
+      "B"
+    ],
+    "answer": 0,
+    "explanation_ar": "نكتب التوزيع الإلكتروني وفق مبدأ أوفباو (1s 2s 2p 3s 3p 4s 3d...) وقاعدة هوند ومبدأ باولي (مع مراعاة استثناءات Cr و Cu، وإزالة إلكترونات 4s قبل 3d عند تكوين الأيونات)، فنصل إلى (Sb).",
+    "original_id": "ch7_q143",
+    "bank": "shatha"
+  }
+]

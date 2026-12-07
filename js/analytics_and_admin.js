@@ -141,7 +141,7 @@
       .slice(0, 3);
   }
 
-  function computeFullAnalytics(state, chapters, conciseChapters, questionMap) {
+  function computeFullAnalytics(state, chapters, conciseChapters, questionMap, shathaChapters) {
     const perChapter = {};
     let totalBankQs = 0;
     let totalSolvedQs = 0;
@@ -150,9 +150,11 @@
     for (let c = 1; c <= 8; c++) {
       const mainCh = (chapters || []).find(x => x.chapter === c);
       const conCh = (conciseChapters || []).find(x => x.chapter === c);
+      const shaCh = (shathaChapters || []).find(x => x.chapter === c);
       const allQs = [
         ...((mainCh && mainCh.questions) || []),
-        ...((conCh && conCh.questions) || [])
+        ...((conCh && conCh.questions) || []),
+        ...((shaCh && shaCh.questions) || [])
       ];
       let solved = 0, correct = 0, mistakes = 0;
       allQs.forEach(q => {
@@ -310,8 +312,8 @@
     return `<div class="activity-heatmap">${cells.join("")}</div>`;
   }
 
-  function renderAnalyticsViewHtml(state, chapters, conciseChapters, questionMap) {
-    const data = computeFullAnalytics(state, chapters, conciseChapters, questionMap);
+  function renderAnalyticsViewHtml(state, chapters, conciseChapters, questionMap, shathaChapters) {
+    const data = computeFullAnalytics(state, chapters, conciseChapters, questionMap, shathaChapters);
     const m4Diag = window.CHEM101_WEAPONS
       ? window.CHEM101_WEAPONS.getMistakeDiagnosisSummary(state.mistakeReasons || {})
       : { total: 0, topReason: null };
@@ -353,7 +355,7 @@
       <div class="quiz-header">
         <div>
           <h2 style="margin:0;">📊 لوحة التحليلات العميقة وتوقع درجة الفاينل</h2>
-          <p style="margin:3px 0 0;font-size:13px;color:var(--text-muted);">تشخيص حي لمستواك عبر 2,384 سؤالاً (البنوك الشاملة + المختصرة ⚡)</p>
+          <p style="margin:3px 0 0;font-size:13px;color:var(--text-muted);">تشخيص حي لمستواك عبر ${data.totalBankQs.toLocaleString("en-US")} سؤالاً (الشاملة + المختصرة ⚡ + بنوك شذى 🌸)</p>
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;" class="no-print">
           <button type="button" class="btn btn-sm btn-primary" id="btnExportRescueM5">📄 ورقة الإنقاذ الشخصية PDF (M5)</button>
@@ -519,9 +521,9 @@
   /**
    * Applies Admin Panel runtime overrides onto in-memory question views without mutating disk files!
    */
-  function applyOverridesToRuntime(chapters, conciseChapters, questionMap) {
+  function applyOverridesToRuntime(chapters, conciseChapters, questionMap, shathaChapters) {
     // Keep pristine backup snapshot of original fields on first call so "Restore Original" works!
-    const allCols = [...(chapters || []), ...(conciseChapters || [])];
+    const allCols = [...(chapters || []), ...(conciseChapters || []), ...(shathaChapters || [])];
     allCols.forEach(ch => {
       if (!ch._baseQuestions) {
         ch._baseQuestions = ch.questions.map(q => ({
