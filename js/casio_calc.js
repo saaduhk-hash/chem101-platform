@@ -34,9 +34,31 @@
     { label: "mL ⟶ L (÷1000)", fn: v => v / 1000 }
   ];
 
+  const CASIO_PREFS_KEY = "chem101_casio_prefs_v1";
+  const defaultInitialScale = (typeof window !== "undefined" && window.innerWidth && window.innerWidth < 600) ? 0.78 : 0.85;
+  let savedScale = defaultInitialScale;
+  try {
+    const rawP = typeof window !== "undefined" && window.localStorage ? window.localStorage.getItem(CASIO_PREFS_KEY) : null;
+    if (rawP) {
+      const parsedP = JSON.parse(rawP);
+      if (parsedP && typeof parsedP.scale === "number") {
+        savedScale = Math.max(0.55, Math.min(1.30, parsedP.scale));
+      }
+    }
+  } catch (_) {}
+
+  function saveScalePref(val) {
+    try {
+      if (window.localStorage) {
+        window.localStorage.setItem(CASIO_PREFS_KEY, JSON.stringify({ scale: val }));
+      }
+    } catch (_) {}
+  }
+
   const state = {
     open: false,
     minimized: false,
+    scale: savedScale,
     shift: false,
     alpha: false,
     stoPending: false,
@@ -1029,11 +1051,15 @@
       <div class="casio-top-bezel" id="casioDragHandle">
         <div class="casio-brand-col">
           <span class="casio-brand-name">CASIO / ROCO</span>
-          <span class="casio-model-sub">fx-991EX • CLASSWIZ CAS</span>
+          <span class="casio-model-sub">fx-991EX • اسحب ⤡ للحجم</span>
         </div>
-        <div class="casio-solar-cell" aria-hidden="true"></div>
         <div class="casio-win-btns">
-          <button type="button" class="casio-win-btn" id="casioMinBtn" title="تصغير / توسيع الحاسبة">—</button>
+          <div class="casio-size-pill" title="تصغير أو تكبير حجم الحاسبة بحرية">
+            <button type="button" class="casio-sz-btn" id="casioZoomOut" title="تصغير الحاسبة">−</button>
+            <span class="casio-sz-pct" id="casioZoomPct" title="اضغط للتبديل بين الأحجام الجاهزة">${Math.round(state.scale * 100)}%</span>
+            <button type="button" class="casio-sz-btn" id="casioZoomIn" title="تكبير الحاسبة">+</button>
+          </div>
+          <button type="button" class="casio-win-btn" id="casioMinBtn" title="طيّ لوحة الأزرار">—</button>
           <button type="button" class="casio-win-btn" id="casioCloseBtn" title="إغلاق الحاسبة">✕</button>
         </div>
       </div>
@@ -1129,15 +1155,61 @@
           ${numCell("EQ", "=", "", "=", "eq-key")}
         </div>
       </div>
+
+      <div class="casio-resize-grip grip-se" id="casioGripSE" title="اسحب لتكبير أو تصغير الحاسبة">⤡</div>
+      <div class="casio-resize-grip grip-sw" id="casioGripSW" title="اسحب لتكبير أو تصغير الحاسبة">⤢</div>
     `;
 
+    el.style.setProperty("--cs", String(state.scale));
     document.body.appendChild(el);
     winEl = el;
+
+    const applyScale = (nextScale, opts) => {
+      const maxViewportScale = Math.max(0.55, Math.min(1.30, (window.innerWidth - 16) / 342));
+      const s = Math.round(Math.max(0.55, Math.min(maxViewportScale, Number(nextScale) || 0.85)) * 100) / 100;
+      state.scale = s;
+      el.style.setProperty("--cs", String(s));
+      const pctEl = document.getElementById("casioZoomPct");
+      if (pctEl) pctEl.textContent = `${Math.round(s * 100)}%`;
+      if (state.minimized) {
+        state.minimized = false;
+        el.classList.remove("minimized");
+        const minBtn = document.getElementById("casioMinBtn");
+        if (minBtn) minBtn.textContent = "—";
+      }
+      if (!(opts && opts.skipClamp) && el.style.left && el.style.left !== "auto") {
+        const r = el.getBoundingClientRect();
+        const nx = Math.max(6, Math.min(window.innerWidth - r.width - 6, r.left));
+        const ny = Math.max(6, Math.min(window.innerHeight - r.height - 6, r.top));
+        state.posX = nx;
+        state.posY = ny;
+        el.style.left = `${nx}px`;
+        el.style.top = `${ny}px`;
+      }
+      saveScalePref(s);
+      return s;
+    };
+    el._applyScale = applyScale;
 
     el.addEventListener("click", (e) => {
       const btn = e.target.closest("[data-ckey]");
       if (btn) pressKey(btn.getAttribute("data-ckey"));
     });
+
+    document.getElementById("casioZoomOut").onclick = (e) => {
+      e.stopPropagation();
+      applyScale(state.scale - 0.08);
+    };
+    document.getElementById("casioZoomIn").onclick = (e) => {
+      e.stopPropagation();
+      applyScale(state.scale + 0.08);
+    };
+    document.getElementById("casioZoomPct").onclick = (e) => {
+      e.stopPropagation();
+      const presets = [0.62, 0.78, 0.92, 1.12];
+      const next = presets.find(p => p > state.scale + 0.03) || presets[0];
+      applyScale(next);
+    };
 
     document.getElementById("casioCloseBtn").onclick = () => toggleCalculator(false);
     document.getElementById("casioMinBtn").onclick = () => {
@@ -1150,7 +1222,7 @@
     const handle = document.getElementById("casioDragHandle");
     let dragPtr = null, sx = 0, sy = 0, ox = 0, oy = 0;
     handle.addEventListener("pointerdown", (e) => {
-      if (e.target.closest("button")) return;
+      if (e.target.closest("button, .casio-size-pill")) return;
       e.preventDefault();
       dragPtr = e.pointerId;
       try { handle.setPointerCapture(e.pointerId); } catch (_) {}
@@ -1174,6 +1246,58 @@
     };
     handle.addEventListener("pointerup", endDrag);
     handle.addEventListener("pointercancel", endDrag);
+
+    // Smooth Free Corner Drag-to-Resize (Both Bottom-Right ⤡ and Bottom-Left ⤢)
+    const bindResizeGrip = (gripEl, isSW) => {
+      if (!gripEl) return;
+      let rPtr = null, rx0 = 0, ry0 = 0, startW = 0, startH = 0, startScale = 0.85, anchorRight = 0, anchorTop = 0, anchorLeft = 0;
+      gripEl.addEventListener("pointerdown", (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        rPtr = e.pointerId;
+        try { gripEl.setPointerCapture(e.pointerId); } catch (_) {}
+        const r = el.getBoundingClientRect();
+        rx0 = e.clientX;
+        ry0 = e.clientY;
+        startW = Math.max(120, r.width);
+        startH = Math.max(160, r.height);
+        startScale = state.scale;
+        anchorLeft = r.left;
+        anchorRight = r.right;
+        anchorTop = r.top;
+        el.style.bottom = "auto";
+        el.style.right = "auto";
+        el.style.left = `${anchorLeft}px`;
+        el.style.top = `${anchorTop}px`;
+      });
+      gripEl.addEventListener("pointermove", (e) => {
+        if (rPtr === null || e.pointerId !== rPtr) return;
+        const dx = isSW ? (rx0 - e.clientX) : (e.clientX - rx0);
+        const dy = e.clientY - ry0;
+        const ratioW = (startW + dx) / startW;
+        const ratioH = (startH + dy) / startH;
+        const ratio = (ratioW * 0.65) + (ratioH * 0.35);
+        applyScale(startScale * ratio, { skipClamp: isSW });
+        if (isSW) {
+          const nr = el.getBoundingClientRect();
+          const newLeft = Math.max(6, Math.min(window.innerWidth - nr.width - 6, anchorRight - nr.width));
+          const newTop = Math.max(6, Math.min(window.innerHeight - nr.height - 6, anchorTop));
+          state.posX = newLeft;
+          state.posY = newTop;
+          el.style.left = `${newLeft}px`;
+          el.style.top = `${newTop}px`;
+        }
+      });
+      const endResize = (e) => {
+        if (rPtr === null || e.pointerId !== rPtr) return;
+        try { gripEl.releasePointerCapture(e.pointerId); } catch (_) {}
+        rPtr = null;
+      };
+      gripEl.addEventListener("pointerup", endResize);
+      gripEl.addEventListener("pointercancel", endResize);
+    };
+    bindResizeGrip(document.getElementById("casioGripSE"), false);
+    bindResizeGrip(document.getElementById("casioGripSW"), true);
 
     // Desktop Physical Keyboard Support when Calculator is Open (ignoring active text inputs)
     window.addEventListener("keydown", (e) => {
@@ -1217,6 +1341,7 @@
     toggleCalculator,
     isCalculatorOpen: () => state.open,
     onCalculatorToggle: (fn) => { if (typeof fn === "function") toggleListeners.push(fn); },
+    setScale: (s) => { const el = ensureMounted(); return el._applyScale ? el._applyScale(s) : state.scale; },
     evaluateExpression,
     solveForX,
     pressKey,
