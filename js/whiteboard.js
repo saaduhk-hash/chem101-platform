@@ -1185,26 +1185,27 @@
     try {
       const width = Math.max(480, w || 680);
       const height = Math.max(320, h || 420);
+      const S = Math.min(1.5, 760 / width);
       const out = document.createElement("canvas");
-      out.width = width * 1.5;
-      out.height = height * 1.5;
+      out.width = Math.round(width * S);
+      out.height = Math.round(height * S);
       const octx = out.getContext("2d");
-      octx.scale(1.5, 1.5);
+      octx.scale(S, S);
       octx.fillStyle = "#ffffff";
       octx.fillRect(0, 0, width, height);
 
       const inkCanvas = document.createElement("canvas");
-      inkCanvas.width = width * 1.5;
-      inkCanvas.height = height * 1.5;
+      inkCanvas.width = Math.round(width * S);
+      inkCanvas.height = Math.round(height * S);
       const ictx = inkCanvas.getContext("2d");
-      ictx.scale(1.5, 1.5);
+      ictx.scale(S, S);
       const list = strokes || (memoryStore[qid] ? memoryStore[qid].strokes : []);
       for (let i = 0; i < list.length; i++) {
         drawVectorStroke(ictx, list[i], width, "light");
       }
       octx.drawImage(inkCanvas, 0, 0, width, height);
-      const dataUrl = out.toDataURL("image/png");
-      return dataUrl.replace(/^data:image\/png;base64,/, "");
+      const dataUrl = out.toDataURL("image/jpeg", 0.8);
+      return dataUrl.replace(/^data:image\/jpeg;base64,/, "");
     } catch (e) {
       return null;
     }

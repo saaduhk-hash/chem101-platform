@@ -88,16 +88,7 @@
         url: `${base}${stream ? "/stream" : "/generate"}?model=${encodeURIComponent(model)}&lane=${lane}`
       };
     }
-    if (hasKey) {
-      const action = stream ? "streamGenerateContent?alt=sse&" : "generateContent?";
-      return {
-        ok: true,
-        via: "direct",
-        model,
-        lane,
-        url: `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:${action}key=${encodeURIComponent(c.apiKey.trim())}`
-      };
-    }
+    // Auto mode: always prefer the 10-channel hedged load balancer proxy; direct key is only a last resort
     if (hasProxy) {
       const base = c.proxyUrl.trim().replace(/\/+$/, "");
       return {
@@ -108,7 +99,28 @@
         url: `${base}${stream ? "/stream" : "/generate"}?model=${encodeURIComponent(model)}&lane=${lane}`
       };
     }
+    if (hasKey) {
+      const action = stream ? "streamGenerateContent?alt=sse&" : "generateContent?";
+      return {
+        ok: true,
+        via: "direct",
+        model,
+        lane,
+        url: `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:${action}key=${encodeURIComponent(c.apiKey.trim().split(/[\s,]+/)[0])}`
+      };
+    }
     return { ok: false, reason: "missing_credentials" };
+  }
+
+  function buildProxyHeaders(cfg, endpoint) {
+    const h = { "Content-Type": "application/json" };
+    if (endpoint && endpoint.via === "proxy" && cfg) {
+      const gk = (cfg.apiKey || "").trim();
+      if (gk.length > 10) h["X-Extra-Gemini-Keys"] = gk.split(/[\s,]+/).filter(Boolean).join(",");
+      const qk = (cfg.groqKeys || "").trim();
+      if (qk.length > 10) h["X-Extra-Groq-Keys"] = qk.split(/[\s,]+/).filter(Boolean).join(",");
+    }
+    return h;
   }
 
   // Injected Hooks from app.js
@@ -365,7 +377,7 @@
     const lastNl = text.lastIndexOf("\n");
     const tailLine = text.slice(lastNl + 1);
     const singleDollars = tailLine.replace(/\$\$/g, "").match(/\$/g);
-    if (singleDollars && singleDollars.length % 2 === 1) {
+    if (singleDollars && singleDollars.length % 2 === 1 && (text.length - text.lastIndexOf("$")) <= 120) {
       const lastDollarInFull = text.lastIndexOf("$");
       text = text.slice(0, lastDollarInFull);
       hasTrailingPendingMath = true;
@@ -884,14 +896,15 @@
 
     // Build history context (compact 4 turns on Fast Lane for sub-second response; 10 turns on Deep Lane)
     const contents = [];
-    const historyWindow = agent.lane === "fast" ? chatHistory.slice(-4) : chatHistory.slice(-10);
+    const historyWindow = imageBase64Png ? chatHistory.slice(-2) : (agent.lane === "fast" ? chatHistory.slice(-4) : chatHistory.slice(-10));
     historyWindow.forEach(turn => {
       contents.push({ role: turn.role, parts: [{ text: turn.text }] });
     });
 
     const userParts = [];
     if (imageBase64Png) {
-      userParts.push({ inline_data: { mime_type: "image/png", data: imageBase64Png } });
+      const imgMime = imageBase64Png.startsWith("/9j/") ? "image/jpeg" : "image/png";
+      userParts.push({ inline_data: { mime_type: imgMime, data: imageBase64Png } });
     }
     userParts.push({ text: userText });
     contents.push({ role: "user", parts: userParts });
@@ -902,7 +915,7 @@
       maxOutputTokens: 8192
     };
     if (!endpoint.model.includes("lite")) {
-      genCfg.thinkingConfig = { thinkingBudget: agent.lane === "fast" ? 0 : 1024 };
+      genCfg.thinkingConfig = { thinkingBudget: (agent.lane === "fast" || imageBase64Png) ? 0 : 1024 };
     }
 
     const payload = {
@@ -916,8 +929,8 @@
     if (sendBtn) sendBtn.disabled = true;
     abortCtrl = new AbortController();
 
-    let fullReply = options.prefixText ? (options.prefixText + "\n\n") : "";
-    let finishReason = "STOP";
+    let fullReply = options.prefixText ? (options.prefixText + (options.autoContinueDepth ? "" : "\n\n")) : "";
+    let finishReason = null;
 
     function processSseDataLine(dataStr) {
       if (!dataStr || dataStr === "[DONE]") return;
@@ -938,7 +951,7 @@
     try {
       let resp = await fetch(endpoint.url, {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        headers: buildProxyHeaders(cfg, endpoint),
         body: JSON.stringify(payload),
         signal: abortCtrl.signal
       });
@@ -1118,6 +1131,24 @@
         });
       }
 
+      // Zero-Truncation self-healing: auto-continue seamlessly in the same bubble (max 2 times)
+      const depth = options.autoContinueDepth || 0;
+      const tailTxt = fullReply.trim().slice(-3);
+      const endsCleanly = /[.!?؟:…)\]}$\u06D4*`\-🌟✅👍😊🙂✨]\s*$/u.test(tailTxt) || /[\u{1F300}-\u{1FAFF}]\s*$/u.test(tailTxt);
+      const cutOff = finishReason === "INTERRUPTED" || finishReason === "MAX_TOKENS" ||
+        (finishReason === null && fullReply.trim().length > 40 && !endsCleanly);
+      if (cutOff && depth < 2) {
+        if (contBtn) contBtn.parentElement && contBtn.parentElement.remove();
+        const snapshotReply = fullReply;
+        setTimeout(() => {
+          sendUserPrompt("أكمل مباشرة من آخر كلمة توقفت عندها دون تكرار أو مقدمة.", null, {
+            appendToBubble: aiDiv,
+            prefixText: snapshotReply,
+            autoContinueDepth: depth + 1
+          });
+        }, 0);
+      }
+
       box.scrollTop = box.scrollHeight;
     } catch (err) {
       aiDiv.style.borderColor = "var(--red-border)";
@@ -1182,7 +1213,7 @@
     try {
       let resp = await fetch(endpoint.url, {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        headers: buildProxyHeaders(cfg, endpoint),
         body: reqBody
       });
       if ((resp.status === 404 || resp.status === 503 || resp.status === 429) && endpoint.via === "direct" && endpoint.model !== "gemini-3.5-flash-lite") {
@@ -1227,7 +1258,7 @@
       let usedModel = endpoint.model;
       let resp = await fetch(endpoint.url, {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        headers: buildProxyHeaders(cfg, endpoint),
         body: testBody
       });
       const latencyMs = Math.round(performance.now() - t0);
