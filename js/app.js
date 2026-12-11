@@ -1094,6 +1094,10 @@
   function getQuestionImageSrc(q) {
     const I = window.QUESTION_IMAGES;
     if (!I || !q || !q.qnum) return null;
+    if (q.isShatha) {
+      const sm = window.SHATHA_IMAGE_MAP;
+      return (sm && sm[q.id]) || null;
+    }
     const bankKey = q.isShatha ? "shatha" : (q.isConcise ? "concise" : "main");
     const ch = String(q.chapter);
     const list = I[bankKey] && I[bankKey][ch];
