@@ -1091,18 +1091,79 @@
     `;
   }
 
+  function getQuestionImageSrc(q) {
+    const I = window.QUESTION_IMAGES;
+    if (!I || !q || !q.qnum) return null;
+    const bankKey = q.isShatha ? "shatha" : (q.isConcise ? "concise" : "main");
+    const ch = String(q.chapter);
+    const list = I[bankKey] && I[bankKey][ch];
+    if (!Array.isArray(list)) return null;
+    // Safety: only use images when the image list aligns 1:1 with this chapter's question list
+    const coll = q.isShatha ? SHATHA_CHAPTERS : (q.isConcise ? CONCISE_CHAPTERS : CHAPTERS);
+    const chObj = coll.find(c => c.chapter === q.chapter);
+    if (!chObj || chObj.questions.length !== list.length) return null;
+    return list[q.qnum - 1] || null;
+  }
+
+  function isImgNightComfort() {
+    return localStorage.getItem("chem101_img_night_comfort") !== "0";
+  }
+
+  function escapeHtmlAttr(s) {
+    return String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  }
+
+  // Delegated handlers: night-comfort toggle + click-to-zoom lightbox (bound once)
+  document.addEventListener("click", (e) => {
+    const comfortBtn = e.target.closest && e.target.closest(".q-img-comfort-btn");
+    if (comfortBtn) {
+      const next = !isImgNightComfort();
+      localStorage.setItem("chem101_img_night_comfort", next ? "1" : "0");
+      document.querySelectorAll(".q-img-card").forEach(c => c.classList.toggle("night-comfort", next));
+      return;
+    }
+    const img = e.target.closest && e.target.closest(".q-img");
+    if (img && !ui.wbOpen) {
+      const card = img.closest(".q-img-card");
+      const lb = document.createElement("div");
+      lb.className = "q-img-lightbox" + (card && card.classList.contains("night-comfort") ? " night-comfort" : "");
+      lb.innerHTML = `<button type="button" class="q-img-lb-close" aria-label="إغلاق">✕</button><img src="${img.getAttribute("src")}" alt="">`;
+      lb.addEventListener("click", (ev) => {
+        if (ev.target.tagName === "IMG") { ev.target.classList.toggle("zoomed"); return; }
+        lb.remove();
+      });
+      document.body.appendChild(lb);
+      return;
+    }
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") document.querySelectorAll(".q-img-lightbox").forEach(n => n.remove());
+  });
+
   function renderQuestionStageHtml(q, optsHtml, applyGloss) {
     const hasSaved = WB ? WB.hasDrawing(q.id) : false;
     const showPeek = !ui.wbOpen && hasSaved && !ui.wbHideSavedPeek;
     const showCanvasOverlay = ui.wbOpen || showPeek;
+    const imgSrc = getQuestionImageSrc(q);
+    const textHtml = `<div class="q-text${imgSrc ? " q-text-fallback" : ""}">${formatChemHtml(q.question, applyGloss)}</div>`;
+    const imgHtml = imgSrc ? `
+            <div class="q-img-card ${isImgNightComfort() ? "night-comfort" : ""}">
+              <div class="q-img-toolbar">
+                <button type="button" class="q-img-comfort-btn" title="راحة العين الليلية">🌙 راحة العين</button>
+                <span class="q-img-hint">اضغط على الصورة للتكبير 🔍</span>
+              </div>
+              <img class="q-img" src="${imgSrc}" alt="${escapeHtmlAttr(String(q.question || "").slice(0, 160))}" loading="lazy" decoding="async"
+                onerror="var c=this.closest('.q-img-card');if(c){c.style.display='none';var f=c.parentNode.querySelector('.q-text-fallback');if(f)f.classList.remove('q-text-fallback');var o=c.parentNode.querySelector('.options-list');if(o)o.classList.remove('img-mode');}">
+            </div>` : "";
 
     return `
       ${ui.wbOpen && WB ? WB.renderToolbarHtml(q.id) : ""}
       <div class="wb-viewport ${ui.wbOpen ? "wb-open" : ""}" id="wbViewport">
         <div class="wb-stage ${ui.wbOpen ? "wb-open" : ""}" id="wbStage" data-wb-qid="${q.id}">
           <div class="wb-underlay">
-            <div class="q-text">${formatChemHtml(q.question, applyGloss)}</div>
-            <div class="options-list">${optsHtml}</div>
+            ${imgHtml}
+            ${textHtml}
+            <div class="options-list${imgSrc ? " img-mode" : ""}">${optsHtml}</div>
             <div class="wb-extra-space"></div>
           </div>
           ${showCanvasOverlay ? `

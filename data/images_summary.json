@@ -1,0 +1,136 @@
+{
+  "main": {
+    "1": {
+      "pdf_pages": 249,
+      "questions": 248,
+      "skipped_cover_pages": [
+        1
+      ]
+    },
+    "2": {
+      "pdf_pages": 336,
+      "questions": 336,
+      "skipped_cover_pages": []
+    },
+    "3": {
+      "pdf_pages": 276,
+      "questions": 276,
+      "skipped_cover_pages": []
+    },
+    "4": {
+      "pdf_pages": 152,
+      "questions": 152,
+      "skipped_cover_pages": []
+    },
+    "5": {
+      "pdf_pages": 196,
+      "questions": 196,
+      "skipped_cover_pages": []
+    },
+    "6": {
+      "pdf_pages": 222,
+      "questions": 222,
+      "skipped_cover_pages": []
+    },
+    "7": {
+      "pdf_pages": 144,
+      "questions": 144,
+      "skipped_cover_pages": []
+    },
+    "8": {
+      "pdf_pages": 186,
+      "questions": 181,
+      "skipped_cover_pages": [
+        1,
+        2,
+        125,
+        142,
+        181
+      ]
+    }
+  },
+  "concise": {
+    "1": {
+      "pdf_pages": 75,
+      "questions": 75,
+      "skipped_cover_pages": []
+    },
+    "2": {
+      "pdf_pages": 79,
+      "questions": 79,
+      "skipped_cover_pages": []
+    },
+    "3": {
+      "pdf_pages": 77,
+      "questions": 77,
+      "skipped_cover_pages": []
+    },
+    "4": {
+      "pdf_pages": 77,
+      "questions": 77,
+      "skipped_cover_pages": []
+    },
+    "5": {
+      "pdf_pages": 78,
+      "questions": 78,
+      "skipped_cover_pages": []
+    },
+    "6": {
+      "pdf_pages": 81,
+      "questions": 81,
+      "skipped_cover_pages": []
+    },
+    "7": {
+      "pdf_pages": 79,
+      "questions": 79,
+      "skipped_cover_pages": []
+    },
+    "8": {
+      "pdf_pages": 83,
+      "questions": 83,
+      "skipped_cover_pages": []
+    }
+  },
+  "shatha": {
+    "1": {
+      "pdf_pages": 182,
+      "questions": 182,
+      "skipped_cover_pages": []
+    },
+    "2": {
+      "pdf_pages": 230,
+      "questions": 230,
+      "skipped_cover_pages": []
+    },
+    "3": {
+      "pdf_pages": 231,
+      "questions": 231,
+      "skipped_cover_pages": []
+    },
+    "4": {
+      "pdf_pages": 77,
+      "questions": 77,
+      "skipped_cover_pages": []
+    },
+    "5": {
+      "pdf_pages": 162,
+      "questions": 162,
+      "skipped_cover_pages": []
+    },
+    "6": {
+      "pdf_pages": 138,
+      "questions": 138,
+      "skipped_cover_pages": []
+    },
+    "7": {
+      "pdf_pages": 90,
+      "questions": 90,
+      "skipped_cover_pages": []
+    },
+    "8": {
+      "pdf_pages": 124,
+      "questions": 124,
+      "skipped_cover_pages": []
+    }
+  }
+}
